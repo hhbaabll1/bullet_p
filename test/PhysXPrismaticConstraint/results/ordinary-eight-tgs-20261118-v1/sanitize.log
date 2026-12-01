@@ -1,0 +1,39 @@
+Test project /home/ai/wangky/physics/bullet_p/build/ordinary-eight-tgs-20261118-v1/sanitize
+      Start 82: OrdinaryJointTgs_metadata
+ 1/17 Test #82: OrdinaryJointTgs_metadata ...............   Passed    0.07 sec
+      Start 83: OrdinaryJointTgs_mixed
+ 2/17 Test #83: OrdinaryJointTgs_mixed ..................   Passed    1.29 sec
+      Start 84: OrdinaryJointTgs_kinematic
+ 3/17 Test #84: OrdinaryJointTgs_kinematic ..............   Passed    0.07 sec
+      Start 85: OrdinaryJointTgs_failure
+ 4/17 Test #85: OrdinaryJointTgs_failure ................   Passed    0.07 sec
+      Start 86: OrdinaryJointTgs_feedback
+ 5/17 Test #86: OrdinaryJointTgs_feedback ...............   Passed    0.07 sec
+      Start 87: OrdinaryJointTgs_archive
+ 6/17 Test #87: OrdinaryJointTgs_archive ................   Passed    0.35 sec
+      Start 88: OrdinaryJointTgs_extension
+ 7/17 Test #88: OrdinaryJointTgs_extension ..............   Passed    0.08 sec
+      Start 89: OrdinaryJointTgs_sleeping
+ 8/17 Test #89: OrdinaryJointTgs_sleeping ...............   Passed    0.07 sec
+      Start 90: OrdinaryJointTgs_zero_response_spring
+ 9/17 Test #90: OrdinaryJointTgs_zero_response_spring ...   Passed    0.07 sec
+      Start 91: OrdinaryJointTgs_wake_chain
+10/17 Test #91: OrdinaryJointTgs_wake_chain .............   Passed    0.07 sec
+      Start 92: OrdinaryJointTgs_collision_lifecycle
+11/17 Test #92: OrdinaryJointTgs_collision_lifecycle ....   Passed    0.08 sec
+      Start 93: OrdinaryJointTgs_spherical_rows
+12/17 Test #93: OrdinaryJointTgs_spherical_rows .........   Passed    0.07 sec
+      Start 94: OrdinaryJointTgs_five_joint_world
+13/17 Test #94: OrdinaryJointTgs_five_joint_world .......   Passed    0.45 sec
+      Start 95: OrdinaryJointTgs_spherical_break
+14/17 Test #95: OrdinaryJointTgs_spherical_break ........   Passed    0.08 sec
+      Start 96: OrdinaryJointTgs_d6_rows
+15/17 Test #96: OrdinaryJointTgs_d6_rows ................   Passed    0.07 sec
+      Start 97: OrdinaryJointTgs_eight_joint_world
+16/17 Test #97: OrdinaryJointTgs_eight_joint_world ......   Passed    0.52 sec
+      Start 98: OrdinaryJointTgs_coupling_archive
+17/17 Test #98: OrdinaryJointTgs_coupling_archive .......   Passed    0.30 sec
+
+100% tests passed out of 17
+
+Total Test time (real) =   3.78 sec

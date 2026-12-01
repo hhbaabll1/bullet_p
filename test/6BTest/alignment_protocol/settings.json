@@ -1,0 +1,67 @@
+{
+  "protocol": "estimated_initialization_v1",
+  "measurement_link_api_index": 6,
+  "measurement_link_name": "m1n6s300_link_5",
+  "tracking_point": "fixed tracker transform from link COM, applied to every sample",
+  "world_from_mocap": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "frame_source": "leave-one-repeat-out stationary-prefix [0,.25] s calibration with nominal zero-joint prior; not measured hardware extrinsics",
+  "calibration_confounding": "constant joint-zero offsets and tracker mounting transform are not separately identifiable from a stationary prefix",
+  "hardware_extrinsics_verified": false,
+  "measured_joint_log_available": false,
+  "measured_control_timestamps_available": false,
+  "initial_joint_velocity_policy": "zero, stationary-before-motion assumption; not measured joint velocities",
+  "joint6_policy": "zero nominal prior; link5 tracking cannot observe joint6",
+  "ik_prior_sigma_rad": 0.1,
+  "ik_orientation_sigma_rad": 0.02,
+  "ik_position_sigma_m": 0.0001,
+  "onset_policy": {
+    "baseline_window_s": [
+      0,
+      0.25
+    ],
+    "median_filter_samples": 11,
+    "displacement_threshold_m": 0.008,
+    "persistent_samples": 10,
+    "search_end_s": 3
+  },
+  "control_policy": "hold zero joint velocity until inferred first motion onset; then original targets at delay+[0,8,14] s",
+  "fit_data_policy": "other-repeat stationary prefixes for mount; own first pose for IK; own first <=3 s for first-motion detection; no later trajectory fitting",
+  "urdf_sha256": "b0a501c35390e1c3b53a681057d38e8cfc5b7d478bf325c69a58f11814b70480",
+  "neutral_fk_position_m": [
+    6.7732149663072705e-15,
+    0.06712883092520197,
+    0.8718829399399401
+  ],
+  "neutral_fk_quaternion_xyzw": [
+    8.955703242319668e-14,
+    0.866025403783588,
+    -0.5000000000014733,
+    -5.170577677814448e-14
+  ],
+  "strict_physical_alignment_verified": false
+}

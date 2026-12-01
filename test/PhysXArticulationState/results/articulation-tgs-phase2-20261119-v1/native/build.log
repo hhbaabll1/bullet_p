@@ -1,0 +1,4 @@
+[  8%] Built target LinearMath
+[ 43%] Built target BulletDynamics
+[ 98%] Built target BulletCollision
+[100%] Built target Test_PhysXArticulationStateNative

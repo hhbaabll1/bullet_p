@@ -1,0 +1,894 @@
+UpdateCTestConfiguration  from :/home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/DartConfiguration.tcl
+Test project /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 4
+        Start   4: ConstraintInterface_math
+
+4: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface/Test_ConstraintInterface "math"
+4: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface
+4: Test timeout computed to be: 10000000
+4: PASS math (double)
+  1/101 Test   #4: ConstraintInterface_math .........................   Passed    0.00 sec
+test 5
+        Start   5: ConstraintInterface_snapshot
+
+5: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface/Test_ConstraintInterface "snapshot"
+5: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface
+5: Test timeout computed to be: 10000000
+5: PASS snapshot (double)
+  2/101 Test   #5: ConstraintInterface_snapshot .....................   Passed    0.00 sec
+test 6
+        Start   6: ConstraintInterface_graph
+
+6: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface/Test_ConstraintInterface "graph"
+6: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface
+6: Test timeout computed to be: 10000000
+6: PASS graph (double)
+  3/101 Test   #6: ConstraintInterface_graph ........................   Passed    0.00 sec
+test 7
+        Start   7: ConstraintInterface_rigid_rows
+
+7: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface/Test_ConstraintInterface "rigid_rows"
+7: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface
+7: Test timeout computed to be: 10000000
+7: PASS rigid_rows (double)
+  4/101 Test   #7: ConstraintInterface_rigid_rows ...................   Passed    0.00 sec
+test 8
+        Start   8: ConstraintInterface_rigid_world
+
+8: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface/Test_ConstraintInterface "rigid_world"
+8: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface
+8: Test timeout computed to be: 10000000
+8: PASS rigid_world (double)
+  5/101 Test   #8: ConstraintInterface_rigid_world ..................   Passed    0.01 sec
+test 9
+        Start   9: ConstraintInterface_multibody_world
+
+9: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface/Test_ConstraintInterface "multibody_world"
+9: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface
+9: Test timeout computed to be: 10000000
+9: PASS multibody_world (double)
+  6/101 Test   #9: ConstraintInterface_multibody_world ..............   Passed    0.01 sec
+test 10
+        Start  10: ConstraintInterface_rejected
+
+10: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface/Test_ConstraintInterface "rejected"
+10: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface
+10: Test timeout computed to be: 10000000
+10: PASS rejected (double)
+  7/101 Test  #10: ConstraintInterface_rejected .....................   Passed    0.00 sec
+test 11
+        Start  11: ConstraintInterface_element
+
+11: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface/Test_ConstraintInterface "element"
+11: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/ConstraintInterface
+11: Test timeout computed to be: 10000000
+11: PASS element (double)
+  8/101 Test  #11: ConstraintInterface_element ......................   Passed    0.00 sec
+test 12
+        Start  12: DistanceConstraint_rows
+
+12: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "rows"
+12: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+12: Test timeout computed to be: 10000000
+12: PASS rows (double)
+  9/101 Test  #12: DistanceConstraint_rows ..........................   Passed    0.00 sec
+test 13
+        Start  13: DistanceConstraint_rigid
+
+13: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "rigid"
+13: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+13: Test timeout computed to be: 10000000
+13: PASS rigid (double)
+ 10/101 Test  #13: DistanceConstraint_rigid .........................   Passed    0.01 sec
+test 14
+        Start  14: DistanceConstraint_rigid_modes
+
+14: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "rigid_modes"
+14: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+14: Test timeout computed to be: 10000000
+14: PASS rigid_modes (double)
+ 11/101 Test  #14: DistanceConstraint_rigid_modes ...................   Passed    0.01 sec
+test 15
+        Start  15: DistanceConstraint_rigid_offset
+
+15: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "rigid_offset"
+15: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+15: Test timeout computed to be: 10000000
+15: PASS rigid_offset (double)
+ 12/101 Test  #15: DistanceConstraint_rigid_offset ..................   Passed    0.01 sec
+test 16
+        Start  16: DistanceConstraint_rigid_equal
+
+16: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "rigid_equal"
+16: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+16: Test timeout computed to be: 10000000
+16: PASS rigid_equal (double)
+ 13/101 Test  #16: DistanceConstraint_rigid_equal ...................   Passed    0.01 sec
+test 17
+        Start  17: DistanceConstraint_spring
+
+17: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "spring"
+17: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+17: Test timeout computed to be: 10000000
+17: PASS spring (double)
+ 14/101 Test  #17: DistanceConstraint_spring ........................   Passed    0.01 sec
+test 18
+        Start  18: DistanceConstraint_break_scale
+
+18: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "break_scale"
+18: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+18: Test timeout computed to be: 10000000
+18: PASS break_scale (double)
+ 15/101 Test  #18: DistanceConstraint_break_scale ...................   Passed    0.01 sec
+test 19
+        Start  19: DistanceConstraint_zero_response
+
+19: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "zero_response"
+19: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+19: Test timeout computed to be: 10000000
+19: PASS zero_response (double)
+ 16/101 Test  #19: DistanceConstraint_zero_response .................   Passed    0.01 sec
+test 20
+        Start  20: DistanceConstraint_multibody
+
+20: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "multibody"
+20: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+20: Test timeout computed to be: 10000000
+20: PASS multibody (double)
+ 17/101 Test  #20: DistanceConstraint_multibody .....................   Passed    0.01 sec
+test 21
+        Start  21: DistanceConstraint_multibody_link
+
+21: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "multibody_link"
+21: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+21: Test timeout computed to be: 10000000
+21: PASS multibody_link (double)
+ 18/101 Test  #21: DistanceConstraint_multibody_link ................   Passed    0.01 sec
+test 22
+        Start  22: DistanceConstraint_multibody_mixed
+
+22: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "multibody_mixed"
+22: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+22: Test timeout computed to be: 10000000
+22: PASS multibody_mixed (double)
+ 19/101 Test  #22: DistanceConstraint_multibody_mixed ...............   Passed    0.01 sec
+test 23
+        Start  23: DistanceConstraint_multibody_same_tree
+
+23: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "multibody_same_tree"
+23: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+23: Test timeout computed to be: 10000000
+23: PASS multibody_same_tree (double)
+ 20/101 Test  #23: DistanceConstraint_multibody_same_tree ...........   Passed    0.01 sec
+test 24
+        Start  24: DistanceConstraint_factory
+
+24: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "factory"
+24: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+24: Test timeout computed to be: 10000000
+24: PASS factory (double)
+ 21/101 Test  #24: DistanceConstraint_factory .......................   Passed    0.01 sec
+test 25
+        Start  25: DistanceConstraint_factory_pair
+
+25: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "factory_pair"
+25: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+25: Test timeout computed to be: 10000000
+25: PASS factory_pair (double)
+ 22/101 Test  #25: DistanceConstraint_factory_pair ..................   Passed    0.01 sec
+test 26
+        Start  26: DistanceConstraint_factory_mixed
+
+26: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "factory_mixed"
+26: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+26: Test timeout computed to be: 10000000
+26: PASS factory_mixed (double)
+ 23/101 Test  #26: DistanceConstraint_factory_mixed .................   Passed    0.01 sec
+test 27
+        Start  27: DistanceConstraint_factory_multibody_lifecycle
+
+27: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "factory_multibody_lifecycle"
+27: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+27: Test timeout computed to be: 10000000
+27: PASS factory_multibody_lifecycle (double)
+ 24/101 Test  #27: DistanceConstraint_factory_multibody_lifecycle ...   Passed    0.01 sec
+test 28
+        Start  28: DistanceConstraint_graph
+
+28: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "graph"
+28: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+28: Test timeout computed to be: 10000000
+28: PASS graph (double)
+ 25/101 Test  #28: DistanceConstraint_graph .........................   Passed    0.01 sec
+test 29
+        Start  29: DistanceConstraint_invalid
+
+29: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint/Test_DistanceConstraint "invalid"
+29: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/DistanceConstraint
+29: Test timeout computed to be: 10000000
+29: PASS invalid (double)
+ 26/101 Test  #29: DistanceConstraint_invalid .......................   Passed    0.01 sec
+test 30
+        Start  30: PhysXFixedConstraint_rows
+
+30: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "rows"
+30: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+30: Test timeout computed to be: 10000000
+30: PASS rows (double)
+ 27/101 Test  #30: PhysXFixedConstraint_rows ........................   Passed    0.00 sec
+test 31
+        Start  31: PhysXFixedConstraint_rigid
+
+31: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "rigid"
+31: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+31: Test timeout computed to be: 10000000
+31: PASS rigid (double)
+ 28/101 Test  #31: PhysXFixedConstraint_rigid .......................   Passed    0.01 sec
+test 32
+        Start  32: PhysXFixedConstraint_rigid_pair_and_break
+
+32: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "rigid_pair_and_break"
+32: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+32: Test timeout computed to be: 10000000
+32: PASS rigid_pair_and_break (double)
+ 29/101 Test  #32: PhysXFixedConstraint_rigid_pair_and_break ........   Passed    0.01 sec
+test 33
+        Start  33: PhysXFixedConstraint_rigid_offset
+
+33: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "rigid_offset"
+33: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+33: Test timeout computed to be: 10000000
+33: PASS rigid_offset (double)
+ 30/101 Test  #33: PhysXFixedConstraint_rigid_offset ................   Passed    0.01 sec
+test 34
+        Start  34: PhysXFixedConstraint_rigid_residual
+
+34: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "rigid_residual"
+34: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+34: Test timeout computed to be: 10000000
+34: PASS rigid_residual (double)
+ 31/101 Test  #34: PhysXFixedConstraint_rigid_residual ..............   Passed    0.01 sec
+test 35
+        Start  35: PhysXFixedConstraint_angular_break
+
+35: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "angular_break"
+35: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+35: Test timeout computed to be: 10000000
+35: PASS angular_break (double)
+ 32/101 Test  #35: PhysXFixedConstraint_angular_break ...............   Passed    0.01 sec
+test 36
+        Start  36: PhysXFixedConstraint_multibody_world
+
+36: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "multibody_world"
+36: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+36: Test timeout computed to be: 10000000
+36: PASS multibody_world (double)
+ 33/101 Test  #36: PhysXFixedConstraint_multibody_world .............   Passed    0.01 sec
+test 37
+        Start  37: PhysXFixedConstraint_multibody_mixed
+
+37: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "multibody_mixed"
+37: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+37: Test timeout computed to be: 10000000
+37: PASS multibody_mixed (double)
+ 34/101 Test  #37: PhysXFixedConstraint_multibody_mixed .............   Passed    0.01 sec
+test 38
+        Start  38: PhysXFixedConstraint_multibody_cross_tree
+
+38: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "multibody_cross_tree"
+38: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+38: Test timeout computed to be: 10000000
+38: PASS multibody_cross_tree (double)
+ 35/101 Test  #38: PhysXFixedConstraint_multibody_cross_tree ........   Passed    0.01 sec
+test 39
+        Start  39: PhysXFixedConstraint_multibody_link
+
+39: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "multibody_link"
+39: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+39: Test timeout computed to be: 10000000
+39: PASS multibody_link (double)
+ 36/101 Test  #39: PhysXFixedConstraint_multibody_link ..............   Passed    0.01 sec
+test 40
+        Start  40: PhysXFixedConstraint_multibody_same_tree
+
+40: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "multibody_same_tree"
+40: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+40: Test timeout computed to be: 10000000
+40: PASS multibody_same_tree (double)
+ 37/101 Test  #40: PhysXFixedConstraint_multibody_same_tree .........   Passed    0.01 sec
+test 41
+        Start  41: PhysXFixedConstraint_multibody_scale_break
+
+41: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "multibody_scale_break"
+41: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+41: Test timeout computed to be: 10000000
+41: PASS multibody_scale_break (double)
+ 38/101 Test  #41: PhysXFixedConstraint_multibody_scale_break .......   Passed    0.01 sec
+test 42
+        Start  42: PhysXFixedConstraint_factory
+
+42: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "factory"
+42: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+42: Test timeout computed to be: 10000000
+42: PASS factory (double)
+ 39/101 Test  #42: PhysXFixedConstraint_factory .....................   Passed    0.01 sec
+test 43
+        Start  43: PhysXFixedConstraint_factory_multibody
+
+43: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "factory_multibody"
+43: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+43: Test timeout computed to be: 10000000
+43: PASS factory_multibody (double)
+ 40/101 Test  #43: PhysXFixedConstraint_factory_multibody ...........   Passed    0.01 sec
+test 44
+        Start  44: PhysXFixedConstraint_invalid
+
+44: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "invalid"
+44: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXFixedConstraint
+44: Test timeout computed to be: 10000000
+44: PASS invalid (double)
+ 41/101 Test  #44: PhysXFixedConstraint_invalid .....................   Passed    0.01 sec
+test 45
+        Start  45: PhysXRevoluteConstraint_rows
+
+45: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rows"
+45: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+45: Test timeout computed to be: 10000000
+45: PASS rows (double)
+ 42/101 Test  #45: PhysXRevoluteConstraint_rows .....................   Passed    0.00 sec
+test 46
+        Start  46: PhysXRevoluteConstraint_limit_rows
+
+46: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "limit_rows"
+46: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+46: Test timeout computed to be: 10000000
+46: PASS limit_rows (double)
+ 43/101 Test  #46: PhysXRevoluteConstraint_limit_rows ...............   Passed    0.00 sec
+test 47
+        Start  47: PhysXRevoluteConstraint_coefficients
+
+47: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "coefficients"
+47: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+47: Test timeout computed to be: 10000000
+47: PASS coefficients (double)
+ 44/101 Test  #47: PhysXRevoluteConstraint_coefficients .............   Passed    0.00 sec
+test 48
+        Start  48: PhysXRevoluteConstraint_rigid_free
+
+48: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_free"
+48: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+48: Test timeout computed to be: 10000000
+48: PASS rigid_free (double)
+ 45/101 Test  #48: PhysXRevoluteConstraint_rigid_free ...............   Passed    0.01 sec
+test 49
+        Start  49: PhysXRevoluteConstraint_rigid_upper
+
+49: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_upper"
+49: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+49: Test timeout computed to be: 10000000
+49: PASS rigid_upper (double)
+ 46/101 Test  #49: PhysXRevoluteConstraint_rigid_upper ..............   Passed    0.01 sec
+test 50
+        Start  50: PhysXRevoluteConstraint_rigid_lower
+
+50: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_lower"
+50: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+50: Test timeout computed to be: 10000000
+50: PASS rigid_lower (double)
+ 47/101 Test  #50: PhysXRevoluteConstraint_rigid_lower ..............   Passed    0.01 sec
+test 51
+        Start  51: PhysXRevoluteConstraint_rigid_soft
+
+51: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_soft"
+51: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+51: Test timeout computed to be: 10000000
+51: PASS rigid_soft (double)
+ 48/101 Test  #51: PhysXRevoluteConstraint_rigid_soft ...............   Passed    0.01 sec
+test 52
+        Start  52: PhysXRevoluteConstraint_rigid_drive
+
+52: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_drive"
+52: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+52: Test timeout computed to be: 10000000
+52: PASS rigid_drive (double)
+ 49/101 Test  #52: PhysXRevoluteConstraint_rigid_drive ..............   Passed    0.01 sec
+test 53
+        Start  53: PhysXRevoluteConstraint_rigid_pair
+
+53: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_pair"
+53: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+53: Test timeout computed to be: 10000000
+53: PASS rigid_pair (double)
+ 50/101 Test  #53: PhysXRevoluteConstraint_rigid_pair ...............   Passed    0.01 sec
+test 54
+        Start  54: PhysXRevoluteConstraint_rigid_break
+
+54: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_break"
+54: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+54: Test timeout computed to be: 10000000
+54: PASS rigid_break (double)
+ 51/101 Test  #54: PhysXRevoluteConstraint_rigid_break ..............   Passed    0.01 sec
+test 55
+        Start  55: PhysXRevoluteConstraint_extended_limits
+
+55: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "extended_limits"
+55: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+55: Test timeout computed to be: 10000000
+55: PASS extended_limits (double)
+ 52/101 Test  #55: PhysXRevoluteConstraint_extended_limits ..........   Passed    0.01 sec
+test 56
+        Start  56: PhysXRevoluteConstraint_drive_units
+
+56: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "drive_units"
+56: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+56: Test timeout computed to be: 10000000
+56: PASS drive_units (double)
+ 53/101 Test  #56: PhysXRevoluteConstraint_drive_units ..............   Passed    0.02 sec
+test 57
+        Start  57: PhysXRevoluteConstraint_multibody_world
+
+57: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "multibody_world"
+57: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+57: Test timeout computed to be: 10000000
+57: PASS multibody_world (double)
+ 54/101 Test  #57: PhysXRevoluteConstraint_multibody_world ..........   Passed    0.01 sec
+test 58
+        Start  58: PhysXRevoluteConstraint_multibody_drive
+
+58: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "multibody_drive"
+58: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+58: Test timeout computed to be: 10000000
+58: PASS multibody_drive (double)
+ 55/101 Test  #58: PhysXRevoluteConstraint_multibody_drive ..........   Passed    0.01 sec
+test 59
+        Start  59: PhysXRevoluteConstraint_multibody_limit
+
+59: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "multibody_limit"
+59: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+59: Test timeout computed to be: 10000000
+59: PASS multibody_limit (double)
+ 56/101 Test  #59: PhysXRevoluteConstraint_multibody_limit ..........   Passed    0.01 sec
+test 60
+        Start  60: PhysXRevoluteConstraint_multibody_mixed
+
+60: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "multibody_mixed"
+60: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+60: Test timeout computed to be: 10000000
+60: PASS multibody_mixed (double)
+ 57/101 Test  #60: PhysXRevoluteConstraint_multibody_mixed ..........   Passed    0.01 sec
+test 61
+        Start  61: PhysXRevoluteConstraint_multibody_cross_tree
+
+61: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "multibody_cross_tree"
+61: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+61: Test timeout computed to be: 10000000
+61: PASS multibody_cross_tree (double)
+ 58/101 Test  #61: PhysXRevoluteConstraint_multibody_cross_tree .....   Passed    0.01 sec
+test 62
+        Start  62: PhysXRevoluteConstraint_multibody_same_tree
+
+62: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "multibody_same_tree"
+62: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+62: Test timeout computed to be: 10000000
+62: PASS multibody_same_tree (double)
+ 59/101 Test  #62: PhysXRevoluteConstraint_multibody_same_tree ......   Passed    0.01 sec
+test 63
+        Start  63: PhysXRevoluteConstraint_factory
+
+63: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "factory"
+63: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+63: Test timeout computed to be: 10000000
+63: PASS factory (double)
+ 60/101 Test  #63: PhysXRevoluteConstraint_factory ..................   Passed    0.01 sec
+test 64
+        Start  64: PhysXRevoluteConstraint_invalid
+
+64: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "invalid"
+64: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+64: Test timeout computed to be: 10000000
+64: PASS invalid (double)
+ 61/101 Test  #64: PhysXRevoluteConstraint_invalid ..................   Passed    0.01 sec
+test 65
+        Start  65: PhysXTgsWorld_hinge_limit
+
+65: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "hinge_limit"
+65: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+65: Test timeout computed to be: 10000000
+65: hinge_limit omega=0 angle=0.52469513
+ 62/101 Test  #65: PhysXTgsWorld_hinge_limit ........................   Passed    0.01 sec
+test 66
+        Start  66: PhysXTgsWorld_hinge_drive
+
+66: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "hinge_drive"
+66: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+66: Test timeout computed to be: 10000000
+ 63/101 Test  #66: PhysXTgsWorld_hinge_drive ........................   Passed    0.01 sec
+test 67
+        Start  67: PhysXTgsWorld_hinge_soft_limit
+
+67: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "hinge_soft_limit"
+67: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+67: Test timeout computed to be: 10000000
+ 64/101 Test  #67: PhysXTgsWorld_hinge_soft_limit ...................   Passed    0.01 sec
+test 68
+        Start  68: PhysXTgsWorld_hinge_restitution
+
+68: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "hinge_restitution"
+68: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+68: Test timeout computed to be: 10000000
+ 65/101 Test  #68: PhysXTgsWorld_hinge_restitution ..................   Passed    0.01 sec
+test 69
+        Start  69: PhysXTgsWorld_hinge_free_spin
+
+69: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "hinge_free_spin"
+69: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+69: Test timeout computed to be: 10000000
+ 66/101 Test  #69: PhysXTgsWorld_hinge_free_spin ....................   Passed    0.01 sec
+test 70
+        Start  70: PhysXTgsWorld_mixed_categories
+
+70: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "mixed_categories"
+70: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+70: Test timeout computed to be: 10000000
+70: mixed_tgs arm_y=0.00054207636 tool_y=0.034708125 arm_vy=0.022281636 tool_vy=1.4270157 rows=12
+ 67/101 Test  #70: PhysXTgsWorld_mixed_categories ...................   Passed    0.01 sec
+test 71
+        Start  71: PhysXTgsWorld_active_distance_fixed
+
+71: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "active_distance_fixed"
+71: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+71: Test timeout computed to be: 10000000
+ 68/101 Test  #71: PhysXTgsWorld_active_distance_fixed ..............   Passed    0.02 sec
+test 72
+        Start  72: PhysXTgsWorld_native_reference_scenes
+
+72: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "native_reference_scenes"
+72: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+72: Test timeout computed to be: 10000000
+72: ported_tgs_drive angular_x=2 angle=0.2
+72: ported_tgs_limit angle=0.25 angular_x=-2.3991898e-17
+ 69/101 Test  #72: PhysXTgsWorld_native_reference_scenes ............   Passed    0.02 sec
+test 73
+        Start  73: PhysXTgsWorld_unsupported_paths
+
+73: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "unsupported_paths"
+73: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+73: Test timeout computed to be: 10000000
+ 70/101 Test  #73: PhysXTgsWorld_unsupported_paths ..................   Passed    0.02 sec
+test 74
+        Start  74: PhysXTgsWorld_selectable_backend
+
+74: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "selectable_backend"
+74: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+74: Test timeout computed to be: 10000000
+ 71/101 Test  #74: PhysXTgsWorld_selectable_backend .................   Passed    0.01 sec
+test 75
+        Start  75: HybridArmPush_hybrid
+
+75: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_HybridArmPush "hybrid"
+75: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+75: Test timeout computed to be: 10000000
+75: hybrid frames=360 first_contact=0 contact_frames=25 box_start=(1.52,0.18,0.58) box_end=(2.06043,0.17999,0.405288) horizontal_displacement=0.567973 max_camera_error=0.00390346 max_abs_hinge_angle=0.8 max_bullet_contact_rows=4
+ 72/101 Test  #75: HybridArmPush_hybrid .............................   Passed    0.02 sec
+test 76
+        Start  76: HybridArmPush_bullet
+
+76: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint/Test_HybridArmPush "bullet"
+76: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXRevoluteConstraint
+76: Test timeout computed to be: 10000000
+76: bullet frames=360 first_contact=0 contact_frames=25 box_start=(1.52,0.18,0.58) box_end=(2.0425,0.18,0.421145) horizontal_displacement=0.546113 max_camera_error=0.00039333 max_abs_hinge_angle=0.8 max_bullet_contact_rows=0
+ 73/101 Test  #76: HybridArmPush_bullet .............................   Passed    0.02 sec
+test 77
+        Start  77: PhysXPrismaticConstraint_rows
+
+77: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_PhysXPrismaticConstraint "rows"
+77: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+77: Test timeout computed to be: 10000000
+77: PASS rows
+ 74/101 Test  #77: PhysXPrismaticConstraint_rows ....................   Passed    0.00 sec
+test 78
+        Start  78: PhysXPrismaticConstraint_world
+
+78: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_PhysXPrismaticConstraint "world"
+78: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+78: Test timeout computed to be: 10000000
+78: PASS world
+ 75/101 Test  #78: PhysXPrismaticConstraint_world ...................   Passed    0.01 sec
+test 79
+        Start  79: PhysXPrismaticConstraint_soft_lock
+
+79: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_PhysXPrismaticConstraint "soft_lock"
+79: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+79: Test timeout computed to be: 10000000
+79: PASS soft_lock
+ 76/101 Test  #79: PhysXPrismaticConstraint_soft_lock ...............   Passed    0.01 sec
+test 80
+        Start  80: PhysXPrismaticConstraint_metadata
+
+80: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_PhysXPrismaticConstraint "metadata"
+80: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+80: Test timeout computed to be: 10000000
+80: PASS metadata
+ 77/101 Test  #80: PhysXPrismaticConstraint_metadata ................   Passed    0.01 sec
+test 81
+        Start  81: PhysXPrismaticConstraint_coupled
+
+81: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_PhysXPrismaticConstraint "coupled"
+81: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+81: Test timeout computed to be: 10000000
+81: PASS coupled
+ 78/101 Test  #81: PhysXPrismaticConstraint_coupled .................   Passed    0.03 sec
+test 82
+        Start  82: OrdinaryJointTgs_metadata
+
+82: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "metadata"
+82: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+82: Test timeout computed to be: 10000000
+ 79/101 Test  #82: OrdinaryJointTgs_metadata ........................   Passed    0.01 sec
+test 83
+        Start  83: OrdinaryJointTgs_mixed
+
+83: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "mixed"
+83: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+83: Test timeout computed to be: 10000000
+ 80/101 Test  #83: OrdinaryJointTgs_mixed ...........................   Passed    0.04 sec
+test 84
+        Start  84: OrdinaryJointTgs_kinematic
+
+84: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "kinematic"
+84: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+84: Test timeout computed to be: 10000000
+ 81/101 Test  #84: OrdinaryJointTgs_kinematic .......................   Passed    0.01 sec
+test 85
+        Start  85: OrdinaryJointTgs_failure
+
+85: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "failure"
+85: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+85: Test timeout computed to be: 10000000
+ 82/101 Test  #85: OrdinaryJointTgs_failure .........................   Passed    0.01 sec
+test 86
+        Start  86: OrdinaryJointTgs_feedback
+
+86: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "feedback"
+86: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+86: Test timeout computed to be: 10000000
+ 83/101 Test  #86: OrdinaryJointTgs_feedback ........................   Passed    0.01 sec
+test 87
+        Start  87: OrdinaryJointTgs_archive
+
+87: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "archive"
+87: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+87: Test timeout computed to be: 10000000
+ 84/101 Test  #87: OrdinaryJointTgs_archive .........................   Passed    0.02 sec
+test 88
+        Start  88: OrdinaryJointTgs_extension
+
+88: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "extension"
+88: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+88: Test timeout computed to be: 10000000
+ 85/101 Test  #88: OrdinaryJointTgs_extension .......................   Passed    0.01 sec
+test 89
+        Start  89: OrdinaryJointTgs_sleeping
+
+89: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "sleeping"
+89: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+89: Test timeout computed to be: 10000000
+ 86/101 Test  #89: OrdinaryJointTgs_sleeping ........................   Passed    0.01 sec
+test 90
+        Start  90: OrdinaryJointTgs_zero_response_spring
+
+90: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "zero_response_spring"
+90: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+90: Test timeout computed to be: 10000000
+ 87/101 Test  #90: OrdinaryJointTgs_zero_response_spring ............   Passed    0.01 sec
+test 91
+        Start  91: OrdinaryJointTgs_wake_chain
+
+91: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "wake_chain"
+91: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+91: Test timeout computed to be: 10000000
+ 88/101 Test  #91: OrdinaryJointTgs_wake_chain ......................   Passed    0.01 sec
+test 92
+        Start  92: OrdinaryJointTgs_collision_lifecycle
+
+92: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "collision_lifecycle"
+92: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+92: Test timeout computed to be: 10000000
+ 89/101 Test  #92: OrdinaryJointTgs_collision_lifecycle .............   Passed    0.01 sec
+test 93
+        Start  93: OrdinaryJointTgs_spherical_rows
+
+93: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "spherical_rows"
+93: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+93: Test timeout computed to be: 10000000
+ 90/101 Test  #93: OrdinaryJointTgs_spherical_rows ..................   Passed    0.01 sec
+test 94
+        Start  94: OrdinaryJointTgs_five_joint_world
+
+94: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "five_joint_world"
+94: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+94: Test timeout computed to be: 10000000
+ 91/101 Test  #94: OrdinaryJointTgs_five_joint_world ................   Passed    0.02 sec
+test 95
+        Start  95: OrdinaryJointTgs_spherical_break
+
+95: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "spherical_break"
+95: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+95: Test timeout computed to be: 10000000
+ 92/101 Test  #95: OrdinaryJointTgs_spherical_break .................   Passed    0.02 sec
+test 96
+        Start  96: OrdinaryJointTgs_d6_rows
+
+96: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "d6_rows"
+96: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+96: Test timeout computed to be: 10000000
+ 93/101 Test  #96: OrdinaryJointTgs_d6_rows .........................   Passed    0.01 sec
+test 97
+        Start  97: OrdinaryJointTgs_eight_joint_world
+
+97: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "eight_joint_world"
+97: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+97: Test timeout computed to be: 10000000
+ 94/101 Test  #97: OrdinaryJointTgs_eight_joint_world ...............   Passed    0.02 sec
+test 98
+        Start  98: OrdinaryJointTgs_coupling_archive
+
+98: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "coupling_archive"
+98: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+98: Test timeout computed to be: 10000000
+ 95/101 Test  #98: OrdinaryJointTgs_coupling_archive ................   Passed    0.02 sec
+test 99
+        Start  99: OrdinaryJointTgs_rack_phase_and_references
+
+99: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "rack_phase_and_references"
+99: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXPrismaticConstraint
+99: Test timeout computed to be: 10000000
+ 96/101 Test  #99: OrdinaryJointTgs_rack_phase_and_references .......   Passed    0.01 sec
+test 100
+        Start 100: PhysXArticulationState_topology
+
+100: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXArticulationState/Test_PhysXArticulationState "topology"
+100: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXArticulationState
+100: Test timeout computed to be: 10000000
+ 97/101 Test #100: PhysXArticulationState_topology ..................   Passed    0.00 sec
+test 101
+        Start 101: PhysXArticulationState_kinematics
+
+101: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXArticulationState/Test_PhysXArticulationState "kinematics"
+101: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXArticulationState
+101: Test timeout computed to be: 10000000
+ 98/101 Test #101: PhysXArticulationState_kinematics ................   Passed    0.00 sec
+test 102
+        Start 102: PhysXArticulationState_motion
+
+102: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXArticulationState/Test_PhysXArticulationState "motion"
+102: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXArticulationState
+102: Test timeout computed to be: 10000000
+ 99/101 Test #102: PhysXArticulationState_motion ....................   Passed    0.00 sec
+test 103
+        Start 103: PhysXArticulationState_validation
+
+103: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXArticulationState/Test_PhysXArticulationState "validation"
+103: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXArticulationState
+103: Test timeout computed to be: 10000000
+100/101 Test #103: PhysXArticulationState_validation ................   Passed    0.00 sec
+test 104
+        Start 104: PhysXArticulationState_archive
+
+104: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXArticulationState/Test_PhysXArticulationState "archive"
+104: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double/test/PhysXArticulationState
+104: Test timeout computed to be: 10000000
+101/101 Test #104: PhysXArticulationState_archive ...................   Passed    0.00 sec
+
+The following tests passed:
+	ConstraintInterface_math
+	ConstraintInterface_snapshot
+	ConstraintInterface_graph
+	ConstraintInterface_rigid_rows
+	ConstraintInterface_rigid_world
+	ConstraintInterface_multibody_world
+	ConstraintInterface_rejected
+	ConstraintInterface_element
+	DistanceConstraint_rows
+	DistanceConstraint_rigid
+	DistanceConstraint_rigid_modes
+	DistanceConstraint_rigid_offset
+	DistanceConstraint_rigid_equal
+	DistanceConstraint_spring
+	DistanceConstraint_break_scale
+	DistanceConstraint_zero_response
+	DistanceConstraint_multibody
+	DistanceConstraint_multibody_link
+	DistanceConstraint_multibody_mixed
+	DistanceConstraint_multibody_same_tree
+	DistanceConstraint_factory
+	DistanceConstraint_factory_pair
+	DistanceConstraint_factory_mixed
+	DistanceConstraint_factory_multibody_lifecycle
+	DistanceConstraint_graph
+	DistanceConstraint_invalid
+	PhysXFixedConstraint_rows
+	PhysXFixedConstraint_rigid
+	PhysXFixedConstraint_rigid_pair_and_break
+	PhysXFixedConstraint_rigid_offset
+	PhysXFixedConstraint_rigid_residual
+	PhysXFixedConstraint_angular_break
+	PhysXFixedConstraint_multibody_world
+	PhysXFixedConstraint_multibody_mixed
+	PhysXFixedConstraint_multibody_cross_tree
+	PhysXFixedConstraint_multibody_link
+	PhysXFixedConstraint_multibody_same_tree
+	PhysXFixedConstraint_multibody_scale_break
+	PhysXFixedConstraint_factory
+	PhysXFixedConstraint_factory_multibody
+	PhysXFixedConstraint_invalid
+	PhysXRevoluteConstraint_rows
+	PhysXRevoluteConstraint_limit_rows
+	PhysXRevoluteConstraint_coefficients
+	PhysXRevoluteConstraint_rigid_free
+	PhysXRevoluteConstraint_rigid_upper
+	PhysXRevoluteConstraint_rigid_lower
+	PhysXRevoluteConstraint_rigid_soft
+	PhysXRevoluteConstraint_rigid_drive
+	PhysXRevoluteConstraint_rigid_pair
+	PhysXRevoluteConstraint_rigid_break
+	PhysXRevoluteConstraint_extended_limits
+	PhysXRevoluteConstraint_drive_units
+	PhysXRevoluteConstraint_multibody_world
+	PhysXRevoluteConstraint_multibody_drive
+	PhysXRevoluteConstraint_multibody_limit
+	PhysXRevoluteConstraint_multibody_mixed
+	PhysXRevoluteConstraint_multibody_cross_tree
+	PhysXRevoluteConstraint_multibody_same_tree
+	PhysXRevoluteConstraint_factory
+	PhysXRevoluteConstraint_invalid
+	PhysXTgsWorld_hinge_limit
+	PhysXTgsWorld_hinge_drive
+	PhysXTgsWorld_hinge_soft_limit
+	PhysXTgsWorld_hinge_restitution
+	PhysXTgsWorld_hinge_free_spin
+	PhysXTgsWorld_mixed_categories
+	PhysXTgsWorld_active_distance_fixed
+	PhysXTgsWorld_native_reference_scenes
+	PhysXTgsWorld_unsupported_paths
+	PhysXTgsWorld_selectable_backend
+	HybridArmPush_hybrid
+	HybridArmPush_bullet
+	PhysXPrismaticConstraint_rows
+	PhysXPrismaticConstraint_world
+	PhysXPrismaticConstraint_soft_lock
+	PhysXPrismaticConstraint_metadata
+	PhysXPrismaticConstraint_coupled
+	OrdinaryJointTgs_metadata
+	OrdinaryJointTgs_mixed
+	OrdinaryJointTgs_kinematic
+	OrdinaryJointTgs_failure
+	OrdinaryJointTgs_feedback
+	OrdinaryJointTgs_archive
+	OrdinaryJointTgs_extension
+	OrdinaryJointTgs_sleeping
+	OrdinaryJointTgs_zero_response_spring
+	OrdinaryJointTgs_wake_chain
+	OrdinaryJointTgs_collision_lifecycle
+	OrdinaryJointTgs_spherical_rows
+	OrdinaryJointTgs_five_joint_world
+	OrdinaryJointTgs_spherical_break
+	OrdinaryJointTgs_d6_rows
+	OrdinaryJointTgs_eight_joint_world
+	OrdinaryJointTgs_coupling_archive
+	OrdinaryJointTgs_rack_phase_and_references
+	PhysXArticulationState_topology
+	PhysXArticulationState_kinematics
+	PhysXArticulationState_motion
+	PhysXArticulationState_validation
+	PhysXArticulationState_archive
+
+100% tests passed out of 101
+
+Total Test time (real) =   1.06 sec

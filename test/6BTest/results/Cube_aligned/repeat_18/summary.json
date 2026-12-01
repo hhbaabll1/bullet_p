@@ -1,0 +1,241 @@
+{
+  "repeat": 18,
+  "protocol": {
+    "repeat": 18,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0018_6D.tsv",
+    "source_sha256": "6760dec0496b0ac4b2c703adea762fef37979fd1fdeb1173e5f93f28f3dd0263",
+    "com_from_tracker": [
+      [
+        -0.998057664100637,
+        -0.04473787616320568,
+        -0.04335229597594338,
+        0.0068397750000056875
+      ],
+      [
+        -0.014712105220543939,
+        -0.5069468150289812,
+        0.8618517742001531,
+        -0.004361762285668647
+      ],
+      [
+        -0.060534726314403764,
+        0.8608155720991448,
+        0.5053039656896258,
+        0.003544283769232104
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.19806955552844127,
+      0.051443711458802485,
+      0.18390030840243685,
+      -0.31306740061106597,
+      0.17202544915492402,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.409549150483289e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.04945903459653361,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.5018139300000001,
+      0.0039016899999999998,
+      0.037890520000000004,
+      0.010873335403457555,
+      -0.0035302533162361767,
+      0.004457856504004223,
+      0.9999247148681328
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0006823209978940037,
+    "inferred_motion_onset_s": 2.58,
+    "command_start_s": 2.58,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      2.58,
+      10.58,
+      16.58
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00483049,
+      0.05715596,
+      0.87432787,
+      0.9995874405542904,
+      0.01986818612325173,
+      0.0206759652982415,
+      0.0016456990249888168
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.004823107445203929,
+      0.057189177074252195,
+      0.8743300209076603,
+      0.9987779791854823,
+      0.035116280830220975,
+      0.03164761178750759,
+      -0.014416094580872478
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  "initialization": {
+    "initial_only": {
+      "repeat": 18,
+      "joint_state_readback_pass": true,
+      "wrist_position_error_m": 3.4095491504838875e-05,
+      "wrist_orientation_residual_rad": 0.04945903459652946,
+      "urdf_vs_bullet_fk_position_error_m": 3.334281122517314e-16,
+      "urdf_vs_bullet_fk_orientation_error_rad": 0,
+      "joint6_test_perturbation_rad": 0.1,
+      "joint6_tracking_position_change_m": 0,
+      "joint6_tracking_orientation_change_rad": 0,
+      "cube_initial_pose_max_abs_error": 1.734723475976807e-18,
+      "inferred_motion_onset_s": 2.58,
+      "command_start_s": 0,
+      "tracking_point": "API link6 (physical link5) COM with fixed configured tracker transform",
+      "initial_joints_are_measured": false,
+      "joint6_observable": false,
+      "hardware_extrinsics_verified": false,
+      "command_start_is_measured": false,
+      "strict_physical_alignment_verified": false
+    },
+    "initial_and_onset": {
+      "repeat": 18,
+      "joint_state_readback_pass": true,
+      "wrist_position_error_m": 3.4095491504838875e-05,
+      "wrist_orientation_residual_rad": 0.04945903459652946,
+      "urdf_vs_bullet_fk_position_error_m": 3.334281122517314e-16,
+      "urdf_vs_bullet_fk_orientation_error_rad": 0,
+      "joint6_test_perturbation_rad": 0.1,
+      "joint6_tracking_position_change_m": 0,
+      "joint6_tracking_orientation_change_rad": 0,
+      "cube_initial_pose_max_abs_error": 1.734723475976807e-18,
+      "inferred_motion_onset_s": 2.58,
+      "command_start_s": 2.58,
+      "tracking_point": "API link6 (physical link5) COM with fixed configured tracker transform",
+      "initial_joints_are_measured": false,
+      "joint6_observable": false,
+      "hardware_extrinsics_verified": false,
+      "command_start_is_measured": false,
+      "strict_physical_alignment_verified": false
+    }
+  },
+  "full_window": {
+    "baseline_raw": {
+      "wrist_position_rmse_m": 0.1750533531348778,
+      "wrist_orientation_rmse_rad": 3.0342801226519605,
+      "wrist_final_position_error_m": 0.013585996621007151,
+      "cube_position_rmse_m": 0.03773539121093251,
+      "cube_orientation_rmse_rad": 0.02495874627370031,
+      "cube_final_position_error_m": 0.09545169189451098
+    },
+    "baseline_common_frame": {
+      "wrist_position_rmse_m": 0.17472660154781638,
+      "wrist_orientation_rmse_rad": 0.6799417783996737,
+      "wrist_final_position_error_m": 0.01640500275844519,
+      "cube_position_rmse_m": 0.03773539121093251,
+      "cube_orientation_rmse_rad": 0.02495874627370031,
+      "cube_final_position_error_m": 0.09545169189451098
+    },
+    "initial_only": {
+      "wrist_position_rmse_m": 0.17970780714080667,
+      "wrist_orientation_rmse_rad": 0.6634029135437425,
+      "wrist_final_position_error_m": 0.0164049944660474,
+      "cube_position_rmse_m": 0.03644859595084221,
+      "cube_orientation_rmse_rad": 0.01873386347049103,
+      "cube_final_position_error_m": 0.0926808853302777
+    },
+    "initial_and_onset": {
+      "wrist_position_rmse_m": 0.041276693845818696,
+      "wrist_orientation_rmse_rad": 0.17722329340950135,
+      "wrist_final_position_error_m": 0.01640499771944467,
+      "cube_position_rmse_m": 0.036443524514396836,
+      "cube_orientation_rmse_rad": 0.018628369033778742,
+      "cube_final_position_error_m": 0.0926947489267202
+    },
+    "archived_common_frame": {
+      "wrist_position_rmse_m": 0.17433340370385053,
+      "wrist_orientation_rmse_rad": 0.6797903677035333,
+      "wrist_final_position_error_m": 0.016363713458317854,
+      "cube_position_rmse_m": 0.037687717901833714,
+      "cube_orientation_rmse_rad": 0.02493403004668533,
+      "cube_final_position_error_m": 0.09533244387237731
+    }
+  },
+  "prediction_window_t_ge_3s": {
+    "baseline_raw": {
+      "wrist_position_rmse_m": 0.18176268888203137,
+      "wrist_orientation_rmse_rad": 3.0941264779970585,
+      "wrist_final_position_error_m": 0.013585996621007151,
+      "cube_position_rmse_m": 0.040870977181305924,
+      "cube_orientation_rmse_rad": 0.02545407560892522,
+      "cube_final_position_error_m": 0.09545169189451098
+    },
+    "baseline_common_frame": {
+      "wrist_position_rmse_m": 0.181767967848794,
+      "wrist_orientation_rmse_rad": 0.6105297582188005,
+      "wrist_final_position_error_m": 0.01640500275844519,
+      "cube_position_rmse_m": 0.040870977181305924,
+      "cube_orientation_rmse_rad": 0.02545407560892522,
+      "cube_final_position_error_m": 0.09545169189451098
+    },
+    "initial_only": {
+      "wrist_position_rmse_m": 0.18499775412263877,
+      "wrist_orientation_rmse_rad": 0.6200538302609535,
+      "wrist_final_position_error_m": 0.0164049944660474,
+      "cube_position_rmse_m": 0.039521005340123455,
+      "cube_orientation_rmse_rad": 0.018584220771147197,
+      "cube_final_position_error_m": 0.0926808853302777
+    },
+    "initial_and_onset": {
+      "wrist_position_rmse_m": 0.04469346472405381,
+      "wrist_orientation_rmse_rad": 0.1882104040672592,
+      "wrist_final_position_error_m": 0.01640499771944467,
+      "cube_position_rmse_m": 0.03951550277867349,
+      "cube_orientation_rmse_rad": 0.018459040977822045,
+      "cube_final_position_error_m": 0.0926947489267202
+    },
+    "archived_common_frame": {
+      "wrist_position_rmse_m": 0.18139226329728841,
+      "wrist_orientation_rmse_rad": 0.6098024508013127,
+      "wrist_final_position_error_m": 0.016363713458317854,
+      "cube_position_rmse_m": 0.04081919372921461,
+      "cube_orientation_rmse_rad": 0.02542556168974576,
+      "cube_final_position_error_m": 0.09533244387237731
+    }
+  }
+}

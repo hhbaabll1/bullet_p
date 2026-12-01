@@ -1,0 +1,38 @@
+{
+  "double": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "USE_DOUBLE_PRECISION": "ON",
+    "BUILD_UNIT_TESTS": "ON",
+    "BUILD_PHYSX_NATIVE_REVOLUTE_BRIDGE": "OFF",
+    "BUILD_PHYSX_ORDINARY_JOINT_ORACLE": "ON",
+    "PHYSX_SOURCE_ROOT": "/home/ai/wangky/physics/PhysX",
+    "CMAKE_CXX_FLAGS": ""
+  },
+  "float": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "USE_DOUBLE_PRECISION": "OFF",
+    "BUILD_UNIT_TESTS": "ON",
+    "BUILD_PHYSX_NATIVE_REVOLUTE_BRIDGE": "OFF",
+    "BUILD_PHYSX_ORDINARY_JOINT_ORACLE": "OFF",
+    "PHYSX_SOURCE_ROOT": "",
+    "CMAKE_CXX_FLAGS": ""
+  },
+  "sanitize": {
+    "CMAKE_BUILD_TYPE": "Debug",
+    "USE_DOUBLE_PRECISION": "ON",
+    "BUILD_UNIT_TESTS": "ON",
+    "BUILD_PHYSX_NATIVE_REVOLUTE_BRIDGE": "OFF",
+    "BUILD_PHYSX_ORDINARY_JOINT_ORACLE": "OFF",
+    "PHYSX_SOURCE_ROOT": "",
+    "CMAKE_CXX_FLAGS": "-fsanitize=address,undefined -fno-omit-frame-pointer"
+  },
+  "float-oracle": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "USE_DOUBLE_PRECISION": "OFF",
+    "BUILD_UNIT_TESTS": "ON",
+    "BUILD_PHYSX_NATIVE_REVOLUTE_BRIDGE": "OFF",
+    "BUILD_PHYSX_ORDINARY_JOINT_ORACLE": "ON",
+    "PHYSX_SOURCE_ROOT": "/home/ai/wangky/physics/PhysX",
+    "CMAKE_CXX_FLAGS": ""
+  }
+}

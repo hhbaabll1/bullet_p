@@ -1,0 +1,118 @@
+/* Bullet reduced-coordinate articulation extension, 2026. Bullet zlib license. */
+#ifndef BT_PHYSX_ARTICULATION_H
+#define BT_PHYSX_ARTICULATION_H
+
+#include "BulletDynamics/ConstraintSolver/btConstraintExtension.h"
+#include "LinearMath/btSpatialAlgebra.h"
+
+struct btPhysXArticulationLinkDesc
+{
+	BT_DECLARE_ALIGNED_ALLOCATOR();
+	int m_parentIndex;  // Root is link 0 with parent -1. Other parents precede their children.
+	btConstraintArticulationJointType m_jointType;  // Inbound joint. Root has none.
+	btConstraintMotion m_motion[6];
+	btTransform m_parentPose, m_childPose;  // Joint frames in the parent and child actor frames.
+	btTransform m_comLocalPose;  // Center-of-mass frame in the link actor frame.
+	btScalar m_mass;
+	btVector3 m_inertia;  // Principal moments in the COM frame.
+
+	btPhysXArticulationLinkDesc();
+};
+
+struct btPhysXArticulationState
+{
+	BT_DECLARE_ALIGNED_ALLOCATOR();
+	btTransform m_rootPose;  // Root actor frame in world space.
+	btVector3 m_rootLinearVelocity, m_rootAngularVelocity;  // World axes, linear velocity at the COM.
+	btAlignedObjectArray<btScalar> m_jointPosition, m_jointVelocity;  // One entry per active joint DOF.
+	// Optional per-link locked rotation-vector components of partial spherical joints.
+	// Native TGS advances the full relative orientation and publishes only active axes.
+	// Empty means zero. The components use the same joint-frame basis as jointPosition.
+	btAlignedObjectArray<btVector3> m_sphericalPositionResidual;
+
+	btPhysXArticulationState()
+		: m_rootPose(btTransform::getIdentity()), m_rootLinearVelocity(0, 0, 0), m_rootAngularVelocity(0, 0, 0) {}
+};
+
+struct btPhysXArticulationLinkState
+{
+	BT_DECLARE_ALIGNED_ALLOCATOR();
+	btTransform m_actorWorld, m_comWorld;
+	btVector3 m_linearVelocity, m_angularVelocity;  // World axes, linear velocity at the COM.
+};
+
+struct btPhysXArticulationDof
+{
+	BT_DECLARE_ALIGNED_ALLOCATOR();
+	int m_linkIndex;
+	btConstraintAxis m_axis;
+	btVector3 m_axisInChildCom;
+};
+
+struct btPhysXArticulationJointData
+{
+	BT_DECLARE_ALIGNED_ALLOCATOR();
+	btTransform m_parentComPose, m_childComPose;
+	int m_dofOffset, m_dofCount;
+};
+
+// Owns the authoritative tree and step-boundary state, independent of the solver.
+// Link and DOF indices are local to this tree, never native PhysX cache indices.
+class btPhysXArticulation : public btConstraintCoordinateProvider
+{
+	friend class btPhysXArticulationTgs;
+	uint64_t m_id;
+	uint64_t m_stateVersion;
+	uint64_t m_definitionVersion;
+	bool m_fixedBase;
+	bool m_hasPartialSpherical;
+	btAlignedObjectArray<btPhysXArticulationLinkDesc> m_links;
+	btAlignedObjectArray<btPhysXArticulationJointData> m_joints;
+	btAlignedObjectArray<btPhysXArticulationDof> m_dofs;
+	btPhysXArticulationState m_state;
+	btAlignedObjectArray<btPhysXArticulationLinkState> m_linkStates;
+
+	btTransform computeLinkComPose(int linkIndex, const btTransform& parentCom,
+		const btPhysXArticulationState& state) const;
+
+public:
+	BT_DECLARE_ALIGNED_ALLOCATOR();
+	btPhysXArticulation() : m_id(0), m_stateVersion(0), m_definitionVersion(0), m_fixedBase(false), m_hasPartialSpherical(false) {}
+	btPhysXArticulation(const btPhysXArticulation& other) = default;
+	btPhysXArticulation& operator=(const btPhysXArticulation& other);
+
+	// Replaces the tree at a step boundary. Failure leaves the old tree and state intact.
+	btConstraintStatus initialize(uint64_t id, bool fixedBase,
+		const btAlignedObjectArray<btPhysXArticulationLinkDesc>& links,
+		const btPhysXArticulationState* initialState = 0);
+	btConstraintStatus setState(const btPhysXArticulationState& state);
+	// Evaluates a candidate state against the same topology without publishing it.
+	btConstraintStatus evaluateState(const btPhysXArticulationState& state,
+		btAlignedObjectArray<btPhysXArticulationLinkState>& links) const;
+	const btPhysXArticulationState& getState() const { return m_state; }
+	uint64_t getId() const { return m_id; }
+	// Changes on definition replacement (initialize, assignment or readBinary).
+	uint64_t getDefinitionVersion() const { return m_definitionVersion; }
+	bool hasFixedBase() const { return m_fixedBase; }
+	int getLinkCount() const { return m_links.size(); }
+	int getDofCount() const { return m_dofs.size(); }  // Excludes the base.
+	const btPhysXArticulationLinkDesc* getLink(int linkIndex) const;
+	const btPhysXArticulationJointData* getInboundJoint(int linkIndex) const;
+	const btPhysXArticulationLinkState* getLinkState(int linkIndex) const;
+	const btPhysXArticulationDof* getDof(int dofIndex) const;
+	int getDofIndex(int linkIndex, btConstraintAxis axis) const;  // -1 for inactive axes.
+	// For a validated state and an inbound joint. The orientation is in joint axes.
+	btQuaternion getJointRotation(int linkIndex, const btPhysXArticulationState& state) const;
+	// Unit-coordinate spatial motion in world axes at the child COM.
+	btSpatialMotionVector getJointMotion(int dofIndex, const btTransform& childCom) const;
+
+	// Extension refs use {getId(), MULTIBODY_LINK, linkIndex - 1}. A link snapshot
+	// includes only its own inbound joint DOFs, in the same order as getDof().
+	virtual btConstraintStatus read(const btConstraintObjectRef& object, btConstraintCoordinateState& out) const;
+
+	// Step-boundary definition and state. Derived link state is rebuilt on load.
+	btConstraintStatus writeBinary(btAlignedObjectArray<unsigned char>& bytes) const;
+	btConstraintStatus readBinary(const unsigned char* bytes, int size);
+};
+
+#endif

@@ -1,0 +1,289 @@
+{
+  "physx_commit": "7845321d31fa3619917ebe127ab5e08e73de0bdb",
+  "suites": {
+    "double": {
+      "total": 155,
+      "passed": 155,
+      "failed": [],
+      "evidence": "double.xml"
+    },
+    "float_no_sdk": {
+      "total": 92,
+      "passed": 92,
+      "failed": [],
+      "evidence": "standalone-float/regression.xml"
+    },
+    "sanitizers": {
+      "total": 14,
+      "passed": 14,
+      "failed": [],
+      "evidence": "sanitize.xml"
+    },
+    "spherical_operator": {
+      "total": 11,
+      "passed": 11,
+      "failed": [],
+      "evidence": "double.xml"
+    },
+    "spherical_rollout": {
+      "total": 11,
+      "passed": 11,
+      "failed": [],
+      "evidence": "strict-rollout.xml"
+    },
+    "all_rollouts": {
+      "total": 60,
+      "passed": 58,
+      "failed": [
+        "OrdinaryJointNativeRollout_0_offset",
+        "OrdinaryJointNativeRollout_0_damping"
+      ],
+      "evidence": "strict-rollout.xml"
+    }
+  },
+  "spherical_operator_maxima": {
+    "max_position": 3.40739813e-08,
+    "max_velocity": 1.44122242e-06,
+    "max_quaternion": 6.96769158e-07,
+    "max_angular": 0.000178936909,
+    "max_force": 0.000426256396,
+    "max_torque": 0.000566540873,
+    "total_impulse_error": 8.06216634e-06
+  },
+  "spherical_rollout_maxima": {
+    "max_position": 8.07610827e-06,
+    "max_velocity": 9.05766586e-05,
+    "max_quaternion": 0.000389806971,
+    "max_angular": 0.025257294,
+    "max_force": 0.00365933284,
+    "max_torque": 0.0996684862,
+    "total_impulse_error": 0.000180163543
+  },
+  "spherical_operator_cases": [
+    {
+      "mode": "hard",
+      "max_position": 1.33300545e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.32742063e-07,
+      "max_angular": 4.40230627e-06,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "mode": "soft",
+      "max_position": 1.33300545e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.17388719e-07,
+      "max_angular": 3.52855596e-06,
+      "max_force": 0.0,
+      "max_torque": 3.27594469e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "mode": "bounce",
+      "max_position": 1.7861249e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.09847906e-07,
+      "max_angular": 2.07725608e-06,
+      "max_force": 3.05175781e-05,
+      "max_torque": 5.79282142e-06,
+      "total_impulse_error": 2.54313151e-07
+    },
+    {
+      "mode": "pair",
+      "max_position": 1.84289643e-09,
+      "max_velocity": 6.93184376e-08,
+      "max_quaternion": 9.88164326e-08,
+      "max_angular": 2.68812977e-06,
+      "max_force": 1.66364223e-05,
+      "max_torque": 9.56382402e-06,
+      "total_impulse_error": 1.47450452e-07
+    },
+    {
+      "mode": "offset",
+      "max_position": 3.40739813e-08,
+      "max_velocity": 1.44122242e-06,
+      "max_quaternion": 1.84099344e-07,
+      "max_angular": 2.0684867e-05,
+      "max_force": 0.000426256396,
+      "max_torque": 3.60337911e-05,
+      "total_impulse_error": 8.06216634e-06
+    },
+    {
+      "mode": "scaled",
+      "max_position": 1.11034433e-09,
+      "max_velocity": 1.03397577e-24,
+      "max_quaternion": 1.29437204e-07,
+      "max_angular": 4.30207325e-06,
+      "max_force": 0.000117962991,
+      "max_torque": 0.000174141665,
+      "total_impulse_error": 1.0009638e-06
+    },
+    {
+      "mode": "preprocess_off",
+      "max_position": 1.33300545e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.32742063e-07,
+      "max_angular": 4.40230627e-06,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "mode": "free",
+      "max_position": 1.33300545e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.88395736e-09,
+      "max_angular": 0.0,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "mode": "forces",
+      "max_position": 1.33300545e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.37060357e-07,
+      "max_angular": 4.77634678e-05,
+      "max_force": 3.42529695e-05,
+      "max_torque": 0.000181877441,
+      "total_impulse_error": 3.04322751e-07
+    },
+    {
+      "mode": "damping",
+      "max_position": 1.33300545e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.24319094e-07,
+      "max_angular": 3.64628953e-06,
+      "max_force": 4.77675657e-05,
+      "max_torque": 1.14395518e-05,
+      "total_impulse_error": 3.98063048e-07
+    },
+    {
+      "mode": "speed_cap",
+      "max_position": 1.33300545e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 6.96769158e-07,
+      "max_angular": 0.000178936909,
+      "max_force": 0.0,
+      "max_torque": 0.000566540873,
+      "total_impulse_error": 0.0
+    }
+  ],
+  "spherical_rollout_cases": [
+    {
+      "mode": "hard",
+      "max_position": 1.31451046e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 2.3214844e-06,
+      "max_angular": 4.48344927e-06,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "mode": "soft",
+      "max_position": 1.31451046e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 4.57077119e-06,
+      "max_angular": 3.00534229e-05,
+      "max_force": 0.0,
+      "max_torque": 5.2093773e-05,
+      "total_impulse_error": 0.0
+    },
+    {
+      "mode": "bounce",
+      "max_position": 1.76877904e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.81584538e-06,
+      "max_angular": 8.81852416e-05,
+      "max_force": 3.05175781e-05,
+      "max_torque": 0.000474558032,
+      "total_impulse_error": 2.54313151e-07
+    },
+    {
+      "mode": "pair",
+      "max_position": 3.28140742e-09,
+      "max_velocity": 7.46378214e-08,
+      "max_quaternion": 1.18070109e-06,
+      "max_angular": 2.86932007e-06,
+      "max_force": 1.66364223e-05,
+      "max_torque": 9.56382402e-06,
+      "total_impulse_error": 1.4745046e-07
+    },
+    {
+      "mode": "offset",
+      "max_position": 8.07610827e-06,
+      "max_velocity": 9.05766586e-05,
+      "max_quaternion": 0.000124333237,
+      "max_angular": 0.000937032274,
+      "max_force": 0.00365933284,
+      "max_torque": 0.000935962395,
+      "total_impulse_error": 0.000180163543
+    },
+    {
+      "mode": "scaled",
+      "max_position": 1.09098455e-09,
+      "max_velocity": 1.03397577e-24,
+      "max_quaternion": 2.62297112e-06,
+      "max_angular": 4.30207327e-06,
+      "max_force": 0.000117962991,
+      "max_torque": 0.000174141665,
+      "total_impulse_error": 1.0009638e-06
+    },
+    {
+      "mode": "preprocess_off",
+      "max_position": 1.31451046e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 2.3214844e-06,
+      "max_angular": 4.48344927e-06,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "mode": "free",
+      "max_position": 1.31451046e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 4.30840722e-09,
+      "max_angular": 0.0,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "mode": "forces",
+      "max_position": 1.31451046e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.88233128e-05,
+      "max_angular": 0.00914578814,
+      "max_force": 3.42529695e-05,
+      "max_torque": 0.0682713143,
+      "total_impulse_error": 3.04322751e-07
+    },
+    {
+      "mode": "damping",
+      "max_position": 1.31451046e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 2.39888925e-05,
+      "max_angular": 9.12166321e-05,
+      "max_force": 4.77675657e-05,
+      "max_torque": 1.13819212e-05,
+      "total_impulse_error": 3.98063048e-07
+    },
+    {
+      "mode": "speed_cap",
+      "max_position": 1.31451046e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 0.000389806971,
+      "max_angular": 0.025257294,
+      "max_force": 0.0,
+      "max_torque": 0.0996684862,
+      "total_impulse_error": 0.0
+    }
+  ],
+  "modified_source_and_doc_files": 17,
+  "installed_header": "C++11 compile passed",
+  "linkage": "no SDK symbols in standalone BulletDynamics"
+}

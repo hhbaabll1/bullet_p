@@ -1,0 +1,7 @@
+project=/home/ai/wangky/physics/bullet_p
+build=/home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double
+precision=ON
+oracle=ON
+cmake version 4.4.4
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).

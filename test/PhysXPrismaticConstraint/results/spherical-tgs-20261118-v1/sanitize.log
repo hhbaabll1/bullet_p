@@ -1,0 +1,33 @@
+Test project /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/sanitize
+      Start 82: OrdinaryJointTgs_metadata
+ 1/14 Test #82: OrdinaryJointTgs_metadata ...............   Passed    0.07 sec
+      Start 83: OrdinaryJointTgs_mixed
+ 2/14 Test #83: OrdinaryJointTgs_mixed ..................   Passed    1.20 sec
+      Start 84: OrdinaryJointTgs_kinematic
+ 3/14 Test #84: OrdinaryJointTgs_kinematic ..............   Passed    0.07 sec
+      Start 85: OrdinaryJointTgs_failure
+ 4/14 Test #85: OrdinaryJointTgs_failure ................   Passed    0.07 sec
+      Start 86: OrdinaryJointTgs_feedback
+ 5/14 Test #86: OrdinaryJointTgs_feedback ...............   Passed    0.07 sec
+      Start 87: OrdinaryJointTgs_archive
+ 6/14 Test #87: OrdinaryJointTgs_archive ................   Passed    0.31 sec
+      Start 88: OrdinaryJointTgs_extension
+ 7/14 Test #88: OrdinaryJointTgs_extension ..............   Passed    0.08 sec
+      Start 89: OrdinaryJointTgs_sleeping
+ 8/14 Test #89: OrdinaryJointTgs_sleeping ...............   Passed    0.07 sec
+      Start 90: OrdinaryJointTgs_zero_response_spring
+ 9/14 Test #90: OrdinaryJointTgs_zero_response_spring ...   Passed    0.07 sec
+      Start 91: OrdinaryJointTgs_wake_chain
+10/14 Test #91: OrdinaryJointTgs_wake_chain .............   Passed    0.06 sec
+      Start 92: OrdinaryJointTgs_collision_lifecycle
+11/14 Test #92: OrdinaryJointTgs_collision_lifecycle ....   Passed    0.07 sec
+      Start 93: OrdinaryJointTgs_spherical_rows
+12/14 Test #93: OrdinaryJointTgs_spherical_rows .........   Passed    0.07 sec
+      Start 94: OrdinaryJointTgs_five_joint_world
+13/14 Test #94: OrdinaryJointTgs_five_joint_world .......   Passed    0.42 sec
+      Start 95: OrdinaryJointTgs_spherical_break
+14/14 Test #95: OrdinaryJointTgs_spherical_break ........   Passed    0.08 sec
+
+100% tests passed out of 14
+
+Total Test time (real) =   2.71 sec

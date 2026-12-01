@@ -1,0 +1,13 @@
+{
+  "bullet_version": 326,
+  "precision": "double",
+  "dt": 0.01,
+  "solver_iterations": 50,
+  "simulation_substeps": 0,
+  "split_impulse": 1,
+  "contact_erp": 0.080000000000000002,
+  "noncontact_erp": 0.20000000000000001,
+  "global_cfm": 0,
+  "cone_friction": 1,
+  "solver_residual_threshold": 9.9999999999999995e-08
+}

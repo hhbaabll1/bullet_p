@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="101"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="1"
+	timestamp="2026-11-19T14:43:40"
+	>
+	<testcase name="ConstraintInterface_math" classname="ConstraintInterface_math" time="0.00275256" status="run">
+		<properties/>
+		<system-out>PASS math (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_snapshot" classname="ConstraintInterface_snapshot" time="0.00205047" status="run">
+		<properties/>
+		<system-out>PASS snapshot (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_graph" classname="ConstraintInterface_graph" time="0.00255236" status="run">
+		<properties/>
+		<system-out>PASS graph (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_rigid_rows" classname="ConstraintInterface_rigid_rows" time="0.00268206" status="run">
+		<properties/>
+		<system-out>PASS rigid_rows (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_rigid_world" classname="ConstraintInterface_rigid_world" time="0.00933875" status="run">
+		<properties/>
+		<system-out>PASS rigid_world (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_multibody_world" classname="ConstraintInterface_multibody_world" time="0.0140073" status="run">
+		<properties/>
+		<system-out>PASS multibody_world (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_rejected" classname="ConstraintInterface_rejected" time="0.00328745" status="run">
+		<properties/>
+		<system-out>PASS rejected (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_element" classname="ConstraintInterface_element" time="0.0027542" status="run">
+		<properties/>
+		<system-out>PASS element (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_rows" classname="DistanceConstraint_rows" time="0.00300748" status="run">
+		<properties/>
+		<system-out>PASS rows (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_rigid" classname="DistanceConstraint_rigid" time="0.00947987" status="run">
+		<properties/>
+		<system-out>PASS rigid (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_rigid_modes" classname="DistanceConstraint_rigid_modes" time="0.010492" status="run">
+		<properties/>
+		<system-out>PASS rigid_modes (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_rigid_offset" classname="DistanceConstraint_rigid_offset" time="0.0115918" status="run">
+		<properties/>
+		<system-out>PASS rigid_offset (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_rigid_equal" classname="DistanceConstraint_rigid_equal" time="0.00999227" status="run">
+		<properties/>
+		<system-out>PASS rigid_equal (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_spring" classname="DistanceConstraint_spring" time="0.0114629" status="run">
+		<properties/>
+		<system-out>PASS spring (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_break_scale" classname="DistanceConstraint_break_scale" time="0.0104388" status="run">
+		<properties/>
+		<system-out>PASS break_scale (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_zero_response" classname="DistanceConstraint_zero_response" time="0.0102668" status="run">
+		<properties/>
+		<system-out>PASS zero_response (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_multibody" classname="DistanceConstraint_multibody" time="0.00785196" status="run">
+		<properties/>
+		<system-out>PASS multibody (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_multibody_link" classname="DistanceConstraint_multibody_link" time="0.00760937" status="run">
+		<properties/>
+		<system-out>PASS multibody_link (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_multibody_mixed" classname="DistanceConstraint_multibody_mixed" time="0.0104351" status="run">
+		<properties/>
+		<system-out>PASS multibody_mixed (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_multibody_same_tree" classname="DistanceConstraint_multibody_same_tree" time="0.00843325" status="run">
+		<properties/>
+		<system-out>PASS multibody_same_tree (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_factory" classname="DistanceConstraint_factory" time="0.00757245" status="run">
+		<properties/>
+		<system-out>PASS factory (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_factory_pair" classname="DistanceConstraint_factory_pair" time="0.01041" status="run">
+		<properties/>
+		<system-out>PASS factory_pair (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_factory_mixed" classname="DistanceConstraint_factory_mixed" time="0.00986953" status="run">
+		<properties/>
+		<system-out>PASS factory_mixed (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_factory_multibody_lifecycle" classname="DistanceConstraint_factory_multibody_lifecycle" time="0.00911865" status="run">
+		<properties/>
+		<system-out>PASS factory_multibody_lifecycle (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_graph" classname="DistanceConstraint_graph" time="0.00768302" status="run">
+		<properties/>
+		<system-out>PASS graph (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_invalid" classname="DistanceConstraint_invalid" time="0.0100158" status="run">
+		<properties/>
+		<system-out>PASS invalid (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_rows" classname="PhysXFixedConstraint_rows" time="0.00217565" status="run">
+		<properties/>
+		<system-out>PASS rows (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_rigid" classname="PhysXFixedConstraint_rigid" time="0.00787843" status="run">
+		<properties/>
+		<system-out>PASS rigid (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_rigid_pair_and_break" classname="PhysXFixedConstraint_rigid_pair_and_break" time="0.0110486" status="run">
+		<properties/>
+		<system-out>PASS rigid_pair_and_break (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_rigid_offset" classname="PhysXFixedConstraint_rigid_offset" time="0.0114802" status="run">
+		<properties/>
+		<system-out>PASS rigid_offset (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_rigid_residual" classname="PhysXFixedConstraint_rigid_residual" time="0.0101129" status="run">
+		<properties/>
+		<system-out>PASS rigid_residual (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_angular_break" classname="PhysXFixedConstraint_angular_break" time="0.00934659" status="run">
+		<properties/>
+		<system-out>PASS angular_break (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_multibody_world" classname="PhysXFixedConstraint_multibody_world" time="0.00750206" status="run">
+		<properties/>
+		<system-out>PASS multibody_world (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_multibody_mixed" classname="PhysXFixedConstraint_multibody_mixed" time="0.00967097" status="run">
+		<properties/>
+		<system-out>PASS multibody_mixed (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_multibody_cross_tree" classname="PhysXFixedConstraint_multibody_cross_tree" time="0.0075883" status="run">
+		<properties/>
+		<system-out>PASS multibody_cross_tree (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_multibody_link" classname="PhysXFixedConstraint_multibody_link" time="0.0099927" status="run">
+		<properties/>
+		<system-out>PASS multibody_link (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_multibody_same_tree" classname="PhysXFixedConstraint_multibody_same_tree" time="0.0100066" status="run">
+		<properties/>
+		<system-out>PASS multibody_same_tree (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_multibody_scale_break" classname="PhysXFixedConstraint_multibody_scale_break" time="0.01007" status="run">
+		<properties/>
+		<system-out>PASS multibody_scale_break (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_factory" classname="PhysXFixedConstraint_factory" time="0.010459" status="run">
+		<properties/>
+		<system-out>PASS factory (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_factory_multibody" classname="PhysXFixedConstraint_factory_multibody" time="0.00905176" status="run">
+		<properties/>
+		<system-out>PASS factory_multibody (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_invalid" classname="PhysXFixedConstraint_invalid" time="0.00992995" status="run">
+		<properties/>
+		<system-out>PASS invalid (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rows" classname="PhysXRevoluteConstraint_rows" time="0.00290713" status="run">
+		<properties/>
+		<system-out>PASS rows (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_limit_rows" classname="PhysXRevoluteConstraint_limit_rows" time="0.00222411" status="run">
+		<properties/>
+		<system-out>PASS limit_rows (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_coefficients" classname="PhysXRevoluteConstraint_coefficients" time="0.00225043" status="run">
+		<properties/>
+		<system-out>PASS coefficients (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_free" classname="PhysXRevoluteConstraint_rigid_free" time="0.00864048" status="run">
+		<properties/>
+		<system-out>PASS rigid_free (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_upper" classname="PhysXRevoluteConstraint_rigid_upper" time="0.00990333" status="run">
+		<properties/>
+		<system-out>PASS rigid_upper (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_lower" classname="PhysXRevoluteConstraint_rigid_lower" time="0.0106429" status="run">
+		<properties/>
+		<system-out>PASS rigid_lower (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_soft" classname="PhysXRevoluteConstraint_rigid_soft" time="0.00961738" status="run">
+		<properties/>
+		<system-out>PASS rigid_soft (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_drive" classname="PhysXRevoluteConstraint_rigid_drive" time="0.0111467" status="run">
+		<properties/>
+		<system-out>PASS rigid_drive (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_pair" classname="PhysXRevoluteConstraint_rigid_pair" time="0.0113173" status="run">
+		<properties/>
+		<system-out>PASS rigid_pair (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_break" classname="PhysXRevoluteConstraint_rigid_break" time="0.0108393" status="run">
+		<properties/>
+		<system-out>PASS rigid_break (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_extended_limits" classname="PhysXRevoluteConstraint_extended_limits" time="0.00978018" status="run">
+		<properties/>
+		<system-out>PASS extended_limits (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_drive_units" classname="PhysXRevoluteConstraint_drive_units" time="0.0155837" status="run">
+		<properties/>
+		<system-out>PASS drive_units (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_multibody_world" classname="PhysXRevoluteConstraint_multibody_world" time="0.0107659" status="run">
+		<properties/>
+		<system-out>PASS multibody_world (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_multibody_drive" classname="PhysXRevoluteConstraint_multibody_drive" time="0.010186" status="run">
+		<properties/>
+		<system-out>PASS multibody_drive (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_multibody_limit" classname="PhysXRevoluteConstraint_multibody_limit" time="0.010528" status="run">
+		<properties/>
+		<system-out>PASS multibody_limit (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_multibody_mixed" classname="PhysXRevoluteConstraint_multibody_mixed" time="0.0112013" status="run">
+		<properties/>
+		<system-out>PASS multibody_mixed (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_multibody_cross_tree" classname="PhysXRevoluteConstraint_multibody_cross_tree" time="0.0111002" status="run">
+		<properties/>
+		<system-out>PASS multibody_cross_tree (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_multibody_same_tree" classname="PhysXRevoluteConstraint_multibody_same_tree" time="0.0106707" status="run">
+		<properties/>
+		<system-out>PASS multibody_same_tree (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_factory" classname="PhysXRevoluteConstraint_factory" time="0.0107945" status="run">
+		<properties/>
+		<system-out>PASS factory (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_invalid" classname="PhysXRevoluteConstraint_invalid" time="0.0110805" status="run">
+		<properties/>
+		<system-out>PASS invalid (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_hinge_limit" classname="PhysXTgsWorld_hinge_limit" time="0.0101276" status="run">
+		<properties/>
+		<system-out>hinge_limit omega=0 angle=0.52469513
+</system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_hinge_drive" classname="PhysXTgsWorld_hinge_drive" time="0.0109054" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_hinge_soft_limit" classname="PhysXTgsWorld_hinge_soft_limit" time="0.00963933" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_hinge_restitution" classname="PhysXTgsWorld_hinge_restitution" time="0.00972212" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_hinge_free_spin" classname="PhysXTgsWorld_hinge_free_spin" time="0.00826953" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_mixed_categories" classname="PhysXTgsWorld_mixed_categories" time="0.0107467" status="run">
+		<properties/>
+		<system-out>mixed_tgs arm_y=0.00054207636 tool_y=0.034708125 arm_vy=0.022281636 tool_vy=1.4270157 rows=12
+</system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_active_distance_fixed" classname="PhysXTgsWorld_active_distance_fixed" time="0.0158507" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_native_reference_scenes" classname="PhysXTgsWorld_native_reference_scenes" time="0.0159085" status="run">
+		<properties/>
+		<system-out>ported_tgs_drive angular_x=2 angle=0.2
+ported_tgs_limit angle=0.25 angular_x=-2.3991898e-17
+</system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_unsupported_paths" classname="PhysXTgsWorld_unsupported_paths" time="0.0162042" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_selectable_backend" classname="PhysXTgsWorld_selectable_backend" time="0.00924438" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="HybridArmPush_hybrid" classname="HybridArmPush_hybrid" time="0.0210995" status="run">
+		<properties/>
+		<system-out>hybrid frames=360 first_contact=0 contact_frames=25 box_start=(1.52,0.18,0.58) box_end=(2.06043,0.17999,0.405288) horizontal_displacement=0.567973 max_camera_error=0.00390346 max_abs_hinge_angle=0.8 max_bullet_contact_rows=4
+</system-out>
+	</testcase>
+	<testcase name="HybridArmPush_bullet" classname="HybridArmPush_bullet" time="0.0151734" status="run">
+		<properties/>
+		<system-out>bullet frames=360 first_contact=0 contact_frames=25 box_start=(1.52,0.18,0.58) box_end=(2.0425,0.18,0.421145) horizontal_displacement=0.546113 max_camera_error=0.00039333 max_abs_hinge_angle=0.8 max_bullet_contact_rows=0
+</system-out>
+	</testcase>
+	<testcase name="PhysXPrismaticConstraint_rows" classname="PhysXPrismaticConstraint_rows" time="0.00237934" status="run">
+		<properties/>
+		<system-out>PASS rows
+</system-out>
+	</testcase>
+	<testcase name="PhysXPrismaticConstraint_world" classname="PhysXPrismaticConstraint_world" time="0.00986982" status="run">
+		<properties/>
+		<system-out>PASS world
+</system-out>
+	</testcase>
+	<testcase name="PhysXPrismaticConstraint_soft_lock" classname="PhysXPrismaticConstraint_soft_lock" time="0.0101835" status="run">
+		<properties/>
+		<system-out>PASS soft_lock
+</system-out>
+	</testcase>
+	<testcase name="PhysXPrismaticConstraint_metadata" classname="PhysXPrismaticConstraint_metadata" time="0.010226" status="run">
+		<properties/>
+		<system-out>PASS metadata
+</system-out>
+	</testcase>
+	<testcase name="PhysXPrismaticConstraint_coupled" classname="PhysXPrismaticConstraint_coupled" time="0.0296748" status="run">
+		<properties/>
+		<system-out>PASS coupled
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_metadata" classname="OrdinaryJointTgs_metadata" time="0.0108386" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_mixed" classname="OrdinaryJointTgs_mixed" time="0.0421454" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_kinematic" classname="OrdinaryJointTgs_kinematic" time="0.00938802" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_failure" classname="OrdinaryJointTgs_failure" time="0.0103777" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_feedback" classname="OrdinaryJointTgs_feedback" time="0.00992125" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_archive" classname="OrdinaryJointTgs_archive" time="0.0185695" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_extension" classname="OrdinaryJointTgs_extension" time="0.0109023" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_sleeping" classname="OrdinaryJointTgs_sleeping" time="0.0102962" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_zero_response_spring" classname="OrdinaryJointTgs_zero_response_spring" time="0.00815061" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_wake_chain" classname="OrdinaryJointTgs_wake_chain" time="0.00914474" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_collision_lifecycle" classname="OrdinaryJointTgs_collision_lifecycle" time="0.011498" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_spherical_rows" classname="OrdinaryJointTgs_spherical_rows" time="0.00992307" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_five_joint_world" classname="OrdinaryJointTgs_five_joint_world" time="0.018745" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_spherical_break" classname="OrdinaryJointTgs_spherical_break" time="0.0158251" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_d6_rows" classname="OrdinaryJointTgs_d6_rows" time="0.0111486" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_eight_joint_world" classname="OrdinaryJointTgs_eight_joint_world" time="0.021594" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_coupling_archive" classname="OrdinaryJointTgs_coupling_archive" time="0.016571" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_rack_phase_and_references" classname="OrdinaryJointTgs_rack_phase_and_references" time="0.0115079" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_topology" classname="PhysXArticulationState_topology" time="0.00312819" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_kinematics" classname="PhysXArticulationState_kinematics" time="0.00358548" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_motion" classname="PhysXArticulationState_motion" time="0.00337337" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_validation" classname="PhysXArticulationState_validation" time="0.00338962" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_archive" classname="PhysXArticulationState_archive" time="0.00300104" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+</testsuite>

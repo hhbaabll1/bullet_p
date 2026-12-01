@@ -1,0 +1,209 @@
+UpdateCTestConfiguration  from :/home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/DartConfiguration.tcl
+Test project /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 100
+      Start 100: PhysXArticulationState_topology
+
+100: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationState "topology"
+100: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+100: Test timeout computed to be: 10000000
+ 1/23 Test #100: PhysXArticulationState_topology .......................   Passed    0.00 sec
+test 101
+      Start 101: PhysXArticulationState_kinematics
+
+101: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationState "kinematics"
+101: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+101: Test timeout computed to be: 10000000
+ 2/23 Test #101: PhysXArticulationState_kinematics .....................   Passed    0.00 sec
+test 102
+      Start 102: PhysXArticulationState_motion
+
+102: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationState "motion"
+102: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+102: Test timeout computed to be: 10000000
+ 3/23 Test #102: PhysXArticulationState_motion .........................   Passed    0.00 sec
+test 103
+      Start 103: PhysXArticulationState_validation
+
+103: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationState "validation"
+103: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+103: Test timeout computed to be: 10000000
+ 4/23 Test #103: PhysXArticulationState_validation .....................   Passed    0.00 sec
+test 104
+      Start 104: PhysXArticulationState_archive
+
+104: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationState "archive"
+104: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+104: Test timeout computed to be: 10000000
+ 5/23 Test #104: PhysXArticulationState_archive ........................   Passed    0.00 sec
+test 105
+      Start 105: PhysXArticulationTgs_response
+
+105: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "response"
+105: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+105: Test timeout computed to be: 10000000
+ 6/23 Test #105: PhysXArticulationTgs_response .........................   Passed    0.00 sec
+test 106
+      Start 106: PhysXArticulationTgs_force_timing
+
+106: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "force_timing"
+106: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+106: Test timeout computed to be: 10000000
+ 7/23 Test #106: PhysXArticulationTgs_force_timing .....................   Passed    0.00 sec
+test 107
+      Start 107: PhysXArticulationTgs_floating_base
+
+107: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "floating_base"
+107: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+107: Test timeout computed to be: 10000000
+ 8/23 Test #107: PhysXArticulationTgs_floating_base ....................   Passed    0.00 sec
+test 108
+      Start 108: PhysXArticulationTgs_momentum
+
+108: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "momentum"
+108: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+108: Test timeout computed to be: 10000000
+ 9/23 Test #108: PhysXArticulationTgs_momentum .........................   Passed    0.00 sec
+test 109
+      Start 109: PhysXArticulationTgs_phases
+
+109: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "phases"
+109: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+109: Test timeout computed to be: 10000000
+10/23 Test #109: PhysXArticulationTgs_phases ...........................   Passed    0.00 sec
+test 110
+      Start 110: PhysXArticulationTgs_validation
+
+110: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "validation"
+110: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+110: Test timeout computed to be: 10000000
+11/23 Test #110: PhysXArticulationTgs_validation .......................   Passed    0.00 sec
+test 111
+      Start 111: PhysXArticulationTgs_restore
+
+111: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "restore"
+111: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+111: Test timeout computed to be: 10000000
+12/23 Test #111: PhysXArticulationTgs_restore ..........................   Passed    0.00 sec
+test 112
+      Start 112: PhysXArticulationHybrid_rigid_joint_warmstart
+
+112: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "rigid_joint_warmstart"
+112: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+112: Test timeout computed to be: 10000000
+112: armature_effective_mass=10 first_impulse=10 reversed_velocity=-2
+13/23 Test #112: PhysXArticulationHybrid_rigid_joint_warmstart .........   Passed    0.01 sec
+test 113
+      Start 113: PhysXArticulationHybrid_substep_loads
+
+113: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "substep_loads"
+113: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+113: Test timeout computed to be: 10000000
+113: position_substeps=4 bullet_sweeps=7 first_q=0.000520833 second_velocity=0.0833333
+14/23 Test #113: PhysXArticulationHybrid_substep_loads .................   Passed    0.01 sec
+test 114
+      Start 114: PhysXArticulationHybrid_different_tree_schedules
+
+114: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "different_tree_schedules"
+114: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+114: Test timeout computed to be: 10000000
+114: fast_q=0.000208333 slow_q=0.000520833 shared_velocity=0.05
+15/23 Test #114: PhysXArticulationHybrid_different_tree_schedules ......   Passed    0.01 sec
+test 115
+      Start 115: PhysXArticulationHybrid_same_tree_row
+
+115: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "same_tree_row"
+115: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+115: Test timeout computed to be: 10000000
+115: same_tree_impulse=2.4 tree_momentum=11
+16/23 Test #115: PhysXArticulationHybrid_same_tree_row .................   Passed    0.01 sec
+test 116
+      Start 116: PhysXArticulationHybrid_locked_rigid_axis
+
+116: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "locked_rigid_axis"
+116: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+116: Test timeout computed to be: 10000000
+116: locked_rigid_axis_joint_impulse=12 locked_rigid_axis_contact_impulse=12
+17/23 Test #116: PhysXArticulationHybrid_locked_rigid_axis .............   Passed    0.01 sec
+test 117
+      Start 117: PhysXArticulationHybrid_static_kinematic_endpoints
+
+117: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "static_kinematic_endpoints"
+117: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+117: Test timeout computed to be: 10000000
+117: static_anchor_impulse=12 kinematic_target_velocity=1.5
+18/23 Test #117: PhysXArticulationHybrid_static_kinematic_endpoints ....   Passed    0.01 sec
+test 118
+      Start 118: PhysXArticulationHybrid_normal_and_friction_contact
+
+118: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "normal_and_friction_contact"
+118: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+118: Test timeout computed to be: 10000000
+118: normal_impulse=4.28571 friction_impulse=1.86047 total_linear_momentum=18.0278
+19/23 Test #118: PhysXArticulationHybrid_normal_and_friction_contact ...   Passed    0.01 sec
+test 119
+      Start 119: PhysXArticulationHybrid_same_tree_contact
+
+119: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "same_tree_contact"
+119: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+119: Test timeout computed to be: 10000000
+119: same_tree_contact_impulse=2.4 degenerate_tangents=2
+20/23 Test #119: PhysXArticulationHybrid_same_tree_contact .............   Passed    0.01 sec
+test 120
+      Start 120: PhysXArticulationHybrid_native_coexistence
+
+120: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "native_coexistence"
+120: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+120: Test timeout computed to be: 10000000
+120: native_multibody_velocity=1 detached_multibody_constraints=2
+21/23 Test #120: PhysXArticulationHybrid_native_coexistence ............   Passed    0.01 sec
+test 121
+      Start 121: PhysXArticulationHybrid_state_and_lifecycle
+
+121: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "state_and_lifecycle"
+121: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+121: Test timeout computed to be: 10000000
+121: archive_bytes=2536 standalone_matches_3_world_substeps=1
+22/23 Test #121: PhysXArticulationHybrid_state_and_lifecycle ...........   Passed    0.01 sec
+test 122
+      Start 122: PhysXArticulationHybrid_contact_filtering
+
+122: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "contact_filtering"
+122: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-hybrid-phase3-20261126-v2/float/test/PhysXArticulationState
+122: Test timeout computed to be: 10000000
+122: filtered_contact_impulses=0 unfiltered_velocity=0.666667
+23/23 Test #122: PhysXArticulationHybrid_contact_filtering .............   Passed    0.01 sec
+
+The following tests passed:
+	PhysXArticulationState_topology
+	PhysXArticulationState_kinematics
+	PhysXArticulationState_motion
+	PhysXArticulationState_validation
+	PhysXArticulationState_archive
+	PhysXArticulationTgs_response
+	PhysXArticulationTgs_force_timing
+	PhysXArticulationTgs_floating_base
+	PhysXArticulationTgs_momentum
+	PhysXArticulationTgs_phases
+	PhysXArticulationTgs_validation
+	PhysXArticulationTgs_restore
+	PhysXArticulationHybrid_rigid_joint_warmstart
+	PhysXArticulationHybrid_substep_loads
+	PhysXArticulationHybrid_different_tree_schedules
+	PhysXArticulationHybrid_same_tree_row
+	PhysXArticulationHybrid_locked_rigid_axis
+	PhysXArticulationHybrid_static_kinematic_endpoints
+	PhysXArticulationHybrid_normal_and_friction_contact
+	PhysXArticulationHybrid_same_tree_contact
+	PhysXArticulationHybrid_native_coexistence
+	PhysXArticulationHybrid_state_and_lifecycle
+	PhysXArticulationHybrid_contact_filtering
+
+100% tests passed out of 23
+
+Total Test time (real) =   0.11 sec

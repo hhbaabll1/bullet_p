@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="11"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="0"
+	timestamp="2026-11-26T14:38:42"
+	>
+	<testcase name="PhysXArticulationStateNative_root" classname="PhysXArticulationStateNative_root" time="0.0029134" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.11242563e-07 max_pose_basis=4.43125588e-07 max_linear_velocity=5.46285591e-08 max_angular_velocity=4.62310777e-08 max_joint_coordinate=0 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationStateNative_fixed_links" classname="PhysXArticulationStateNative_fixed_links" time="0.00339777" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.07416369e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.08672279e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=0 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationStateNative_fixed" classname="PhysXArticulationStateNative_fixed" time="0.00338117" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=9.10431501e-07 max_angular_velocity=0 max_joint_coordinate=9.53674313e-08 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationStateNative_floating" classname="PhysXArticulationStateNative_floating" time="0.00338625" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.32005719e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=9.53674313e-08 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationStateNative_fixed_state_write" classname="PhysXArticulationStateNative_fixed_state_write" time="0.00435261" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.32005719e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=9.53674313e-08 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgsNative_response_fixed" classname="PhysXArticulationTgsNative_response_fixed" time="0.00321485" status="run">
+		<properties/>
+		<system-out>impulse_response_max=2.12523706e-08 cases=37 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgsNative_response_floating" classname="PhysXArticulationTgsNative_response_floating" time="0.00340976" status="run">
+		<properties/>
+		<system-out>impulse_response_max=8.97222905e-08 cases=37 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgsNative_tgs_fixed" classname="PhysXArticulationTgsNative_tgs_fixed" time="0.0149765" status="run">
+		<properties/>
+		<system-out>one_step max_pose_position=8.36863326e-07 max_pose_basis=5.02867746e-07 max_linear_velocity=3.07964214e-07 max_angular_velocity=0 max_joint_coordinate=7.28815039e-08 limit=2e-05
+independent_steps=180
+rollout max_pose_position=1.08926194e-06 max_pose_basis=5.02867746e-07 max_linear_velocity=1.16356978e-06 max_angular_velocity=0 max_joint_coordinate=1.04992038e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgsNative_tgs_floating" classname="PhysXArticulationTgsNative_tgs_floating" time="0.0148442" status="run">
+		<properties/>
+		<system-out>one_step max_pose_position=9.56148949e-07 max_pose_basis=7.85344778e-07 max_linear_velocity=4.14553052e-07 max_angular_velocity=3.48994067e-07 max_joint_coordinate=9.45966694e-08 limit=2e-05
+independent_steps=180
+rollout max_pose_position=1.5471337e-05 max_pose_basis=1.02000236e-05 max_linear_velocity=1.18033711e-05 max_angular_velocity=3.14061882e-06 max_joint_coordinate=2.74714322e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgsNative_tgs_substeps" classname="PhysXArticulationTgsNative_tgs_substeps" time="0.0175578" status="run">
+		<properties/>
+		<system-out>one_step max_pose_position=1.03972201e-06 max_pose_basis=7.06697676e-07 max_linear_velocity=5.07616864e-07 max_angular_velocity=1.18961009e-07 max_joint_coordinate=2.26969275e-07 limit=2e-05
+independent_steps=180
+rollout max_pose_position=2.45425752e-05 max_pose_basis=1.77527632e-05 max_linear_velocity=2.12208402e-05 max_angular_velocity=3.73005681e-06 max_joint_coordinate=5.18164855e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgsNative_tgs_rigid_tree" classname="PhysXArticulationTgsNative_tgs_rigid_tree" time="0.0164039" status="run">
+		<properties/>
+		<system-out>one_step max_pose_position=1.12142099e-06 max_pose_basis=9.90204137e-07 max_linear_velocity=6.96334417e-07 max_angular_velocity=3.00630034e-07 max_joint_coordinate=0 limit=2e-05
+independent_steps=180
+rollout max_pose_position=1.14272813e-05 max_pose_basis=7.62160588e-06 max_linear_velocity=8.99366417e-06 max_angular_velocity=1.74430131e-06 max_joint_coordinate=0 limit=0.0003
+</system-out>
+	</testcase>
+</testsuite>

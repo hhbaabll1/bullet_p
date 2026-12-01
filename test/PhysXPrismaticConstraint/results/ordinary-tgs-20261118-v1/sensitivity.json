@@ -1,0 +1,14 @@
+{
+  "offset": {
+    "native_vs_native_one_ulp_max_position": 0.006726579115859927,
+    "native_vs_ported_max_position": 0.009534346057754437,
+    "native_vs_native_one_ulp_max_angular": 1.2853116283178332,
+    "native_vs_ported_max_angular": 1.5715922295503117
+  },
+  "damping": {
+    "native_vs_native_one_ulp_max_position": 0.0006950390957219794,
+    "native_vs_ported_max_position": 0.0007839716019240375,
+    "native_vs_native_one_ulp_max_angular": 0.25961758874725005,
+    "native_vs_ported_max_angular": 0.3307080390067649
+  }
+}

@@ -1,0 +1,3 @@
+b3Warning[/home/ai/wangky/physics/bullet_p/examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[/home/ai/wangky/physics/bullet_p/examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+rootCube aligned steps=2000 output="/home/ai/wangky/physics/bullet_p/test/6BTest/results/Cube_aligned/repeat_14"

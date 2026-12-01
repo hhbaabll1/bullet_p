@@ -1,0 +1,127 @@
+[
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryRigidJoint.cpp",
+    "sha256": "b3172319cd29eb0716bf88449d084261abbfc29bbfb4c978d808f82fd993cff1",
+    "before_sha256": "e51fb10f02ac094ac891105612fd0f4863e1fd25e1c0119aec7e9d9bf9f06ba1"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryRigidJoint.h",
+    "sha256": "5649be57723524098529ce5aeca7633d57df0296aa00284b67d09da4f6835a56",
+    "before_sha256": "a4071ffb56bb60357160efa06bf974415d9eed7b1e40185857025f464810cadf"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXSphericalConstraint.cpp",
+    "sha256": "3f1b065b2ee1b9b91b8b84401245b6ae5ab4d2de41afb57fdc74cb83c2c45786",
+    "before_sha256": "6aa3911691355355924bb764c5960e7ab3ad0ec2560d6bce73ac3725464e92e2"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXPrismaticConstraint.cpp",
+    "sha256": "e57924cf70b0df66ff172f736700ff70016907b34a7c5ef2c74ae79416c777ac",
+    "before_sha256": "61bd23b1b4bd1719f90e2fe90da91e683b7aa3960e01f15a295a0ab4cc0989b8"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp",
+    "sha256": "fdd56f616899e82d6dbb4b5aedf7c3aee83d213b27a2f29ac1b8f309dd78d359",
+    "before_sha256": "60554bb2b2113211588e4e9c6e6a9451360c1a4b8be8d2639749b0121221dba0"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btTypedConstraint.h",
+    "sha256": "2fab64b1bf48d9eede445eeb9dc495304ecef6a88439df6d75dfb7f1272d5c5a",
+    "before_sha256": "8b8ad83dd577aa0adfa84397e56a3900e070bd778efc34a192ed8fd818cb04f6"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+    "sha256": "cb553c6b5b9ca56819f62e9c56c67c1e1ce621fd8971257e0fced31d5cf8a67e",
+    "before_sha256": "b651fc22c676898045edc96ace915b0bb9f184de4580a316b404541b2d728dc5"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXRevoluteConstraint.h",
+    "sha256": "4de4c695e78d756d182379ff9e106cf319123f65d40b73b7d15e07c73d87cbb0",
+    "before_sha256": "7ee7080ee456bce88ee9dd0b33431f6f8ca4180a6cf40a6eb8bc9e6231371c63"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXRevoluteConstraint.cpp",
+    "sha256": "3c075650a24b0121bb4cf0861e00727205f845c8c541031664a636ba259fb4fc",
+    "before_sha256": "47754fdc7a455b9f556b0aaa558576880b20cc63dddc6bc0ae1365e263ffd4f2"
+  },
+  {
+    "file": "src/BulletDynamics/CMakeLists.txt",
+    "sha256": "8b654dc4a9b720da02cbc8a65349a124ff4b8a4888be26614780aae96bee3818",
+    "before_sha256": "56921c309749073d6f142e3893489765dcc8ea270e35ff25c39eec9740f8b0d4"
+  },
+  {
+    "file": "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+    "sha256": "aac65b5f461efd4e2edb21eb1b08bf8be39d1a1ef6d2760d958b199d82f8412d",
+    "before_sha256": "5b1a299d9cb27f2383744220f87f76beb86d188d0225b97a19662c5fe682a470"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXD6Constraint.h",
+    "sha256": "eb697560d553138daa1c718aeb7274dd45700f91b01b6a2b461898123a584b43",
+    "before_sha256": "6c7c9b0978df24e94c73ac76ae1015799234c03725990b16faab43a3acf9c8d0"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXD6Constraint.cpp",
+    "sha256": "1c207a433fed8cba2073988824ef9ff513d37ba8aca51d60c68d3cc5bbcb4421",
+    "before_sha256": "5ed00bad3bf9d46d14cff482d5d479a95c9ce4f68d5dd075c325fb02b77a1fbd"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXCouplingConstraint.h",
+    "sha256": "aaabc90859ecc009b6f8a17bdd066ade6d6c4cb3444a7bed28f89444774b9667",
+    "before_sha256": "bde667238590fbc69a5de4887173ae21240db6a8466594c1e06e47f9ef02ed99"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXCouplingConstraint.cpp",
+    "sha256": "789142a29fad9c80ed5f1c685651cce753dfa985427e34a3a8d0f2a84df4f435",
+    "before_sha256": "cc734fb3eb4f8da96ccb28d9f7b52af7610c4182bf8ad8b12e90ded1321b9c19"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXJointGeometry.h",
+    "sha256": "7d18992dcbf498fb6d307f25ab63df0d953cebeea4a4718e06f7efb04eb2d82b",
+    "before_sha256": "d809b78b7994168af7ef9d88e94bbaf94e5f8e97b85b464aa2e9d7c25db581d5"
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXJointPayload.h",
+    "sha256": "950fe0b427a4d01680935f3cf0454f3bad602de912d42d6fa0d1305adc37a398",
+    "before_sha256": null
+  },
+  {
+    "file": "test/PhysXPrismaticConstraint/CMakeLists.txt",
+    "sha256": "d71026f1b4977acada71c9707669a34421d9d5a4a9fa934c9e18e55b6b483966",
+    "before_sha256": "c1b56cb03f0fdbdc8cc5be56109ac5573c96357c2809b9e3e8ed4280565e2120"
+  },
+  {
+    "file": "test/PhysXPrismaticConstraint/test_ordinary_joint_tgs.cpp",
+    "sha256": "91b341e8708c86787acfdcbe65695d0412eb2831faf008f0d163990b715eab7b",
+    "before_sha256": "d55b36e1b8e3080f3ca472c71a3171960ce725e0de837ff1de3a8797d8420e1c"
+  },
+  {
+    "file": "test/PhysXPrismaticConstraint/test_ordinary_joint_native.cpp",
+    "sha256": "58ccf21120f1db41ec76c3fd2963d6d721ffd1bd03ba1bbd02bc1543c420c69f",
+    "before_sha256": "404fb76ce550f13c4c46fd88f20567024cc921858488c85728d48c25a15a590c"
+  },
+  {
+    "file": "docs/physx-integration/HANDOFF.md",
+    "sha256": "fdffd1a063205d41fb6aeff7ab50de4191b4d0853630838586d94e52e446f01a",
+    "before_sha256": "8ec42c4561d5ea16b49e593900ea3e17c8227eba77b53b6b752b6a1d98393d71"
+  },
+  {
+    "file": "docs/physx-integration/ordinary-joints-tgs.md",
+    "sha256": "93524095542a468a709598c9267b6c0619f942a3b292f0c8134ed374fadd0952",
+    "before_sha256": "9f1a32a70f623a478cacbf0c5b912a57d5850a8d9de4d0686d0dd19f5356ba88"
+  },
+  {
+    "file": "docs/physx-integration/description-format.md",
+    "sha256": "4e3b9d973d51953766e4de7b663ab8e5ee4e4f656a532cefb90d7c7846c13b61",
+    "before_sha256": "c5b5330e65ce2aaf23f50e5fe028cababccab180afb5e0cac48e897caab028d2"
+  },
+  {
+    "file": "docs/physx-integration/inventory/ordinary-rigid-tgs-status.json",
+    "sha256": "97367af3c5a727fe105d6acb3d39c232615ae3df4a4d9aade91fa6f74344cc5c",
+    "before_sha256": "653f54d866bcf702ea2114c6d422e2fed2dcd3eb8e15d3ed39c1d12f73d355bc"
+  },
+  {
+    "file": "docs/physx-integration/ordinary-eight-tgs.md",
+    "sha256": "128bf46adde7c706ca8837ae4991b297720a0545bc450e28d5c19ed8bd094a85",
+    "before_sha256": null
+  }
+]

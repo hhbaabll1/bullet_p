@@ -1,0 +1,2242 @@
+[
+  {
+    "repeat": 1,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0001_6D.tsv",
+    "source_sha256": "14fffb2e5189ab462208c120fe2dd77e135e7b40afaf0ed5615465dc7ceaf693",
+    "com_from_tracker": [
+      [
+        -0.998057393593435,
+        -0.0446980639241193,
+        -0.04339956422493124,
+        0.006855510000005689
+      ],
+      [
+        -0.014771921795650175,
+        -0.506963619378128,
+        0.8618408663746987,
+        -0.00435342710710207
+      ],
+      [
+        -0.06052461829653932,
+        0.860807743754936,
+        0.5053185122985248,
+        0.0035376068164644225
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.20470799794571704,
+      0.04913770129099838,
+      0.17971835981690898,
+      -0.3195187037438153,
+      0.1700095762555505,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.3859985479036376e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.05003475066912947,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50182155,
+      0.0040037200000000005,
+      0.03770188,
+      0.0109533495566249,
+      -0.0033852641845417805,
+      0.004947895117735018,
+      0.9999220381878754
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0008663829567057829,
+    "inferred_motion_onset_s": 2.0100000000000002,
+    "command_start_s": 2.0100000000000002,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      2.0100000000000002,
+      10.01,
+      16.01
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00463062,
+      0.05701323,
+      0.87442182,
+      0.9995853678138826,
+      0.020050775169494144,
+      0.020608453547624198,
+      0.0015331372614956814
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.004623018291094336,
+      0.057046209226881986,
+      0.8744228607846177,
+      0.9987558875143652,
+      0.035505453647432544,
+      0.03182170544613763,
+      -0.014608866457806673
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 2,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0002_6D.tsv",
+    "source_sha256": "252783dc63613265e8dd04fd92c6e6387bccad952e971bfe2f1d300c2db68196",
+    "com_from_tracker": [
+      [
+        -0.9980584832009327,
+        -0.04468736268957135,
+        -0.04338552438895156,
+        0.006857645000005688
+      ],
+      [
+        -0.014765483624188508,
+        -0.5069599074788657,
+        0.8618431601529155,
+        -0.0043555416107401435
+      ],
+      [
+        -0.06050821930942462,
+        0.8608104854292092,
+        0.5053158057800408,
+        0.003544919244198419
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.19258006271725678,
+      0.04459590844800997,
+      0.16646209386319483,
+      -0.30380065993124356,
+      0.1579735687552911,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.2055131868725036e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.043898032677147265,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50164761,
+      0.0039263499999999995,
+      0.03774832,
+      0.011058377072145643,
+      -0.0036302882186068186,
+      0.004565367816826742,
+      0.999921842306026
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0008456271890238676,
+    "inferred_motion_onset_s": 1.8800000000000001,
+    "command_start_s": 1.8800000000000001,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      1.8800000000000001,
+      9.88,
+      15.88
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.004653699999999999,
+      0.057435400000000005,
+      0.8744191499999999,
+      0.9995296346079223,
+      0.022655671145025306,
+      0.02066215369816171,
+      0.0005527296583404925
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.004646848539729813,
+      0.05746671428551944,
+      0.8744190829649725,
+      0.9987633389444354,
+      0.03700175918646952,
+      0.030697376596184735,
+      -0.012662293148617308
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 3,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0003_6D.tsv",
+    "source_sha256": "57b0265a2eae87b2f35ec8b529433d81dd6f9913b5106c6ca2338d6f7aefbb2f",
+    "com_from_tracker": [
+      [
+        -0.9980576144741383,
+        -0.044719945939896734,
+        -0.04337193361293482,
+        0.006857645000005688
+      ],
+      [
+        -0.014738024277534829,
+        -0.5069486263641884,
+        0.86185026592086,
+        -0.004355040245220376
+      ],
+      [
+        -0.06052923946810257,
+        0.8608154370494263,
+        0.5053048530410309,
+        0.0035429108536448317
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.2049872749974054,
+      0.05053396408799343,
+      0.18364801876932363,
+      -0.3217423408834365,
+      0.17325233501895004,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.406724048240272e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.05056121778481412,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50192929,
+      0.00372651,
+      0.03778418,
+      0.010990802601936247,
+      -0.0034252426144019727,
+      0.00315271809635599,
+      0.9999287626325202
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0007887955228230367,
+    "inferred_motion_onset_s": 2.04,
+    "command_start_s": 2.04,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      2.04,
+      10.04,
+      16.04
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00466531,
+      0.05691972,
+      0.8744004,
+      0.9995834203718944,
+      0.02008583082007081,
+      0.02068109225187616,
+      0.0013555593538158706
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.00465767426424324,
+      0.05695288027972255,
+      0.8744020334816378,
+      0.9987403161220627,
+      0.03560495944626719,
+      0.03198440776823725,
+      -0.015068691879094667
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 4,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0004_6D.tsv",
+    "source_sha256": "b6029a82efadfc68d057b7e5872abbdc2634342b288b28a5b60bbf01e07a612e",
+    "com_from_tracker": [
+      [
+        -0.9980569183527368,
+        -0.04474378782037912,
+        -0.04336336218195729,
+        0.006850015000005691
+      ],
+      [
+        -0.014718279305343652,
+        -0.5069522932151286,
+        0.861848446455763,
+        -0.004349617447218179
+      ],
+      [
+        -0.06054551992120146,
+        0.8608120386329452,
+        0.5053086919518248,
+        0.0035341482919858946
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.2124350830894356,
+      0.05222700982268562,
+      0.18886820465798765,
+      -0.3337910405928362,
+      0.17912847480284072,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.478167695095479e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.05373824460217006,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50158063,
+      0.00364515,
+      0.037795470000000005,
+      0.011245975112183067,
+      -0.0035928024641377386,
+      0.0056954744386643556,
+      0.9999140870020525
+    ],
+    "cube_initial_lowest_corner_z_m": -0.000810158324690613,
+    "inferred_motion_onset_s": 2.12,
+    "command_start_s": 2.12,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      2.12,
+      10.120000000000001,
+      16.12
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00488875,
+      0.05662691,
+      0.87444179,
+      0.9995811512258155,
+      0.019965838908200514,
+      0.020908764884202753,
+      0.0013080297329305047
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.004880673316361344,
+      0.05666071777066093,
+      0.8744430417491201,
+      0.9986657819669179,
+      0.036269621520242344,
+      0.03294021624819189,
+      -0.016312959164581264
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 5,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0005_6D.tsv",
+    "source_sha256": "2581d422ab27638310ea9d16bd1555e37134a7faf3cadf54d5f4aca3b17cd490",
+    "com_from_tracker": [
+      [
+        -0.9980567902130227,
+        -0.04475214568209428,
+        -0.043357686360394575,
+        0.006850550000005688
+      ],
+      [
+        -0.014709824529043528,
+        -0.5069425823146426,
+        0.8618543028253012,
+        -0.00435441297280692
+      ],
+      [
+        -0.060549686803504484,
+        0.8608173230674495,
+        0.5052991903169717,
+        0.0035420143859547504
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.243933180801588,
+      -0.005963958958112848,
+      0.058471394387750196,
+      -0.3637850451450539,
+      0.14859816773290252,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 8.166968353847762e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.08539012082767682,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50175277,
+      0.0036330900000000003,
+      0.037983499999999996,
+      0.011113357543210543,
+      -0.0036977740422980757,
+      0.004640378709391162,
+      0.9999206401693498
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0006195390282743851,
+    "inferred_motion_onset_s": 1.94,
+    "command_start_s": 1.94,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      1.94,
+      9.94,
+      15.94
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00532704,
+      0.056379219999999994,
+      0.87438845,
+      0.9995759023468824,
+      0.01997847888680116,
+      0.021156507161475265,
+      0.0011305014426417894
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.005314338786798661,
+      0.05642791346153575,
+      0.8744527738928871,
+      0.9974753312163911,
+      0.04409131311002434,
+      0.055057243293747615,
+      -0.00822311886559295
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 6,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0006_6D.tsv",
+    "source_sha256": "98d2ec0b5cc77daf1ebf532cb565a2783dd4c63ab14394c8b692e5eb9bf285f9",
+    "com_from_tracker": [
+      [
+        -0.9980569391820746,
+        -0.044748895825837125,
+        -0.043357611475690776,
+        0.006842495000005688
+      ],
+      [
+        -0.014711980518525318,
+        -0.506934431089077,
+        0.8618590605230164,
+        -0.004355546777345065
+      ],
+      [
+        -0.060546707422708845,
+        0.8608222922873002,
+        0.5052910817751552,
+        0.003544408193020765
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.20626727047723717,
+      0.051081756539693816,
+      0.18514968045388608,
+      -0.32409930958457045,
+      0.17517514905225823,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.429433345770668e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.051372366428383456,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50162239,
+      0.00364005,
+      0.03781747,
+      0.011090835278071498,
+      -0.0035277759128451757,
+      0.004290318942255802,
+      0.9999230677073698
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0007711161990831689,
+    "inferred_motion_onset_s": 2.24,
+    "command_start_s": 2.24,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      2.24,
+      10.24,
+      16.240000000000002
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.004732910000000001,
+      0.05686005,
+      0.87440026,
+      0.999581587002222,
+      0.019938371135715498,
+      0.020906287607701125,
+      0.0014280829940214932
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.004725181099562135,
+      0.05689342053560427,
+      0.8744019251602969,
+      0.9987228299794695,
+      0.035632439770338455,
+      0.0323653939959583,
+      -0.0153466408474047
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 7,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0007_6D.tsv",
+    "source_sha256": "f070948e9dfd00fa590050a9625938f058e1bf9b9d34f9e2ffe488ed0f4748d2",
+    "com_from_tracker": [
+      [
+        -0.998057609446908,
+        -0.04473597646773089,
+        -0.04335551446589223,
+        0.0068473350000056886
+      ],
+      [
+        -0.014716593828156524,
+        -0.506936201035789,
+        0.8618579406987554,
+        -0.004354957972806939
+      ],
+      [
+        -0.06053453635091813,
+        0.86082192147324,
+        0.5052931717526951,
+        0.003542958353644876
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.18749122736060864,
+      0.049860536094341636,
+      0.1758248002423359,
+      -0.2970805957515146,
+      0.16363938484030024,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.3508436484726115e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.04625218572024365,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50163588,
+      0.0036638,
+      0.03789938,
+      0.010695849306085584,
+      -0.0038502940883207055,
+      0.004935416668667809,
+      0.9999232049039374
+    ],
+    "cube_initial_lowest_corner_z_m": -0.000684338952423244,
+    "inferred_motion_onset_s": 2.11,
+    "command_start_s": 2.11,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      2.11,
+      10.11,
+      16.11
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.005193,
+      0.057658230000000005,
+      0.87426542,
+      0.9995855874222942,
+      0.019918247178655497,
+      0.02070852828179659,
+      0.0017531980376387275
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.005186060588680868,
+      0.057690984741623846,
+      0.8742667567076532,
+      0.9988341332715459,
+      0.03474540690667322,
+      0.03102767454604429,
+      -0.012665477599929543
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 8,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0008_6D.tsv",
+    "source_sha256": "be91ca8f30f330f4c4f4752b5afc264e09e778f826658127c9b8f3fe181fcd22",
+    "com_from_tracker": [
+      [
+        -0.9980576414997564,
+        -0.04473860283962738,
+        -0.04335206638560436,
+        0.006840730000005687
+      ],
+      [
+        -0.014711784427570103,
+        -0.5069433195168734,
+        0.8618538357495253,
+        -0.004359073276789971
+      ],
+      [
+        -0.060535176904841594,
+        0.8608175928808446,
+        0.5053004691705008,
+        0.0035458362692321055
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.2058583786686954,
+      0.05415238993304069,
+      0.19163833465894703,
+      -0.3270525169120281,
+      0.17952103674346304,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.4817384227371615e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.05265231950740068,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.5017549099999999,
+      0.00375716,
+      0.03793763,
+      0.011145872683377061,
+      -0.00391531228148817,
+      0.004040302427833866,
+      0.9999220548663561
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0006835948391050797,
+    "inferred_motion_onset_s": 1.98,
+    "command_start_s": 1.98,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      1.98,
+      9.98,
+      15.98
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00515179,
+      0.05680348,
+      0.87435538,
+      0.9995827555949454,
+      0.019985839562700548,
+      0.020821207948151323,
+      0.001165432867924813
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.005143947683885499,
+      0.056837355887553176,
+      0.8743571611695263,
+      0.9986885303219839,
+      0.036119315004939305,
+      0.03258172417420692,
+      -0.015970151430892747
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 9,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0009_6D.tsv",
+    "source_sha256": "6a1359847478092f6086a36df8257093c33364bc057b62355ee31664d31c5d2f",
+    "com_from_tracker": [
+      [
+        -0.9980571231025684,
+        -0.04474532787352575,
+        -0.04335706006771555,
+        0.006847335000005688
+      ],
+      [
+        -0.014713389477697047,
+        -0.506933342244028,
+        0.8618596769146223,
+        -0.004360589433590967
+      ],
+      [
+        -0.060543333194517865,
+        0.860823118970901,
+        0.5052900777285337,
+        0.0035463523298436828
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.20938895641268457,
+      0.05356049441687963,
+      0.19063939401777827,
+      -0.33152247638750826,
+      0.18059178658785113,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.507958337442777e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.05410765604132529,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50166807,
+      0.00356532,
+      0.03789405,
+      0.011198376708572707,
+      -0.0037402824021741097,
+      0.003632762617965782,
+      0.9999237019305055
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0007178414589553705,
+    "inferred_motion_onset_s": 1.9100000000000001,
+    "command_start_s": 1.9100000000000001,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      1.9100000000000001,
+      9.91,
+      15.91
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00523548,
+      0.05670764,
+      0.8743959099999999,
+      0.9995766910542807,
+      0.01981593682004656,
+      0.0212490676501308,
+      0.0014981565068488537
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.0052274392326674005,
+      0.056741760315608104,
+      0.8743972242652812,
+      0.998654341405723,
+      0.03628773433552903,
+      0.03330533400606135,
+      -0.01623149577336013
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 10,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0010_6D.tsv",
+    "source_sha256": "e674bf49d38b34c29f328d1a22c06576b5452ae4e4181d64e477217b79aa4dbf",
+    "com_from_tracker": [
+      [
+        -0.9980575421388201,
+        -0.0447444108869372,
+        -0.043348359532959034,
+        0.006838200000005687
+      ],
+      [
+        -0.014705618498439337,
+        -0.5069436164823579,
+        0.8618537663039866,
+        -0.004363304423231851
+      ],
+      [
+        -0.060538313194175665,
+        0.8608171161182666,
+        0.505300905632906,
+        0.0035447848298436613
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.20643238447134665,
+      0.054832650581839885,
+      0.19337234721031135,
+      -0.3290462901655994,
+      0.18179329696884655,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.5139852929229445e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.05372510004531893,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50192359,
+      0.0038699900000000002,
+      0.037957529999999996,
+      0.011030938507917393,
+      -0.003782811362239722,
+      0.005617976743733161,
+      0.9999162200260275
+    ],
+    "cube_initial_lowest_corner_z_m": -0.000646262798861319,
+    "inferred_motion_onset_s": 1.93,
+    "command_start_s": 1.93,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      1.93,
+      9.93,
+      15.93
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.0052748,
+      0.05675082,
+      0.87435133,
+      0.9995777470567452,
+      0.01988839137291541,
+      0.02113639463417091,
+      0.0014255873975470672
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.005266874723996348,
+      0.05678499996007676,
+      0.8743532612154994,
+      0.9986650346060055,
+      0.036214596773620815,
+      0.03306033803038014,
+      -0.016237785724259247
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 11,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0011_6D.tsv",
+    "source_sha256": "f63959bde2eee3e5968ff574b9d34e3f00186e09621a8804cce66c76a6245322",
+    "com_from_tracker": [
+      [
+        -0.9980555269058011,
+        -0.044761847907808565,
+        -0.04337674705025571,
+        0.006838200000005686
+      ],
+      [
+        -0.01472176719009873,
+        -0.5069368814259912,
+        0.861857452146752,
+        -0.004363649090021959
+      ],
+      [
+        -0.060567605067265,
+        0.8608201758915556,
+        0.5052921827957039,
+        0.003546421810235678
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.20531180363026216,
+      0.052685896896931705,
+      0.18825658857051683,
+      -0.32394550163631397,
+      0.17669324098167846,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.4629255647847065e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.052067263780211356,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50178665,
+      0.00381147,
+      0.037857480000000006,
+      0.010680840475365579,
+      -0.0035702691691809683,
+      0.0060929858405937825,
+      0.9999180208138794
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0007050029088947196,
+    "inferred_motion_onset_s": 1.85,
+    "command_start_s": 1.85,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      1.85,
+      9.85,
+      15.85
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00491609,
+      0.05687333,
+      0.87437243,
+      0.9995893838948375,
+      0.019755654466185928,
+      0.020698482952606016,
+      0.001533142137005363
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.004908320796272428,
+      0.056907027410806776,
+      0.8743742491550464,
+      0.9987228872119472,
+      0.03562916343410962,
+      0.03228555842234746,
+      -0.015517731450661338
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 12,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0012_6D.tsv",
+    "source_sha256": "46bc1e4a4b6e6f741e0dc7113eae899762712cc06e75a8140f51a1b975160acb",
+    "com_from_tracker": [
+      [
+        -0.998057125031184,
+        -0.04475565060800707,
+        -0.04334635986033089,
+        0.006839775000005688
+      ],
+      [
+        -0.014697206857899204,
+        -0.5069576561356164,
+        0.8618456514922253,
+        -0.0043604465900218825
+      ],
+      [
+        -0.06054723185302057,
+        0.8608082635663623,
+        0.5053149177402152,
+        0.003540874917524417
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.20278745131277842,
+      0.05252484314321854,
+      0.18701892514416832,
+      -0.3209911807820261,
+      0.17577955484968072,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.452344830320683e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.05142939955774494,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50201562,
+      0.00383077,
+      0.03787893,
+      0.010698284191085492,
+      -0.0034927670044509946,
+      0.0050978731951594365,
+      0.9999236765788205
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0006785736144676244,
+    "inferred_motion_onset_s": 2.17,
+    "command_start_s": 2.17,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      2.17,
+      10.17,
+      16.17
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00504791,
+      0.05697664,
+      0.87435546,
+      0.9995825137719353,
+      0.01987568644615177,
+      0.020913672527302904,
+      0.001540633341793024
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.005040245336840221,
+      0.05701025807667743,
+      0.8743571764911598,
+      0.998723843834057,
+      0.035679932124559596,
+      0.03235848735659285,
+      -0.01518402110463997
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 13,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0013_6D.tsv",
+    "source_sha256": "8b3d4afad6dbbe3dbb00db5bd2ea58d83a455df69f75d5ec86adac0fba868d94",
+    "com_from_tracker": [
+      [
+        -0.998056440787088,
+        -0.044756757959486894,
+        -0.043360968858706654,
+        0.006838200000005686
+      ],
+      [
+        -0.014711172492443473,
+        -0.5069304799747303,
+        0.861861398298176,
+        -0.004363649090021959
+      ],
+      [
+        -0.06055511875396989,
+        0.8608242103295801,
+        0.5052868061835251,
+        0.003546421810235678
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.21202066949257803,
+      0.0530733684826996,
+      0.1906615996749648,
+      -0.3348979871614813,
+      0.1816214362974708,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.5098072733404276e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.054632029842462244,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50173429,
+      0.00389074,
+      0.03794562,
+      0.011158354259830524,
+      -0.003665264881053514,
+      0.002875195656853959,
+      0.9999268924343913
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0006573402362832909,
+    "inferred_motion_onset_s": 1.87,
+    "command_start_s": 1.87,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      1.87,
+      9.870000000000001,
+      15.870000000000001
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00508138,
+      0.05658901,
+      0.87442823,
+      0.9995722679443465,
+      0.01988108493547269,
+      0.02139418719422844,
+      0.0015206487702402029
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.005073253052765771,
+      0.05662312454256714,
+      0.8744296531738075,
+      0.9986383888617276,
+      0.036368223967488976,
+      0.03355071872920656,
+      -0.016524825259506975
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 14,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0014_6D.tsv",
+    "source_sha256": "74a9e92840dc2721a1f34b94d86119aa83d34e9931a097489254d23c783a0f85",
+    "com_from_tracker": [
+      [
+        -0.998056769294304,
+        -0.04474582284702923,
+        -0.04336469305274971,
+        0.006840730000005686
+      ],
+      [
+        -0.014719840484099347,
+        -0.5069317707894878,
+        0.8618604910659016,
+        -0.0043618860266974036
+      ],
+      [
+        -0.06054759749106146,
+        0.8608240186600143,
+        0.5052880340321586,
+        0.0035499280949808365
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.2346296703310812,
+      -0.00692966481657401,
+      0.05345517571197616,
+      -0.34603908270537886,
+      0.1379301833535037,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 7.898194948377664e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.08001554565306333,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50162651,
+      0.0036578400000000003,
+      0.03787505,
+      0.010925816493134318,
+      -0.0034877442378207077,
+      0.0044028230545924245,
+      0.9999245358141983
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0006984762785070472,
+    "inferred_motion_onset_s": 1.97,
+    "command_start_s": 1.97,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      1.97,
+      9.97,
+      15.97
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00493456,
+      0.05684676,
+      0.87433312,
+      0.9995903121619275,
+      0.01991826910679985,
+      0.020513532702598588,
+      0.0012904897786053832
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.004922567482514178,
+      0.05689439750854204,
+      0.8743949665492046,
+      0.997693863512902,
+      0.0427036145549138,
+      0.05230602366871868,
+      -0.0068873725477616035
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 15,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0015_6D.tsv",
+    "source_sha256": "9441670a36f6f9e17b57f69ef95b480840966318bed4383cef708a022b11d2a8",
+    "com_from_tracker": [
+      [
+        -0.9980574047101024,
+        -0.044743711426121976,
+        -0.043352245514517086,
+        0.0068409250000056885
+      ],
+      [
+        -0.014709116639903,
+        -0.5069466320154244,
+        0.8618519328607969,
+        -0.004358114542667324
+      ],
+      [
+        -0.06053972902985918,
+        0.8608153765913071,
+        0.5053036994055727,
+        0.0035429256930207265
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.20472915280220375,
+      0.05251965567473281,
+      0.18754785683877923,
+      -0.3234567135450738,
+      0.17604360107075842,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.4525805610641015e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.05172929408715781,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.5016806500000001,
+      0.00368886,
+      0.037860639999999994,
+      0.010935825980536627,
+      -0.003552766940196412,
+      0.004310330558210382,
+      0.9999246004612903
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0007183932102272847,
+    "inferred_motion_onset_s": 2.06,
+    "command_start_s": 2.06,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      2.06,
+      10.06,
+      16.06
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.004980330000000001,
+      0.0569039,
+      0.8743719,
+      0.9995852064775956,
+      0.019973197290738463,
+      0.020701007740554885,
+      0.00139809143240069
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.004972591847001353,
+      0.0569375085145446,
+      0.8743735186387301,
+      0.9987177937025556,
+      0.035845158228319844,
+      0.03225032786766033,
+      -0.01542107408433806
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 16,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0016_6D.tsv",
+    "source_sha256": "90aa6e7a7b2b5b7e97e4acefd9e5c16aef549c883dba27060a0b6e150316a703",
+    "com_from_tracker": [
+      [
+        -0.99805925175004,
+        -0.044732166100041916,
+        -0.043321626379310585,
+        0.006839775000005689
+      ],
+      [
+        -0.01468664975876102,
+        -0.5069733557814682,
+        0.8618365963722707,
+        -0.004357274045380222
+      ],
+      [
+        -0.06051472808344925,
+        0.8608002380597226,
+        0.5053324824719969,
+        0.0035373199090157903
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.23097263378437247,
+      -0.005852912614212897,
+      0.05605194842520936,
+      -0.34388252164475297,
+      0.1405971028458908,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 8.129246697042394e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.08054775712052026,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50178237,
+      0.0036556099999999997,
+      0.03791779,
+      0.010845800435113453,
+      -0.0034952574902259127,
+      0.004137811041446797,
+      0.9999265124536824
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0006502528236453226,
+    "inferred_motion_onset_s": 1.93,
+    "command_start_s": 1.93,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      1.93,
+      9.93,
+      15.93
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00503424,
+      0.05687294,
+      0.87433487,
+      0.9995879300328461,
+      0.020010687267717975,
+      0.020543475721934448,
+      0.0012280606605256095
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.005022354316931289,
+      0.05692107769902009,
+      0.8743992901649887,
+      0.9976712683720655,
+      0.042751651838192746,
+      0.052674912103825994,
+      -0.007049125111254725
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 17,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0017_6D.tsv",
+    "source_sha256": "f95b3e7843877f2bd9992e70bc4ee1ea21cacc28cdf0eaa56d4ef1b2441c1d67",
+    "com_from_tracker": [
+      [
+        -0.9980576991619369,
+        -0.044740902345857494,
+        -0.04334836560770119,
+        0.006840730000005687
+      ],
+      [
+        -0.014707821346646355,
+        -0.5069376561971309,
+        0.8618572345351603,
+        -0.0043605529589948455
+      ],
+      [
+        -0.060535189227552764,
+        0.8608208085232593,
+        0.5052949895640628,
+        0.003544289153989799
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.23476940967593377,
+      -0.007548233322680728,
+      0.050716792264014,
+      -0.3472376820817841,
+      0.1373196696929124,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 7.869492549900155e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.0812847832732045,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50185337,
+      0.0039429,
+      0.03799418,
+      0.011043374607571824,
+      -0.0036202801654171626,
+      0.004870387421691819,
+      0.9999206052358174
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0005980886012633482,
+    "inferred_motion_onset_s": 1.26,
+    "command_start_s": 1.26,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      1.26,
+      9.26,
+      15.26
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00533202,
+      0.05691077,
+      0.87430067,
+      0.9995814960802435,
+      0.020050917199354226,
+      0.020813714714225766,
+      0.0012580513668371655
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.005319913240953629,
+      0.056958762562609414,
+      0.8743618503205195,
+      0.9976254464230176,
+      0.043403154835354146,
+      0.05305991238670365,
+      -0.006654359257541918
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 18,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0018_6D.tsv",
+    "source_sha256": "6760dec0496b0ac4b2c703adea762fef37979fd1fdeb1173e5f93f28f3dd0263",
+    "com_from_tracker": [
+      [
+        -0.998057664100637,
+        -0.04473787616320568,
+        -0.04335229597594338,
+        0.0068397750000056875
+      ],
+      [
+        -0.014712105220543939,
+        -0.5069468150289812,
+        0.8618517742001531,
+        -0.004361762285668647
+      ],
+      [
+        -0.060534726314403764,
+        0.8608155720991448,
+        0.5053039656896258,
+        0.003544283769232104
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20
+    ],
+    "initial_q_rad": [
+      0.19806955552844127,
+      0.051443711458802485,
+      0.18390030840243685,
+      -0.31306740061106597,
+      0.17202544915492402,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.409549150483289e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.04945903459653361,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.5018139300000001,
+      0.0039016899999999998,
+      0.037890520000000004,
+      0.010873335403457555,
+      -0.0035302533162361767,
+      0.004457856504004223,
+      0.9999247148681328
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0006823209978940037,
+    "inferred_motion_onset_s": 2.58,
+    "command_start_s": 2.58,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      2.58,
+      10.58,
+      16.58
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00483049,
+      0.05715596,
+      0.87432787,
+      0.9995874405542904,
+      0.01986818612325173,
+      0.0206759652982415,
+      0.0016456990249888168
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.004823107445203929,
+      0.057189177074252195,
+      0.8743300209076603,
+      0.9987779791854823,
+      0.035116280830220975,
+      0.03164761178750759,
+      -0.014416094580872478
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 19,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0019_6D.tsv",
+    "source_sha256": "ecf5e4ac1d9b523521d900a6ec9b7e157f092cf27f4dc9949b8bd66e98af35a0",
+    "com_from_tracker": [
+      [
+        -0.9980585380169184,
+        -0.04474594350782708,
+        -0.043323841370837675,
+        0.006838200000005689
+      ],
+      [
+        -0.014681614028504415,
+        -0.5069728479606368,
+        0.8618369808961545,
+        -0.004358427561350076
+      ],
+      [
+        -0.060527720104504024,
+        0.8607998210793696,
+        0.5053316367779435,
+        0.0035388478572829785
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20
+    ],
+    "initial_q_rad": [
+      0.201704187429698,
+      0.052666288462813834,
+      0.18750101265734698,
+      -0.32023864095561716,
+      0.17585873044488592,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 3.44401322732317e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.051045649082533937,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50168705,
+      0.0038845399999999997,
+      0.037901609999999995,
+      0.011073355456641237,
+      -0.003807787628693996,
+      0.004787860424841371,
+      0.9999199757704902
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0007067115232724103,
+    "inferred_motion_onset_s": 1.8800000000000001,
+    "command_start_s": 1.8800000000000001,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      1.8800000000000001,
+      9.88,
+      15.88
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00501614,
+      0.056981870000000004,
+      0.8743460700000001,
+      0.9995788176640458,
+      0.020138529255047458,
+      0.020846247388684718,
+      0.0014355788385445897
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.005008541867675277,
+      0.057015404179870756,
+      0.8743480321102339,
+      0.9987240790639051,
+      0.035821137430004944,
+      0.03220100960191282,
+      -0.015170859955607421
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  {
+    "repeat": 20,
+    "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0020_6D.tsv",
+    "source_sha256": "b4552dc20bbe1cbb5b5a0b4b9414d4fd6542cdbc4796e4ca2ade4423ed6f130d",
+    "com_from_tracker": [
+      [
+        -0.9980577508350724,
+        -0.044749691373596814,
+        -0.043338102404281584,
+        0.006837540000005688
+      ],
+      [
+        -0.014693447377355074,
+        -0.5069526760118782,
+        0.8618486450001323,
+        -0.0043609715900219115
+      ],
+      [
+        -0.0605378278616359,
+        0.8608115063161988,
+        0.5053105203648856,
+        0.003541784244198376
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "calibration_repeats": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "initial_q_rad": [
+      0.24276267681929287,
+      -0.007975185440459947,
+      0.05138478036029621,
+      -0.3577863573386158,
+      0.1405499547671843,
+      0.0
+    ],
+    "initial_qd_rad_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+    "position_jacobian_rank": 3,
+    "wrist_position_ik_error_m": 7.807158662023606e-05,
+    "six_joint_tracking_pose_jacobian_rank": 5,
+    "joint6_tracking_jacobian_column_norm": 0.0,
+    "wrist_orientation_residual_rad": 0.08314117258568858,
+    "joint6_observable": false,
+    "cube_initial_xyz_xyzw": [
+      0.50173564,
+      0.00387269,
+      0.037997819999999995,
+      0.010955889860192565,
+      -0.0038227837479105986,
+      0.005660449725761011,
+      0.9999166535820324
+    ],
+    "cube_initial_lowest_corner_z_m": -0.0006034179936690587,
+    "inferred_motion_onset_s": 1.25,
+    "command_start_s": 1.25,
+    "command_start_is_measured": false,
+    "command_events_s": [
+      1.25,
+      9.25,
+      15.25
+    ],
+    "raw_time0_wrist_xyz_xyzw": [
+      -0.00533019,
+      0.0566516,
+      0.8743356999999999,
+      0.9995778536030394,
+      0.019910935666864492,
+      0.021118952943653027,
+      0.0012880426135763276
+    ],
+    "predicted_initial_tracker_xyz_xyzw": [
+      -0.005317660785026291,
+      0.05669956948278926,
+      0.8743960085411071,
+      0.9975536887346765,
+      0.04381778978168347,
+      0.053992928341984006,
+      -0.007169594099095981
+    ],
+    "strict_physical_alignment_verified": false
+  }
+]

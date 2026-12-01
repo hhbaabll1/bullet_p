@@ -1,0 +1,176 @@
+[
+  {
+    "file": "docs/physx-integration/description-format.md",
+    "sha256": "6f18b3f51479148da7e48e8a7345cb966df6d7cd9501d0286fa7b0689046b864",
+    "before_sha256": "281fa5fac915db81ad5cd79246a94fa737bd2031c6c2cdc0d88cfec9659561ee",
+    "bytes": 5204
+  },
+  {
+    "file": "docs/physx-integration/HANDOFF.md",
+    "sha256": "10cf3cc475c02f0fb83380b505bceeb66e517d753a48e810fb6cf13cbdc71a48",
+    "before_sha256": "d78086178bf6a4977712e61a4ffe8e0fcec07b953584eb6cbaf4bb81d3ebf553",
+    "bytes": 48802
+  },
+  {
+    "file": "docs/physx-integration/ordinary-joints-tgs.md",
+    "sha256": "1b4d563ba8014fe50a048bf3813a9f4d7809610866af97a53f287f55586f5c75",
+    "before_sha256": "df732ed8dac451a474e8531c6a5fce3e0f2ce16923bd2c091662bbcdb50cb236",
+    "bytes": 14681
+  },
+  {
+    "file": "docs/physx-integration/prismatic-tgs.md",
+    "sha256": "8205daf2819c0a3896f03fb606e4d8f95add4360ece4e0d2be250b8b8a8977a9",
+    "before_sha256": "a222dcbc77e954bed1c038d296d8dfa3c9dfa82607ec001e5ed72b85b464a7f4",
+    "bytes": 2670
+  },
+  {
+    "file": "docs/physx-integration/public-interfaces.md",
+    "sha256": "f51cdd0486d0fbd9ef1cc89ff6980fbc02466ae94e1126b589d7c786d7b7cd04",
+    "before_sha256": "fd8a76afbc40d66dbeab5570d09f300ddf6f7fa3e7ffc7e06dd8f637915bdba5",
+    "bytes": 9002
+  },
+  {
+    "file": "docs/physx-integration/inventory/ordinary-rigid-tgs-status.json",
+    "sha256": "bde429a638d8a5a810a811035947bccdd6ed4b96cca4b596f805108206000b4d",
+    "before_sha256": null,
+    "bytes": 13946
+  },
+  {
+    "file": "docs/physx-integration/inventory/README.md",
+    "sha256": "a728977591237e285412a6e9114382fa275e9f5f5debc0c3b83e254d15914ec9",
+    "before_sha256": "dc0f406598bd64613cd9fb741782e9e3a4350c85e3592a60536464fe83406659",
+    "bytes": 3492
+  },
+  {
+    "file": "docs/physx-integration/inventory/status.json",
+    "sha256": "a240da39848b89e24c0825eec60e259b6b43dcfc20fd94b3db725d0c261e5f59",
+    "before_sha256": "98815209f6c7906022f05ec3d32af57c946704afac0af5d8e7fa197b928b1e01",
+    "bytes": 1452
+  },
+  {
+    "file": "docs/physx-integration/revolute/README.md",
+    "sha256": "8e568a24882a33a9e258e1ee1d63b5b13f9c6402756ab809259a410a6ba1ac40",
+    "before_sha256": "c4383c2ec017178d2097033c27788b04d15e5e804e8b9af7935531789669faa1",
+    "bytes": 5321
+  },
+  {
+    "file": "docs/physx-integration/validation/tgs-joint-prototype.md",
+    "sha256": "e259ea90ff16a59949bc9490f90751d6bf55267d5b00b0b40c17c6815bb9a101",
+    "before_sha256": "24591d65e68406abf0d884a34e099d4e432862e6ddabc935e9f4568b5469cb92",
+    "bytes": 3874
+  },
+  {
+    "file": "src/BulletDynamics/CMakeLists.txt",
+    "sha256": "a119f37244a173b0d6a5ca4d6608c8affc6ff99aa4c84adb2a5300a081c06bb0",
+    "before_sha256": "4f2d33140aebf9c379c87ee55a5eaf45115cf60ce83e361249ed49d85c690822",
+    "bytes": 10037
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btDistanceConstraint.cpp",
+    "sha256": "277d650732d7e368d8288327d43dc32804488b015a703aaa699e79dd724ade05",
+    "before_sha256": "3b9371ee85400cf69aa8496c2b8232fbcc0ecfe75df5e642a4305729171ca337",
+    "bytes": 28038
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btDistanceConstraint.h",
+    "sha256": "3c132e7428facd90e1f78f3bb278fb8a64bc5a4da43f2bda8a154e248892614d",
+    "before_sha256": "0915325934ea803ec15e3a969b84bcff5252e0a8ad7d06d44a20b22814385aa9",
+    "bytes": 7886
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXFixedConstraint.cpp",
+    "sha256": "5fbd9f8a40120d4c0b943f74ce392f90310c38e476a77dc71bf1b925d025ca7a",
+    "before_sha256": "c085bbf8b8673dc792195f24ba128f35ce2cff2b19c9c2f68d441475aca69502",
+    "bytes": 24135
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXFixedConstraint.h",
+    "sha256": "b76ccb7cafad4b6e2cc61393bd152f7bba664b9d28aa331baf4af1c0c3bf22ed",
+    "before_sha256": "f04db625f423577581029763f5ab6c28785084f693854a5d6378210c54d1e831",
+    "bytes": 6204
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp",
+    "sha256": "e99540c00d4bf1205e27f05afc9ce1dd593105c0da34d3ad769c0ccd45be2208",
+    "before_sha256": "9cdd7bebf9acab16367acd5b1cb0aad618df408937573c480e7b331b955f4197",
+    "bytes": 21235
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.h",
+    "sha256": "0d7ee678f01ea2f0716ab3d0c521a404514da6850e15bfbffb9dee73edfb312b",
+    "before_sha256": "c11b469b5a521723c0736629cd3979909ebb43bb9a06c12e637268a2ceb875a4",
+    "bytes": 4270
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXPrismaticConstraint.cpp",
+    "sha256": "15ecfe938881b2005db2a79da49b6d21c30b909fef58f0d9e5076cde28b97a62",
+    "before_sha256": "217414bfdc9f261dc250243a38e00b94573da6be5886991d4533c829e19872dc",
+    "bytes": 22390
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXPrismaticConstraint.h",
+    "sha256": "0ef77460b2953729473075e7261c53efc614c6bf80eb49c591b11f4c95aeac9d",
+    "before_sha256": "131898e82b0c5b41d6e81812cdf4b667e9ff70b0c78aa1bd75ab3cec8b1dfea1",
+    "bytes": 4387
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXRevoluteConstraint.cpp",
+    "sha256": "47754fdc7a455b9f556b0aaa558576880b20cc63dddc6bc0ae1365e263ffd4f2",
+    "before_sha256": "9db2b73ec97e3969099decaa4a311116be39bb28bb46203ae7210c80511af616",
+    "bytes": 33218
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXRevoluteConstraint.h",
+    "sha256": "7ee7080ee456bce88ee9dd0b33431f6f8ca4180a6cf40a6eb8bc9e6231371c63",
+    "before_sha256": "e881a8fbcc21c93e61428d663e3301f8978b56c51ff5a3b8227d1196dffebe1c",
+    "bytes": 7830
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+    "sha256": "b651fc22c676898045edc96ace915b0bb9f184de4580a316b404541b2d728dc5",
+    "before_sha256": "7fb93f5e0589d95bb6855f4ab5586b390505bee671455c26f1e530e07969a2e3",
+    "bytes": 5053
+  },
+  {
+    "file": "src/BulletDynamics/ConstraintSolver/btTypedConstraint.h",
+    "sha256": "2b90903ec5704c940ac9274f35d39e7a75bd6f69e7a654ff032e63bea81ec6b5",
+    "before_sha256": "a5ed19584d3a175256877f8d1671771c727bf226e9c227997414d283f0680aa4",
+    "bytes": 15280
+  },
+  {
+    "file": "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+    "sha256": "5b1a299d9cb27f2383744220f87f76beb86d188d0225b97a19662c5fe682a470",
+    "before_sha256": "4e4db2a523bdaf47a78cf56de9ef9034a2df56292aeb81f2069e32ce8202f406",
+    "bytes": 33607
+  },
+  {
+    "file": "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.h",
+    "sha256": "7fcc4475130bf52b96a44462845b1aa68196b433fb7d7b5924889e6ac2051022",
+    "before_sha256": "cd896915b5ca25b3de69d87adb886581555b3af7dd60112159c65f886a68f122",
+    "bytes": 2598
+  },
+  {
+    "file": "test/PhysXPrismaticConstraint/CMakeLists.txt",
+    "sha256": "8c142cb4253784a9610a567f8c889cf435c4f7c7e6281e70ae987d2a815dc081",
+    "before_sha256": "a77a8611fbc6c896ffa0deb27e7af279f61cceb99a8da2d4dd0c180e62d8578d",
+    "bytes": 3324
+  },
+  {
+    "file": "test/PhysXPrismaticConstraint/run_ordinary_validation.sh",
+    "sha256": "8777a44d866b60433a6ee111a60763374cf3d55a4e17177b6a1616d5751bc2d7",
+    "before_sha256": null,
+    "bytes": 2459
+  },
+  {
+    "file": "test/PhysXPrismaticConstraint/test_ordinary_joint_native.cpp",
+    "sha256": "3e3c79a98d96ee3deb9b7812d947adabe260dc31e6858d6d6f5d8ca672732508",
+    "before_sha256": "af1a054ae58c7e12e4212ffc941d8f63527a5efe99eb9a729e8e59c54164cf5f",
+    "bytes": 14986
+  },
+  {
+    "file": "test/PhysXPrismaticConstraint/test_ordinary_joint_tgs.cpp",
+    "sha256": "8c9b6c67e0ca3123f87098138b8754b183540811f15a793c2d71a976c88cda57",
+    "before_sha256": "cc7e2f90e5ad009da72d9cdaf67a0129b92f112b779a181dca4efe6717724c9c",
+    "bytes": 18262
+  }
+]

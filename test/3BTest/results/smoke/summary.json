@@ -1,0 +1,32 @@
+{
+  "backend": "bullet_native",
+  "episode": "RRC2020_phase2_level4_10161",
+  "source": "bullet_p native pybullet CMake target",
+  "robot_joint_names": [
+    "finger_base_to_upper_joint_0",
+    "finger_upper_to_middle_joint_0",
+    "finger_middle_to_lower_joint_0",
+    "finger_base_to_upper_joint_120",
+    "finger_upper_to_middle_joint_120",
+    "finger_middle_to_lower_joint_120",
+    "finger_base_to_upper_joint_240",
+    "finger_upper_to_middle_joint_240",
+    "finger_middle_to_lower_joint_240"
+  ],
+  "cube_mass_kg": 0.094,
+  "cube_side_m": 0.065,
+  "median_dt_s": 0.001065673828125,
+  "robot_start_index": 21,
+  "camera_start_index": 15,
+  "robot_end_index_exclusive": 221,
+  "steps": 199,
+  "camera_frames": 2,
+  "position_rmse_m": 0.004052773325964358,
+  "orientation_rmse_rad": 0.03376304408617152,
+  "notes": [
+    "Applied torque is replayed without rerunning the recorded PD controller.",
+    "Each simulation step uses the corresponding logged robot timestamp interval.",
+    "Initial cube velocity is set to zero because camera logs provide pose only.",
+    "The 2020 simulator's 20 g cube is replaced by the real 94 g cube mass."
+  ]
+}

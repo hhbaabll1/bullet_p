@@ -1,0 +1,2 @@
++ /home/ai/.local/lib/python3.13/site-packages/cmake/data/bin/ctest --test-dir /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/double --timeout 60 --no-tests=error -V -R '^Test_BulletDynamics_PASS$' --output-junit /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/results/articulation-tree-state-20261119-v1/double-stock/ctest.xml
++ set +x

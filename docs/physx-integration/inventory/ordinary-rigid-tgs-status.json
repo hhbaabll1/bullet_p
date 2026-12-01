@@ -1,0 +1,372 @@
+{
+  "date": "2026-11-18",
+  "scope": "ordinary rigid joints only",
+  "source_commit": "7845321d31fa3619917ebe127ab5e08e73de0bdb",
+  "manual": "../ordinary-joints-tgs.md",
+  "results": "../../../test/PhysXPrismaticConstraint/results/ordinary-tgs-20261118-v1",
+  "items": {
+    "J-DIST": {
+      "scope": "RB/world, RB/RB; static and kinematic endpoints; no articulation TGS",
+      "construction": "src/BulletDynamics/ConstraintSolver/btDistanceConstraint.cpp",
+      "preparation_and_solve": "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+      "tests": [
+        "DistanceConstraint_",
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_",
+        "OrdinaryJointNativeRollout_"
+      ],
+      "execution": "per-instance Bullet or migrated TGS; shared-body mixed route",
+      "validation": "operator cases passed; strict autonomous rollout parity not established for Distance offset/damping"
+    },
+    "J-FIX": {
+      "scope": "RB/world, RB/RB; static and kinematic endpoints; no articulation TGS",
+      "construction": "src/BulletDynamics/ConstraintSolver/btPhysXFixedConstraint.cpp",
+      "preparation_and_solve": "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+      "tests": [
+        "PhysXFixedConstraint_",
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_",
+        "OrdinaryJointNativeRollout_"
+      ],
+      "execution": "per-instance Bullet or migrated TGS; shared-body mixed route",
+      "validation": "operator cases passed; strict autonomous rollout parity not established for Distance offset/damping"
+    },
+    "J-REV": {
+      "scope": "RB/world, RB/RB; static and kinematic endpoints; no articulation TGS",
+      "construction": "src/BulletDynamics/ConstraintSolver/btPhysXRevoluteConstraint.cpp",
+      "preparation_and_solve": "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+      "tests": [
+        "PhysXRevoluteConstraint_",
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_",
+        "OrdinaryJointNativeRollout_"
+      ],
+      "execution": "per-instance Bullet or migrated TGS; shared-body mixed route",
+      "validation": "operator cases passed; strict autonomous rollout parity not established for Distance offset/damping"
+    },
+    "J-PRISM": {
+      "scope": "RB/world, RB/RB; static and kinematic endpoints; no articulation TGS",
+      "construction": "src/BulletDynamics/ConstraintSolver/btPhysXPrismaticConstraint.cpp",
+      "preparation_and_solve": "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+      "tests": [
+        "PhysXPrismaticConstraint_",
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_",
+        "OrdinaryJointNativeRollout_"
+      ],
+      "execution": "per-instance Bullet or migrated TGS; shared-body mixed route",
+      "validation": "operator cases passed; strict autonomous rollout parity not established for Distance offset/damping"
+    },
+    "J-REV-LIMIT": {
+      "scope": "current four ordinary rigid categories",
+      "code": "category cpp + shared TGS world",
+      "evidence": "existing category suites + new ordinary suites; see result summary for actual oracle modes",
+      "global_full_inventory_complete": false
+    },
+    "J-REV-DRIVE": {
+      "scope": "current four ordinary rigid categories",
+      "code": "category cpp + shared TGS world",
+      "evidence": "existing category suites + new ordinary suites; see result summary for actual oracle modes",
+      "global_full_inventory_complete": false
+    },
+    "J-REV-FREESPIN": {
+      "scope": "current four ordinary rigid categories",
+      "code": "category cpp + shared TGS world",
+      "evidence": "existing category suites + new ordinary suites; see result summary for actual oracle modes",
+      "global_full_inventory_complete": false
+    },
+    "J-PRISM-LIMIT": {
+      "scope": "current four ordinary rigid categories",
+      "code": "category cpp + shared TGS world",
+      "evidence": "existing category suites + new ordinary suites; see result summary for actual oracle modes",
+      "global_full_inventory_complete": false
+    },
+    "J-DIST-MIN": {
+      "scope": "current four ordinary rigid categories",
+      "code": "category cpp + shared TGS world",
+      "evidence": "existing category suites + new ordinary suites; see result summary for actual oracle modes",
+      "global_full_inventory_complete": false
+    },
+    "J-DIST-MAX": {
+      "scope": "current four ordinary rigid categories",
+      "code": "category cpp + shared TGS world",
+      "evidence": "existing category suites + new ordinary suites; see result summary for actual oracle modes",
+      "global_full_inventory_complete": false
+    },
+    "J-DIST-RANGE": {
+      "scope": "current four ordinary rigid categories",
+      "code": "category cpp + shared TGS world",
+      "evidence": "existing category suites + new ordinary suites; see result summary for actual oracle modes",
+      "global_full_inventory_complete": false
+    },
+    "J-DIST-SPRING": {
+      "scope": "current four ordinary rigid categories",
+      "code": "category cpp + shared TGS world",
+      "evidence": "existing category suites + new ordinary suites; see result summary for actual oracle modes",
+      "global_full_inventory_complete": false
+    },
+    "R-SPRING": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "R-RESTITUTION": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "R-KEEPBIAS": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "R-OUTPUT_FORCE": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "R-HAS_DRIVE_LIMIT": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "R-ANGULAR_CONSTRAINT": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "H-NONE": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "H-EQUALITY": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "H-INEQUALITY": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "S-FLAGS": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "S-FRAME": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "S-LIFETIME": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "S-FEEDBACK": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "S-SERIALIZE": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "S-CACHE": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "B-RB_1D": {
+      "scope": "only semantics consumed by these four RB categories",
+      "code": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXTgsJointRows.h",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp",
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryJointArchive.cpp"
+      ],
+      "evidence": [
+        "OrdinaryJointTgs_",
+        "OrdinaryJointNativeOperator_"
+      ],
+      "global_full_inventory_complete": false
+    },
+    "J-SPHERE": {
+      "scope": "ordinary rigid-body endpoints",
+      "construction": "src/BulletDynamics/ConstraintSolver/btPhysXSphericalConstraint.cpp",
+      "shared_preparation_and_solve": [
+        "src/BulletDynamics/ConstraintSolver/btPhysXOrdinaryRigidJoint.cpp",
+        "src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp"
+      ],
+      "execution": "Bullet SI and shared TGS, both five-class full-TGS and mixed deployment exercised",
+      "archive": "built-in ordinary joint factory and category payload v1",
+      "validation": "11/11 SDK operator and 11/11 independent rollout",
+      "tests": [
+        "OrdinaryJointTgs_spherical_rows",
+        "OrdinaryJointTgs_five_joint_world",
+        "OrdinaryJointTgs_spherical_break",
+        "OrdinaryJointTgs_archive",
+        "OrdinaryJointNativeOperator_4_",
+        "OrdinaryJointNativeRollout_4_"
+      ]
+    },
+    "J-GEAR": {
+      "scope": "ordinary rigid bodies",
+      "construction": "src/BulletDynamics/ConstraintSolver/btPhysXCouplingConstraint.cpp",
+      "validation": "4/4 rollout, four strict operator quaternion tolerance misses",
+      "tests": "OrdinaryJointNativeOperator_6_ / OrdinaryJointNativeRollout_6_",
+      "lifecycle": "OrdinaryJointTgs_coupling_archive"
+    },
+    "J-RACK": {
+      "scope": "ordinary rigid bodies",
+      "construction": "src/BulletDynamics/ConstraintSolver/btPhysXCouplingConstraint.cpp",
+      "validation": "11/11 independent rollouts, 9/11 same rigid input, 2/2 matched phase and necessary ordering",
+      "tests": "OrdinaryJointNativeOperator_7_ / OrdinaryJointNativeRollout_7_",
+      "lifecycle": "OrdinaryJointTgs_rack_phase_and_references",
+      "archive": "writes category payload v3, reads v2 and v3",
+      "source_gap": "articulation references deferred; retained source cache when either ordinary reference is unavailable"
+    },
+    "J-SPHERE-CONE": {
+      "scope": "rigid Spherical",
+      "implementation": "source anisotropic cone, enabled flag, hard/soft, angular bounce and KEEPBIAS",
+      "evidence": [
+        "OrdinaryJointTgs_spherical_rows",
+        "OrdinaryJointNativeOperator_4_",
+        "OrdinaryJointNativeRollout_4_"
+      ]
+    },
+    "J-D6": {
+      "scope": "ordinary rigid bodies",
+      "construction": "src/BulletDynamics/ConstraintSolver/btPhysXD6Constraint.cpp",
+      "validation": "21/21 operator, 21/21 rollout",
+      "tests": "OrdinaryJointNativeOperator_5_ / OrdinaryJointNativeRollout_5_",
+      "lifecycle": "OrdinaryJointTgs_coupling_archive"
+    }
+  },
+  "latest_spherical_results": "../../../test/PhysXPrismaticConstraint/results/spherical-tgs-20261118-v1",
+  "latest_scope": "All 8 ordinary rigid joints. Articulation references separately scoped.",
+  "latest_ordinary_results": "../../../test/PhysXPrismaticConstraint/results/ordinary-eight-tgs-20261118-v1",
+  "latest_rack_results": "../../../test/PhysXPrismaticConstraint/results/rack-and-pinion-tgs-20261119-v1"
+}

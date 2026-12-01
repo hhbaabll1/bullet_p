@@ -1,0 +1,20 @@
+{
+  "repeat": 13,
+  "joint_state_readback_pass": true,
+  "wrist_position_error_m": 3.5098072733483639e-05,
+  "wrist_orientation_residual_rad": 0.054632029842457963,
+  "urdf_vs_bullet_fk_position_error_m": 2.3930540216744743e-16,
+  "urdf_vs_bullet_fk_orientation_error_rad": 0,
+  "joint6_test_perturbation_rad": 0.1,
+  "joint6_tracking_position_change_m": 0,
+  "joint6_tracking_orientation_change_rad": 2.9802322387695312e-08,
+  "cube_initial_pose_max_abs_error": 0,
+  "inferred_motion_onset_s": 1.8700000000000001,
+  "command_start_s": 1.8700000000000001,
+  "tracking_point": "API link6 (physical link5) COM with fixed configured tracker transform",
+  "initial_joints_are_measured": false,
+  "joint6_observable": false,
+  "hardware_extrinsics_verified": false,
+  "command_start_is_measured": false,
+  "strict_physical_alignment_verified": false
+}

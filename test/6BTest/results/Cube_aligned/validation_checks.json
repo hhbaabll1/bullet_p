@@ -1,0 +1,9 @@
+{
+  "engine_source_hashes_unchanged": true,
+  "changed_engine_sources": [],
+  "completed_native_initialization_audits": 40,
+  "all_joint_state_readbacks_pass": true,
+  "max_urdf_bullet_fk_position_error_m": 5.636977195412215e-16,
+  "max_joint6_tracking_position_response_m": 0,
+  "strict_physical_alignment_verified": false
+}

@@ -1,0 +1,112 @@
+{
+  "repeat": 7,
+  "source": "/home/ai/wangky/physics/bullet_p/test/6BTest/upstream/Data/MotionCapture/Experiment3/CubeExp0007_6D.tsv",
+  "source_sha256": "f070948e9dfd00fa590050a9625938f058e1bf9b9d34f9e2ffe488ed0f4748d2",
+  "com_from_tracker": [
+    [
+      -0.998057609446908,
+      -0.04473597646773089,
+      -0.04335551446589223,
+      0.0068473350000056886
+    ],
+    [
+      -0.014716593828156524,
+      -0.506936201035789,
+      0.8618579406987554,
+      -0.004354957972806939
+    ],
+    [
+      -0.06053453635091813,
+      0.86082192147324,
+      0.5052931717526951,
+      0.003542958353644876
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "calibration_repeats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "initial_q_rad": [
+    0.18749122736060864,
+    0.049860536094341636,
+    0.1758248002423359,
+    -0.2970805957515146,
+    0.16363938484030024,
+    0.0
+  ],
+  "initial_qd_rad_s": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "joint_state_source": "inverse kinematics estimate with nominal prior, NOT encoder ground truth",
+  "position_jacobian_rank": 3,
+  "wrist_position_ik_error_m": 3.3508436484726115e-05,
+  "six_joint_tracking_pose_jacobian_rank": 5,
+  "joint6_tracking_jacobian_column_norm": 0.0,
+  "wrist_orientation_residual_rad": 0.04625218572024365,
+  "joint6_observable": false,
+  "cube_initial_xyz_xyzw": [
+    0.50163588,
+    0.0036638,
+    0.03789938,
+    0.010695849306085584,
+    -0.0038502940883207055,
+    0.004935416668667809,
+    0.9999232049039374
+  ],
+  "cube_initial_lowest_corner_z_m": -0.000684338952423244,
+  "inferred_motion_onset_s": 2.11,
+  "command_start_s": 2.11,
+  "command_start_is_measured": false,
+  "command_events_s": [
+    2.11,
+    10.11,
+    16.11
+  ],
+  "raw_time0_wrist_xyz_xyzw": [
+    -0.005193,
+    0.057658230000000005,
+    0.87426542,
+    0.9995855874222942,
+    0.019918247178655497,
+    0.02070852828179659,
+    0.0017531980376387275
+  ],
+  "predicted_initial_tracker_xyz_xyzw": [
+    -0.005186060588680868,
+    0.057690984741623846,
+    0.8742667567076532,
+    0.9988341332715459,
+    0.03474540690667322,
+    0.03102767454604429,
+    -0.012665477599929543
+  ],
+  "strict_physical_alignment_verified": false
+}

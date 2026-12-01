@@ -1,0 +1,36 @@
+[  8%] Built target LinearMath
+[ 40%] Built target BulletDynamics
+[ 98%] Built target BulletCollision
+[100%] Built target Test_OrdinaryJointTgs
+[  8%] Built target LinearMath
+[ 41%] Built target BulletDynamics
+[100%] Built target BulletCollision
+[100%] Built target Test_ConstraintInterface
+[  8%] Built target LinearMath
+[ 40%] Built target BulletDynamics
+[ 98%] Built target BulletCollision
+[100%] Built target Test_DistanceConstraint
+[  8%] Built target LinearMath
+[ 41%] Built target BulletDynamics
+[100%] Built target BulletCollision
+[100%] Built target Test_PhysXFixedConstraint
+[  8%] Built target LinearMath
+[ 40%] Built target BulletDynamics
+[ 98%] Built target BulletCollision
+[100%] Built target Test_PhysXRevoluteConstraint
+[  8%] Built target LinearMath
+[ 40%] Built target BulletDynamics
+[ 98%] Built target BulletCollision
+[100%] Built target Test_PhysXTgsWorld
+[  8%] Built target LinearMath
+[ 40%] Built target BulletDynamics
+[ 98%] Built target BulletCollision
+[100%] Built target Test_HybridArmPush
+[  8%] Built target LinearMath
+[ 40%] Built target BulletDynamics
+[ 98%] Built target BulletCollision
+[100%] Built target Test_PhysXPrismaticConstraint
+[  8%] Built target LinearMath
+[ 40%] Built target BulletDynamics
+[ 98%] Built target BulletCollision
+[100%] Built target Test_OrdinaryJointNative
