@@ -1,0 +1,2 @@
+scene=stack path=full steps=768 tgs_steps=768 shared_backend_steps=0 fallback_pairs=0
+stack_depth=0.000266626 stack_tail_height_error=3.21865e-05 stack_tail_speed=0.0053832 floor_load_N=30

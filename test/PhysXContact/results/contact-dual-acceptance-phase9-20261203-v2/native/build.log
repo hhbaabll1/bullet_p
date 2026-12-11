@@ -1,0 +1,20 @@
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Built target Test_PhysXContactAcceptanceNative
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Built target Test_PhysXContactSceneNative
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Built target Test_PhysXContactNative
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Built target Test_PhysXArticulationStateNative

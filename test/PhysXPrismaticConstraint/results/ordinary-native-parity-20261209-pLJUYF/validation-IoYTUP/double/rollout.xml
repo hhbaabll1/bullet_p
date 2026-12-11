@@ -1,0 +1,683 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="96"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="0"
+	timestamp="2026-12-09T15:20:14"
+	>
+	<testcase name="OrdinaryJointNativeRollout_0_hard" classname="OrdinaryJointNativeRollout_0_hard" time="0.019898" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=0 mode=hard max_position=0 max_velocity=0 max_quaternion=0 max_angular=0 max_force=1.65307594e-11 max_torque=1.94603166e-12 total_impulse_error=1.37756328e-13
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_0_soft" classname="OrdinaryJointNativeRollout_0_soft" time="0.014681" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=0 mode=soft max_position=0 max_velocity=1.49011612e-08 max_quaternion=5.55111512e-16 max_angular=3.55271368e-15 max_force=1.3359084e-06 max_torque=7.14599313e-08 total_impulse_error=3.21217873e-08
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_0_bounce" classname="OrdinaryJointNativeRollout_0_bounce" time="0.0175617" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=0 mode=bounce max_position=0 max_velocity=0 max_quaternion=1.48491825e-07 max_angular=0 max_force=5.32597097e-05 max_torque=1.92235734e-06 total_impulse_error=4.68879226e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_0_pair" classname="OrdinaryJointNativeRollout_0_pair" time="0.0168256" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=0 mode=pair max_position=0 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_0_offset" classname="OrdinaryJointNativeRollout_0_offset" time="0.0199583" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=0 mode=offset max_position=0 max_velocity=0 max_quaternion=1.53387024e-07 max_angular=0 max_force=0.00163925715 max_torque=0.000322327806 total_impulse_error=9.38048304e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_0_scaled" classname="OrdinaryJointNativeRollout_0_scaled" time="0.0195043" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=0 mode=scaled max_position=0 max_velocity=0 max_quaternion=0 max_angular=0 max_force=1.98003876e-10 max_torque=5.70779625e-12 total_impulse_error=1.6500323e-12
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_0_preprocess_off" classname="OrdinaryJointNativeRollout_0_preprocess_off" time="0.0209524" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=0 mode=preprocess_off max_position=0 max_velocity=0 max_quaternion=0 max_angular=0 max_force=1.65307594e-11 max_torque=1.94603166e-12 total_impulse_error=1.37756328e-13
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_0_free" classname="OrdinaryJointNativeRollout_0_free" time="0.014712" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=0 mode=free max_position=0 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_0_forces" classname="OrdinaryJointNativeRollout_0_forces" time="0.0186851" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=0 mode=forces max_position=1.67638063e-07 max_velocity=3.30691651e-07 max_quaternion=6.48985706e-07 max_angular=5.51954781e-06 max_force=2.3396646e-05 max_torque=1.60575741e-07 total_impulse_error=6.48518053e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_0_damping" classname="OrdinaryJointNativeRollout_0_damping" time="0.0192135" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=0 mode=damping max_position=0 max_velocity=0 max_quaternion=1.22556849e-07 max_angular=0 max_force=1.80482189e-05 max_torque=2.69519085e-06 total_impulse_error=1.87013635e-08
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_0_speed_cap" classname="OrdinaryJointNativeRollout_0_speed_cap" time="0.0193822" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=0 mode=speed_cap max_position=0 max_velocity=0 max_quaternion=1.45234163e-07 max_angular=0 max_force=0.000696659547 max_torque=1.82655095e-05 total_impulse_error=1.71821264e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_1_hard" classname="OrdinaryJointNativeRollout_1_hard" time="0.0204243" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=1 mode=hard max_position=3.53460851e-09 max_velocity=1.62623989e-14 max_quaternion=5.79057381e-09 max_angular=2.71206196e-22 max_force=0.000242046423 max_torque=6.7807908e-06 total_impulse_error=2.01709634e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_1_soft" classname="OrdinaryJointNativeRollout_1_soft" time="0.0237593" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=1 mode=soft max_position=3.53460851e-09 max_velocity=1.62623989e-14 max_quaternion=5.79057381e-09 max_angular=2.71206196e-22 max_force=0.000242046423 max_torque=6.7807908e-06 total_impulse_error=2.01709634e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_1_bounce" classname="OrdinaryJointNativeRollout_1_bounce" time="0.0206646" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=1 mode=bounce max_position=2.13663964e-09 max_velocity=8.94069672e-08 max_quaternion=5.79057381e-09 max_angular=5.52547868e-22 max_force=0.000248701565 max_torque=7.3553192e-06 total_impulse_error=2.01360598e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_1_pair" classname="OrdinaryJointNativeRollout_1_pair" time="0.0199546" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=1 mode=pair max_position=8.1149251e-08 max_velocity=1.96839462e-07 max_quaternion=8.46597803e-08 max_angular=4.85956111e-08 max_force=6.62921568e-05 max_torque=2.37089099e-06 total_impulse_error=5.507673e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_1_offset" classname="OrdinaryJointNativeRollout_1_offset" time="0.0188268" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=1 mode=offset max_position=1.34397947e-08 max_velocity=2.11158268e-09 max_quaternion=4.48071904e-08 max_angular=1.2724292e-08 max_force=0.000333442927 max_torque=3.702497e-05 total_impulse_error=2.82682378e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_1_scaled" classname="OrdinaryJointNativeRollout_1_scaled" time="0.019912" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=1 mode=scaled max_position=3.31882597e-09 max_velocity=1.98602732e-15 max_quaternion=5.8651665e-09 max_angular=1.9883608e-13 max_force=0.000173570441 max_torque=6.15539217e-06 total_impulse_error=1.35945906e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_1_preprocess_off" classname="OrdinaryJointNativeRollout_1_preprocess_off" time="0.0197176" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=1 mode=preprocess_off max_position=3.56019677e-09 max_velocity=3.99680289e-15 max_quaternion=5.79130644e-09 max_angular=2.89098745e-09 max_force=0.00010313044 max_torque=1.79880025e-06 total_impulse_error=8.59494111e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_1_free" classname="OrdinaryJointNativeRollout_1_free" time="0.0300758" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=1 mode=free max_position=3.53460851e-09 max_velocity=1.62623989e-14 max_quaternion=5.79057381e-09 max_angular=2.71206196e-22 max_force=0.000242046423 max_torque=6.7807908e-06 total_impulse_error=2.01709634e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_1_forces" classname="OrdinaryJointNativeRollout_1_forces" time="0.0167364" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=1 mode=forces max_position=3.60912742e-09 max_velocity=4.92484364e-10 max_quaternion=5.79057386e-09 max_angular=3.42964753e-10 max_force=0.000156245871 max_torque=7.33504428e-07 total_impulse_error=1.19076341e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_1_damping" classname="OrdinaryJointNativeRollout_1_damping" time="0.0231686" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=1 mode=damping max_position=3.43118129e-09 max_velocity=6.82856976e-08 max_quaternion=5.86507696e-09 max_angular=3.41177201e-08 max_force=7.5828261e-05 max_torque=2.94052991e-06 total_impulse_error=6.72191298e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_1_speed_cap" classname="OrdinaryJointNativeRollout_1_speed_cap" time="0.021967" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=1 mode=speed_cap max_position=3.53460851e-09 max_velocity=1.62623989e-14 max_quaternion=5.79057381e-09 max_angular=1.70837185e-21 max_force=0.000242046423 max_torque=1.34447706e-05 total_impulse_error=2.01709634e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_hard" classname="OrdinaryJointNativeRollout_2_hard" time="0.0199213" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=hard max_position=4.3215228e-38 max_velocity=0 max_quaternion=5.43903038e-07 max_angular=5.11909093e-09 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_soft" classname="OrdinaryJointNativeRollout_2_soft" time="0.0190896" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=soft max_position=4.3215228e-38 max_velocity=0 max_quaternion=4.30263174e-06 max_angular=1.45435333e-05 max_force=0 max_torque=3.09795141e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_bounce" classname="OrdinaryJointNativeRollout_2_bounce" time="0.0194777" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=bounce max_position=4.32153568e-38 max_velocity=0 max_quaternion=8.35538317e-07 max_angular=8.34316015e-05 max_force=3.05175781e-05 max_torque=0.000224098563 total_impulse_error=2.54313151e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_pair" classname="OrdinaryJointNativeRollout_2_pair" time="0.0206302" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=pair max_position=2.41008818e-09 max_velocity=4.4139962e-09 max_quaternion=1.17663703e-07 max_angular=3.20744647e-07 max_force=5.43482028e-06 max_torque=4.19830909e-09 total_impulse_error=4.61104789e-08
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_offset" classname="OrdinaryJointNativeRollout_2_offset" time="0.018612" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=offset max_position=6.71844512e-08 max_velocity=7.88176651e-09 max_quaternion=8.92557685e-07 max_angular=3.21401178e-07 max_force=5.55713239e-05 max_torque=5.57062032e-05 total_impulse_error=4.85385292e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_scaled" classname="OrdinaryJointNativeRollout_2_scaled" time="0.0203975" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=scaled max_position=4.32150061e-38 max_velocity=0 max_quaternion=5.43903038e-07 max_angular=5.26835606e-08 max_force=7.49988544e-12 max_torque=3.12924385e-06 total_impulse_error=6.38893328e-14
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_preprocess_off" classname="OrdinaryJointNativeRollout_2_preprocess_off" time="0.0265681" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=preprocess_off max_position=4.3215228e-38 max_velocity=0 max_quaternion=5.43903038e-07 max_angular=5.11909093e-09 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_free" classname="OrdinaryJointNativeRollout_2_free" time="0.0158736" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=free max_position=4.3215228e-38 max_velocity=0 max_quaternion=3.48626951e-09 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_forces" classname="OrdinaryJointNativeRollout_2_forces" time="0.0222144" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=forces max_position=0 max_velocity=0 max_quaternion=9.0218806e-07 max_angular=4.16484011e-06 max_force=1.35807143e-07 max_torque=9.99693366e-06 total_impulse_error=1.19770964e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_damping" classname="OrdinaryJointNativeRollout_2_damping" time="0.0267779" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=damping max_position=4.3215228e-38 max_velocity=0 max_quaternion=5.43903038e-07 max_angular=2.37076015e-07 max_force=1.70598448e-05 max_torque=7.84604503e-07 total_impulse_error=1.42165373e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_speed_cap" classname="OrdinaryJointNativeRollout_2_speed_cap" time="0.0191929" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=speed_cap max_position=4.3215228e-38 max_velocity=0 max_quaternion=5.58804198e-07 max_angular=1.15245289e-08 max_force=0 max_torque=1.52587891e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_3_hard" classname="OrdinaryJointNativeRollout_3_hard" time="0.0204822" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=3 mode=hard max_position=4.04338177e-38 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_3_soft" classname="OrdinaryJointNativeRollout_3_soft" time="0.0170998" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=3 mode=soft max_position=4.04338177e-38 max_velocity=1.49011612e-08 max_quaternion=0 max_angular=0 max_force=1.10268593e-06 max_torque=3.99840113e-08 total_impulse_error=8.42070829e-09
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_3_bounce" classname="OrdinaryJointNativeRollout_3_bounce" time="0.021312" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=3 mode=bounce max_position=1.49011612e-08 max_velocity=9.53674316e-07 max_quaternion=0 max_angular=0 max_force=0.00022983551 max_torque=3.02815647e-06 total_impulse_error=6.34083456e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_3_pair" classname="OrdinaryJointNativeRollout_3_pair" time="0.0179649" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=3 mode=pair max_position=2.12679577e-06 max_velocity=7.4597243e-06 max_quaternion=8.7495698e-06 max_angular=3.81957428e-05 max_force=0.000118343623 max_torque=4.1792338e-05 total_impulse_error=1.39446429e-05
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_3_offset" classname="OrdinaryJointNativeRollout_3_offset" time="0.0210553" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=3 mode=offset max_position=1.82501207e-08 max_velocity=9.78996793e-09 max_quaternion=9.30975724e-08 max_angular=1.44973955e-08 max_force=0.000353659895 max_torque=0.000231085476 total_impulse_error=2.86374733e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_3_scaled" classname="OrdinaryJointNativeRollout_3_scaled" time="0.0219224" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=3 mode=scaled max_position=4.04336128e-38 max_velocity=3.79657195e-09 max_quaternion=0 max_angular=0 max_force=4.06738396e-12 max_torque=3.57484918e-14 total_impulse_error=3.49602794e-14
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_3_preprocess_off" classname="OrdinaryJointNativeRollout_3_preprocess_off" time="0.0200371" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=3 mode=preprocess_off max_position=4.04338177e-38 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_3_free" classname="OrdinaryJointNativeRollout_3_free" time="0.0220428" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=3 mode=free max_position=4.04338177e-38 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_3_forces" classname="OrdinaryJointNativeRollout_3_forces" time="0.021677" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=3 mode=forces max_position=0 max_velocity=0 max_quaternion=0 max_angular=0 max_force=1.71201308e-07 max_torque=1.30620585e-07 total_impulse_error=1.20036192e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_3_damping" classname="OrdinaryJointNativeRollout_3_damping" time="0.0204589" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=3 mode=damping max_position=4.04338177e-38 max_velocity=0 max_quaternion=1.17996457e-22 max_angular=1.03900003e-38 max_force=2.15791864e-05 max_torque=3.1438117e-06 total_impulse_error=1.79826554e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_3_speed_cap" classname="OrdinaryJointNativeRollout_3_speed_cap" time="0.0293042" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=3 mode=speed_cap max_position=4.04338177e-38 max_velocity=0 max_quaternion=1.03984558e-22 max_angular=0 max_force=0 max_torque=1.33514404e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_4_hard" classname="OrdinaryJointNativeRollout_4_hard" time="0.0154088" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=4 mode=hard max_position=4.3215228e-38 max_velocity=0 max_quaternion=2.1710541e-06 max_angular=4.67055605e-06 max_force=0 max_torque=1.43620292e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_4_soft" classname="OrdinaryJointNativeRollout_4_soft" time="0.0188764" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=4 mode=soft max_position=4.3215228e-38 max_velocity=0 max_quaternion=3.76224565e-07 max_angular=8.63795779e-06 max_force=0 max_torque=6.00263498e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_4_bounce" classname="OrdinaryJointNativeRollout_4_bounce" time="0.0181384" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=4 mode=bounce max_position=4.32153568e-38 max_velocity=0 max_quaternion=7.20610541e-07 max_angular=3.68599567e-05 max_force=3.05175781e-05 max_torque=0.00022162324 total_impulse_error=2.54313151e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_4_pair" classname="OrdinaryJointNativeRollout_4_pair" time="0.0189042" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=4 mode=pair max_position=9.44307168e-10 max_velocity=1.88451101e-09 max_quaternion=4.40095712e-06 max_angular=8.20035219e-06 max_force=5.105839e-07 max_torque=9.58748114e-06 total_impulse_error=4.98247365e-09
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_4_offset" classname="OrdinaryJointNativeRollout_4_offset" time="0.0162314" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=4 mode=offset max_position=4.75844879e-06 max_velocity=5.78131474e-05 max_quaternion=7.78588316e-05 max_angular=0.00047531457 max_force=0.00223200491 max_torque=0.000572507239 total_impulse_error=0.00011598019
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_4_scaled" classname="OrdinaryJointNativeRollout_4_scaled" time="0.0187456" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=4 mode=scaled max_position=4.32150061e-38 max_velocity=0 max_quaternion=4.0066277e-06 max_angular=8.51089081e-06 max_force=7.49988544e-12 max_torque=0.000173736047 total_impulse_error=6.38893328e-14
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_4_preprocess_off" classname="OrdinaryJointNativeRollout_4_preprocess_off" time="0.0172166" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=4 mode=preprocess_off max_position=4.3215228e-38 max_velocity=0 max_quaternion=2.1710541e-06 max_angular=4.67055605e-06 max_force=0 max_torque=1.43620292e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_4_free" classname="OrdinaryJointNativeRollout_4_free" time="0.0188783" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=4 mode=free max_position=4.3215228e-38 max_velocity=0 max_quaternion=1.88395736e-09 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_4_forces" classname="OrdinaryJointNativeRollout_4_forces" time="0.0169016" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=4 mode=forces max_position=0 max_velocity=0 max_quaternion=1.29693694e-05 max_angular=0.00548070858 max_force=1.35807143e-07 max_torque=0.0399968685 total_impulse_error=1.19770964e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_4_damping" classname="OrdinaryJointNativeRollout_4_damping" time="0.0163739" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=4 mode=damping max_position=4.3215228e-38 max_velocity=0 max_quaternion=1.05195203e-06 max_angular=8.71334491e-06 max_force=1.70598448e-05 max_torque=8.31816889e-06 total_impulse_error=1.42165373e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_4_speed_cap" classname="OrdinaryJointNativeRollout_4_speed_cap" time="0.017816" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=4 mode=speed_cap max_position=4.3215228e-38 max_velocity=0 max_quaternion=0.000336927255 max_angular=0.018860023 max_force=0 max_torque=0.0410988743 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_locked" classname="OrdinaryJointNativeRollout_2_locked" time="0.0194566" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=locked max_position=4.3215228e-38 max_velocity=0 max_quaternion=5.79057381e-09 max_angular=1.66240005e-36 max_force=0 max_torque=1.04329463e-12 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_3_locked" classname="OrdinaryJointNativeRollout_3_locked" time="0.02957" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=3 mode=locked max_position=4.60095874e-38 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_drive" classname="OrdinaryJointNativeRollout_2_drive" time="0.0211573" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=drive max_position=4.3215228e-38 max_velocity=0 max_quaternion=1.18296876e-07 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_freespin" classname="OrdinaryJointNativeRollout_2_freespin" time="0.020726" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=freespin max_position=4.3215228e-38 max_velocity=0 max_quaternion=9.96001258e-08 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_2_impulse" classname="OrdinaryJointNativeRollout_2_impulse" time="0.0217303" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=2 mode=impulse max_position=4.3215228e-38 max_velocity=0 max_quaternion=1.23244741e-07 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_locked" classname="OrdinaryJointNativeRollout_5_locked" time="0.0202235" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=locked max_position=4.09510879e-38 max_velocity=0 max_quaternion=1.0143885e-07 max_angular=7.11697295e-13 max_force=0 max_torque=8.37062433e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_linear" classname="OrdinaryJointNativeRollout_5_linear" time="0.0191018" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=linear max_position=0 max_velocity=0 max_quaternion=1.13592826e-07 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_radial" classname="OrdinaryJointNativeRollout_5_radial" time="0.0202392" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=radial max_position=2.68634504e-08 max_velocity=4.20929925e-07 max_quaternion=1.13592826e-07 max_angular=0 max_force=0.000147886347 max_torque=7.39431789e-06 total_impulse_error=1.23238622e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_cone" classname="OrdinaryJointNativeRollout_5_cone" time="0.0148135" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=cone max_position=0 max_velocity=0 max_quaternion=1.58682871e-07 max_angular=2.29257728e-06 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_pyramid" classname="OrdinaryJointNativeRollout_5_pyramid" time="0.0210343" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=pyramid max_position=0 max_velocity=0 max_quaternion=1.16377243e-06 max_angular=1.90682837e-06 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_cone_pyramid" classname="OrdinaryJointNativeRollout_5_cone_pyramid" time="0.020246" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=cone_pyramid max_position=0 max_velocity=0 max_quaternion=5.63196028e-06 max_angular=9.83680846e-06 max_force=0 max_torque=1.97617415e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_single_locked" classname="OrdinaryJointNativeRollout_5_single_locked" time="0.0216808" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=single_locked max_position=0 max_velocity=0 max_quaternion=9.04313905e-06 max_angular=1.85277674e-05 max_force=0 max_torque=1.73827381e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_dual" classname="OrdinaryJointNativeRollout_5_dual" time="0.0171483" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=dual max_position=0 max_velocity=0 max_quaternion=1.64092715e-06 max_angular=3.3540383e-06 max_force=0 max_torque=5.82340847e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_soft" classname="OrdinaryJointNativeRollout_5_soft" time="0.0145207" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=soft max_position=8.29251759e-07 max_velocity=1.53597654e-08 max_quaternion=1.13592826e-07 max_angular=0 max_force=2.03940506e-07 max_torque=4.09180007e-08 total_impulse_error=2.39518599e-08
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_twist" classname="OrdinaryJointNativeRollout_5_twist" time="0.0169478" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=twist max_position=0 max_velocity=0 max_quaternion=8.2830285e-07 max_angular=5.56516463e-07 max_force=0 max_torque=3.03167155e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_linear_drive" classname="OrdinaryJointNativeRollout_5_linear_drive" time="0.01603" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=linear_drive max_position=1.34317252e-08 max_velocity=2.10734243e-08 max_quaternion=1.13592826e-07 max_angular=0 max_force=3.71059298e-07 max_torque=3.44409974e-08 total_impulse_error=5.08645025e-08
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_accel_drive" classname="OrdinaryJointNativeRollout_5_accel_drive" time="0.0168744" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=accel_drive max_position=1.86264515e-09 max_velocity=2.10734243e-08 max_quaternion=1.13592826e-07 max_angular=0 max_force=2.95216035e-07 max_torque=2.84521491e-08 total_impulse_error=3.09976868e-08
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_drive_impulse" classname="OrdinaryJointNativeRollout_5_drive_impulse" time="0.0168363" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=drive_impulse max_position=1.11758709e-08 max_velocity=1.49011612e-08 max_quaternion=1.13592826e-07 max_angular=0 max_force=3.90018502e-07 max_torque=8.67112803e-08 total_impulse_error=6.90585947e-09
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_swing_twist" classname="OrdinaryJointNativeRollout_5_swing_twist" time="0.0172104" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=swing_twist max_position=0 max_velocity=0 max_quaternion=4.89370684e-07 max_angular=5.12253289e-06 max_force=0 max_torque=4.58004897e-07 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_legacy_swing" classname="OrdinaryJointNativeRollout_5_legacy_swing" time="0.0200811" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=legacy_swing max_position=0 max_velocity=0 max_quaternion=2.65888364e-07 max_angular=4.03450315e-06 max_force=0 max_torque=2.04335999e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_slerp" classname="OrdinaryJointNativeRollout_5_slerp" time="0.0174784" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=slerp max_position=0 max_velocity=0 max_quaternion=7.12947363e-07 max_angular=5.47917136e-06 max_force=0 max_torque=5.21501874e-07 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_improved_slerp" classname="OrdinaryJointNativeRollout_5_improved_slerp" time="0.0167717" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=improved_slerp max_position=0 max_velocity=0 max_quaternion=3.64420615e-07 max_angular=3.65938055e-06 max_force=0 max_torque=2.85799975e-07 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_offset" classname="OrdinaryJointNativeRollout_5_offset" time="0.0198383" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=offset max_position=2.6047912e-08 max_velocity=4.31828582e-09 max_quaternion=7.99456198e-08 max_angular=9.34809875e-09 max_force=0.000720947564 max_torque=0.000146116706 total_impulse_error=6.06730336e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_pair" classname="OrdinaryJointNativeRollout_5_pair" time="0.0207549" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=pair max_position=3.7252903e-09 max_velocity=3.91868358e-08 max_quaternion=3.36656434e-06 max_angular=7.41738845e-06 max_force=1.74567918e-05 max_torque=1.34803218e-05 total_impulse_error=1.45001041e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_free" classname="OrdinaryJointNativeRollout_5_free" time="0.0163342" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=free max_position=0 max_velocity=0 max_quaternion=1.13592826e-07 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_5_extended" classname="OrdinaryJointNativeRollout_5_extended" time="0.018457" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=5 mode=extended max_position=0 max_velocity=0 max_quaternion=8.2830285e-07 max_angular=5.56516463e-07 max_force=0 max_torque=3.03167155e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_6_hard" classname="OrdinaryJointNativeRollout_6_hard" time="0.0228164" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=6 mode=hard max_position=0 max_velocity=0 max_quaternion=7.69174958e-07 max_angular=4.76837158e-06 max_force=0 max_torque=7.66018024e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_6_negative" classname="OrdinaryJointNativeRollout_6_negative" time="0.0204868" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=6 mode=negative max_position=0 max_velocity=0 max_quaternion=7.69174958e-07 max_angular=4.76837158e-06 max_force=0 max_torque=7.66018024e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_6_wrap" classname="OrdinaryJointNativeRollout_6_wrap" time="0.0198594" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=6 mode=wrap max_position=0 max_velocity=0 max_quaternion=7.40599504e-06 max_angular=5.81741333e-05 max_force=0 max_torque=0.000113332108 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_6_d6_reference" classname="OrdinaryJointNativeRollout_6_d6_reference" time="0.0270606" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=6 mode=d6_reference max_position=0 max_velocity=0 max_quaternion=7.69174958e-07 max_angular=4.76837158e-06 max_force=0 max_torque=7.66018024e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_7_hard" classname="OrdinaryJointNativeRollout_7_hard" time="0.0212746" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=7 mode=hard max_position=8.19563866e-08 max_velocity=3.50177288e-07 max_quaternion=2.69074171e-07 max_angular=3.15904617e-06 max_force=0 max_torque=4.90821725e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_7_wrap" classname="OrdinaryJointNativeRollout_7_wrap" time="0.0267385" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=7 mode=wrap max_position=2.98023224e-06 max_velocity=1.14440918e-05 max_quaternion=1.84038062e-05 max_angular=0.0001039505 max_force=0 max_torque=6.87239433e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_7_d6_reference" classname="OrdinaryJointNativeRollout_7_d6_reference" time="0.0237112" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=7 mode=d6_reference max_position=8.19563866e-08 max_velocity=3.50177288e-07 max_quaternion=2.69074171e-07 max_angular=3.15904617e-06 max_force=0 max_torque=4.90821725e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_7_opposite_side" classname="OrdinaryJointNativeRollout_7_opposite_side" time="0.0222193" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=7 mode=opposite_side max_position=8.98907223e-08 max_velocity=5.81273538e-07 max_quaternion=3.03067673e-07 max_angular=5.36441803e-06 max_force=0 max_torque=4.17647411e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_7_negative_ratio" classname="OrdinaryJointNativeRollout_7_negative_ratio" time="0.0221911" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=7 mode=negative_ratio max_position=3.81143764e-07 max_velocity=9.68575478e-08 max_quaternion=1.84926715e-06 max_angular=3.87430191e-07 max_force=0 max_torque=3.80804943e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_7_negative_direction" classname="OrdinaryJointNativeRollout_7_negative_direction" time="0.0239996" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=7 mode=negative_direction max_position=1.93938842e-07 max_velocity=5.3658074e-07 max_quaternion=6.67958458e-07 max_angular=4.94718552e-06 max_force=0 max_torque=4.95065201e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_7_offcenter" classname="OrdinaryJointNativeRollout_7_offcenter" time="0.0284029" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=7 mode=offcenter max_position=2.68453631e-07 max_velocity=9.38852191e-07 max_quaternion=1.09387157e-06 max_angular=8.70227814e-06 max_force=0 max_torque=4.24428104e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_7_reverse_refs" classname="OrdinaryJointNativeRollout_7_reverse_refs" time="0.0263895" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=7 mode=reverse_refs max_position=8.19563866e-08 max_velocity=3.50177288e-07 max_quaternion=2.69074171e-07 max_angular=3.15904617e-06 max_force=0 max_torque=4.90821725e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_7_d6_hinge" classname="OrdinaryJointNativeRollout_7_d6_hinge" time="0.0297856" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=7 mode=d6_hinge max_position=8.19563866e-08 max_velocity=3.50177288e-07 max_quaternion=2.69074171e-07 max_angular=3.15904617e-06 max_force=0 max_torque=4.90821725e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_7_partial" classname="OrdinaryJointNativeRollout_7_partial" time="0.0214009" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=7 mode=partial max_position=3.7252903e-09 max_velocity=2.01165676e-07 max_quaternion=1.16138793e-07 max_angular=1.78813934e-06 max_force=0 max_torque=4.51027867e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeRollout_7_detach" classname="OrdinaryJointNativeRollout_7_detach" time="0.0230076" status="run">
+		<properties>
+			<property name="cmake_labels" value="strict-rollout-parity"/>
+		</properties>
+		<system-out>native_parity type=7 mode=detach max_position=4.17232513e-07 max_velocity=6.92903996e-07 max_quaternion=1.8071375e-07 max_angular=6.61611557e-06 max_force=0 max_torque=1.01650237e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+</testsuite>

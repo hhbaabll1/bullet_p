@@ -1,0 +1,222 @@
+Test project /home/ai/wangky/physics/bullet_p/build/ordinary-native-parity-20261209-pLJUYF/double
+      Start 101: OrdinaryJointNativeOperator_0_hard
+      Start 103: OrdinaryJointNativeOperator_0_soft
+      Start 105: OrdinaryJointNativeOperator_0_bounce
+      Start 107: OrdinaryJointNativeOperator_0_pair
+      Start 109: OrdinaryJointNativeOperator_0_offset
+      Start 111: OrdinaryJointNativeOperator_0_scaled
+ 1/96 Test #103: OrdinaryJointNativeOperator_0_soft .................   Passed    0.02 sec
+      Start 113: OrdinaryJointNativeOperator_0_preprocess_off
+ 2/96 Test #101: OrdinaryJointNativeOperator_0_hard .................   Passed    0.02 sec
+ 3/96 Test #105: OrdinaryJointNativeOperator_0_bounce ...............   Passed    0.02 sec
+      Start 115: OrdinaryJointNativeOperator_0_free
+      Start 117: OrdinaryJointNativeOperator_0_forces
+ 4/96 Test #107: OrdinaryJointNativeOperator_0_pair .................   Passed    0.02 sec
+      Start 119: OrdinaryJointNativeOperator_0_damping
+ 5/96 Test #109: OrdinaryJointNativeOperator_0_offset ...............   Passed    0.02 sec
+ 6/96 Test #111: OrdinaryJointNativeOperator_0_scaled ...............   Passed    0.02 sec
+      Start 121: OrdinaryJointNativeOperator_0_speed_cap
+      Start 123: OrdinaryJointNativeOperator_1_hard
+ 7/96 Test #115: OrdinaryJointNativeOperator_0_free .................   Passed    0.02 sec
+      Start 125: OrdinaryJointNativeOperator_1_soft
+ 8/96 Test #117: OrdinaryJointNativeOperator_0_forces ...............   Passed    0.02 sec
+      Start 127: OrdinaryJointNativeOperator_1_bounce
+ 9/96 Test #121: OrdinaryJointNativeOperator_0_speed_cap ............   Passed    0.02 sec
+      Start 129: OrdinaryJointNativeOperator_1_pair
+10/96 Test #113: OrdinaryJointNativeOperator_0_preprocess_off .......   Passed    0.02 sec
+      Start 131: OrdinaryJointNativeOperator_1_offset
+11/96 Test #119: OrdinaryJointNativeOperator_0_damping ..............   Passed    0.02 sec
+12/96 Test #123: OrdinaryJointNativeOperator_1_hard .................   Passed    0.02 sec
+      Start 133: OrdinaryJointNativeOperator_1_scaled
+      Start 135: OrdinaryJointNativeOperator_1_preprocess_off
+13/96 Test #125: OrdinaryJointNativeOperator_1_soft .................   Passed    0.02 sec
+      Start 137: OrdinaryJointNativeOperator_1_free
+14/96 Test #131: OrdinaryJointNativeOperator_1_offset ...............   Passed    0.02 sec
+      Start 139: OrdinaryJointNativeOperator_1_forces
+15/96 Test #129: OrdinaryJointNativeOperator_1_pair .................   Passed    0.02 sec
+16/96 Test #133: OrdinaryJointNativeOperator_1_scaled ...............   Passed    0.02 sec
+17/96 Test #127: OrdinaryJointNativeOperator_1_bounce ...............   Passed    0.02 sec
+      Start 141: OrdinaryJointNativeOperator_1_damping
+      Start 143: OrdinaryJointNativeOperator_1_speed_cap
+      Start 145: OrdinaryJointNativeOperator_2_hard
+18/96 Test #135: OrdinaryJointNativeOperator_1_preprocess_off .......   Passed    0.02 sec
+      Start 147: OrdinaryJointNativeOperator_2_soft
+19/96 Test #137: OrdinaryJointNativeOperator_1_free .................   Passed    0.02 sec
+      Start 149: OrdinaryJointNativeOperator_2_bounce
+20/96 Test #141: OrdinaryJointNativeOperator_1_damping ..............   Passed    0.02 sec
+      Start 151: OrdinaryJointNativeOperator_2_pair
+21/96 Test #139: OrdinaryJointNativeOperator_1_forces ...............   Passed    0.02 sec
+      Start 153: OrdinaryJointNativeOperator_2_offset
+22/96 Test #143: OrdinaryJointNativeOperator_1_speed_cap ............   Passed    0.02 sec
+      Start 155: OrdinaryJointNativeOperator_2_scaled
+23/96 Test #145: OrdinaryJointNativeOperator_2_hard .................   Passed    0.02 sec
+      Start 157: OrdinaryJointNativeOperator_2_preprocess_off
+24/96 Test #147: OrdinaryJointNativeOperator_2_soft .................   Passed    0.02 sec
+      Start 159: OrdinaryJointNativeOperator_2_free
+25/96 Test #149: OrdinaryJointNativeOperator_2_bounce ...............   Passed    0.02 sec
+      Start 161: OrdinaryJointNativeOperator_2_forces
+26/96 Test #151: OrdinaryJointNativeOperator_2_pair .................   Passed    0.02 sec
+      Start 163: OrdinaryJointNativeOperator_2_damping
+27/96 Test #157: OrdinaryJointNativeOperator_2_preprocess_off .......   Passed    0.02 sec
+      Start 165: OrdinaryJointNativeOperator_2_speed_cap
+28/96 Test #153: OrdinaryJointNativeOperator_2_offset ...............   Passed    0.02 sec
+      Start 167: OrdinaryJointNativeOperator_3_hard
+29/96 Test #159: OrdinaryJointNativeOperator_2_free .................   Passed    0.02 sec
+30/96 Test #155: OrdinaryJointNativeOperator_2_scaled ...............   Passed    0.02 sec
+      Start 169: OrdinaryJointNativeOperator_3_soft
+      Start 171: OrdinaryJointNativeOperator_3_bounce
+31/96 Test #161: OrdinaryJointNativeOperator_2_forces ...............   Passed    0.02 sec
+      Start 173: OrdinaryJointNativeOperator_3_pair
+32/96 Test #163: OrdinaryJointNativeOperator_2_damping ..............   Passed    0.02 sec
+      Start 175: OrdinaryJointNativeOperator_3_offset
+33/96 Test #165: OrdinaryJointNativeOperator_2_speed_cap ............   Passed    0.02 sec
+      Start 177: OrdinaryJointNativeOperator_3_scaled
+34/96 Test #167: OrdinaryJointNativeOperator_3_hard .................   Passed    0.02 sec
+      Start 179: OrdinaryJointNativeOperator_3_preprocess_off
+35/96 Test #169: OrdinaryJointNativeOperator_3_soft .................   Passed    0.02 sec
+      Start 181: OrdinaryJointNativeOperator_3_free
+36/96 Test #171: OrdinaryJointNativeOperator_3_bounce ...............   Passed    0.02 sec
+      Start 183: OrdinaryJointNativeOperator_3_forces
+37/96 Test #175: OrdinaryJointNativeOperator_3_offset ...............   Passed    0.02 sec
+      Start 185: OrdinaryJointNativeOperator_3_damping
+38/96 Test #177: OrdinaryJointNativeOperator_3_scaled ...............   Passed    0.02 sec
+39/96 Test #173: OrdinaryJointNativeOperator_3_pair .................   Passed    0.02 sec
+      Start 187: OrdinaryJointNativeOperator_3_speed_cap
+      Start 189: OrdinaryJointNativeOperator_4_hard
+40/96 Test #179: OrdinaryJointNativeOperator_3_preprocess_off .......   Passed    0.02 sec
+41/96 Test #181: OrdinaryJointNativeOperator_3_free .................   Passed    0.02 sec
+      Start 191: OrdinaryJointNativeOperator_4_soft
+      Start 193: OrdinaryJointNativeOperator_4_bounce
+42/96 Test #183: OrdinaryJointNativeOperator_3_forces ...............   Passed    0.02 sec
+      Start 195: OrdinaryJointNativeOperator_4_pair
+43/96 Test #191: OrdinaryJointNativeOperator_4_soft .................   Passed    0.01 sec
+      Start 197: OrdinaryJointNativeOperator_4_offset
+44/96 Test #185: OrdinaryJointNativeOperator_3_damping ..............   Passed    0.02 sec
+45/96 Test #187: OrdinaryJointNativeOperator_3_speed_cap ............   Passed    0.02 sec
+      Start 199: OrdinaryJointNativeOperator_4_scaled
+      Start 201: OrdinaryJointNativeOperator_4_preprocess_off
+46/96 Test #189: OrdinaryJointNativeOperator_4_hard .................   Passed    0.02 sec
+      Start 203: OrdinaryJointNativeOperator_4_free
+47/96 Test #193: OrdinaryJointNativeOperator_4_bounce ...............   Passed    0.02 sec
+      Start 205: OrdinaryJointNativeOperator_4_forces
+48/96 Test #195: OrdinaryJointNativeOperator_4_pair .................   Passed    0.02 sec
+      Start 207: OrdinaryJointNativeOperator_4_damping
+49/96 Test #197: OrdinaryJointNativeOperator_4_offset ...............   Passed    0.02 sec
+      Start 209: OrdinaryJointNativeOperator_4_speed_cap
+50/96 Test #201: OrdinaryJointNativeOperator_4_preprocess_off .......   Passed    0.02 sec
+      Start 211: OrdinaryJointNativeOperator_2_locked
+51/96 Test #199: OrdinaryJointNativeOperator_4_scaled ...............   Passed    0.02 sec
+      Start 213: OrdinaryJointNativeOperator_3_locked
+52/96 Test #203: OrdinaryJointNativeOperator_4_free .................   Passed    0.02 sec
+      Start 215: OrdinaryJointNativeOperator_2_drive
+53/96 Test #205: OrdinaryJointNativeOperator_4_forces ...............   Passed    0.02 sec
+      Start 217: OrdinaryJointNativeOperator_2_freespin
+54/96 Test #207: OrdinaryJointNativeOperator_4_damping ..............   Passed    0.02 sec
+      Start 219: OrdinaryJointNativeOperator_2_impulse
+55/96 Test #209: OrdinaryJointNativeOperator_4_speed_cap ............   Passed    0.02 sec
+      Start 221: OrdinaryJointNativeOperator_5_locked
+56/96 Test #211: OrdinaryJointNativeOperator_2_locked ...............   Passed    0.02 sec
+57/96 Test #213: OrdinaryJointNativeOperator_3_locked ...............   Passed    0.02 sec
+      Start 223: OrdinaryJointNativeOperator_5_linear
+      Start 225: OrdinaryJointNativeOperator_5_radial
+58/96 Test #217: OrdinaryJointNativeOperator_2_freespin .............   Passed    0.02 sec
+59/96 Test #215: OrdinaryJointNativeOperator_2_drive ................   Passed    0.02 sec
+      Start 227: OrdinaryJointNativeOperator_5_cone
+      Start 229: OrdinaryJointNativeOperator_5_pyramid
+60/96 Test #219: OrdinaryJointNativeOperator_2_impulse ..............   Passed    0.02 sec
+      Start 231: OrdinaryJointNativeOperator_5_cone_pyramid
+61/96 Test #221: OrdinaryJointNativeOperator_5_locked ...............   Passed    0.02 sec
+      Start 233: OrdinaryJointNativeOperator_5_single_locked
+62/96 Test #225: OrdinaryJointNativeOperator_5_radial ...............   Passed    0.02 sec
+      Start 235: OrdinaryJointNativeOperator_5_dual
+63/96 Test #229: OrdinaryJointNativeOperator_5_pyramid ..............   Passed    0.02 sec
+64/96 Test #223: OrdinaryJointNativeOperator_5_linear ...............   Passed    0.02 sec
+      Start 237: OrdinaryJointNativeOperator_5_soft
+      Start 239: OrdinaryJointNativeOperator_5_twist
+65/96 Test #227: OrdinaryJointNativeOperator_5_cone .................   Passed    0.02 sec
+      Start 241: OrdinaryJointNativeOperator_5_linear_drive
+66/96 Test #231: OrdinaryJointNativeOperator_5_cone_pyramid .........   Passed    0.02 sec
+      Start 243: OrdinaryJointNativeOperator_5_accel_drive
+67/96 Test #233: OrdinaryJointNativeOperator_5_single_locked ........   Passed    0.02 sec
+      Start 245: OrdinaryJointNativeOperator_5_drive_impulse
+68/96 Test #235: OrdinaryJointNativeOperator_5_dual .................   Passed    0.02 sec
+      Start 247: OrdinaryJointNativeOperator_5_swing_twist
+69/96 Test #237: OrdinaryJointNativeOperator_5_soft .................   Passed    0.02 sec
+      Start 249: OrdinaryJointNativeOperator_5_legacy_swing
+70/96 Test #239: OrdinaryJointNativeOperator_5_twist ................   Passed    0.02 sec
+      Start 251: OrdinaryJointNativeOperator_5_slerp
+71/96 Test #241: OrdinaryJointNativeOperator_5_linear_drive .........   Passed    0.02 sec
+72/96 Test #243: OrdinaryJointNativeOperator_5_accel_drive ..........   Passed    0.02 sec
+      Start 253: OrdinaryJointNativeOperator_5_improved_slerp
+      Start 255: OrdinaryJointNativeOperator_5_offset
+73/96 Test #247: OrdinaryJointNativeOperator_5_swing_twist ..........   Passed    0.02 sec
+      Start 257: OrdinaryJointNativeOperator_5_pair
+74/96 Test #245: OrdinaryJointNativeOperator_5_drive_impulse ........   Passed    0.02 sec
+      Start 259: OrdinaryJointNativeOperator_5_free
+75/96 Test #249: OrdinaryJointNativeOperator_5_legacy_swing .........   Passed    0.02 sec
+      Start 261: OrdinaryJointNativeOperator_5_extended
+76/96 Test #251: OrdinaryJointNativeOperator_5_slerp ................   Passed    0.02 sec
+      Start 263: OrdinaryJointNativeOperator_6_hard
+77/96 Test #253: OrdinaryJointNativeOperator_5_improved_slerp .......   Passed    0.02 sec
+      Start 265: OrdinaryJointNativeOperator_6_negative
+78/96 Test #255: OrdinaryJointNativeOperator_5_offset ...............   Passed    0.02 sec
+      Start 267: OrdinaryJointNativeOperator_6_wrap
+79/96 Test #259: OrdinaryJointNativeOperator_5_free .................   Passed    0.02 sec
+      Start 269: OrdinaryJointNativeOperator_6_d6_reference
+80/96 Test #257: OrdinaryJointNativeOperator_5_pair .................   Passed    0.02 sec
+81/96 Test #261: OrdinaryJointNativeOperator_5_extended .............   Passed    0.02 sec
+      Start 271: OrdinaryJointNativeOperator_7_hard
+      Start 273: OrdinaryJointNativeOperator_7_wrap
+82/96 Test #265: OrdinaryJointNativeOperator_6_negative .............***Failed    0.02 sec
+native_parity type=6 mode=negative max_position=7.81325634e-10 max_velocity=0 max_quaternion=9.91162884e-06 max_angular=1.50387104e-06 max_force=0 max_torque=6.29587077e-06 total_impulse_error=0
+gear_phase_error=5.31673431e-05
+
+      Start 275: OrdinaryJointNativeOperator_7_d6_reference
+83/96 Test #267: OrdinaryJointNativeOperator_6_wrap .................***Failed    0.02 sec
+native_parity type=6 mode=wrap max_position=7.81325634e-10 max_velocity=0 max_quaternion=1.7232777e-05 max_angular=1.92202055e-05 max_force=0 max_torque=8.21945729e-05 total_impulse_error=0
+gear_phase_error=9.25064087e-05
+
+      Start 277: OrdinaryJointNativeOperator_7_opposite_side
+84/96 Test #263: OrdinaryJointNativeOperator_6_hard .................***Failed    0.02 sec
+native_parity type=6 mode=hard max_position=7.81325634e-10 max_velocity=0 max_quaternion=9.91162884e-06 max_angular=1.50387104e-06 max_force=0 max_torque=6.29587077e-06 total_impulse_error=0
+gear_phase_error=5.31673431e-05
+
+      Start 279: OrdinaryJointNativeOperator_7_negative_ratio
+85/96 Test #269: OrdinaryJointNativeOperator_6_d6_reference .........***Failed    0.02 sec
+native_parity type=6 mode=d6_reference max_position=7.81325634e-10 max_velocity=0 max_quaternion=9.91162884e-06 max_angular=1.50387104e-06 max_force=0 max_torque=6.29587077e-06 total_impulse_error=0
+gear_phase_error=5.31673431e-05
+
+      Start 281: OrdinaryJointNativeOperator_7_negative_direction
+86/96 Test #271: OrdinaryJointNativeOperator_7_hard .................   Passed    0.02 sec
+      Start 283: OrdinaryJointNativeOperator_7_offcenter
+87/96 Test #273: OrdinaryJointNativeOperator_7_wrap .................   Passed    0.02 sec
+      Start 285: OrdinaryJointNativeOperator_7_reverse_refs
+88/96 Test #275: OrdinaryJointNativeOperator_7_d6_reference .........   Passed    0.02 sec
+      Start 287: OrdinaryJointNativeOperator_7_d6_hinge
+89/96 Test #279: OrdinaryJointNativeOperator_7_negative_ratio .......***Failed    0.02 sec
+native_parity type=7 mode=negative_ratio max_position=5.03227763e-06 max_velocity=5.10896955e-08 max_quaternion=2.51782536e-05 max_angular=1.19209289e-07 max_force=0 max_torque=3.02096487e-06 total_impulse_error=0
+
+      Start 289: OrdinaryJointNativeOperator_7_partial
+90/96 Test #277: OrdinaryJointNativeOperator_7_opposite_side ........   Passed    0.02 sec
+      Start 291: OrdinaryJointNativeOperator_7_detach
+91/96 Test #281: OrdinaryJointNativeOperator_7_negative_direction ...   Passed    0.02 sec
+92/96 Test #285: OrdinaryJointNativeOperator_7_reverse_refs .........   Passed    0.02 sec
+93/96 Test #283: OrdinaryJointNativeOperator_7_offcenter ............***Failed    0.02 sec
+native_parity type=7 mode=offcenter max_position=2.61803534e-06 max_velocity=1.03749041e-05 max_quaternion=1.04613553e-05 max_angular=0.000480637554 max_force=0 max_torque=0.000264674624 total_impulse_error=0
+
+94/96 Test #287: OrdinaryJointNativeOperator_7_d6_hinge .............   Passed    0.02 sec
+95/96 Test #291: OrdinaryJointNativeOperator_7_detach ...............   Passed    0.02 sec
+96/96 Test #289: OrdinaryJointNativeOperator_7_partial ..............   Passed    0.03 sec
+
+94% tests passed, 6 tests failed out of 96
+
+Total Test time (real) =   0.33 sec
+
+The following tests FAILED:
+	263 - OrdinaryJointNativeOperator_6_hard (Failed)
+	265 - OrdinaryJointNativeOperator_6_negative (Failed)
+	267 - OrdinaryJointNativeOperator_6_wrap (Failed)
+	269 - OrdinaryJointNativeOperator_6_d6_reference (Failed)
+	279 - OrdinaryJointNativeOperator_7_negative_ratio (Failed)
+	283 - OrdinaryJointNativeOperator_7_offcenter (Failed)
+Errors while running CTest

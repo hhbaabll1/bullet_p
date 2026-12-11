@@ -1,0 +1,7 @@
+INCLUDE_DIRECTORIES(${BULLET_PHYSICS_SOURCE_DIR}/src)
+ADD_EXECUTABLE(Test_PhysXFixedConstraint test_physx_fixed_constraint.cpp)
+SET_TARGET_PROPERTIES(Test_PhysXFixedConstraint PROPERTIES CXX_STANDARD 11 CXX_STANDARD_REQUIRED YES)
+TARGET_LINK_LIBRARIES(Test_PhysXFixedConstraint BulletDynamics BulletCollision LinearMath)
+FOREACH(case_name rows rigid rigid_pair_and_break rigid_offset rigid_residual angular_break multibody_world multibody_mixed multibody_cross_tree multibody_link multibody_same_tree multibody_scale_break factory factory_multibody invalid)
+    ADD_TEST(NAME PhysXFixedConstraint_${case_name} COMMAND Test_PhysXFixedConstraint ${case_name})
+ENDFOREACH()

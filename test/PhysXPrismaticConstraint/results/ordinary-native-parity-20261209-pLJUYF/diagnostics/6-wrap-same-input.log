@@ -1,0 +1,2 @@
+native_parity type=6 mode=wrap max_position=7.81325634e-10 max_velocity=0 max_quaternion=1.23792053e-07 max_angular=1.92202055e-05 max_force=0 max_torque=8.21945729e-05 total_impulse_error=0
+gear_phase_error=0

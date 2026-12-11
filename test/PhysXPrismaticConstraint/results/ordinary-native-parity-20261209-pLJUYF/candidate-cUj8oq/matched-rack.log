@@ -1,0 +1,9 @@
+Test project /home/ai/wangky/physics/bullet_p/build/ordinary-native-parity-20261209-pLJUYF/after-double
+    Start 293: OrdinaryJointNativeMatchedRack_negative_ratio
+    Start 294: OrdinaryJointNativeMatchedRack_offcenter
+1/2 Test #293: OrdinaryJointNativeMatchedRack_negative_ratio ...   Passed    0.02 sec
+2/2 Test #294: OrdinaryJointNativeMatchedRack_offcenter ........   Passed    0.02 sec
+
+100% tests passed out of 2
+
+Total Test time (real) =   0.04 sec

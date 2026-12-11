@@ -1,0 +1,2 @@
+native_parity type=6 mode=hard max_position=7.81325634e-10 max_velocity=0 max_quaternion=1.23920151e-07 max_angular=1.50387104e-06 max_force=0 max_torque=6.29587077e-06 total_impulse_error=0
+gear_phase_error=0

@@ -1,0 +1,188 @@
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Built target Test_OrdinaryJointTgs
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Building CXX object test/ConstraintInterface/CMakeFiles/Test_ConstraintInterface.dir/test_constraint_interface.cpp.o
+[100%] Linking CXX executable Test_ConstraintInterface
+[100%] Built target Test_ConstraintInterface
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/DistanceConstraint/CMakeFiles/Test_DistanceConstraint.dir/test_distance_constraint.cpp.o
+[100%] Linking CXX executable Test_DistanceConstraint
+[100%] Built target Test_DistanceConstraint
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXFixedConstraint/CMakeFiles/Test_PhysXFixedConstraint.dir/test_physx_fixed_constraint.cpp.o
+[100%] Linking CXX executable Test_PhysXFixedConstraint
+[100%] Built target Test_PhysXFixedConstraint
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXRevoluteConstraint/CMakeFiles/Test_PhysXRevoluteConstraint.dir/test_physx_revolute_constraint.cpp.o
+[100%] Linking CXX executable Test_PhysXRevoluteConstraint
+[100%] Built target Test_PhysXRevoluteConstraint
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[ 98%] Building CXX object test/PhysXRevoluteConstraint/CMakeFiles/Test_PhysXTgsWorld.dir/test_physx_tgs_world.cpp.o
+[100%] Linking CXX executable Test_PhysXTgsWorld
+[100%] Built target Test_PhysXTgsWorld
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[ 98%] Building CXX object test/PhysXRevoluteConstraint/CMakeFiles/Test_HybridArmPush.dir/test_hybrid_arm_push.cpp.o
+[100%] Linking CXX executable Test_HybridArmPush
+[100%] Built target Test_HybridArmPush
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXPrismaticConstraint/CMakeFiles/Test_PhysXPrismaticConstraint.dir/test_physx_prismatic_constraint.cpp.o
+[100%] Linking CXX executable Test_PhysXPrismaticConstraint
+[100%] Built target Test_PhysXPrismaticConstraint
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXArticulationState/CMakeFiles/Test_PhysXArticulationState.dir/test_physx_articulation_state.cpp.o
+[100%] Linking CXX executable Test_PhysXArticulationState
+[100%] Built target Test_PhysXArticulationState
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXArticulationState/CMakeFiles/Test_PhysXArticulationTgs.dir/test_physx_articulation_tgs.cpp.o
+[100%] Linking CXX executable Test_PhysXArticulationTgs
+[100%] Built target Test_PhysXArticulationTgs
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXArticulationState/CMakeFiles/Test_PhysXArticulationHybrid.dir/test_physx_articulation_hybrid.cpp.o
+[100%] Linking CXX executable Test_PhysXArticulationHybrid
+[100%] Built target Test_PhysXArticulationHybrid
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXArticulationState/CMakeFiles/Test_PhysXArticulationRotation.dir/test_physx_articulation_rotation.cpp.o
+[100%] Linking CXX executable Test_PhysXArticulationRotation
+[100%] Built target Test_PhysXArticulationRotation
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXArticulationState/CMakeFiles/Test_PhysXArticulationInternal.dir/test_physx_articulation_internal.cpp.o
+[100%] Linking CXX executable Test_PhysXArticulationInternal
+[100%] Built target Test_PhysXArticulationInternal
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[ 98%] Building CXX object test/PhysXArticulationState/CMakeFiles/Test_PhysXArticulationCouplings.dir/test_physx_articulation_couplings.cpp.o
+[100%] Linking CXX executable Test_PhysXArticulationCouplings
+[100%] Built target Test_PhysXArticulationCouplings
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXArticulationState/CMakeFiles/Test_PhysXArticulationAcceptance.dir/test_physx_articulation_acceptance.cpp.o
+[100%] Linking CXX executable Test_PhysXArticulationAcceptance
+[100%] Built target Test_PhysXArticulationAcceptance
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[ 98%] Building CXX object test/PhysXArticulationState/CMakeFiles/Test_PhysXArticulationStateNative.dir/test_physx_articulation_native.cpp.o
+[100%] Linking CXX executable Test_PhysXArticulationStateNative
+[100%] Built target Test_PhysXArticulationStateNative
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXContactInput.dir/test_physx_contact_input.cpp.o
+[100%] Linking CXX executable Test_PhysXContactInput
+[100%] Built target Test_PhysXContactInput
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[ 98%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXHardContactTgs.dir/test_physx_hard_contact_tgs.cpp.o
+[100%] Linking CXX executable Test_PhysXHardContactTgs
+[100%] Built target Test_PhysXHardContactTgs
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXPatchContactTgs.dir/test_physx_patch_contact_tgs.cpp.o
+[100%] Linking CXX executable Test_PhysXPatchContactTgs
+[100%] Built target Test_PhysXPatchContactTgs
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[ 98%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXContactHybrid.dir/test_physx_contact_hybrid.cpp.o
+[100%] Linking CXX executable Test_PhysXContactHybrid
+[100%] Built target Test_PhysXContactHybrid
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXExtendedContactTgs.dir/test_physx_extended_contact_tgs.cpp.o
+[100%] Linking CXX executable Test_PhysXExtendedContactTgs
+[100%] Built target Test_PhysXExtendedContactTgs
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[ 98%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXContactNative.dir/test_physx_contact_native.cpp.o
+[ 98%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXContactNative.dir/native_contact_fixture.cpp.o
+[100%] Linking CXX executable Test_PhysXContactNative
+[100%] Built target Test_PhysXContactNative
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXContactScene.dir/test_physx_contact_scene.cpp.o
+[100%] Linking CXX executable Test_PhysXContactScene
+[100%] Built target Test_PhysXContactScene
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXContactSceneNative.dir/test_physx_contact_scene.cpp.o
+[100%] Linking CXX executable Test_PhysXContactSceneNative
+[100%] Built target Test_PhysXContactSceneNative
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[ 98%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXContactAcceptance.dir/test_physx_contact_acceptance.cpp.o
+[ 98%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXContactAcceptance.dir/contact_acceptance_fixture.cpp.o
+[100%] Linking CXX executable Test_PhysXContactAcceptance
+[100%] Built target Test_PhysXContactAcceptance
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXContactAcceptanceNative.dir/test_physx_contact_scene_oracle.cpp.o
+[100%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXContactAcceptanceNative.dir/contact_acceptance_fixture.cpp.o
+[100%] Linking CXX executable Test_PhysXContactAcceptanceNative
+[100%] Built target Test_PhysXContactAcceptanceNative
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Built target Test_OrdinaryJointNative

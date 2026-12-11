@@ -1,0 +1,4 @@
+scene=stack path=full steps=768 tgs_steps=768 shared_backend_steps=0 fallback_pairs=0
+sdk_scene=stack body=0 frames=768 max_position=0.000219032 max_rotation=0.00013282 max_linear=0.0907821 max_angular=0.128612 max_normal_impulse=0.159136 contact_presence_diff_frames=0 mean_tail_load_diff_N=-0.000119103 mean_tail_height_diff=1.85259e-05
+sdk_scene=stack body=1 frames=768 max_position=0.0001729 max_rotation=0.00015058 max_linear=0.0688216 max_angular=0.118364 max_normal_impulse=0.0891713 contact_presence_diff_frames=0 mean_tail_load_diff_N=-8.58641e-05 mean_tail_height_diff=4.53124e-06
+sdk_scene=stack body=2 frames=768 max_position=0.000432464 max_rotation=0.000101404 max_linear=0.023638 max_angular=0.0671602 max_normal_impulse=0.0231629 contact_presence_diff_frames=0 mean_tail_load_diff_N=-4.46766e-05 mean_tail_height_diff=-1.87351e-05

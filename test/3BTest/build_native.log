@@ -1,0 +1,27 @@
+CMake Warning (deprecated) at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+Linux
+-- Could NOT find OpenGL (missing: OPENGL_opengl_LIBRARY OPENGL_glx_LIBRARY OPENGL_INCLUDE_DIR) 
+OPENGL NOT FOUND
+-- Configuring done (0.1s)
+-- Generating done (0.2s)
+-- Build files have been written to: /home/ai/wangky/physics/bullet_p/test/3BTest/build_bullet_cpp
+[  1%] Built target Bullet3Common
+[  6%] Built target LinearMath
+[  9%] Built target BulletInverseDynamics
+[ 10%] Built target BulletFileLoader
+[ 42%] Built target BulletCollision
+[ 59%] Built target BulletDynamics
+[ 61%] Built target BulletWorldImporter
+[ 64%] Built target BulletInverseDynamicsUtils
+[ 71%] Built target BulletSoftBody
+[100%] Built target BulletRobotics
+Built /home/ai/wangky/physics/bullet_p/test/3BTest/test_bullet_native

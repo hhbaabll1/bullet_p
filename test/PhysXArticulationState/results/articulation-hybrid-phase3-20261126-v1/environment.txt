@@ -1,0 +1,7 @@
+UTC 2026-11-26T06:32:48Z
+PhysX source 7845321d31fa3619917ebe127ab5e08e73de0bdb
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+cmake version 4.4.4
+5d10c94597cfd39a490628754e14ba7dc8b7e4e24edf3ea2acbe34f612833c2c  src/BulletDynamics/Featherstone/btPhysXArticulationDynamicsWorld.cpp
+b617d7e475c24323b117d52b1b32e43fa6eb261a42acb888eb6ed983f641b512  src/BulletDynamics/Featherstone/btMultiBodyConstraintSolver.cpp
+3324fb153c417543f308fb255bf5c642ec197bba4cdd06364e0c369c9c88fcdb  test/PhysXArticulationState/test_physx_articulation_hybrid.cpp

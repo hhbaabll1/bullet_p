@@ -1,0 +1,21 @@
+{
+  "backend": "bullet_native_cpp_closed_loop",
+  "control_mode": "closed_loop",
+  "episode": "RRC2020_phase2_level4_10161",
+  "robot_start_index": 21,
+  "camera_start_index": 15,
+  "robot_end_index_exclusive": 221,
+  "steps": 199,
+  "camera_frames": 2,
+  "cube_mass_kg": 0.094,
+  "cube_side_m": 0.065000000000000002,
+  "cube_friction": 1,
+  "tip_friction_override": -1,
+  "contact_diagnostics": false,
+  "position_rmse_m": 0.0041219330289691833,
+  "orientation_rmse_rad": 0.035941267940567026,
+  "final_position_error_m": 0.0058273221737511855,
+  "final_orientation_error_rad": 0.050571391928051816,
+  "compared_frames": 2,
+  "joint_names": ["finger_base_to_upper_joint_0", "finger_upper_to_middle_joint_0", "finger_middle_to_lower_joint_0", "finger_base_to_upper_joint_120", "finger_upper_to_middle_joint_120", "finger_middle_to_lower_joint_120", "finger_base_to_upper_joint_240", "finger_upper_to_middle_joint_240", "finger_middle_to_lower_joint_240"]
+}

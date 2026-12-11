@@ -1,0 +1,746 @@
+UpdateCTestConfiguration  from :/home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/DartConfiguration.tcl
+Test project /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 4
+      Start   4: ConstraintInterface_math
+
+4: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "math"
+4: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface
+4: Test timeout computed to be: 10000000
+4: PASS math (double)
+ 1/82 Test   #4: ConstraintInterface_math ..............................   Passed    0.03 sec
+test 5
+      Start   5: ConstraintInterface_snapshot
+
+5: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "snapshot"
+5: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface
+5: Test timeout computed to be: 10000000
+5: PASS snapshot (double)
+ 2/82 Test   #5: ConstraintInterface_snapshot ..........................   Passed    0.03 sec
+test 6
+      Start   6: ConstraintInterface_graph
+
+6: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "graph"
+6: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface
+6: Test timeout computed to be: 10000000
+6: PASS graph (double)
+ 3/82 Test   #6: ConstraintInterface_graph .............................   Passed    0.03 sec
+test 7
+      Start   7: ConstraintInterface_rigid_rows
+
+7: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "rigid_rows"
+7: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface
+7: Test timeout computed to be: 10000000
+7: PASS rigid_rows (double)
+ 4/82 Test   #7: ConstraintInterface_rigid_rows ........................   Passed    0.03 sec
+test 8
+      Start   8: ConstraintInterface_rigid_world
+
+8: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "rigid_world"
+8: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface
+8: Test timeout computed to be: 10000000
+8: PASS rigid_world (double)
+ 5/82 Test   #8: ConstraintInterface_rigid_world .......................   Passed    0.04 sec
+test 9
+      Start   9: ConstraintInterface_multibody_world
+
+9: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "multibody_world"
+9: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface
+9: Test timeout computed to be: 10000000
+9: PASS multibody_world (double)
+ 6/82 Test   #9: ConstraintInterface_multibody_world ...................   Passed    0.06 sec
+test 10
+      Start  10: ConstraintInterface_rejected
+
+10: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "rejected"
+10: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface
+10: Test timeout computed to be: 10000000
+10: PASS rejected (double)
+ 7/82 Test  #10: ConstraintInterface_rejected ..........................   Passed    0.03 sec
+test 11
+      Start  11: ConstraintInterface_element
+
+11: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "element"
+11: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/ConstraintInterface
+11: Test timeout computed to be: 10000000
+11: PASS element (double)
+ 8/82 Test  #11: ConstraintInterface_element ...........................   Passed    0.03 sec
+test 82
+      Start  82: OrdinaryJointTgs_metadata
+
+82: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "metadata"
+82: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+82: Test timeout computed to be: 10000000
+ 9/82 Test  #82: OrdinaryJointTgs_metadata .............................   Passed    0.04 sec
+test 83
+      Start  83: OrdinaryJointTgs_mixed
+
+83: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "mixed"
+83: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+83: Test timeout computed to be: 10000000
+10/82 Test  #83: OrdinaryJointTgs_mixed ................................   Passed    1.18 sec
+test 84
+      Start  84: OrdinaryJointTgs_kinematic
+
+84: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "kinematic"
+84: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+84: Test timeout computed to be: 10000000
+11/82 Test  #84: OrdinaryJointTgs_kinematic ............................   Passed    0.05 sec
+test 85
+      Start  85: OrdinaryJointTgs_failure
+
+85: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "failure"
+85: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+85: Test timeout computed to be: 10000000
+12/82 Test  #85: OrdinaryJointTgs_failure ..............................   Passed    0.04 sec
+test 86
+      Start  86: OrdinaryJointTgs_feedback
+
+86: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "feedback"
+86: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+86: Test timeout computed to be: 10000000
+13/82 Test  #86: OrdinaryJointTgs_feedback .............................   Passed    0.05 sec
+test 87
+      Start  87: OrdinaryJointTgs_archive
+
+87: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "archive"
+87: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+87: Test timeout computed to be: 10000000
+14/82 Test  #87: OrdinaryJointTgs_archive ..............................   Passed    0.30 sec
+test 88
+      Start  88: OrdinaryJointTgs_extension
+
+88: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "extension"
+88: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+88: Test timeout computed to be: 10000000
+15/82 Test  #88: OrdinaryJointTgs_extension ............................   Passed    0.05 sec
+test 89
+      Start  89: OrdinaryJointTgs_sleeping
+
+89: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "sleeping"
+89: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+89: Test timeout computed to be: 10000000
+16/82 Test  #89: OrdinaryJointTgs_sleeping .............................   Passed    0.05 sec
+test 90
+      Start  90: OrdinaryJointTgs_zero_response_spring
+
+90: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "zero_response_spring"
+90: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+90: Test timeout computed to be: 10000000
+17/82 Test  #90: OrdinaryJointTgs_zero_response_spring .................   Passed    0.04 sec
+test 91
+      Start  91: OrdinaryJointTgs_wake_chain
+
+91: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "wake_chain"
+91: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+91: Test timeout computed to be: 10000000
+18/82 Test  #91: OrdinaryJointTgs_wake_chain ...........................   Passed    0.05 sec
+test 92
+      Start  92: OrdinaryJointTgs_collision_lifecycle
+
+92: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "collision_lifecycle"
+92: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+92: Test timeout computed to be: 10000000
+19/82 Test  #92: OrdinaryJointTgs_collision_lifecycle ..................   Passed    0.05 sec
+test 93
+      Start  93: OrdinaryJointTgs_spherical_rows
+
+93: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "spherical_rows"
+93: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+93: Test timeout computed to be: 10000000
+20/82 Test  #93: OrdinaryJointTgs_spherical_rows .......................   Passed    0.04 sec
+test 94
+      Start  94: OrdinaryJointTgs_five_joint_world
+
+94: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "five_joint_world"
+94: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+94: Test timeout computed to be: 10000000
+21/82 Test  #94: OrdinaryJointTgs_five_joint_world .....................   Passed    0.38 sec
+test 95
+      Start  95: OrdinaryJointTgs_spherical_break
+
+95: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "spherical_break"
+95: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+95: Test timeout computed to be: 10000000
+22/82 Test  #95: OrdinaryJointTgs_spherical_break ......................   Passed    0.06 sec
+test 96
+      Start  96: OrdinaryJointTgs_d6_rows
+
+96: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "d6_rows"
+96: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+96: Test timeout computed to be: 10000000
+23/82 Test  #96: OrdinaryJointTgs_d6_rows ..............................   Passed    0.04 sec
+test 97
+      Start  97: OrdinaryJointTgs_eight_joint_world
+
+97: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "eight_joint_world"
+97: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+97: Test timeout computed to be: 10000000
+24/82 Test  #97: OrdinaryJointTgs_eight_joint_world ....................   Passed    0.49 sec
+test 98
+      Start  98: OrdinaryJointTgs_coupling_archive
+
+98: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "coupling_archive"
+98: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+98: Test timeout computed to be: 10000000
+25/82 Test  #98: OrdinaryJointTgs_coupling_archive .....................   Passed    0.27 sec
+test 99
+      Start  99: OrdinaryJointTgs_rack_phase_and_references
+
+99: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "rack_phase_and_references"
+99: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXPrismaticConstraint
+99: Test timeout computed to be: 10000000
+26/82 Test  #99: OrdinaryJointTgs_rack_phase_and_references ............   Passed    0.07 sec
+test 100
+      Start 100: PhysXArticulationState_topology
+
+100: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationState "topology"
+100: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+100: Test timeout computed to be: 10000000
+27/82 Test #100: PhysXArticulationState_topology .......................   Passed    0.02 sec
+test 101
+      Start 101: PhysXArticulationState_kinematics
+
+101: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationState "kinematics"
+101: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+101: Test timeout computed to be: 10000000
+28/82 Test #101: PhysXArticulationState_kinematics .....................   Passed    0.02 sec
+test 102
+      Start 102: PhysXArticulationState_motion
+
+102: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationState "motion"
+102: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+102: Test timeout computed to be: 10000000
+29/82 Test #102: PhysXArticulationState_motion .........................   Passed    0.07 sec
+test 103
+      Start 103: PhysXArticulationState_validation
+
+103: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationState "validation"
+103: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+103: Test timeout computed to be: 10000000
+30/82 Test #103: PhysXArticulationState_validation .....................   Passed    0.02 sec
+test 104
+      Start 104: PhysXArticulationState_archive
+
+104: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationState "archive"
+104: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+104: Test timeout computed to be: 10000000
+31/82 Test #104: PhysXArticulationState_archive ........................   Passed    0.02 sec
+test 105
+      Start 105: PhysXArticulationTgs_response
+
+105: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationTgs "response"
+105: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+105: Test timeout computed to be: 10000000
+32/82 Test #105: PhysXArticulationTgs_response .........................   Passed    0.02 sec
+test 106
+      Start 106: PhysXArticulationTgs_force_timing
+
+106: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationTgs "force_timing"
+106: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+106: Test timeout computed to be: 10000000
+33/82 Test #106: PhysXArticulationTgs_force_timing .....................   Passed    0.02 sec
+test 107
+      Start 107: PhysXArticulationTgs_floating_base
+
+107: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationTgs "floating_base"
+107: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+107: Test timeout computed to be: 10000000
+34/82 Test #107: PhysXArticulationTgs_floating_base ....................   Passed    0.02 sec
+test 108
+      Start 108: PhysXArticulationTgs_momentum
+
+108: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationTgs "momentum"
+108: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+108: Test timeout computed to be: 10000000
+35/82 Test #108: PhysXArticulationTgs_momentum .........................   Passed    0.02 sec
+test 109
+      Start 109: PhysXArticulationTgs_phases
+
+109: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationTgs "phases"
+109: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+109: Test timeout computed to be: 10000000
+36/82 Test #109: PhysXArticulationTgs_phases ...........................   Passed    0.02 sec
+test 110
+      Start 110: PhysXArticulationTgs_validation
+
+110: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationTgs "validation"
+110: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+110: Test timeout computed to be: 10000000
+37/82 Test #110: PhysXArticulationTgs_validation .......................   Passed    0.02 sec
+test 111
+      Start 111: PhysXArticulationTgs_restore
+
+111: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationTgs "restore"
+111: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+111: Test timeout computed to be: 10000000
+38/82 Test #111: PhysXArticulationTgs_restore ..........................   Passed    0.03 sec
+test 112
+      Start 112: PhysXArticulationHybrid_rigid_joint_warmstart
+
+112: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid "rigid_joint_warmstart"
+112: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+112: Test timeout computed to be: 10000000
+112: armature_effective_mass=10 first_impulse=10 reversed_velocity=-2
+39/82 Test #112: PhysXArticulationHybrid_rigid_joint_warmstart .........   Passed    0.05 sec
+test 113
+      Start 113: PhysXArticulationHybrid_substep_loads
+
+113: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid "substep_loads"
+113: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+113: Test timeout computed to be: 10000000
+113: position_substeps=4 bullet_sweeps=7 first_q=0.000520833 second_velocity=0.0833333
+40/82 Test #113: PhysXArticulationHybrid_substep_loads .................   Passed    0.05 sec
+test 114
+      Start 114: PhysXArticulationHybrid_different_tree_schedules
+
+114: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid "different_tree_schedules"
+114: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+114: Test timeout computed to be: 10000000
+114: fast_q=0.000208333 slow_q=0.000520833 shared_velocity=0.05
+41/82 Test #114: PhysXArticulationHybrid_different_tree_schedules ......   Passed    0.05 sec
+test 115
+      Start 115: PhysXArticulationHybrid_same_tree_row
+
+115: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid "same_tree_row"
+115: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+115: Test timeout computed to be: 10000000
+115: same_tree_impulse=2.4 tree_momentum=11
+42/82 Test #115: PhysXArticulationHybrid_same_tree_row .................   Passed    0.05 sec
+test 116
+      Start 116: PhysXArticulationHybrid_locked_rigid_axis
+
+116: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid "locked_rigid_axis"
+116: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+116: Test timeout computed to be: 10000000
+116: locked_rigid_axis_joint_impulse=12 locked_rigid_axis_contact_impulse=12
+43/82 Test #116: PhysXArticulationHybrid_locked_rigid_axis .............   Passed    0.05 sec
+test 117
+      Start 117: PhysXArticulationHybrid_static_kinematic_endpoints
+
+117: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid "static_kinematic_endpoints"
+117: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+117: Test timeout computed to be: 10000000
+117: static_anchor_impulse=12 kinematic_target_velocity=1.5
+44/82 Test #117: PhysXArticulationHybrid_static_kinematic_endpoints ....   Passed    0.05 sec
+test 118
+      Start 118: PhysXArticulationHybrid_normal_and_friction_contact
+
+118: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid "normal_and_friction_contact"
+118: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+118: Test timeout computed to be: 10000000
+118: normal_impulse=4.28571 friction_impulse=1.86047 total_linear_momentum=18.0278
+45/82 Test #118: PhysXArticulationHybrid_normal_and_friction_contact ...   Passed    0.05 sec
+test 119
+      Start 119: PhysXArticulationHybrid_same_tree_contact
+
+119: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid "same_tree_contact"
+119: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+119: Test timeout computed to be: 10000000
+119: same_tree_contact_impulse=2.4 degenerate_tangents=2
+46/82 Test #119: PhysXArticulationHybrid_same_tree_contact .............   Passed    0.05 sec
+test 120
+      Start 120: PhysXArticulationHybrid_native_coexistence
+
+120: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid "native_coexistence"
+120: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+120: Test timeout computed to be: 10000000
+120: native_multibody_velocity=1 detached_multibody_constraints=2
+47/82 Test #120: PhysXArticulationHybrid_native_coexistence ............   Passed    0.05 sec
+test 121
+      Start 121: PhysXArticulationHybrid_state_and_lifecycle
+
+121: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid "state_and_lifecycle"
+121: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+121: Test timeout computed to be: 10000000
+121: archive_bytes=2576 standalone_matches_3_world_substeps=1
+48/82 Test #121: PhysXArticulationHybrid_state_and_lifecycle ...........   Passed    0.07 sec
+test 122
+      Start 122: PhysXArticulationHybrid_contact_filtering
+
+122: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid "contact_filtering"
+122: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+122: Test timeout computed to be: 10000000
+122: filtered_contact_impulses=0 unfiltered_velocity=0.666667
+49/82 Test #122: PhysXArticulationHybrid_contact_filtering .............   Passed    0.05 sec
+test 123
+      Start 123: PhysXArticulationHybrid_internal_rows
+
+123: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid "internal_rows"
+123: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+123: Test timeout computed to be: 10000000
+123: late_bullet_sweeps=9 stopped_bullet_velocity=5.64503e-06 coupled_driven_velocity=0.0165213
+50/82 Test #123: PhysXArticulationHybrid_internal_rows .................   Passed    0.05 sec
+test 124
+      Start 124: PhysXArticulationHybrid_coupled_rows
+
+124: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid "coupled_rows"
+124: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+124: Test timeout computed to be: 10000000
+124: mixed_body_speed_mimic=1 plus_fixed_tendon=0.974079 plus_spatial_tendon=0.956935 bullet_sweeps=32 tgs_scheduled_sweeps=7
+51/82 Test #124: PhysXArticulationHybrid_coupled_rows ..................   Passed    0.06 sec
+test 125
+      Start 125: PhysXArticulationRotation_revolute_wrap
+
+125: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationRotation "revolute_wrap"
+125: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+125: Test timeout computed to be: 10000000
+125: wrapped_unwrapped_angle_difference=4*pi, both_signs=1
+52/82 Test #125: PhysXArticulationRotation_revolute_wrap ...............   Passed    0.06 sec
+test 126
+      Start 126: PhysXArticulationRotation_spherical_position
+
+126: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationRotation "spherical_position"
+126: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+126: Test timeout computed to be: 10000000
+126: spherical_active_masks=7 partial_pose_retained=1
+53/82 Test #126: PhysXArticulationRotation_spherical_position ..........   Passed    0.04 sec
+test 127
+      Start 127: PhysXArticulationRotation_joint_inertia
+
+127: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationRotation "joint_inertia"
+127: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+127: Test timeout computed to be: 10000000
+127: analytical_joint_inertia_masks=7
+54/82 Test #127: PhysXArticulationRotation_joint_inertia ...............   Passed    0.03 sec
+test 128
+      Start 128: PhysXArticulationRotation_state_archive
+
+128: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationRotation "state_archive"
+128: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+128: Test timeout computed to be: 10000000
+128: archive_v1_v2_v5=ok links=8 packed_dofs=9 partial_spherical_continuation=ok
+55/82 Test #128: PhysXArticulationRotation_state_archive ...............   Passed    0.11 sec
+test 129
+      Start 129: PhysXArticulationRotation_hybrid_rows
+
+129: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationRotation "hybrid_rows"
+129: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+129: Test timeout computed to be: 10000000
+129: spherical_hybrid_angular_velocities=1,1.6 rigid_velocity=-1.6,0,1
+56/82 Test #129: PhysXArticulationRotation_hybrid_rows .................   Passed    0.05 sec
+test 130
+      Start 130: PhysXArticulationRotation_hybrid_contact
+
+130: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationRotation "hybrid_contact"
+130: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+130: Test timeout computed to be: 10000000
+130: all_three_types_contact_impulse=1.75
+57/82 Test #130: PhysXArticulationRotation_hybrid_contact ..............   Passed    0.06 sec
+test 131
+      Start 131: PhysXArticulationInternal_limits
+
+131: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationInternal "limits"
+131: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+131: Test timeout computed to be: 10000000
+131: predictive_limit_joint_types=4 lower_upper_cases=8
+58/82 Test #131: PhysXArticulationInternal_limits ......................   Passed    0.03 sec
+test 132
+      Start 132: PhysXArticulationInternal_drives
+
+132: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationInternal "drives"
+132: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+132: Test timeout computed to be: 10000000
+132: implicit_force_and_acceleration=ok impulse_and_force_caps=ok envelope_and_velocity_caps=ok
+59/82 Test #132: PhysXArticulationInternal_drives ......................   Passed    0.02 sec
+test 133
+      Start 133: PhysXArticulationInternal_friction
+
+133: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationInternal "friction"
+133: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+133: Test timeout computed to be: 10000000
+133: static_stick=ok dynamic_viscous_slide=ok legacy_subtree_force_and_torque=ok
+60/82 Test #133: PhysXArticulationInternal_friction ....................   Passed    0.02 sec
+test 134
+      Start 134: PhysXArticulationInternal_archive
+
+134: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationInternal "archive"
+134: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+134: Test timeout computed to be: 10000000
+134: archive_version=3 step_continuation=30
+61/82 Test #134: PhysXArticulationInternal_archive .....................   Passed    0.15 sec
+test 135
+      Start 135: PhysXArticulationCouplings_mimic
+
+135: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings "mimic"
+135: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+135: Test timeout computed to be: 10000000
+135: mimic_cross_response=ok hard_soft_signed_ratio=ok velocity_phase=ok
+62/82 Test #135: PhysXArticulationCouplings_mimic ......................   Passed    0.03 sec
+test 136
+      Start 136: PhysXArticulationCouplings_fixed_tendon
+
+136: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings "fixed_tendon"
+136: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+136: Test timeout computed to be: 10000000
+136: fixed_tendon_branched=ok independent_zero_measure_and_effort=ok upper_lower=ok
+63/82 Test #136: PhysXArticulationCouplings_fixed_tendon ...............   Passed    0.02 sec
+test 137
+      Start 137: PhysXArticulationCouplings_spatial_tendon
+
+137: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings "spatial_tendon"
+137: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+137: Test timeout computed to be: 10000000
+137: spatial_branch_lengths=ok intermediate_load=0 moving_geometry=ok coincident_leaf=ok
+64/82 Test #137: PhysXArticulationCouplings_spatial_tendon .............   Passed    0.02 sec
+test 138
+      Start 138: PhysXArticulationCouplings_validation_archive
+
+138: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings "validation_archive"
+138: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+138: Test timeout computed to be: 10000000
+138: archive_v4_v5=ok continuation_each=30 atomic_validation=ok stale_frame=ok
+65/82 Test #138: PhysXArticulationCouplings_validation_archive .........   Passed    0.25 sec
+test 139
+      Start 139: PhysXArticulationAcceptance_native_defaults_archive
+
+139: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "native_defaults_archive"
+139: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+139: Test timeout computed to be: 10000000
+139: native_archive=5 restored_cap=100 old_archive=1 restored_uncapped=140 stale_prepared_step=1
+66/82 Test #139: PhysXArticulationAcceptance_native_defaults_archive ...   Passed    0.04 sec
+test 140
+      Start 140: PhysXArticulationAcceptance_angular_limits
+
+140: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "angular_limits"
+140: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+140: Test timeout computed to be: 10000000
+140: two_sided_angular_limits=10 wrapped+unwrapped+spherical_xyz standalone_and_bullet=ok
+67/82 Test #140: PhysXArticulationAcceptance_angular_limits ............   Passed    0.16 sec
+test 141
+      Start 141: PhysXArticulationAcceptance_scalar_drives
+
+141: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "scalar_drives"
+141: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+141: Test timeout computed to be: 10000000
+141: drive_joint_type=1 drive_case=0 expected_impulse=0.340629 bullet_vx=0.0567715
+141: drive_joint_type=1 drive_case=1 expected_impulse=-1.30366 bullet_vx=-0.217277
+141: drive_joint_type=1 drive_case=2 expected_impulse=0.2 bullet_vx=0.0333333
+141: drive_joint_type=1 drive_case=3 expected_impulse=-0.3 bullet_vx=-0.05
+141: drive_joint_type=1 drive_case=4 expected_impulse=0.129032 bullet_vx=0.0215054
+141: drive_joint_type=1 drive_case=5 expected_impulse=-0.0714286 bullet_vx=-0.0119048
+141: drive_joint_type=2 drive_case=0 expected_impulse=0.340629 bullet_vx=0.0567715
+141: drive_joint_type=2 drive_case=1 expected_impulse=-1.30366 bullet_vx=-0.217277
+141: drive_joint_type=2 drive_case=2 expected_impulse=0.2 bullet_vx=0.0333333
+141: drive_joint_type=2 drive_case=3 expected_impulse=-0.3 bullet_vx=-0.05
+141: drive_joint_type=2 drive_case=4 expected_impulse=0.129032 bullet_vx=0.0215054
+141: drive_joint_type=2 drive_case=5 expected_impulse=-0.0714286 bullet_vx=-0.0119048
+141: drive_joint_type=3 drive_case=0 expected_impulse=0.340629 bullet_vx=0.0567715
+141: drive_joint_type=3 drive_case=1 expected_impulse=-1.30366 bullet_vx=-0.217277
+141: drive_joint_type=3 drive_case=2 expected_impulse=0.2 bullet_vx=0.0333333
+141: drive_joint_type=3 drive_case=3 expected_impulse=-0.3 bullet_vx=-0.05
+141: drive_joint_type=3 drive_case=4 expected_impulse=0.129032 bullet_vx=0.0215054
+141: drive_joint_type=3 drive_case=5 expected_impulse=-0.0714286 bullet_vx=-0.0119048
+68/82 Test #141: PhysXArticulationAcceptance_scalar_drives .............   Passed    0.21 sec
+test 142
+      Start 142: PhysXArticulationAcceptance_spherical_drive
+
+142: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "spherical_drive"
+142: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+142: Test timeout computed to be: 10000000
+142: spherical_drive_xyz=0.0484852,0.00618143,0.0540913 verified_loaded_angular_inertia=1
+69/82 Test #142: PhysXArticulationAcceptance_spherical_drive ...........   Passed    0.05 sec
+test 143
+      Start 143: PhysXArticulationAcceptance_friction
+
+143: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "friction"
+143: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+143: Test timeout computed to be: 10000000
+143: friction_case=0 isolated_vx=0.983333 mixed_vx=0.994444
+143: friction_case=1 isolated_vx=0.918403 mixed_vx=0.944444
+143: friction_case=2 isolated_vx=0 mixed_vx=4.77049e-18
+70/82 Test #143: PhysXArticulationAcceptance_friction ..................   Passed    0.07 sec
+test 144
+      Start 144: PhysXArticulationAcceptance_velocity_cap
+
+144: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "velocity_cap"
+144: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+144: Test timeout computed to be: 10000000
+144: bullet_induced_vx=-106 native_cap_vx=-100
+144: bullet_induced_vx=106 native_cap_vx=100
+71/82 Test #144: PhysXArticulationAcceptance_velocity_cap ..............   Passed    0.08 sec
+test 145
+      Start 145: PhysXArticulationAcceptance_soft_mimic
+
+145: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "soft_mimic"
+145: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+145: Test timeout computed to be: 10000000
+145: soft_mimic_mixed=0 impulse=-0.0288 shared_vx=0
+145: soft_mimic_mixed=1 impulse=-0.0828 shared_vx=0.257143
+72/82 Test #145: PhysXArticulationAcceptance_soft_mimic ................   Passed    0.05 sec
+test 146
+      Start 146: PhysXArticulationAcceptance_tendon_bounds
+
+146: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "tendon_bounds"
+146: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXArticulationState
+146: Test timeout computed to be: 10000000
+146: tendon=fixed lower=0.3 upper=0.5 bullet_vx=0.0330579
+146: tendon=fixed lower=0.1 upper=0.15 bullet_vx=-0.0165289
+146: tendon=fixed lower=0.1 upper=0.3 bullet_vx=0
+146: tendon=spatial lower=0.3 upper=0.5 bullet_vx=0.0330579
+146: tendon=spatial lower=0.1 upper=0.15 bullet_vx=-0.0165289
+146: tendon=spatial lower=0.1 upper=0.3 bullet_vx=0
+73/82 Test #146: PhysXArticulationAcceptance_tendon_bounds .............   Passed    0.10 sec
+test 147
+      Start 147: PhysXContactInput_materials
+
+147: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact/Test_PhysXContactInput "materials"
+147: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact
+147: Test timeout computed to be: 10000000
+147: combine_modes=4 negative_stiffness=ok mixed_damping=ok material_flags=ok
+74/82 Test #147: PhysXContactInput_materials ...........................   Passed    0.02 sec
+test 148
+      Start 148: PhysXContactInput_frame
+
+148: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact/Test_PhysXContactInput "frame"
+148: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact
+148: Test timeout computed to be: 10000000
+148: contact_distance=.12 rest_distance=-.01 retained_points=2 explicit_limit_overrides_body=1
+75/82 Test #148: PhysXContactInput_frame ...............................   Passed    0.01 sec
+test 149
+      Start 149: PhysXContactInput_endpoints
+
+149: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact/Test_PhysXContactInput "endpoints"
+149: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact
+149: Test timeout computed to be: 10000000
+76/82 Test #149: PhysXContactInput_endpoints ...........................   Passed    0.01 sec
+test 150
+      Start 150: PhysXContactInput_patch_cache
+
+150: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact/Test_PhysXContactInput "patch_cache"
+150: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact
+150: Test timeout computed to be: 10000000
+150: patch_retained=1 broken_disabled_empty_removed=1 gap_revision_order_checked=1
+77/82 Test #150: PhysXContactInput_patch_cache .........................   Passed    0.01 sec
+test 151
+      Start 151: PhysXHardContactTgs_endpoints
+
+151: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact/Test_PhysXHardContactTgs "endpoints"
+151: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact
+151: Test timeout computed to be: 10000000
+151: dynamic_static_impulse=6 dynamic_dynamic_impulse=16/3 dynamic_kinematic_impulse=8
+78/82 Test #151: PhysXHardContactTgs_endpoints .........................   Passed    0.02 sec
+test 152
+      Start 152: PhysXHardContactTgs_prediction
+
+152: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact/Test_PhysXHardContactTgs "prediction"
+152: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact
+152: Test timeout computed to be: 10000000
+152: non_closing_impulse=0 closing_impulse=2 integrated_depenetration=.2*dt velocity_phase_impulse=0
+79/82 Test #152: PhysXHardContactTgs_prediction ........................   Passed    0.01 sec
+test 153
+      Start 153: PhysXHardContactTgs_limits
+
+153: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact/Test_PhysXHardContactTgs "limits"
+153: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact
+153: Test timeout computed to be: 10000000
+80/82 Test #153: PhysXHardContactTgs_limits ............................   Passed    0.02 sec
+test 154
+      Start 154: PhysXHardContactTgs_staged
+
+154: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact/Test_PhysXHardContactTgs "staged"
+154: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact
+154: Test timeout computed to be: 10000000
+154: shared_middle_body=1 staged_export_impulses=3,3 stale_reprepare_checked=1
+81/82 Test #154: PhysXHardContactTgs_staged ............................   Passed    0.01 sec
+test 155
+      Start 155: PhysXHardContactTgs_patch_layout
+
+155: Test command: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact/Test_PhysXHardContactTgs "patch_layout"
+155: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-hard-normal-phase2-20261202-v1/sanitizer/test/PhysXContact
+155: Test timeout computed to be: 10000000
+155: correlated_source_order=2,0,1 patch_capacity=32 checked_overfull_normal_block=1
+82/82 Test #155: PhysXHardContactTgs_patch_layout ......................   Passed    0.02 sec
+
+The following tests passed:
+	ConstraintInterface_math
+	ConstraintInterface_snapshot
+	ConstraintInterface_graph
+	ConstraintInterface_rigid_rows
+	ConstraintInterface_rigid_world
+	ConstraintInterface_multibody_world
+	ConstraintInterface_rejected
+	ConstraintInterface_element
+	OrdinaryJointTgs_metadata
+	OrdinaryJointTgs_mixed
+	OrdinaryJointTgs_kinematic
+	OrdinaryJointTgs_failure
+	OrdinaryJointTgs_feedback
+	OrdinaryJointTgs_archive
+	OrdinaryJointTgs_extension
+	OrdinaryJointTgs_sleeping
+	OrdinaryJointTgs_zero_response_spring
+	OrdinaryJointTgs_wake_chain
+	OrdinaryJointTgs_collision_lifecycle
+	OrdinaryJointTgs_spherical_rows
+	OrdinaryJointTgs_five_joint_world
+	OrdinaryJointTgs_spherical_break
+	OrdinaryJointTgs_d6_rows
+	OrdinaryJointTgs_eight_joint_world
+	OrdinaryJointTgs_coupling_archive
+	OrdinaryJointTgs_rack_phase_and_references
+	PhysXArticulationState_topology
+	PhysXArticulationState_kinematics
+	PhysXArticulationState_motion
+	PhysXArticulationState_validation
+	PhysXArticulationState_archive
+	PhysXArticulationTgs_response
+	PhysXArticulationTgs_force_timing
+	PhysXArticulationTgs_floating_base
+	PhysXArticulationTgs_momentum
+	PhysXArticulationTgs_phases
+	PhysXArticulationTgs_validation
+	PhysXArticulationTgs_restore
+	PhysXArticulationHybrid_rigid_joint_warmstart
+	PhysXArticulationHybrid_substep_loads
+	PhysXArticulationHybrid_different_tree_schedules
+	PhysXArticulationHybrid_same_tree_row
+	PhysXArticulationHybrid_locked_rigid_axis
+	PhysXArticulationHybrid_static_kinematic_endpoints
+	PhysXArticulationHybrid_normal_and_friction_contact
+	PhysXArticulationHybrid_same_tree_contact
+	PhysXArticulationHybrid_native_coexistence
+	PhysXArticulationHybrid_state_and_lifecycle
+	PhysXArticulationHybrid_contact_filtering
+	PhysXArticulationHybrid_internal_rows
+	PhysXArticulationHybrid_coupled_rows
+	PhysXArticulationRotation_revolute_wrap
+	PhysXArticulationRotation_spherical_position
+	PhysXArticulationRotation_joint_inertia
+	PhysXArticulationRotation_state_archive
+	PhysXArticulationRotation_hybrid_rows
+	PhysXArticulationRotation_hybrid_contact
+	PhysXArticulationInternal_limits
+	PhysXArticulationInternal_drives
+	PhysXArticulationInternal_friction
+	PhysXArticulationInternal_archive
+	PhysXArticulationCouplings_mimic
+	PhysXArticulationCouplings_fixed_tendon
+	PhysXArticulationCouplings_spatial_tendon
+	PhysXArticulationCouplings_validation_archive
+	PhysXArticulationAcceptance_native_defaults_archive
+	PhysXArticulationAcceptance_angular_limits
+	PhysXArticulationAcceptance_scalar_drives
+	PhysXArticulationAcceptance_spherical_drive
+	PhysXArticulationAcceptance_friction
+	PhysXArticulationAcceptance_velocity_cap
+	PhysXArticulationAcceptance_soft_mimic
+	PhysXArticulationAcceptance_tendon_bounds
+	PhysXContactInput_materials
+	PhysXContactInput_frame
+	PhysXContactInput_endpoints
+	PhysXContactInput_patch_cache
+	PhysXHardContactTgs_endpoints
+	PhysXHardContactTgs_prediction
+	PhysXHardContactTgs_limits
+	PhysXHardContactTgs_staged
+	PhysXHardContactTgs_patch_layout
+
+100% tests passed out of 82
+
+Total Test time (real) =   6.34 sec

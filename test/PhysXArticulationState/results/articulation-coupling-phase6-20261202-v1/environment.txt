@@ -1,0 +1,9 @@
+UTC 2026-12-02T07:09:48Z
+PhysX source 7845321d31fa3619917ebe127ab5e08e73de0bdb
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+cmake version 4.4.4
+8b823d4b83f7d2b55185d034216067a46167654d7abe49625faf1a579630a807  src/BulletDynamics/Featherstone/btPhysXArticulationDynamicsWorld.cpp
+c485d8c13e6009fb95cb6cfeb03033df36f1a6dae4591d43bd7bf4f3cfcc6b83  src/BulletDynamics/Featherstone/btPhysXArticulationTgs.cpp
+442f324004e65119dcc914e263adc25dc7aa20bfd08f8afd7e00e031f213373c  src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.cpp
+eb93e4f797eac2cb23d1608a01e20452bc5eb5d1c13c5171ef5e428dfa4cbf91  test/PhysXArticulationState/test_physx_articulation_couplings.cpp
+e40932ab1f85c72d4b90c2fd868244bb1ce60bc3d0c38c94a8b70eead435704e  test/PhysXArticulationState/test_physx_articulation_native.cpp

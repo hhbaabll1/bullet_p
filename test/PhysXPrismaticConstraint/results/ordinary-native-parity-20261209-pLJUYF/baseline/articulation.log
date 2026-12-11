@@ -1,0 +1,99 @@
+Test project /home/ai/wangky/physics/bullet_p/build/ordinary-native-parity-20261209-pLJUYF/double
+      Start 294: PhysXArticulationState_topology
+      Start 295: PhysXArticulationState_kinematics
+      Start 296: PhysXArticulationState_motion
+      Start 297: PhysXArticulationState_validation
+      Start 298: PhysXArticulationState_archive
+      Start 299: PhysXArticulationTgs_response
+ 1/47 Test #294: PhysXArticulationState_topology .......................   Passed    0.01 sec
+ 2/47 Test #295: PhysXArticulationState_kinematics .....................   Passed    0.01 sec
+ 3/47 Test #296: PhysXArticulationState_motion .........................   Passed    0.01 sec
+ 4/47 Test #297: PhysXArticulationState_validation .....................   Passed    0.00 sec
+ 5/47 Test #298: PhysXArticulationState_archive ........................   Passed    0.00 sec
+      Start 300: PhysXArticulationTgs_force_timing
+      Start 301: PhysXArticulationTgs_floating_base
+      Start 302: PhysXArticulationTgs_momentum
+      Start 303: PhysXArticulationTgs_phases
+      Start 304: PhysXArticulationTgs_validation
+ 6/47 Test #299: PhysXArticulationTgs_response .........................   Passed    0.01 sec
+ 7/47 Test #300: PhysXArticulationTgs_force_timing .....................   Passed    0.01 sec
+ 8/47 Test #301: PhysXArticulationTgs_floating_base ....................   Passed    0.01 sec
+ 9/47 Test #302: PhysXArticulationTgs_momentum .........................   Passed    0.00 sec
+      Start 305: PhysXArticulationTgs_restore
+      Start 306: PhysXArticulationHybrid_rigid_joint_warmstart
+      Start 307: PhysXArticulationHybrid_substep_loads
+      Start 308: PhysXArticulationHybrid_different_tree_schedules
+10/47 Test #303: PhysXArticulationTgs_phases ...........................   Passed    0.01 sec
+11/47 Test #304: PhysXArticulationTgs_validation .......................   Passed    0.01 sec
+12/47 Test #305: PhysXArticulationTgs_restore ..........................   Passed    0.01 sec
+      Start 309: PhysXArticulationHybrid_same_tree_row
+      Start 310: PhysXArticulationHybrid_locked_rigid_axis
+      Start 311: PhysXArticulationHybrid_static_kinematic_endpoints
+13/47 Test #307: PhysXArticulationHybrid_substep_loads .................   Passed    0.01 sec
+      Start 312: PhysXArticulationHybrid_normal_and_friction_contact
+14/47 Test #306: PhysXArticulationHybrid_rigid_joint_warmstart .........   Passed    0.01 sec
+      Start 313: PhysXArticulationHybrid_same_tree_contact
+15/47 Test #308: PhysXArticulationHybrid_different_tree_schedules ......   Passed    0.01 sec
+      Start 314: PhysXArticulationHybrid_native_coexistence
+16/47 Test #309: PhysXArticulationHybrid_same_tree_row .................   Passed    0.01 sec
+      Start 315: PhysXArticulationHybrid_state_and_lifecycle
+17/47 Test #310: PhysXArticulationHybrid_locked_rigid_axis .............   Passed    0.01 sec
+      Start 316: PhysXArticulationHybrid_contact_filtering
+18/47 Test #311: PhysXArticulationHybrid_static_kinematic_endpoints ....   Passed    0.01 sec
+      Start 317: PhysXArticulationHybrid_internal_rows
+19/47 Test #312: PhysXArticulationHybrid_normal_and_friction_contact ...   Passed    0.01 sec
+      Start 318: PhysXArticulationHybrid_coupled_rows
+20/47 Test #313: PhysXArticulationHybrid_same_tree_contact .............   Passed    0.01 sec
+      Start 319: PhysXArticulationRotation_revolute_wrap
+21/47 Test #314: PhysXArticulationHybrid_native_coexistence ............   Passed    0.01 sec
+      Start 320: PhysXArticulationRotation_spherical_position
+22/47 Test #316: PhysXArticulationHybrid_contact_filtering .............   Passed    0.01 sec
+      Start 321: PhysXArticulationRotation_joint_inertia
+23/47 Test #315: PhysXArticulationHybrid_state_and_lifecycle ...........   Passed    0.01 sec
+24/47 Test #319: PhysXArticulationRotation_revolute_wrap ...............   Passed    0.00 sec
+25/47 Test #320: PhysXArticulationRotation_spherical_position ..........   Passed    0.00 sec
+      Start 322: PhysXArticulationRotation_state_archive
+      Start 323: PhysXArticulationRotation_hybrid_rows
+      Start 324: PhysXArticulationRotation_hybrid_contact
+26/47 Test #321: PhysXArticulationRotation_joint_inertia ...............   Passed    0.01 sec
+27/47 Test #317: PhysXArticulationHybrid_internal_rows .................   Passed    0.01 sec
+      Start 325: PhysXArticulationInternal_limits
+      Start 326: PhysXArticulationInternal_drives
+28/47 Test #318: PhysXArticulationHybrid_coupled_rows ..................   Passed    0.01 sec
+29/47 Test #325: PhysXArticulationInternal_limits ......................   Passed    0.00 sec
+      Start 327: PhysXArticulationInternal_friction
+      Start 328: PhysXArticulationInternal_archive
+30/47 Test #326: PhysXArticulationInternal_drives ......................   Passed    0.00 sec
+      Start 329: PhysXArticulationCouplings_mimic
+31/47 Test #327: PhysXArticulationInternal_friction ....................   Passed    0.00 sec
+32/47 Test #323: PhysXArticulationRotation_hybrid_rows .................   Passed    0.01 sec
+      Start 330: PhysXArticulationCouplings_fixed_tendon
+      Start 331: PhysXArticulationCouplings_spatial_tendon
+33/47 Test #329: PhysXArticulationCouplings_mimic ......................   Passed    0.00 sec
+34/47 Test #322: PhysXArticulationRotation_state_archive ...............   Passed    0.01 sec
+      Start 332: PhysXArticulationCouplings_validation_archive
+      Start 333: PhysXArticulationAcceptance_native_defaults_archive
+35/47 Test #330: PhysXArticulationCouplings_fixed_tendon ...............   Passed    0.01 sec
+      Start 334: PhysXArticulationAcceptance_angular_limits
+36/47 Test #328: PhysXArticulationInternal_archive .....................   Passed    0.01 sec
+37/47 Test #331: PhysXArticulationCouplings_spatial_tendon .............   Passed    0.01 sec
+      Start 335: PhysXArticulationAcceptance_scalar_drives
+      Start 336: PhysXArticulationAcceptance_spherical_drive
+38/47 Test #324: PhysXArticulationRotation_hybrid_contact ..............   Passed    0.02 sec
+      Start 337: PhysXArticulationAcceptance_friction
+39/47 Test #333: PhysXArticulationAcceptance_native_defaults_archive ...   Passed    0.01 sec
+      Start 338: PhysXArticulationAcceptance_velocity_cap
+40/47 Test #332: PhysXArticulationCouplings_validation_archive .........   Passed    0.01 sec
+      Start 339: PhysXArticulationAcceptance_soft_mimic
+41/47 Test #336: PhysXArticulationAcceptance_spherical_drive ...........   Passed    0.01 sec
+      Start 340: PhysXArticulationAcceptance_tendon_bounds
+42/47 Test #339: PhysXArticulationAcceptance_soft_mimic ................   Passed    0.01 sec
+43/47 Test #337: PhysXArticulationAcceptance_friction ..................   Passed    0.02 sec
+44/47 Test #338: PhysXArticulationAcceptance_velocity_cap ..............   Passed    0.02 sec
+45/47 Test #334: PhysXArticulationAcceptance_angular_limits ............   Passed    0.02 sec
+46/47 Test #340: PhysXArticulationAcceptance_tendon_bounds .............   Passed    0.02 sec
+47/47 Test #335: PhysXArticulationAcceptance_scalar_drives .............   Passed    0.03 sec
+
+100% tests passed out of 47
+
+Total Test time (real) =   0.10 sec

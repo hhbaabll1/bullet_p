@@ -1,0 +1,126 @@
+UpdateCTestConfiguration  from :/home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/DartConfiguration.tcl
+Test project /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 4
+      Start   4: ConstraintInterface_math
+
+4: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "math"
+4: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface
+4: Test timeout computed to be: 10000000
+4: PASS math (double)
+ 1/13 Test   #4: ConstraintInterface_math ..............   Passed    0.03 sec
+test 5
+      Start   5: ConstraintInterface_snapshot
+
+5: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "snapshot"
+5: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface
+5: Test timeout computed to be: 10000000
+5: PASS snapshot (double)
+ 2/13 Test   #5: ConstraintInterface_snapshot ..........   Passed    0.03 sec
+test 6
+      Start   6: ConstraintInterface_graph
+
+6: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "graph"
+6: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface
+6: Test timeout computed to be: 10000000
+6: PASS graph (double)
+ 3/13 Test   #6: ConstraintInterface_graph .............   Passed    0.03 sec
+test 7
+      Start   7: ConstraintInterface_rigid_rows
+
+7: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "rigid_rows"
+7: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface
+7: Test timeout computed to be: 10000000
+7: PASS rigid_rows (double)
+ 4/13 Test   #7: ConstraintInterface_rigid_rows ........   Passed    0.03 sec
+test 8
+      Start   8: ConstraintInterface_rigid_world
+
+8: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "rigid_world"
+8: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface
+8: Test timeout computed to be: 10000000
+8: PASS rigid_world (double)
+ 5/13 Test   #8: ConstraintInterface_rigid_world .......   Passed    0.04 sec
+test 9
+      Start   9: ConstraintInterface_multibody_world
+
+9: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "multibody_world"
+9: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface
+9: Test timeout computed to be: 10000000
+9: PASS multibody_world (double)
+ 6/13 Test   #9: ConstraintInterface_multibody_world ...   Passed    0.06 sec
+test 10
+      Start  10: ConstraintInterface_rejected
+
+10: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "rejected"
+10: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface
+10: Test timeout computed to be: 10000000
+10: PASS rejected (double)
+ 7/13 Test  #10: ConstraintInterface_rejected ..........   Passed    0.03 sec
+test 11
+      Start  11: ConstraintInterface_element
+
+11: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface/Test_ConstraintInterface "element"
+11: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/ConstraintInterface
+11: Test timeout computed to be: 10000000
+11: PASS element (double)
+ 8/13 Test  #11: ConstraintInterface_element ...........   Passed    0.03 sec
+test 100
+      Start 100: PhysXArticulationState_topology
+
+100: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationState "topology"
+100: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/PhysXArticulationState
+100: Test timeout computed to be: 10000000
+ 9/13 Test #100: PhysXArticulationState_topology .......   Passed    0.02 sec
+test 101
+      Start 101: PhysXArticulationState_kinematics
+
+101: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationState "kinematics"
+101: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/PhysXArticulationState
+101: Test timeout computed to be: 10000000
+10/13 Test #101: PhysXArticulationState_kinematics .....   Passed    0.02 sec
+test 102
+      Start 102: PhysXArticulationState_motion
+
+102: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationState "motion"
+102: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/PhysXArticulationState
+102: Test timeout computed to be: 10000000
+11/13 Test #102: PhysXArticulationState_motion .........   Passed    0.03 sec
+test 103
+      Start 103: PhysXArticulationState_validation
+
+103: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationState "validation"
+103: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/PhysXArticulationState
+103: Test timeout computed to be: 10000000
+12/13 Test #103: PhysXArticulationState_validation .....   Passed    0.02 sec
+test 104
+      Start 104: PhysXArticulationState_archive
+
+104: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationState "archive"
+104: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/sanitizer/test/PhysXArticulationState
+104: Test timeout computed to be: 10000000
+13/13 Test #104: PhysXArticulationState_archive ........   Passed    0.02 sec
+
+The following tests passed:
+	ConstraintInterface_math
+	ConstraintInterface_snapshot
+	ConstraintInterface_graph
+	ConstraintInterface_rigid_rows
+	ConstraintInterface_rigid_world
+	ConstraintInterface_multibody_world
+	ConstraintInterface_rejected
+	ConstraintInterface_element
+	PhysXArticulationState_topology
+	PhysXArticulationState_kinematics
+	PhysXArticulationState_motion
+	PhysXArticulationState_validation
+	PhysXArticulationState_archive
+
+100% tests passed out of 13
+
+Total Test time (real) =   0.39 sec

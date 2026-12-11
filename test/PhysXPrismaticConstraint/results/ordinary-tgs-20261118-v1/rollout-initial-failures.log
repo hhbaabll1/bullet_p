@@ -1,0 +1,301 @@
+Test project /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double
+        Start   4: ConstraintInterface_math
+  1/134 Test   #4: ConstraintInterface_math .........................   Passed    0.00 sec
+        Start   5: ConstraintInterface_snapshot
+  2/134 Test   #5: ConstraintInterface_snapshot .....................   Passed    0.00 sec
+        Start   6: ConstraintInterface_graph
+  3/134 Test   #6: ConstraintInterface_graph ........................   Passed    0.00 sec
+        Start   7: ConstraintInterface_rigid_rows
+  4/134 Test   #7: ConstraintInterface_rigid_rows ...................   Passed    0.00 sec
+        Start   8: ConstraintInterface_rigid_world
+  5/134 Test   #8: ConstraintInterface_rigid_world ..................   Passed    0.01 sec
+        Start   9: ConstraintInterface_multibody_world
+  6/134 Test   #9: ConstraintInterface_multibody_world ..............   Passed    0.02 sec
+        Start  10: ConstraintInterface_rejected
+  7/134 Test  #10: ConstraintInterface_rejected .....................   Passed    0.00 sec
+        Start  11: ConstraintInterface_element
+  8/134 Test  #11: ConstraintInterface_element ......................   Passed    0.00 sec
+        Start  12: DistanceConstraint_rows
+  9/134 Test  #12: DistanceConstraint_rows ..........................   Passed    0.00 sec
+        Start  13: DistanceConstraint_rigid
+ 10/134 Test  #13: DistanceConstraint_rigid .........................   Passed    0.01 sec
+        Start  14: DistanceConstraint_rigid_modes
+ 11/134 Test  #14: DistanceConstraint_rigid_modes ...................   Passed    0.01 sec
+        Start  15: DistanceConstraint_rigid_offset
+ 12/134 Test  #15: DistanceConstraint_rigid_offset ..................   Passed    0.01 sec
+        Start  16: DistanceConstraint_rigid_equal
+ 13/134 Test  #16: DistanceConstraint_rigid_equal ...................   Passed    0.01 sec
+        Start  17: DistanceConstraint_spring
+ 14/134 Test  #17: DistanceConstraint_spring ........................   Passed    0.01 sec
+        Start  18: DistanceConstraint_break_scale
+ 15/134 Test  #18: DistanceConstraint_break_scale ...................   Passed    0.01 sec
+        Start  19: DistanceConstraint_zero_response
+ 16/134 Test  #19: DistanceConstraint_zero_response .................   Passed    0.01 sec
+        Start  20: DistanceConstraint_multibody
+ 17/134 Test  #20: DistanceConstraint_multibody .....................   Passed    0.01 sec
+        Start  21: DistanceConstraint_multibody_link
+ 18/134 Test  #21: DistanceConstraint_multibody_link ................   Passed    0.01 sec
+        Start  22: DistanceConstraint_multibody_mixed
+ 19/134 Test  #22: DistanceConstraint_multibody_mixed ...............   Passed    0.01 sec
+        Start  23: DistanceConstraint_multibody_same_tree
+ 20/134 Test  #23: DistanceConstraint_multibody_same_tree ...........   Passed    0.01 sec
+        Start  24: DistanceConstraint_factory
+ 21/134 Test  #24: DistanceConstraint_factory .......................   Passed    0.01 sec
+        Start  25: DistanceConstraint_factory_pair
+ 22/134 Test  #25: DistanceConstraint_factory_pair ..................   Passed    0.01 sec
+        Start  26: DistanceConstraint_factory_mixed
+ 23/134 Test  #26: DistanceConstraint_factory_mixed .................   Passed    0.01 sec
+        Start  27: DistanceConstraint_factory_multibody_lifecycle
+ 24/134 Test  #27: DistanceConstraint_factory_multibody_lifecycle ...   Passed    0.01 sec
+        Start  28: DistanceConstraint_graph
+ 25/134 Test  #28: DistanceConstraint_graph .........................   Passed    0.01 sec
+        Start  29: DistanceConstraint_invalid
+ 26/134 Test  #29: DistanceConstraint_invalid .......................   Passed    0.01 sec
+        Start  30: PhysXFixedConstraint_rows
+ 27/134 Test  #30: PhysXFixedConstraint_rows ........................   Passed    0.00 sec
+        Start  31: PhysXFixedConstraint_rigid
+ 28/134 Test  #31: PhysXFixedConstraint_rigid .......................   Passed    0.01 sec
+        Start  32: PhysXFixedConstraint_rigid_pair_and_break
+ 29/134 Test  #32: PhysXFixedConstraint_rigid_pair_and_break ........   Passed    0.01 sec
+        Start  33: PhysXFixedConstraint_rigid_offset
+ 30/134 Test  #33: PhysXFixedConstraint_rigid_offset ................   Passed    0.01 sec
+        Start  34: PhysXFixedConstraint_rigid_residual
+ 31/134 Test  #34: PhysXFixedConstraint_rigid_residual ..............   Passed    0.01 sec
+        Start  35: PhysXFixedConstraint_angular_break
+ 32/134 Test  #35: PhysXFixedConstraint_angular_break ...............   Passed    0.01 sec
+        Start  36: PhysXFixedConstraint_multibody_world
+ 33/134 Test  #36: PhysXFixedConstraint_multibody_world .............   Passed    0.01 sec
+        Start  37: PhysXFixedConstraint_multibody_mixed
+ 34/134 Test  #37: PhysXFixedConstraint_multibody_mixed .............   Passed    0.01 sec
+        Start  38: PhysXFixedConstraint_multibody_cross_tree
+ 35/134 Test  #38: PhysXFixedConstraint_multibody_cross_tree ........   Passed    0.01 sec
+        Start  39: PhysXFixedConstraint_multibody_link
+ 36/134 Test  #39: PhysXFixedConstraint_multibody_link ..............   Passed    0.01 sec
+        Start  40: PhysXFixedConstraint_multibody_same_tree
+ 37/134 Test  #40: PhysXFixedConstraint_multibody_same_tree .........   Passed    0.01 sec
+        Start  41: PhysXFixedConstraint_multibody_scale_break
+ 38/134 Test  #41: PhysXFixedConstraint_multibody_scale_break .......   Passed    0.01 sec
+        Start  42: PhysXFixedConstraint_factory
+ 39/134 Test  #42: PhysXFixedConstraint_factory .....................   Passed    0.01 sec
+        Start  43: PhysXFixedConstraint_factory_multibody
+ 40/134 Test  #43: PhysXFixedConstraint_factory_multibody ...........   Passed    0.01 sec
+        Start  44: PhysXFixedConstraint_invalid
+ 41/134 Test  #44: PhysXFixedConstraint_invalid .....................   Passed    0.01 sec
+        Start  45: PhysXRevoluteConstraint_rows
+ 42/134 Test  #45: PhysXRevoluteConstraint_rows .....................   Passed    0.00 sec
+        Start  46: PhysXRevoluteConstraint_limit_rows
+ 43/134 Test  #46: PhysXRevoluteConstraint_limit_rows ...............   Passed    0.00 sec
+        Start  47: PhysXRevoluteConstraint_coefficients
+ 44/134 Test  #47: PhysXRevoluteConstraint_coefficients .............   Passed    0.00 sec
+        Start  48: PhysXRevoluteConstraint_rigid_free
+ 45/134 Test  #48: PhysXRevoluteConstraint_rigid_free ...............   Passed    0.01 sec
+        Start  49: PhysXRevoluteConstraint_rigid_upper
+ 46/134 Test  #49: PhysXRevoluteConstraint_rigid_upper ..............   Passed    0.01 sec
+        Start  50: PhysXRevoluteConstraint_rigid_lower
+ 47/134 Test  #50: PhysXRevoluteConstraint_rigid_lower ..............   Passed    0.01 sec
+        Start  51: PhysXRevoluteConstraint_rigid_soft
+ 48/134 Test  #51: PhysXRevoluteConstraint_rigid_soft ...............   Passed    0.01 sec
+        Start  52: PhysXRevoluteConstraint_rigid_drive
+ 49/134 Test  #52: PhysXRevoluteConstraint_rigid_drive ..............   Passed    0.01 sec
+        Start  53: PhysXRevoluteConstraint_rigid_pair
+ 50/134 Test  #53: PhysXRevoluteConstraint_rigid_pair ...............   Passed    0.01 sec
+        Start  54: PhysXRevoluteConstraint_rigid_break
+ 51/134 Test  #54: PhysXRevoluteConstraint_rigid_break ..............   Passed    0.01 sec
+        Start  55: PhysXRevoluteConstraint_extended_limits
+ 52/134 Test  #55: PhysXRevoluteConstraint_extended_limits ..........   Passed    0.01 sec
+        Start  56: PhysXRevoluteConstraint_drive_units
+ 53/134 Test  #56: PhysXRevoluteConstraint_drive_units ..............   Passed    0.02 sec
+        Start  57: PhysXRevoluteConstraint_multibody_world
+ 54/134 Test  #57: PhysXRevoluteConstraint_multibody_world ..........   Passed    0.01 sec
+        Start  58: PhysXRevoluteConstraint_multibody_drive
+ 55/134 Test  #58: PhysXRevoluteConstraint_multibody_drive ..........   Passed    0.01 sec
+        Start  59: PhysXRevoluteConstraint_multibody_limit
+ 56/134 Test  #59: PhysXRevoluteConstraint_multibody_limit ..........   Passed    0.01 sec
+        Start  60: PhysXRevoluteConstraint_multibody_mixed
+ 57/134 Test  #60: PhysXRevoluteConstraint_multibody_mixed ..........   Passed    0.01 sec
+        Start  61: PhysXRevoluteConstraint_multibody_cross_tree
+ 58/134 Test  #61: PhysXRevoluteConstraint_multibody_cross_tree .....   Passed    0.01 sec
+        Start  62: PhysXRevoluteConstraint_multibody_same_tree
+ 59/134 Test  #62: PhysXRevoluteConstraint_multibody_same_tree ......   Passed    0.01 sec
+        Start  63: PhysXRevoluteConstraint_factory
+ 60/134 Test  #63: PhysXRevoluteConstraint_factory ..................   Passed    0.01 sec
+        Start  64: PhysXRevoluteConstraint_invalid
+ 61/134 Test  #64: PhysXRevoluteConstraint_invalid ..................   Passed    0.01 sec
+        Start  65: PhysXTgsWorld_hinge_limit
+ 62/134 Test  #65: PhysXTgsWorld_hinge_limit ........................   Passed    0.01 sec
+        Start  66: PhysXTgsWorld_hinge_drive
+ 63/134 Test  #66: PhysXTgsWorld_hinge_drive ........................   Passed    0.01 sec
+        Start  67: PhysXTgsWorld_hinge_soft_limit
+ 64/134 Test  #67: PhysXTgsWorld_hinge_soft_limit ...................   Passed    0.01 sec
+        Start  68: PhysXTgsWorld_hinge_restitution
+ 65/134 Test  #68: PhysXTgsWorld_hinge_restitution ..................   Passed    0.01 sec
+        Start  69: PhysXTgsWorld_hinge_free_spin
+ 66/134 Test  #69: PhysXTgsWorld_hinge_free_spin ....................   Passed    0.01 sec
+        Start  70: PhysXTgsWorld_mixed_categories
+ 67/134 Test  #70: PhysXTgsWorld_mixed_categories ...................   Passed    0.01 sec
+        Start  71: PhysXTgsWorld_active_distance_fixed
+ 68/134 Test  #71: PhysXTgsWorld_active_distance_fixed ..............   Passed    0.01 sec
+        Start  72: PhysXTgsWorld_native_reference_scenes
+ 69/134 Test  #72: PhysXTgsWorld_native_reference_scenes ............   Passed    0.02 sec
+        Start  73: PhysXTgsWorld_unsupported_paths
+ 70/134 Test  #73: PhysXTgsWorld_unsupported_paths ..................   Passed    0.02 sec
+        Start  74: PhysXTgsWorld_selectable_backend
+ 71/134 Test  #74: PhysXTgsWorld_selectable_backend .................   Passed    0.01 sec
+        Start  75: HybridArmPush_hybrid
+ 72/134 Test  #75: HybridArmPush_hybrid .............................   Passed    0.02 sec
+        Start  76: HybridArmPush_bullet
+ 73/134 Test  #76: HybridArmPush_bullet .............................   Passed    0.01 sec
+        Start  77: PhysXPrismaticConstraint_rows
+ 74/134 Test  #77: PhysXPrismaticConstraint_rows ....................   Passed    0.00 sec
+        Start  78: PhysXPrismaticConstraint_world
+ 75/134 Test  #78: PhysXPrismaticConstraint_world ...................   Passed    0.01 sec
+        Start  79: PhysXPrismaticConstraint_soft_lock
+ 76/134 Test  #79: PhysXPrismaticConstraint_soft_lock ...............   Passed    0.01 sec
+        Start  80: PhysXPrismaticConstraint_metadata
+ 77/134 Test  #80: PhysXPrismaticConstraint_metadata ................   Passed    0.01 sec
+        Start  81: PhysXPrismaticConstraint_coupled
+ 78/134 Test  #81: PhysXPrismaticConstraint_coupled .................   Passed    0.03 sec
+        Start  82: OrdinaryJointTgs_metadata
+ 79/134 Test  #82: OrdinaryJointTgs_metadata ........................   Passed    0.01 sec
+        Start  83: OrdinaryJointTgs_mixed
+ 80/134 Test  #83: OrdinaryJointTgs_mixed ...........................   Passed    0.04 sec
+        Start  84: OrdinaryJointTgs_kinematic
+ 81/134 Test  #84: OrdinaryJointTgs_kinematic .......................   Passed    0.01 sec
+        Start  85: OrdinaryJointTgs_failure
+ 82/134 Test  #85: OrdinaryJointTgs_failure .........................   Passed    0.01 sec
+        Start  86: OrdinaryJointTgs_feedback
+ 83/134 Test  #86: OrdinaryJointTgs_feedback ........................   Passed    0.01 sec
+        Start  87: OrdinaryJointTgs_archive
+ 84/134 Test  #87: OrdinaryJointTgs_archive .........................   Passed    0.01 sec
+        Start  88: OrdinaryJointTgs_extension
+ 85/134 Test  #88: OrdinaryJointTgs_extension .......................   Passed    0.01 sec
+        Start  89: OrdinaryJointNative_0_hard
+ 86/134 Test  #89: OrdinaryJointNative_0_hard .......................   Passed    0.02 sec
+        Start  90: OrdinaryJointNative_0_soft
+ 87/134 Test  #90: OrdinaryJointNative_0_soft .......................   Passed    0.02 sec
+        Start  91: OrdinaryJointNative_0_bounce
+ 88/134 Test  #91: OrdinaryJointNative_0_bounce .....................   Passed    0.02 sec
+        Start  92: OrdinaryJointNative_0_pair
+ 89/134 Test  #92: OrdinaryJointNative_0_pair .......................   Passed    0.02 sec
+        Start  93: OrdinaryJointNative_0_offset
+ 90/134 Test  #93: OrdinaryJointNative_0_offset .....................***Failed    0.02 sec
+frame=20 f=(-11.2546,8.10876,5.89396) oracle=(-10.9498,7.88911,5.73414) t=(1.05309,0.758673,0.967139) oracle=(1.02456,0.738166,0.940897)
+frame=21 f=(-43.3747,33.7446,24.7156) oracle=(-44.1303,34.3326,25.1457) t=(4.42939,3.05882,3.5971) oracle=(4.50655,3.11226,3.6596)
+frame=24 f=(-74.5709,70.2488,56.0732) oracle=(-72.1691,67.9884,54.2684) t=(8.28457,4.94946,4.81682) oracle=(8.01785,4.7899,4.6617)
+frame=27 f=(-66.1802,72.9909,67.5524) oracle=(-75.368,83.1185,76.9185) t=(5.36995,2.81399,2.22033) oracle=(6.11528,3.20656,2.52699)
+frame=29 f=(-31.7916,38.8931,40.143) oracle=(0,0,0) t=(1.11608,0.625851,0.277523) oracle=(0,0,0)
+frame=30 f=(-16.3615,21.1655,23.0332) oracle=(-69.1983,89.5961,97.4619) t=(0.0701878,0.126242,-0.0661482) oracle=(0.320654,0.531236,-0.260696)
+frame=33 f=(-27.8741,44.3871,55.1313) oracle=(0,0,0) t=(-3.16803,-0.621697,-1.1012) oracle=(0,0,0)
+frame=34 f=(0,0,0) oracle=(-30.4301,53.0326,68.261) t=(0,0,0) oracle=(-4.98692,-0.880633,-1.53895)
+native_parity type=0 mode=offset max_position=0.00953434606 max_velocity=0.293502724 max_quaternion=0.0438880382 max_angular=1.57159223 max_force=114.079402 max_torque=5.29275675 total_impulse_error=0.0880594952
+
+        Start  94: OrdinaryJointNative_0_scaled
+ 91/134 Test  #94: OrdinaryJointNative_0_scaled .....................   Passed    0.02 sec
+        Start  95: OrdinaryJointNative_0_preprocess_off
+ 92/134 Test  #95: OrdinaryJointNative_0_preprocess_off .............   Passed    0.02 sec
+        Start  96: OrdinaryJointNative_0_free
+ 93/134 Test  #96: OrdinaryJointNative_0_free .......................   Passed    0.02 sec
+        Start  97: OrdinaryJointNative_0_forces
+ 94/134 Test  #97: OrdinaryJointNative_0_forces .....................   Passed    0.02 sec
+        Start  98: OrdinaryJointNative_0_damping
+ 95/134 Test  #98: OrdinaryJointNative_0_damping ....................***Failed    0.02 sec
+frame=49 f=(17.5089,-9.45499,0) oracle=(17.7328,-9.57591,0) t=(0,0,4.16334e-16) oracle=(0,0,0)
+frame=50 f=(18.2235,-8.72975,0) oracle=(17.7722,-8.5136,0) t=(0,0,-2.80422e-16) oracle=(0,0,0)
+frame=51 f=(18.1573,-7.63999,0) oracle=(19.0677,-8.02304,0) t=(0,0,-4.16334e-16) oracle=(0,0,0)
+frame=52 f=(19.5246,-7.12175,0) oracle=(17.7034,-6.45751,0) t=(0,0,2.88421e-16) oracle=(0,0,1.11759e-07)
+frame=53 f=(17.8863,-5.55627,0) oracle=(21.5335,-6.68918,0) t=(0,0,2.08167e-16) oracle=(0,0,0)
+frame=54 f=(22.1089,-5.70583,0) oracle=(14.8164,-3.82389,0) t=(0,0,2.08167e-16) oracle=(0,0,2.25766e-07)
+frame=55 f=(14.5094,-3.0002,0) oracle=(29.0385,-6.00415,0) t=(0,0,2.06892e-16) oracle=(0,0,-1.10465e-07)
+frame=56 f=(30.2747,-4.73591,0) oracle=(1.39582,-0.218387,0) t=(0,0,-2.12627e-16) oracle=(0,0,0)
+frame=57 f=(0,0,0) oracle=(49.1967,-5.25409,0) t=(0,0,0) oracle=(0,0,0)
+frame=58 f=(50.7731,-2.92743,0) oracle=(0,0,0) t=(0,0,1.04083e-16) oracle=(0,0,0)
+frame=60 f=(0.283251,0.011375,0) oracle=(62.7548,2.52455,0) t=(0,0,-4.91758e-19) oracle=(0,0,0)
+frame=61 f=(66.1793,5.91305,0) oracle=(0,0,0) t=(0,0,2.08167e-16) oracle=(0,0,0)
+native_parity type=0 mode=damping max_position=0.000783971602 max_velocity=0.188364176 max_quaternion=0.00459039659 max_angular=0.330708039 max_force=66.4428962 max_torque=1.78813923e-06 total_impulse_error=0.00421458672
+
+        Start  99: OrdinaryJointNative_0_speed_cap
+ 96/134 Test  #99: OrdinaryJointNative_0_speed_cap ..................   Passed    0.02 sec
+        Start 100: OrdinaryJointNative_1_hard
+ 97/134 Test #100: OrdinaryJointNative_1_hard .......................   Passed    0.02 sec
+        Start 101: OrdinaryJointNative_1_soft
+ 98/134 Test #101: OrdinaryJointNative_1_soft .......................   Passed    0.02 sec
+        Start 102: OrdinaryJointNative_1_bounce
+ 99/134 Test #102: OrdinaryJointNative_1_bounce .....................   Passed    0.02 sec
+        Start 103: OrdinaryJointNative_1_pair
+100/134 Test #103: OrdinaryJointNative_1_pair .......................   Passed    0.02 sec
+        Start 104: OrdinaryJointNative_1_offset
+101/134 Test #104: OrdinaryJointNative_1_offset .....................   Passed    0.02 sec
+        Start 105: OrdinaryJointNative_1_scaled
+102/134 Test #105: OrdinaryJointNative_1_scaled .....................   Passed    0.02 sec
+        Start 106: OrdinaryJointNative_1_preprocess_off
+103/134 Test #106: OrdinaryJointNative_1_preprocess_off .............   Passed    0.02 sec
+        Start 107: OrdinaryJointNative_1_free
+104/134 Test #107: OrdinaryJointNative_1_free .......................   Passed    0.02 sec
+        Start 108: OrdinaryJointNative_1_forces
+105/134 Test #108: OrdinaryJointNative_1_forces .....................   Passed    0.02 sec
+        Start 109: OrdinaryJointNative_1_damping
+106/134 Test #109: OrdinaryJointNative_1_damping ....................   Passed    0.02 sec
+        Start 110: OrdinaryJointNative_1_speed_cap
+107/134 Test #110: OrdinaryJointNative_1_speed_cap ..................   Passed    0.02 sec
+        Start 111: OrdinaryJointNative_2_hard
+108/134 Test #111: OrdinaryJointNative_2_hard .......................   Passed    0.02 sec
+        Start 112: OrdinaryJointNative_2_soft
+109/134 Test #112: OrdinaryJointNative_2_soft .......................   Passed    0.02 sec
+        Start 113: OrdinaryJointNative_2_bounce
+110/134 Test #113: OrdinaryJointNative_2_bounce .....................   Passed    0.02 sec
+        Start 114: OrdinaryJointNative_2_pair
+111/134 Test #114: OrdinaryJointNative_2_pair .......................   Passed    0.02 sec
+        Start 115: OrdinaryJointNative_2_offset
+112/134 Test #115: OrdinaryJointNative_2_offset .....................   Passed    0.02 sec
+        Start 116: OrdinaryJointNative_2_scaled
+113/134 Test #116: OrdinaryJointNative_2_scaled .....................   Passed    0.02 sec
+        Start 117: OrdinaryJointNative_2_preprocess_off
+114/134 Test #117: OrdinaryJointNative_2_preprocess_off .............   Passed    0.02 sec
+        Start 118: OrdinaryJointNative_2_free
+115/134 Test #118: OrdinaryJointNative_2_free .......................   Passed    0.02 sec
+        Start 119: OrdinaryJointNative_2_forces
+116/134 Test #119: OrdinaryJointNative_2_forces .....................   Passed    0.02 sec
+        Start 120: OrdinaryJointNative_2_damping
+117/134 Test #120: OrdinaryJointNative_2_damping ....................   Passed    0.02 sec
+        Start 121: OrdinaryJointNative_2_speed_cap
+118/134 Test #121: OrdinaryJointNative_2_speed_cap ..................   Passed    0.02 sec
+        Start 122: OrdinaryJointNative_3_hard
+119/134 Test #122: OrdinaryJointNative_3_hard .......................   Passed    0.02 sec
+        Start 123: OrdinaryJointNative_3_soft
+120/134 Test #123: OrdinaryJointNative_3_soft .......................   Passed    0.02 sec
+        Start 124: OrdinaryJointNative_3_bounce
+121/134 Test #124: OrdinaryJointNative_3_bounce .....................   Passed    0.02 sec
+        Start 125: OrdinaryJointNative_3_pair
+122/134 Test #125: OrdinaryJointNative_3_pair .......................   Passed    0.02 sec
+        Start 126: OrdinaryJointNative_3_offset
+123/134 Test #126: OrdinaryJointNative_3_offset .....................   Passed    0.02 sec
+        Start 127: OrdinaryJointNative_3_scaled
+124/134 Test #127: OrdinaryJointNative_3_scaled .....................   Passed    0.02 sec
+        Start 128: OrdinaryJointNative_3_preprocess_off
+125/134 Test #128: OrdinaryJointNative_3_preprocess_off .............   Passed    0.02 sec
+        Start 129: OrdinaryJointNative_3_free
+126/134 Test #129: OrdinaryJointNative_3_free .......................   Passed    0.02 sec
+        Start 130: OrdinaryJointNative_3_forces
+127/134 Test #130: OrdinaryJointNative_3_forces .....................   Passed    0.02 sec
+        Start 131: OrdinaryJointNative_3_damping
+128/134 Test #131: OrdinaryJointNative_3_damping ....................   Passed    0.02 sec
+        Start 132: OrdinaryJointNative_3_speed_cap
+129/134 Test #132: OrdinaryJointNative_3_speed_cap ..................   Passed    0.02 sec
+        Start 133: OrdinaryJointNative_2_locked
+130/134 Test #133: OrdinaryJointNative_2_locked .....................   Passed    0.02 sec
+        Start 134: OrdinaryJointNative_3_locked
+131/134 Test #134: OrdinaryJointNative_3_locked .....................   Passed    0.02 sec
+        Start 135: OrdinaryJointNative_2_drive
+132/134 Test #135: OrdinaryJointNative_2_drive ......................   Passed    0.02 sec
+        Start 136: OrdinaryJointNative_2_freespin
+133/134 Test #136: OrdinaryJointNative_2_freespin ...................   Passed    0.03 sec
+        Start 137: OrdinaryJointNative_2_impulse
+134/134 Test #137: OrdinaryJointNative_2_impulse ....................   Passed    0.02 sec
+
+99% tests passed, 2 tests failed out of 134
+
+Total Test time (real) =   2.02 sec
+
+The following tests FAILED:
+	 93 - OrdinaryJointNative_0_offset (Failed)
+	 98 - OrdinaryJointNative_0_damping (Failed)

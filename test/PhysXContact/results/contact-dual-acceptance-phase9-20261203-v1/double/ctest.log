@@ -1,0 +1,1915 @@
+UpdateCTestConfiguration  from :/home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/DartConfiguration.tcl
+Test project /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+        Start   1: Test_Collision_PASS
+
+1: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/collision/Test_Collision
+1: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/collision
+1: Test timeout computed to be: 10000000
+1: [==========] Running 5 tests from 1 test case.
+1: [----------] Global test environment set-up.
+1: [----------] 5 tests from BulletCollisionTest
+1: [ RUN      ] BulletCollisionTest.GjkMPRSphereSphereDistance
+1: [       OK ] BulletCollisionTest.GjkMPRSphereSphereDistance (2 ms)
+1: [ RUN      ] BulletCollisionTest.GjkEpaSphereSphereDistance
+1: [       OK ] BulletCollisionTest.GjkEpaSphereSphereDistance (1 ms)
+1: [ RUN      ] BulletCollisionTest.GjkEpaSphereSphereRadiusNotFullMarginDistance
+1: [       OK ] BulletCollisionTest.GjkEpaSphereSphereRadiusNotFullMarginDistance (16 ms)
+1: [ RUN      ] BulletCollisionTest.AnalyticSphereSphereDistance
+1: [       OK ] BulletCollisionTest.AnalyticSphereSphereDistance (1 ms)
+1: [ RUN      ] BulletCollisionTest.Heightfield_ProcessAllTriangles_FiltersByUpAxis
+1: [       OK ] BulletCollisionTest.Heightfield_ProcessAllTriangles_FiltersByUpAxis (0 ms)
+1: [----------] 5 tests from BulletCollisionTest (20 ms total)
+1: 
+1: [----------] Global test environment tear-down
+1: [==========] 5 tests from 1 test case ran. (20 ms total)
+1: [  PASSED  ] 5 tests.
+  1/208 Test   #1: Test_Collision_PASS ...................................   Passed    0.02 sec
+test 3
+        Start   3: Test_BulletDynamics_PASS
+
+3: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/BulletDynamics/pendulum/Test_BulletDynamics
+3: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/BulletDynamics/pendulum
+3: Test timeout computed to be: 10000000
+3: [==========] Running 1 test from 1 test case.
+3: [----------] Global test environment set-up.
+3: [----------] 1 test from BulletDynamicsTest
+3: [ RUN      ] BulletDynamicsTest.pendulum
+3: [       OK ] BulletDynamicsTest.pendulum (9 ms)
+3: [----------] 1 test from BulletDynamicsTest (9 ms total)
+3: 
+3: [----------] Global test environment tear-down
+3: [==========] 1 test from 1 test case ran. (9 ms total)
+3: [  PASSED  ] 1 test.
+  2/208 Test   #3: Test_BulletDynamics_PASS ..............................   Passed    0.01 sec
+test 4
+        Start   4: ConstraintInterface_math
+
+4: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface/Test_ConstraintInterface "math"
+4: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface
+4: Test timeout computed to be: 10000000
+4: PASS math (double)
+  3/208 Test   #4: ConstraintInterface_math ..............................   Passed    0.00 sec
+test 5
+        Start   5: ConstraintInterface_snapshot
+
+5: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface/Test_ConstraintInterface "snapshot"
+5: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface
+5: Test timeout computed to be: 10000000
+5: PASS snapshot (double)
+  4/208 Test   #5: ConstraintInterface_snapshot ..........................   Passed    0.00 sec
+test 6
+        Start   6: ConstraintInterface_graph
+
+6: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface/Test_ConstraintInterface "graph"
+6: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface
+6: Test timeout computed to be: 10000000
+6: PASS graph (double)
+  5/208 Test   #6: ConstraintInterface_graph .............................   Passed    0.00 sec
+test 7
+        Start   7: ConstraintInterface_rigid_rows
+
+7: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface/Test_ConstraintInterface "rigid_rows"
+7: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface
+7: Test timeout computed to be: 10000000
+7: PASS rigid_rows (double)
+  6/208 Test   #7: ConstraintInterface_rigid_rows ........................   Passed    0.00 sec
+test 8
+        Start   8: ConstraintInterface_rigid_world
+
+8: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface/Test_ConstraintInterface "rigid_world"
+8: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface
+8: Test timeout computed to be: 10000000
+8: PASS rigid_world (double)
+  7/208 Test   #8: ConstraintInterface_rigid_world .......................   Passed    0.01 sec
+test 9
+        Start   9: ConstraintInterface_multibody_world
+
+9: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface/Test_ConstraintInterface "multibody_world"
+9: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface
+9: Test timeout computed to be: 10000000
+9: PASS multibody_world (double)
+  8/208 Test   #9: ConstraintInterface_multibody_world ...................   Passed    0.01 sec
+test 10
+        Start  10: ConstraintInterface_rejected
+
+10: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface/Test_ConstraintInterface "rejected"
+10: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface
+10: Test timeout computed to be: 10000000
+10: PASS rejected (double)
+  9/208 Test  #10: ConstraintInterface_rejected ..........................   Passed    0.00 sec
+test 11
+        Start  11: ConstraintInterface_element
+
+11: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface/Test_ConstraintInterface "element"
+11: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/ConstraintInterface
+11: Test timeout computed to be: 10000000
+11: PASS element (double)
+ 10/208 Test  #11: ConstraintInterface_element ...........................   Passed    0.00 sec
+test 12
+        Start  12: DistanceConstraint_rows
+
+12: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "rows"
+12: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+12: Test timeout computed to be: 10000000
+12: PASS rows (double)
+ 11/208 Test  #12: DistanceConstraint_rows ...............................   Passed    0.00 sec
+test 13
+        Start  13: DistanceConstraint_rigid
+
+13: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "rigid"
+13: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+13: Test timeout computed to be: 10000000
+13: PASS rigid (double)
+ 12/208 Test  #13: DistanceConstraint_rigid ..............................   Passed    0.01 sec
+test 14
+        Start  14: DistanceConstraint_rigid_modes
+
+14: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "rigid_modes"
+14: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+14: Test timeout computed to be: 10000000
+14: PASS rigid_modes (double)
+ 13/208 Test  #14: DistanceConstraint_rigid_modes ........................   Passed    0.01 sec
+test 15
+        Start  15: DistanceConstraint_rigid_offset
+
+15: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "rigid_offset"
+15: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+15: Test timeout computed to be: 10000000
+15: PASS rigid_offset (double)
+ 14/208 Test  #15: DistanceConstraint_rigid_offset .......................   Passed    0.01 sec
+test 16
+        Start  16: DistanceConstraint_rigid_equal
+
+16: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "rigid_equal"
+16: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+16: Test timeout computed to be: 10000000
+16: PASS rigid_equal (double)
+ 15/208 Test  #16: DistanceConstraint_rigid_equal ........................   Passed    0.01 sec
+test 17
+        Start  17: DistanceConstraint_spring
+
+17: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "spring"
+17: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+17: Test timeout computed to be: 10000000
+17: PASS spring (double)
+ 16/208 Test  #17: DistanceConstraint_spring .............................   Passed    0.01 sec
+test 18
+        Start  18: DistanceConstraint_break_scale
+
+18: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "break_scale"
+18: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+18: Test timeout computed to be: 10000000
+18: PASS break_scale (double)
+ 17/208 Test  #18: DistanceConstraint_break_scale ........................   Passed    0.01 sec
+test 19
+        Start  19: DistanceConstraint_zero_response
+
+19: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "zero_response"
+19: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+19: Test timeout computed to be: 10000000
+19: PASS zero_response (double)
+ 18/208 Test  #19: DistanceConstraint_zero_response ......................   Passed    0.01 sec
+test 20
+        Start  20: DistanceConstraint_multibody
+
+20: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "multibody"
+20: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+20: Test timeout computed to be: 10000000
+20: PASS multibody (double)
+ 19/208 Test  #20: DistanceConstraint_multibody ..........................   Passed    0.01 sec
+test 21
+        Start  21: DistanceConstraint_multibody_link
+
+21: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "multibody_link"
+21: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+21: Test timeout computed to be: 10000000
+21: PASS multibody_link (double)
+ 20/208 Test  #21: DistanceConstraint_multibody_link .....................   Passed    0.01 sec
+test 22
+        Start  22: DistanceConstraint_multibody_mixed
+
+22: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "multibody_mixed"
+22: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+22: Test timeout computed to be: 10000000
+22: PASS multibody_mixed (double)
+ 21/208 Test  #22: DistanceConstraint_multibody_mixed ....................   Passed    0.01 sec
+test 23
+        Start  23: DistanceConstraint_multibody_same_tree
+
+23: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "multibody_same_tree"
+23: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+23: Test timeout computed to be: 10000000
+23: PASS multibody_same_tree (double)
+ 22/208 Test  #23: DistanceConstraint_multibody_same_tree ................   Passed    0.01 sec
+test 24
+        Start  24: DistanceConstraint_factory
+
+24: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "factory"
+24: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+24: Test timeout computed to be: 10000000
+24: PASS factory (double)
+ 23/208 Test  #24: DistanceConstraint_factory ............................   Passed    0.01 sec
+test 25
+        Start  25: DistanceConstraint_factory_pair
+
+25: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "factory_pair"
+25: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+25: Test timeout computed to be: 10000000
+25: PASS factory_pair (double)
+ 24/208 Test  #25: DistanceConstraint_factory_pair .......................   Passed    0.01 sec
+test 26
+        Start  26: DistanceConstraint_factory_mixed
+
+26: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "factory_mixed"
+26: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+26: Test timeout computed to be: 10000000
+26: PASS factory_mixed (double)
+ 25/208 Test  #26: DistanceConstraint_factory_mixed ......................   Passed    0.01 sec
+test 27
+        Start  27: DistanceConstraint_factory_multibody_lifecycle
+
+27: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "factory_multibody_lifecycle"
+27: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+27: Test timeout computed to be: 10000000
+27: PASS factory_multibody_lifecycle (double)
+ 26/208 Test  #27: DistanceConstraint_factory_multibody_lifecycle ........   Passed    0.01 sec
+test 28
+        Start  28: DistanceConstraint_graph
+
+28: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "graph"
+28: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+28: Test timeout computed to be: 10000000
+28: PASS graph (double)
+ 27/208 Test  #28: DistanceConstraint_graph ..............................   Passed    0.01 sec
+test 29
+        Start  29: DistanceConstraint_invalid
+
+29: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint/Test_DistanceConstraint "invalid"
+29: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/DistanceConstraint
+29: Test timeout computed to be: 10000000
+29: PASS invalid (double)
+ 28/208 Test  #29: DistanceConstraint_invalid ............................   Passed    0.01 sec
+test 30
+        Start  30: PhysXFixedConstraint_rows
+
+30: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "rows"
+30: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+30: Test timeout computed to be: 10000000
+30: PASS rows (double)
+ 29/208 Test  #30: PhysXFixedConstraint_rows .............................   Passed    0.00 sec
+test 31
+        Start  31: PhysXFixedConstraint_rigid
+
+31: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "rigid"
+31: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+31: Test timeout computed to be: 10000000
+31: PASS rigid (double)
+ 30/208 Test  #31: PhysXFixedConstraint_rigid ............................   Passed    0.01 sec
+test 32
+        Start  32: PhysXFixedConstraint_rigid_pair_and_break
+
+32: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "rigid_pair_and_break"
+32: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+32: Test timeout computed to be: 10000000
+32: PASS rigid_pair_and_break (double)
+ 31/208 Test  #32: PhysXFixedConstraint_rigid_pair_and_break .............   Passed    0.01 sec
+test 33
+        Start  33: PhysXFixedConstraint_rigid_offset
+
+33: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "rigid_offset"
+33: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+33: Test timeout computed to be: 10000000
+33: PASS rigid_offset (double)
+ 32/208 Test  #33: PhysXFixedConstraint_rigid_offset .....................   Passed    0.01 sec
+test 34
+        Start  34: PhysXFixedConstraint_rigid_residual
+
+34: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "rigid_residual"
+34: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+34: Test timeout computed to be: 10000000
+34: PASS rigid_residual (double)
+ 33/208 Test  #34: PhysXFixedConstraint_rigid_residual ...................   Passed    0.01 sec
+test 35
+        Start  35: PhysXFixedConstraint_angular_break
+
+35: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "angular_break"
+35: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+35: Test timeout computed to be: 10000000
+35: PASS angular_break (double)
+ 34/208 Test  #35: PhysXFixedConstraint_angular_break ....................   Passed    0.01 sec
+test 36
+        Start  36: PhysXFixedConstraint_multibody_world
+
+36: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "multibody_world"
+36: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+36: Test timeout computed to be: 10000000
+36: PASS multibody_world (double)
+ 35/208 Test  #36: PhysXFixedConstraint_multibody_world ..................   Passed    0.01 sec
+test 37
+        Start  37: PhysXFixedConstraint_multibody_mixed
+
+37: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "multibody_mixed"
+37: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+37: Test timeout computed to be: 10000000
+37: PASS multibody_mixed (double)
+ 36/208 Test  #37: PhysXFixedConstraint_multibody_mixed ..................   Passed    0.01 sec
+test 38
+        Start  38: PhysXFixedConstraint_multibody_cross_tree
+
+38: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "multibody_cross_tree"
+38: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+38: Test timeout computed to be: 10000000
+38: PASS multibody_cross_tree (double)
+ 37/208 Test  #38: PhysXFixedConstraint_multibody_cross_tree .............   Passed    0.01 sec
+test 39
+        Start  39: PhysXFixedConstraint_multibody_link
+
+39: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "multibody_link"
+39: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+39: Test timeout computed to be: 10000000
+39: PASS multibody_link (double)
+ 38/208 Test  #39: PhysXFixedConstraint_multibody_link ...................   Passed    0.01 sec
+test 40
+        Start  40: PhysXFixedConstraint_multibody_same_tree
+
+40: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "multibody_same_tree"
+40: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+40: Test timeout computed to be: 10000000
+40: PASS multibody_same_tree (double)
+ 39/208 Test  #40: PhysXFixedConstraint_multibody_same_tree ..............   Passed    0.01 sec
+test 41
+        Start  41: PhysXFixedConstraint_multibody_scale_break
+
+41: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "multibody_scale_break"
+41: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+41: Test timeout computed to be: 10000000
+41: PASS multibody_scale_break (double)
+ 40/208 Test  #41: PhysXFixedConstraint_multibody_scale_break ............   Passed    0.01 sec
+test 42
+        Start  42: PhysXFixedConstraint_factory
+
+42: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "factory"
+42: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+42: Test timeout computed to be: 10000000
+42: PASS factory (double)
+ 41/208 Test  #42: PhysXFixedConstraint_factory ..........................   Passed    0.01 sec
+test 43
+        Start  43: PhysXFixedConstraint_factory_multibody
+
+43: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "factory_multibody"
+43: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+43: Test timeout computed to be: 10000000
+43: PASS factory_multibody (double)
+ 42/208 Test  #43: PhysXFixedConstraint_factory_multibody ................   Passed    0.01 sec
+test 44
+        Start  44: PhysXFixedConstraint_invalid
+
+44: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint/Test_PhysXFixedConstraint "invalid"
+44: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXFixedConstraint
+44: Test timeout computed to be: 10000000
+44: PASS invalid (double)
+ 43/208 Test  #44: PhysXFixedConstraint_invalid ..........................   Passed    0.01 sec
+test 45
+        Start  45: PhysXRevoluteConstraint_rows
+
+45: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rows"
+45: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+45: Test timeout computed to be: 10000000
+45: PASS rows (double)
+ 44/208 Test  #45: PhysXRevoluteConstraint_rows ..........................   Passed    0.00 sec
+test 46
+        Start  46: PhysXRevoluteConstraint_limit_rows
+
+46: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "limit_rows"
+46: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+46: Test timeout computed to be: 10000000
+46: PASS limit_rows (double)
+ 45/208 Test  #46: PhysXRevoluteConstraint_limit_rows ....................   Passed    0.00 sec
+test 47
+        Start  47: PhysXRevoluteConstraint_coefficients
+
+47: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "coefficients"
+47: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+47: Test timeout computed to be: 10000000
+47: PASS coefficients (double)
+ 46/208 Test  #47: PhysXRevoluteConstraint_coefficients ..................   Passed    0.00 sec
+test 48
+        Start  48: PhysXRevoluteConstraint_rigid_free
+
+48: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_free"
+48: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+48: Test timeout computed to be: 10000000
+48: PASS rigid_free (double)
+ 47/208 Test  #48: PhysXRevoluteConstraint_rigid_free ....................   Passed    0.01 sec
+test 49
+        Start  49: PhysXRevoluteConstraint_rigid_upper
+
+49: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_upper"
+49: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+49: Test timeout computed to be: 10000000
+49: PASS rigid_upper (double)
+ 48/208 Test  #49: PhysXRevoluteConstraint_rigid_upper ...................   Passed    0.01 sec
+test 50
+        Start  50: PhysXRevoluteConstraint_rigid_lower
+
+50: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_lower"
+50: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+50: Test timeout computed to be: 10000000
+50: PASS rigid_lower (double)
+ 49/208 Test  #50: PhysXRevoluteConstraint_rigid_lower ...................   Passed    0.01 sec
+test 51
+        Start  51: PhysXRevoluteConstraint_rigid_soft
+
+51: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_soft"
+51: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+51: Test timeout computed to be: 10000000
+51: PASS rigid_soft (double)
+ 50/208 Test  #51: PhysXRevoluteConstraint_rigid_soft ....................   Passed    0.01 sec
+test 52
+        Start  52: PhysXRevoluteConstraint_rigid_drive
+
+52: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_drive"
+52: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+52: Test timeout computed to be: 10000000
+52: PASS rigid_drive (double)
+ 51/208 Test  #52: PhysXRevoluteConstraint_rigid_drive ...................   Passed    0.01 sec
+test 53
+        Start  53: PhysXRevoluteConstraint_rigid_pair
+
+53: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_pair"
+53: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+53: Test timeout computed to be: 10000000
+53: PASS rigid_pair (double)
+ 52/208 Test  #53: PhysXRevoluteConstraint_rigid_pair ....................   Passed    0.01 sec
+test 54
+        Start  54: PhysXRevoluteConstraint_rigid_break
+
+54: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "rigid_break"
+54: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+54: Test timeout computed to be: 10000000
+54: PASS rigid_break (double)
+ 53/208 Test  #54: PhysXRevoluteConstraint_rigid_break ...................   Passed    0.01 sec
+test 55
+        Start  55: PhysXRevoluteConstraint_extended_limits
+
+55: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "extended_limits"
+55: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+55: Test timeout computed to be: 10000000
+55: PASS extended_limits (double)
+ 54/208 Test  #55: PhysXRevoluteConstraint_extended_limits ...............   Passed    0.01 sec
+test 56
+        Start  56: PhysXRevoluteConstraint_drive_units
+
+56: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "drive_units"
+56: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+56: Test timeout computed to be: 10000000
+56: PASS drive_units (double)
+ 55/208 Test  #56: PhysXRevoluteConstraint_drive_units ...................   Passed    0.01 sec
+test 57
+        Start  57: PhysXRevoluteConstraint_multibody_world
+
+57: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "multibody_world"
+57: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+57: Test timeout computed to be: 10000000
+57: PASS multibody_world (double)
+ 56/208 Test  #57: PhysXRevoluteConstraint_multibody_world ...............   Passed    0.01 sec
+test 58
+        Start  58: PhysXRevoluteConstraint_multibody_drive
+
+58: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "multibody_drive"
+58: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+58: Test timeout computed to be: 10000000
+58: PASS multibody_drive (double)
+ 57/208 Test  #58: PhysXRevoluteConstraint_multibody_drive ...............   Passed    0.01 sec
+test 59
+        Start  59: PhysXRevoluteConstraint_multibody_limit
+
+59: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "multibody_limit"
+59: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+59: Test timeout computed to be: 10000000
+59: PASS multibody_limit (double)
+ 58/208 Test  #59: PhysXRevoluteConstraint_multibody_limit ...............   Passed    0.01 sec
+test 60
+        Start  60: PhysXRevoluteConstraint_multibody_mixed
+
+60: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "multibody_mixed"
+60: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+60: Test timeout computed to be: 10000000
+60: PASS multibody_mixed (double)
+ 59/208 Test  #60: PhysXRevoluteConstraint_multibody_mixed ...............   Passed    0.01 sec
+test 61
+        Start  61: PhysXRevoluteConstraint_multibody_cross_tree
+
+61: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "multibody_cross_tree"
+61: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+61: Test timeout computed to be: 10000000
+61: PASS multibody_cross_tree (double)
+ 60/208 Test  #61: PhysXRevoluteConstraint_multibody_cross_tree ..........   Passed    0.01 sec
+test 62
+        Start  62: PhysXRevoluteConstraint_multibody_same_tree
+
+62: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "multibody_same_tree"
+62: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+62: Test timeout computed to be: 10000000
+62: PASS multibody_same_tree (double)
+ 61/208 Test  #62: PhysXRevoluteConstraint_multibody_same_tree ...........   Passed    0.01 sec
+test 63
+        Start  63: PhysXRevoluteConstraint_factory
+
+63: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "factory"
+63: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+63: Test timeout computed to be: 10000000
+63: PASS factory (double)
+ 62/208 Test  #63: PhysXRevoluteConstraint_factory .......................   Passed    0.01 sec
+test 64
+        Start  64: PhysXRevoluteConstraint_invalid
+
+64: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXRevoluteConstraint "invalid"
+64: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+64: Test timeout computed to be: 10000000
+64: PASS invalid (double)
+ 63/208 Test  #64: PhysXRevoluteConstraint_invalid .......................   Passed    0.01 sec
+test 65
+        Start  65: PhysXTgsWorld_hinge_limit
+
+65: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "hinge_limit"
+65: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+65: Test timeout computed to be: 10000000
+65: hinge_limit omega=0 angle=0.52469513
+ 64/208 Test  #65: PhysXTgsWorld_hinge_limit .............................   Passed    0.01 sec
+test 66
+        Start  66: PhysXTgsWorld_hinge_drive
+
+66: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "hinge_drive"
+66: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+66: Test timeout computed to be: 10000000
+ 65/208 Test  #66: PhysXTgsWorld_hinge_drive .............................   Passed    0.01 sec
+test 67
+        Start  67: PhysXTgsWorld_hinge_soft_limit
+
+67: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "hinge_soft_limit"
+67: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+67: Test timeout computed to be: 10000000
+ 66/208 Test  #67: PhysXTgsWorld_hinge_soft_limit ........................   Passed    0.01 sec
+test 68
+        Start  68: PhysXTgsWorld_hinge_restitution
+
+68: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "hinge_restitution"
+68: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+68: Test timeout computed to be: 10000000
+ 67/208 Test  #68: PhysXTgsWorld_hinge_restitution .......................   Passed    0.01 sec
+test 69
+        Start  69: PhysXTgsWorld_hinge_free_spin
+
+69: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "hinge_free_spin"
+69: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+69: Test timeout computed to be: 10000000
+ 68/208 Test  #69: PhysXTgsWorld_hinge_free_spin .........................   Passed    0.01 sec
+test 70
+        Start  70: PhysXTgsWorld_mixed_categories
+
+70: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "mixed_categories"
+70: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+70: Test timeout computed to be: 10000000
+70: mixed_tgs arm_y=0.00054207636 tool_y=0.034708125 arm_vy=0.022281636 tool_vy=1.4270157 rows=12
+ 69/208 Test  #70: PhysXTgsWorld_mixed_categories ........................   Passed    0.01 sec
+test 71
+        Start  71: PhysXTgsWorld_active_distance_fixed
+
+71: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "active_distance_fixed"
+71: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+71: Test timeout computed to be: 10000000
+ 70/208 Test  #71: PhysXTgsWorld_active_distance_fixed ...................   Passed    0.01 sec
+test 72
+        Start  72: PhysXTgsWorld_native_reference_scenes
+
+72: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "native_reference_scenes"
+72: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+72: Test timeout computed to be: 10000000
+72: ported_tgs_drive angular_x=2 angle=0.2
+72: ported_tgs_limit angle=0.25 angular_x=-2.3991898e-17
+ 71/208 Test  #72: PhysXTgsWorld_native_reference_scenes .................   Passed    0.01 sec
+test 73
+        Start  73: PhysXTgsWorld_unsupported_paths
+
+73: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "unsupported_paths"
+73: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+73: Test timeout computed to be: 10000000
+ 72/208 Test  #73: PhysXTgsWorld_unsupported_paths .......................   Passed    0.01 sec
+test 74
+        Start  74: PhysXTgsWorld_selectable_backend
+
+74: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_PhysXTgsWorld "selectable_backend"
+74: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+74: Test timeout computed to be: 10000000
+ 73/208 Test  #74: PhysXTgsWorld_selectable_backend ......................   Passed    0.01 sec
+test 75
+        Start  75: HybridArmPush_hybrid
+
+75: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_HybridArmPush "hybrid"
+75: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+75: Test timeout computed to be: 10000000
+75: hybrid frames=360 first_contact=0 contact_frames=25 box_start=(1.52,0.18,0.58) box_end=(2.06043,0.17999,0.405288) horizontal_displacement=0.567973 max_camera_error=0.00390346 max_abs_hinge_angle=0.8 max_bullet_contact_rows=4
+ 74/208 Test  #75: HybridArmPush_hybrid ..................................   Passed    0.02 sec
+test 76
+        Start  76: HybridArmPush_bullet
+
+76: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint/Test_HybridArmPush "bullet"
+76: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXRevoluteConstraint
+76: Test timeout computed to be: 10000000
+76: bullet frames=360 first_contact=0 contact_frames=25 box_start=(1.52,0.18,0.58) box_end=(2.0425,0.18,0.421145) horizontal_displacement=0.546113 max_camera_error=0.00039333 max_abs_hinge_angle=0.8 max_bullet_contact_rows=0
+ 75/208 Test  #76: HybridArmPush_bullet ..................................   Passed    0.01 sec
+test 77
+        Start  77: PhysXPrismaticConstraint_rows
+
+77: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_PhysXPrismaticConstraint "rows"
+77: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+77: Test timeout computed to be: 10000000
+77: PASS rows
+ 76/208 Test  #77: PhysXPrismaticConstraint_rows .........................   Passed    0.00 sec
+test 78
+        Start  78: PhysXPrismaticConstraint_world
+
+78: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_PhysXPrismaticConstraint "world"
+78: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+78: Test timeout computed to be: 10000000
+78: PASS world
+ 77/208 Test  #78: PhysXPrismaticConstraint_world ........................   Passed    0.01 sec
+test 79
+        Start  79: PhysXPrismaticConstraint_soft_lock
+
+79: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_PhysXPrismaticConstraint "soft_lock"
+79: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+79: Test timeout computed to be: 10000000
+79: PASS soft_lock
+ 78/208 Test  #79: PhysXPrismaticConstraint_soft_lock ....................   Passed    0.01 sec
+test 80
+        Start  80: PhysXPrismaticConstraint_metadata
+
+80: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_PhysXPrismaticConstraint "metadata"
+80: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+80: Test timeout computed to be: 10000000
+80: PASS metadata
+ 79/208 Test  #80: PhysXPrismaticConstraint_metadata .....................   Passed    0.01 sec
+test 81
+        Start  81: PhysXPrismaticConstraint_coupled
+
+81: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_PhysXPrismaticConstraint "coupled"
+81: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+81: Test timeout computed to be: 10000000
+81: PASS coupled
+ 80/208 Test  #81: PhysXPrismaticConstraint_coupled ......................   Passed    0.03 sec
+test 82
+        Start  82: OrdinaryJointTgs_metadata
+
+82: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "metadata"
+82: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+82: Test timeout computed to be: 10000000
+ 81/208 Test  #82: OrdinaryJointTgs_metadata .............................   Passed    0.01 sec
+test 83
+        Start  83: OrdinaryJointTgs_mixed
+
+83: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "mixed"
+83: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+83: Test timeout computed to be: 10000000
+ 82/208 Test  #83: OrdinaryJointTgs_mixed ................................   Passed    0.04 sec
+test 84
+        Start  84: OrdinaryJointTgs_kinematic
+
+84: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "kinematic"
+84: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+84: Test timeout computed to be: 10000000
+ 83/208 Test  #84: OrdinaryJointTgs_kinematic ............................   Passed    0.01 sec
+test 85
+        Start  85: OrdinaryJointTgs_failure
+
+85: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "failure"
+85: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+85: Test timeout computed to be: 10000000
+ 84/208 Test  #85: OrdinaryJointTgs_failure ..............................   Passed    0.01 sec
+test 86
+        Start  86: OrdinaryJointTgs_feedback
+
+86: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "feedback"
+86: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+86: Test timeout computed to be: 10000000
+ 85/208 Test  #86: OrdinaryJointTgs_feedback .............................   Passed    0.01 sec
+test 87
+        Start  87: OrdinaryJointTgs_archive
+
+87: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "archive"
+87: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+87: Test timeout computed to be: 10000000
+ 86/208 Test  #87: OrdinaryJointTgs_archive ..............................   Passed    0.02 sec
+test 88
+        Start  88: OrdinaryJointTgs_extension
+
+88: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "extension"
+88: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+88: Test timeout computed to be: 10000000
+ 87/208 Test  #88: OrdinaryJointTgs_extension ............................   Passed    0.01 sec
+test 89
+        Start  89: OrdinaryJointTgs_sleeping
+
+89: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "sleeping"
+89: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+89: Test timeout computed to be: 10000000
+ 88/208 Test  #89: OrdinaryJointTgs_sleeping .............................   Passed    0.01 sec
+test 90
+        Start  90: OrdinaryJointTgs_zero_response_spring
+
+90: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "zero_response_spring"
+90: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+90: Test timeout computed to be: 10000000
+ 89/208 Test  #90: OrdinaryJointTgs_zero_response_spring .................   Passed    0.01 sec
+test 91
+        Start  91: OrdinaryJointTgs_wake_chain
+
+91: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "wake_chain"
+91: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+91: Test timeout computed to be: 10000000
+ 90/208 Test  #91: OrdinaryJointTgs_wake_chain ...........................   Passed    0.01 sec
+test 92
+        Start  92: OrdinaryJointTgs_collision_lifecycle
+
+92: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "collision_lifecycle"
+92: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+92: Test timeout computed to be: 10000000
+ 91/208 Test  #92: OrdinaryJointTgs_collision_lifecycle ..................   Passed    0.01 sec
+test 93
+        Start  93: OrdinaryJointTgs_spherical_rows
+
+93: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "spherical_rows"
+93: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+93: Test timeout computed to be: 10000000
+ 92/208 Test  #93: OrdinaryJointTgs_spherical_rows .......................   Passed    0.01 sec
+test 94
+        Start  94: OrdinaryJointTgs_five_joint_world
+
+94: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "five_joint_world"
+94: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+94: Test timeout computed to be: 10000000
+ 93/208 Test  #94: OrdinaryJointTgs_five_joint_world .....................   Passed    0.02 sec
+test 95
+        Start  95: OrdinaryJointTgs_spherical_break
+
+95: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "spherical_break"
+95: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+95: Test timeout computed to be: 10000000
+ 94/208 Test  #95: OrdinaryJointTgs_spherical_break ......................   Passed    0.01 sec
+test 96
+        Start  96: OrdinaryJointTgs_d6_rows
+
+96: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "d6_rows"
+96: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+96: Test timeout computed to be: 10000000
+ 95/208 Test  #96: OrdinaryJointTgs_d6_rows ..............................   Passed    0.01 sec
+test 97
+        Start  97: OrdinaryJointTgs_eight_joint_world
+
+97: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "eight_joint_world"
+97: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+97: Test timeout computed to be: 10000000
+ 96/208 Test  #97: OrdinaryJointTgs_eight_joint_world ....................   Passed    0.02 sec
+test 98
+        Start  98: OrdinaryJointTgs_coupling_archive
+
+98: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "coupling_archive"
+98: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+98: Test timeout computed to be: 10000000
+ 97/208 Test  #98: OrdinaryJointTgs_coupling_archive .....................   Passed    0.02 sec
+test 99
+        Start  99: OrdinaryJointTgs_rack_phase_and_references
+
+99: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointTgs "rack_phase_and_references"
+99: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXPrismaticConstraint
+99: Test timeout computed to be: 10000000
+ 98/208 Test  #99: OrdinaryJointTgs_rack_phase_and_references ............   Passed    0.01 sec
+test 100
+        Start 100: PhysXArticulationState_topology
+
+100: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationState "topology"
+100: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+100: Test timeout computed to be: 10000000
+ 99/208 Test #100: PhysXArticulationState_topology .......................   Passed    0.00 sec
+test 101
+        Start 101: PhysXArticulationState_kinematics
+
+101: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationState "kinematics"
+101: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+101: Test timeout computed to be: 10000000
+100/208 Test #101: PhysXArticulationState_kinematics .....................   Passed    0.00 sec
+test 102
+        Start 102: PhysXArticulationState_motion
+
+102: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationState "motion"
+102: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+102: Test timeout computed to be: 10000000
+101/208 Test #102: PhysXArticulationState_motion .........................   Passed    0.00 sec
+test 103
+        Start 103: PhysXArticulationState_validation
+
+103: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationState "validation"
+103: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+103: Test timeout computed to be: 10000000
+102/208 Test #103: PhysXArticulationState_validation .....................   Passed    0.00 sec
+test 104
+        Start 104: PhysXArticulationState_archive
+
+104: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationState "archive"
+104: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+104: Test timeout computed to be: 10000000
+103/208 Test #104: PhysXArticulationState_archive ........................   Passed    0.00 sec
+test 105
+        Start 105: PhysXArticulationTgs_response
+
+105: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationTgs "response"
+105: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+105: Test timeout computed to be: 10000000
+104/208 Test #105: PhysXArticulationTgs_response .........................   Passed    0.00 sec
+test 106
+        Start 106: PhysXArticulationTgs_force_timing
+
+106: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationTgs "force_timing"
+106: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+106: Test timeout computed to be: 10000000
+105/208 Test #106: PhysXArticulationTgs_force_timing .....................   Passed    0.00 sec
+test 107
+        Start 107: PhysXArticulationTgs_floating_base
+
+107: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationTgs "floating_base"
+107: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+107: Test timeout computed to be: 10000000
+106/208 Test #107: PhysXArticulationTgs_floating_base ....................   Passed    0.00 sec
+test 108
+        Start 108: PhysXArticulationTgs_momentum
+
+108: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationTgs "momentum"
+108: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+108: Test timeout computed to be: 10000000
+107/208 Test #108: PhysXArticulationTgs_momentum .........................   Passed    0.00 sec
+test 109
+        Start 109: PhysXArticulationTgs_phases
+
+109: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationTgs "phases"
+109: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+109: Test timeout computed to be: 10000000
+108/208 Test #109: PhysXArticulationTgs_phases ...........................   Passed    0.00 sec
+test 110
+        Start 110: PhysXArticulationTgs_validation
+
+110: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationTgs "validation"
+110: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+110: Test timeout computed to be: 10000000
+109/208 Test #110: PhysXArticulationTgs_validation .......................   Passed    0.00 sec
+test 111
+        Start 111: PhysXArticulationTgs_restore
+
+111: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationTgs "restore"
+111: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+111: Test timeout computed to be: 10000000
+110/208 Test #111: PhysXArticulationTgs_restore ..........................   Passed    0.00 sec
+test 112
+        Start 112: PhysXArticulationHybrid_rigid_joint_warmstart
+
+112: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationHybrid "rigid_joint_warmstart"
+112: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+112: Test timeout computed to be: 10000000
+112: armature_effective_mass=10 first_impulse=10 reversed_velocity=-2
+111/208 Test #112: PhysXArticulationHybrid_rigid_joint_warmstart .........   Passed    0.01 sec
+test 113
+        Start 113: PhysXArticulationHybrid_substep_loads
+
+113: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationHybrid "substep_loads"
+113: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+113: Test timeout computed to be: 10000000
+113: position_substeps=4 bullet_sweeps=7 first_q=0.000520833 second_velocity=0.0833333
+112/208 Test #113: PhysXArticulationHybrid_substep_loads .................   Passed    0.01 sec
+test 114
+        Start 114: PhysXArticulationHybrid_different_tree_schedules
+
+114: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationHybrid "different_tree_schedules"
+114: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+114: Test timeout computed to be: 10000000
+114: fast_q=0.000208333 slow_q=0.000520833 shared_velocity=0.05
+113/208 Test #114: PhysXArticulationHybrid_different_tree_schedules ......   Passed    0.01 sec
+test 115
+        Start 115: PhysXArticulationHybrid_same_tree_row
+
+115: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationHybrid "same_tree_row"
+115: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+115: Test timeout computed to be: 10000000
+115: same_tree_impulse=2.4 tree_momentum=11
+114/208 Test #115: PhysXArticulationHybrid_same_tree_row .................   Passed    0.01 sec
+test 116
+        Start 116: PhysXArticulationHybrid_locked_rigid_axis
+
+116: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationHybrid "locked_rigid_axis"
+116: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+116: Test timeout computed to be: 10000000
+116: locked_rigid_axis_joint_impulse=12 locked_rigid_axis_contact_impulse=12
+115/208 Test #116: PhysXArticulationHybrid_locked_rigid_axis .............   Passed    0.01 sec
+test 117
+        Start 117: PhysXArticulationHybrid_static_kinematic_endpoints
+
+117: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationHybrid "static_kinematic_endpoints"
+117: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+117: Test timeout computed to be: 10000000
+117: static_anchor_impulse=12 kinematic_target_velocity=1.5
+116/208 Test #117: PhysXArticulationHybrid_static_kinematic_endpoints ....   Passed    0.01 sec
+test 118
+        Start 118: PhysXArticulationHybrid_normal_and_friction_contact
+
+118: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationHybrid "normal_and_friction_contact"
+118: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+118: Test timeout computed to be: 10000000
+118: normal_impulse=4.28571 friction_impulse=1.86047 total_linear_momentum=18.0278
+117/208 Test #118: PhysXArticulationHybrid_normal_and_friction_contact ...   Passed    0.01 sec
+test 119
+        Start 119: PhysXArticulationHybrid_same_tree_contact
+
+119: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationHybrid "same_tree_contact"
+119: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+119: Test timeout computed to be: 10000000
+119: same_tree_contact_impulse=2.4 degenerate_tangents=2
+118/208 Test #119: PhysXArticulationHybrid_same_tree_contact .............   Passed    0.01 sec
+test 120
+        Start 120: PhysXArticulationHybrid_native_coexistence
+
+120: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationHybrid "native_coexistence"
+120: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+120: Test timeout computed to be: 10000000
+120: native_multibody_velocity=1 detached_multibody_constraints=2
+119/208 Test #120: PhysXArticulationHybrid_native_coexistence ............   Passed    0.01 sec
+test 121
+        Start 121: PhysXArticulationHybrid_state_and_lifecycle
+
+121: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationHybrid "state_and_lifecycle"
+121: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+121: Test timeout computed to be: 10000000
+121: archive_bytes=2576 standalone_matches_3_world_substeps=1
+120/208 Test #121: PhysXArticulationHybrid_state_and_lifecycle ...........   Passed    0.01 sec
+test 122
+        Start 122: PhysXArticulationHybrid_contact_filtering
+
+122: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationHybrid "contact_filtering"
+122: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+122: Test timeout computed to be: 10000000
+122: filtered_contact_impulses=0 unfiltered_velocity=0.666667
+121/208 Test #122: PhysXArticulationHybrid_contact_filtering .............   Passed    0.01 sec
+test 123
+        Start 123: PhysXArticulationHybrid_internal_rows
+
+123: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationHybrid "internal_rows"
+123: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+123: Test timeout computed to be: 10000000
+123: late_bullet_sweeps=9 stopped_bullet_velocity=5.64503e-06 coupled_driven_velocity=0.0165213
+122/208 Test #123: PhysXArticulationHybrid_internal_rows .................   Passed    0.01 sec
+test 124
+        Start 124: PhysXArticulationHybrid_coupled_rows
+
+124: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationHybrid "coupled_rows"
+124: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+124: Test timeout computed to be: 10000000
+124: mixed_body_speed_mimic=1 plus_fixed_tendon=0.974079 plus_spatial_tendon=0.956935 bullet_sweeps=32 tgs_scheduled_sweeps=7
+123/208 Test #124: PhysXArticulationHybrid_coupled_rows ..................   Passed    0.01 sec
+test 125
+        Start 125: PhysXArticulationRotation_revolute_wrap
+
+125: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationRotation "revolute_wrap"
+125: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+125: Test timeout computed to be: 10000000
+125: wrapped_unwrapped_angle_difference=4*pi, both_signs=1
+124/208 Test #125: PhysXArticulationRotation_revolute_wrap ...............   Passed    0.00 sec
+test 126
+        Start 126: PhysXArticulationRotation_spherical_position
+
+126: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationRotation "spherical_position"
+126: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+126: Test timeout computed to be: 10000000
+126: spherical_active_masks=7 partial_pose_retained=1
+125/208 Test #126: PhysXArticulationRotation_spherical_position ..........   Passed    0.00 sec
+test 127
+        Start 127: PhysXArticulationRotation_joint_inertia
+
+127: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationRotation "joint_inertia"
+127: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+127: Test timeout computed to be: 10000000
+127: analytical_joint_inertia_masks=7
+126/208 Test #127: PhysXArticulationRotation_joint_inertia ...............   Passed    0.00 sec
+test 128
+        Start 128: PhysXArticulationRotation_state_archive
+
+128: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationRotation "state_archive"
+128: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+128: Test timeout computed to be: 10000000
+128: archive_v1_v2_v5=ok links=8 packed_dofs=9 partial_spherical_continuation=ok
+127/208 Test #128: PhysXArticulationRotation_state_archive ...............   Passed    0.01 sec
+test 129
+        Start 129: PhysXArticulationRotation_hybrid_rows
+
+129: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationRotation "hybrid_rows"
+129: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+129: Test timeout computed to be: 10000000
+129: spherical_hybrid_angular_velocities=1,1.6 rigid_velocity=-1.6,0,1
+128/208 Test #129: PhysXArticulationRotation_hybrid_rows .................   Passed    0.01 sec
+test 130
+        Start 130: PhysXArticulationRotation_hybrid_contact
+
+130: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationRotation "hybrid_contact"
+130: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+130: Test timeout computed to be: 10000000
+130: all_three_types_contact_impulse=1.75
+129/208 Test #130: PhysXArticulationRotation_hybrid_contact ..............   Passed    0.01 sec
+test 131
+        Start 131: PhysXArticulationInternal_limits
+
+131: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationInternal "limits"
+131: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+131: Test timeout computed to be: 10000000
+131: predictive_limit_joint_types=4 lower_upper_cases=8
+130/208 Test #131: PhysXArticulationInternal_limits ......................   Passed    0.00 sec
+test 132
+        Start 132: PhysXArticulationInternal_drives
+
+132: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationInternal "drives"
+132: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+132: Test timeout computed to be: 10000000
+132: implicit_force_and_acceleration=ok impulse_and_force_caps=ok envelope_and_velocity_caps=ok
+131/208 Test #132: PhysXArticulationInternal_drives ......................   Passed    0.00 sec
+test 133
+        Start 133: PhysXArticulationInternal_friction
+
+133: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationInternal "friction"
+133: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+133: Test timeout computed to be: 10000000
+133: static_stick=ok dynamic_viscous_slide=ok legacy_subtree_force_and_torque=ok
+132/208 Test #133: PhysXArticulationInternal_friction ....................   Passed    0.00 sec
+test 134
+        Start 134: PhysXArticulationInternal_archive
+
+134: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationInternal "archive"
+134: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+134: Test timeout computed to be: 10000000
+134: archive_version=3 step_continuation=30
+133/208 Test #134: PhysXArticulationInternal_archive .....................   Passed    0.01 sec
+test 135
+        Start 135: PhysXArticulationCouplings_mimic
+
+135: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationCouplings "mimic"
+135: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+135: Test timeout computed to be: 10000000
+135: mimic_cross_response=ok hard_soft_signed_ratio=ok velocity_phase=ok
+134/208 Test #135: PhysXArticulationCouplings_mimic ......................   Passed    0.00 sec
+test 136
+        Start 136: PhysXArticulationCouplings_fixed_tendon
+
+136: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationCouplings "fixed_tendon"
+136: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+136: Test timeout computed to be: 10000000
+136: fixed_tendon_branched=ok independent_zero_measure_and_effort=ok upper_lower=ok
+135/208 Test #136: PhysXArticulationCouplings_fixed_tendon ...............   Passed    0.00 sec
+test 137
+        Start 137: PhysXArticulationCouplings_spatial_tendon
+
+137: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationCouplings "spatial_tendon"
+137: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+137: Test timeout computed to be: 10000000
+137: spatial_branch_lengths=ok intermediate_load=0 moving_geometry=ok coincident_leaf=ok
+136/208 Test #137: PhysXArticulationCouplings_spatial_tendon .............   Passed    0.00 sec
+test 138
+        Start 138: PhysXArticulationCouplings_validation_archive
+
+138: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationCouplings "validation_archive"
+138: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+138: Test timeout computed to be: 10000000
+138: archive_v4_v5=ok continuation_each=30 atomic_validation=ok stale_frame=ok
+137/208 Test #138: PhysXArticulationCouplings_validation_archive .........   Passed    0.01 sec
+test 139
+        Start 139: PhysXArticulationAcceptance_native_defaults_archive
+
+139: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "native_defaults_archive"
+139: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+139: Test timeout computed to be: 10000000
+139: native_archive=5 restored_cap=100 old_archive=1 restored_uncapped=140 stale_prepared_step=1
+138/208 Test #139: PhysXArticulationAcceptance_native_defaults_archive ...   Passed    0.00 sec
+test 140
+        Start 140: PhysXArticulationAcceptance_angular_limits
+
+140: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "angular_limits"
+140: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+140: Test timeout computed to be: 10000000
+140: two_sided_angular_limits=10 wrapped+unwrapped+spherical_xyz standalone_and_bullet=ok
+139/208 Test #140: PhysXArticulationAcceptance_angular_limits ............   Passed    0.02 sec
+test 141
+        Start 141: PhysXArticulationAcceptance_scalar_drives
+
+141: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "scalar_drives"
+141: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+141: Test timeout computed to be: 10000000
+141: drive_joint_type=1 drive_case=0 expected_impulse=0.340629 bullet_vx=0.0567715
+141: drive_joint_type=1 drive_case=1 expected_impulse=-1.30366 bullet_vx=-0.217277
+141: drive_joint_type=1 drive_case=2 expected_impulse=0.2 bullet_vx=0.0333333
+141: drive_joint_type=1 drive_case=3 expected_impulse=-0.3 bullet_vx=-0.05
+141: drive_joint_type=1 drive_case=4 expected_impulse=0.129032 bullet_vx=0.0215054
+141: drive_joint_type=1 drive_case=5 expected_impulse=-0.0714286 bullet_vx=-0.0119048
+141: drive_joint_type=2 drive_case=0 expected_impulse=0.340629 bullet_vx=0.0567715
+141: drive_joint_type=2 drive_case=1 expected_impulse=-1.30366 bullet_vx=-0.217277
+141: drive_joint_type=2 drive_case=2 expected_impulse=0.2 bullet_vx=0.0333333
+141: drive_joint_type=2 drive_case=3 expected_impulse=-0.3 bullet_vx=-0.05
+141: drive_joint_type=2 drive_case=4 expected_impulse=0.129032 bullet_vx=0.0215054
+141: drive_joint_type=2 drive_case=5 expected_impulse=-0.0714286 bullet_vx=-0.0119048
+141: drive_joint_type=3 drive_case=0 expected_impulse=0.340629 bullet_vx=0.0567715
+141: drive_joint_type=3 drive_case=1 expected_impulse=-1.30366 bullet_vx=-0.217277
+141: drive_joint_type=3 drive_case=2 expected_impulse=0.2 bullet_vx=0.0333333
+141: drive_joint_type=3 drive_case=3 expected_impulse=-0.3 bullet_vx=-0.05
+141: drive_joint_type=3 drive_case=4 expected_impulse=0.129032 bullet_vx=0.0215054
+141: drive_joint_type=3 drive_case=5 expected_impulse=-0.0714286 bullet_vx=-0.0119048
+140/208 Test #141: PhysXArticulationAcceptance_scalar_drives .............   Passed    0.03 sec
+test 142
+        Start 142: PhysXArticulationAcceptance_spherical_drive
+
+142: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "spherical_drive"
+142: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+142: Test timeout computed to be: 10000000
+142: spherical_drive_xyz=0.0484852,0.00618143,0.0540913 verified_loaded_angular_inertia=1
+141/208 Test #142: PhysXArticulationAcceptance_spherical_drive ...........   Passed    0.01 sec
+test 143
+        Start 143: PhysXArticulationAcceptance_friction
+
+143: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "friction"
+143: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+143: Test timeout computed to be: 10000000
+143: friction_case=0 isolated_vx=0.983333 mixed_vx=0.994444
+143: friction_case=1 isolated_vx=0.918403 mixed_vx=0.944444
+143: friction_case=2 isolated_vx=0 mixed_vx=4.77049e-18
+142/208 Test #143: PhysXArticulationAcceptance_friction ..................   Passed    0.02 sec
+test 144
+        Start 144: PhysXArticulationAcceptance_velocity_cap
+
+144: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "velocity_cap"
+144: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+144: Test timeout computed to be: 10000000
+144: bullet_induced_vx=-106 native_cap_vx=-100
+144: bullet_induced_vx=106 native_cap_vx=100
+143/208 Test #144: PhysXArticulationAcceptance_velocity_cap ..............   Passed    0.02 sec
+test 145
+        Start 145: PhysXArticulationAcceptance_soft_mimic
+
+145: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "soft_mimic"
+145: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+145: Test timeout computed to be: 10000000
+145: soft_mimic_mixed=0 impulse=-0.0288 shared_vx=0
+145: soft_mimic_mixed=1 impulse=-0.0828 shared_vx=0.257143
+144/208 Test #145: PhysXArticulationAcceptance_soft_mimic ................   Passed    0.01 sec
+test 146
+        Start 146: PhysXArticulationAcceptance_tendon_bounds
+
+146: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "tendon_bounds"
+146: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXArticulationState
+146: Test timeout computed to be: 10000000
+146: tendon=fixed lower=0.3 upper=0.5 bullet_vx=0.0330579
+146: tendon=fixed lower=0.1 upper=0.15 bullet_vx=-0.0165289
+146: tendon=fixed lower=0.1 upper=0.3 bullet_vx=0
+146: tendon=spatial lower=0.3 upper=0.5 bullet_vx=0.0330579
+146: tendon=spatial lower=0.1 upper=0.15 bullet_vx=-0.0165289
+146: tendon=spatial lower=0.1 upper=0.3 bullet_vx=0
+145/208 Test #146: PhysXArticulationAcceptance_tendon_bounds .............   Passed    0.01 sec
+test 147
+        Start 147: PhysXContactInput_materials
+
+147: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactInput "materials"
+147: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+147: Test timeout computed to be: 10000000
+147: combine_modes=4 negative_stiffness=ok mixed_damping=ok material_flags=ok
+146/208 Test #147: PhysXContactInput_materials ...........................   Passed    0.00 sec
+test 148
+        Start 148: PhysXContactInput_frame
+
+148: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactInput "frame"
+148: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+148: Test timeout computed to be: 10000000
+148: contact_distance=.12 rest_distance=-.01 retained_points=2 explicit_limit_overrides_body=1
+147/208 Test #148: PhysXContactInput_frame ...............................   Passed    0.00 sec
+test 149
+        Start 149: PhysXContactInput_endpoints
+
+149: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactInput "endpoints"
+149: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+149: Test timeout computed to be: 10000000
+148/208 Test #149: PhysXContactInput_endpoints ...........................   Passed    0.00 sec
+test 150
+        Start 150: PhysXContactInput_patch_cache
+
+150: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactInput "patch_cache"
+150: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+150: Test timeout computed to be: 10000000
+150: patch_retained=1 broken_disabled_empty_removed=1 gap_revision_order_checked=1
+149/208 Test #150: PhysXContactInput_patch_cache .........................   Passed    0.00 sec
+test 151
+        Start 151: PhysXHardContactTgs_endpoints
+
+151: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXHardContactTgs "endpoints"
+151: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+151: Test timeout computed to be: 10000000
+151: dynamic_static_impulse=6 dynamic_dynamic_impulse=16/3 dynamic_kinematic_impulse=8
+150/208 Test #151: PhysXHardContactTgs_endpoints .........................   Passed    0.00 sec
+test 152
+        Start 152: PhysXHardContactTgs_prediction
+
+152: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXHardContactTgs "prediction"
+152: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+152: Test timeout computed to be: 10000000
+152: non_closing_impulse=0 closing_impulse=2 integrated_depenetration=.2*dt velocity_phase_impulse=0
+151/208 Test #152: PhysXHardContactTgs_prediction ........................   Passed    0.00 sec
+test 153
+        Start 153: PhysXHardContactTgs_limits
+
+153: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXHardContactTgs "limits"
+153: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+153: Test timeout computed to be: 10000000
+152/208 Test #153: PhysXHardContactTgs_limits ............................   Passed    0.00 sec
+test 154
+        Start 154: PhysXHardContactTgs_staged
+
+154: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXHardContactTgs "staged"
+154: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+154: Test timeout computed to be: 10000000
+154: shared_middle_body=1 staged_export_impulses=3,3 stale_reprepare_checked=1
+153/208 Test #154: PhysXHardContactTgs_staged ............................   Passed    0.00 sec
+test 155
+        Start 155: PhysXHardContactTgs_patch_layout
+
+155: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXHardContactTgs "patch_layout"
+155: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+155: Test timeout computed to be: 10000000
+155: correlated_source_order=2,0,1 patch_capacity=32 checked_overfull_normal_block=1
+154/208 Test #155: PhysXHardContactTgs_patch_layout ......................   Passed    0.00 sec
+test 156
+        Start 156: PhysXHardContactTgs_compliant_modes
+
+156: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXHardContactTgs "compliant_modes"
+156: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+156: Test timeout computed to be: 10000000
+156: force_light=-0.345283 force_heavy=-0.790332 acceleration_light=-0.36338 acceleration_heavy=-0.36338 pair_material_combination_and_zero_depenetration_cap_checked=1
+155/208 Test #156: PhysXHardContactTgs_compliant_modes ...................   Passed    0.00 sec
+test 157
+        Start 157: PhysXHardContactTgs_compliant_damping
+
+157: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXHardContactTgs "compliant_damping"
+157: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+157: Test timeout computed to be: 10000000
+157: separated_speed=-0.5 damping=0 impulse=0.05
+157: separated_speed=-1 damping=0 impulse=0.15
+157: separated_speed=-1.5 damping=16 impulse=0.583333
+156/208 Test #157: PhysXHardContactTgs_compliant_damping .................   Passed    0.00 sec
+test 158
+        Start 158: PhysXHardContactTgs_compliant_substeps
+
+158: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXHardContactTgs "compliant_substeps"
+158: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+158: Test timeout computed to be: 10000000
+158: position_substeps=4 velocity_iterations=3 uncapped_impulse=1.41253 impulse_cap=0.3 displacement=-0.020262 overflow_writeback_atomic=1
+157/208 Test #158: PhysXHardContactTgs_compliant_substeps ................   Passed    0.00 sec
+test 159
+        Start 159: PhysXPatchContactTgs_coulomb
+
+159: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXPatchContactTgs "coulomb"
+159: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+159: Test timeout computed to be: 10000000
+159: stick_matches_recurrence=1 slip_limit=0.8 disabled_tangent_rows=0
+158/208 Test #159: PhysXPatchContactTgs_coulomb ..........................   Passed    0.00 sec
+test 160
+        Start 160: PhysXPatchContactTgs_anchor_layout
+
+160: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXPatchContactTgs "anchor_layout"
+160: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+160: Test timeout computed to be: 10000000
+160: separated_threshold_strict=1 farthest_anchor_source_index=2 anchor_cap=0.4 clustered_patch_rebuilt=1
+159/208 Test #160: PhysXPatchContactTgs_anchor_layout ....................   Passed    0.00 sec
+test 161
+        Start 161: PhysXPatchContactTgs_cache_lifecycle
+
+161: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXPatchContactTgs "cache_lifecycle"
+161: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+161: Test timeout computed to be: 10000000
+161: history_drift_correction=-0.399986 stale_writeback_atomic=1 revision_target_slip_cold=1
+160/208 Test #161: PhysXPatchContactTgs_cache_lifecycle ..................   Passed    0.00 sec
+test 162
+        Start 162: PhysXPatchContactTgs_target_velocity
+
+162: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXPatchContactTgs "target_velocity"
+162: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+162: Test timeout computed to be: 10000000
+162: kinematic_tangent_velocity=0.5 authored_target=1 target_skips_import_fresh_anchors_retained=1
+161/208 Test #162: PhysXPatchContactTgs_target_velocity ..................   Passed    0.00 sec
+test 163
+        Start 163: PhysXPatchContactTgs_torsional_radius
+
+163: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXPatchContactTgs "torsional_radius"
+163: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+163: Test timeout computed to be: 10000000
+163: minimum_radius=0.2 deepest_rest_adjusted_radius=0.176777 zero_radius_row_checked=1 zero_two_anchor_and_material_gating_checked=1
+162/208 Test #163: PhysXPatchContactTgs_torsional_radius .................   Passed    0.00 sec
+test 164
+        Start 164: PhysXPatchContactTgs_torsional_response
+
+164: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXPatchContactTgs "torsional_response"
+164: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+164: Test timeout computed to be: 10000000
+164: sticking_angular_impulse=-0.0290909 anisotropic_pair_scales=1 zero_response=1
+163/208 Test #164: PhysXPatchContactTgs_torsional_response ...............   Passed    0.00 sec
+test 165
+        Start 165: PhysXPatchContactTgs_torsional_cache
+
+165: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXPatchContactTgs "torsional_cache"
+165: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+165: Test timeout computed to be: 10000000
+165: sliding_angular_impulse=0.16 twist_breaks_anchor_cache=1 stale_writeback_atomic=1 target_independent=1
+164/208 Test #165: PhysXPatchContactTgs_torsional_cache ..................   Passed    0.00 sec
+test 166
+        Start 166: PhysXContactHybrid_rigid_pairs
+
+166: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "rigid_pairs"
+166: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+166: Test timeout computed to be: 10000000
+166: bullet_impulse=2 tgs_impulse=3 shared_final_velocity=-1 bullet_friction_velocity=0.2 free_body_x=4.03906
+166: split_impulse_pose_y=0.46 split_impulse_velocity_y=0
+165/208 Test #166: PhysXContactHybrid_rigid_pairs ........................   Passed    0.01 sec
+test 167
+        Start 167: PhysXContactHybrid_articulation_world_pairs
+
+167: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "articulation_world_pairs"
+167: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+167: Test timeout computed to be: 10000000
+167: bullet_impulse=2 tgs_impulse=3 shared_final_velocity=-1 bullet_friction_velocity=0.2 free_body_x=4.03906
+167: split_impulse_pose_y=0.46 split_impulse_velocity_y=0
+166/208 Test #167: PhysXContactHybrid_articulation_world_pairs ...........   Passed    0.01 sec
+test 168
+        Start 168: PhysXContactHybrid_all_tgs_pairs
+
+168: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "all_tgs_pairs"
+168: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+168: Test timeout computed to be: 10000000
+168: tgs_manifolds=2 bullet_rows=0 upper_impulse=4.76944 lower_impulse=5.53887 integrated_shared_body_x=0.015625
+167/208 Test #168: PhysXContactHybrid_all_tgs_pairs ......................   Passed    0.01 sec
+test 169
+        Start 169: PhysXContactHybrid_two_substeps
+
+169: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "two_substeps"
+169: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+169: Test timeout computed to be: 10000000
+169: world_substeps=2 normal_impulse_per_step=1 final_velocity_y=-1 final_position_y=0.476562
+168/208 Test #169: PhysXContactHybrid_two_substeps .......................   Passed    0.01 sec
+test 170
+        Start 170: PhysXContactHybrid_ordinary_joints
+
+170: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "ordinary_joints"
+170: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+170: Test timeout computed to be: 10000000
+170: bullet_joint_rows=3 tgs_joint_rows=1 tgs_normal_impulse=1
+169/208 Test #170: PhysXContactHybrid_ordinary_joints ....................   Passed    0.01 sec
+test 171
+        Start 171: PhysXContactHybrid_articulation_bridge
+
+171: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "articulation_bridge"
+171: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+171: Test timeout computed to be: 10000000
+171: tree_link_bullet_impulse=3 rigid_tgs_impulse=3 coupled_tree_final_velocity=-1
+170/208 Test #171: PhysXContactHybrid_articulation_bridge ................   Passed    0.01 sec
+test 172
+        Start 172: PhysXContactHybrid_switch_backend
+
+172: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "switch_backend"
+172: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+172: Test timeout computed to be: 10000000
+172: switched_bullet_tgs_bullet=1 tgs_cap=0.75 stale_warmstart=0 removed_pair_setting=1
+171/208 Test #172: PhysXContactHybrid_switch_backend .....................   Passed    0.01 sec
+test 173
+        Start 173: PhysXContactHybrid_kinematic_params
+
+173: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "kinematic_params"
+173: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+173: Test timeout computed to be: 10000000
+173: kinematic_speed=2 target_relative_speed=0.5 scaled_normal_impulse=14
+172/208 Test #173: PhysXContactHybrid_kinematic_params ...................   Passed    0.01 sec
+test 174
+        Start 174: PhysXContactHybrid_eligibility
+
+174: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "eligibility"
+174: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+174: Test timeout computed to be: 10000000
+174: trigger_passes_through=1 bullet_negative_restitution_fallback=1 ccd_bullet_only=1 ccd_y=0.4
+173/208 Test #174: PhysXContactHybrid_eligibility ........................   Passed    0.01 sec
+test 175
+        Start 175: PhysXContactHybrid_patch_rigid
+
+175: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "patch_rigid"
+175: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+175: Test timeout computed to be: 10000000
+175: patch_normal_impulse=3 patch_tangent_norm=1.2 bullet_tangent_norm=0.288 shared_momentum_checked=1
+174/208 Test #175: PhysXContactHybrid_patch_rigid ........................   Passed    0.01 sec
+test 176
+        Start 176: PhysXContactHybrid_patch_articulation
+
+176: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "patch_articulation"
+176: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+176: Test timeout computed to be: 10000000
+176: patch_normal_impulse=3 patch_tangent_norm=1.2 bullet_tangent_norm=0.48 shared_momentum_checked=1
+175/208 Test #176: PhysXContactHybrid_patch_articulation .................   Passed    0.01 sec
+test 177
+        Start 177: PhysXContactHybrid_patch_cache
+
+177: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "patch_cache"
+177: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+177: Test timeout computed to be: 10000000
+177: world_anchor_drift_correction=-0.00499266 switch_invalidate_separate_recreate_cold=1
+176/208 Test #177: PhysXContactHybrid_patch_cache ........................   Passed    0.01 sec
+test 178
+        Start 178: PhysXContactHybrid_torsional_rigid
+
+178: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "torsional_rigid"
+178: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+178: Test timeout computed to be: 10000000
+178: bullet_floor=1 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=-0.16 shared_angular_momentum_checked=1
+178: bullet_floor=0 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=0 shared_angular_momentum_checked=1
+177/208 Test #178: PhysXContactHybrid_torsional_rigid ....................   Passed    0.01 sec
+test 179
+        Start 179: PhysXContactHybrid_torsional_articulation
+
+179: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "torsional_articulation"
+179: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+179: Test timeout computed to be: 10000000
+179: bullet_floor=1 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=-0.16 shared_angular_momentum_checked=1
+179: bullet_floor=0 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=0 shared_angular_momentum_checked=1
+178/208 Test #179: PhysXContactHybrid_torsional_articulation .............   Passed    0.01 sec
+test 180
+        Start 180: PhysXContactHybrid_compliant_rigid
+
+180: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "compliant_rigid"
+180: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+180: Test timeout computed to be: 10000000
+180: compliant_world_mode=1 bullet_floor=1 patch=1 tgs_normal=1.30249 floor_normal=0.31143 shared_normal_momentum_checked=1
+180: compliant_world_mode=1 bullet_floor=0 patch=0 tgs_normal=1.39053 floor_normal=0.769231 shared_normal_momentum_checked=1
+180: compliant_world_mode=2 bullet_floor=1 patch=0 tgs_normal=0.861953 floor_normal=0.19279 shared_normal_momentum_checked=1
+180: compliant_world_mode=2 bullet_floor=0 patch=1 tgs_normal=0.895692 floor_normal=0.47619 shared_normal_momentum_checked=1
+179/208 Test #180: PhysXContactHybrid_compliant_rigid ....................   Passed    0.01 sec
+test 181
+        Start 181: PhysXContactHybrid_compliant_articulation
+
+181: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "compliant_articulation"
+181: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+181: Test timeout computed to be: 10000000
+181: compliant_world_mode=1 bullet_floor=1 patch=0 tgs_normal=1.30249 floor_normal=0.31143 shared_normal_momentum_checked=1
+181: compliant_world_mode=1 bullet_floor=0 patch=1 tgs_normal=1.39053 floor_normal=1.39053 shared_normal_momentum_checked=1
+181: compliant_world_mode=2 bullet_floor=1 patch=1 tgs_normal=0.861953 floor_normal=0.19279 shared_normal_momentum_checked=1
+181: compliant_world_mode=2 bullet_floor=0 patch=0 tgs_normal=0.895692 floor_normal=0.895692 shared_normal_momentum_checked=1
+180/208 Test #181: PhysXContactHybrid_compliant_articulation .............   Passed    0.01 sec
+test 182
+        Start 182: PhysXExtendedContactTgs_cross_tree
+
+182: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXExtendedContactTgs "cross_tree"
+182: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+182: Test timeout computed to be: 10000000
+182: extended_cross_tree_impulse=5.3319 max_link_cfm=0.0125 fixed_and_floating=1
+181/208 Test #182: PhysXExtendedContactTgs_cross_tree ....................   Passed    0.00 sec
+test 183
+        Start 183: PhysXExtendedContactTgs_same_tree
+
+183: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXExtendedContactTgs "same_tree"
+183: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+183: Test timeout computed to be: 10000000
+183: extended_same_tree_impulse=3.84 combined_wrench_preserves_tree_momentum=1
+182/208 Test #183: PhysXExtendedContactTgs_same_tree .....................   Passed    0.00 sec
+test 184
+        Start 184: PhysXExtendedContactTgs_patch_load
+
+184: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXExtendedContactTgs "patch_load"
+184: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+184: Test timeout computed to be: 10000000
+184: extended_normal_cap=0.05 predicted_load_floor=0.97561 slide=0.390244 twist=0.0780488
+183/208 Test #184: PhysXExtendedContactTgs_patch_load ....................   Passed    0.00 sec
+test 185
+        Start 185: PhysXExtendedContactTgs_kinematic_lifecycle
+
+185: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXExtendedContactTgs "kinematic_lifecycle"
+185: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+185: Test timeout computed to be: 10000000
+185: extended_kinematic_impulse=3 step_version_and_timing_checked=1
+184/208 Test #185: PhysXExtendedContactTgs_kinematic_lifecycle ...........   Passed    0.00 sec
+test 186
+        Start 186: PhysXContactHybrid_extended_rigid_link
+
+186: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "extended_rigid_link"
+186: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+186: Test timeout computed to be: 10000000
+186: extended_shared_bullet_floor=1 tgs_normal=3 floor_normal=2 mid_link_speed=-1 mid_link_displacement=-0.03125
+186: extended_shared_bullet_floor=0 tgs_normal=3 floor_normal=3 mid_link_speed=0 mid_link_displacement=0
+185/208 Test #186: PhysXContactHybrid_extended_rigid_link ................   Passed    0.02 sec
+test 187
+        Start 187: PhysXContactHybrid_extended_cross_tree
+
+187: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "extended_cross_tree"
+187: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+187: Test timeout computed to be: 10000000
+187: extended_cross_world_impulse=1.35435 synchronized_iterations=3+3
+186/208 Test #187: PhysXContactHybrid_extended_cross_tree ................   Passed    0.01 sec
+test 188
+        Start 188: PhysXContactHybrid_extended_self_collision
+
+188: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactHybrid "extended_self_collision"
+188: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+188: Test timeout computed to be: 10000000
+188: extended_same_world_manifold_recreated=1 momentum_preserved=1
+187/208 Test #188: PhysXContactHybrid_extended_self_collision ............   Passed    0.01 sec
+test 189
+        Start 189: PhysXContactScene_positive_gap
+
+189: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactScene "positive_gap"
+189: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+189: Test timeout computed to be: 10000000
+189: positive_gap=0.18 contact_distance=0.22 rest_distance=0.05 impulse=12
+188/208 Test #189: PhysXContactScene_positive_gap ........................   Passed    0.01 sec
+test 190
+        Start 190: PhysXContactScene_mixed_and_full
+
+190: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactScene "mixed_and_full"
+190: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+190: Test timeout computed to be: 10000000
+190: mode=mixed bullet_normal_rows=1 tgs_normal_rows=1
+190: mode=full bullet_normal_rows=0 tgs_normal_rows=2
+189/208 Test #190: PhysXContactScene_mixed_and_full ......................   Passed    0.01 sec
+test 191
+        Start 191: PhysXContactScene_speculative_ccd
+
+191: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactScene "speculative_ccd"
+191: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+191: Test timeout computed to be: 10000000
+191: speculative_linear_inflation=0.2 angular_inflation=0.173205
+190/208 Test #191: PhysXContactScene_speculative_ccd .....................   Passed    0.01 sec
+test 192
+        Start 192: PhysXContactScene_modify_filter
+
+192: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactScene "modify_filter"
+192: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+192: Test timeout computed to be: 10000000
+191/208 Test #192: PhysXContactScene_modify_filter .......................   Passed    0.01 sec
+test 193
+        Start 193: PhysXContactScene_trigger
+
+193: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactScene "trigger"
+193: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+193: Test timeout computed to be: 10000000
+192/208 Test #193: PhysXContactScene_trigger .............................   Passed    0.01 sec
+test 194
+        Start 194: PhysXContactScene_mesh_stream
+
+194: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactScene "mesh_stream"
+194: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+194: Test timeout computed to be: 10000000
+194: native_points=12 bullet_marker_points=4 original_face_mask=15
+193/208 Test #194: PhysXContactScene_mesh_stream .........................   Passed    0.01 sec
+test 195
+        Start 195: PhysXContactScene_compound
+
+195: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactScene "compound"
+195: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+195: Test timeout computed to be: 10000000
+194/208 Test #195: PhysXContactScene_compound ............................   Passed    0.01 sec
+test 196
+        Start 196: PhysXContactScene_geometry_shapes
+
+196: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactScene "geometry_shapes"
+196: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+196: Test timeout computed to be: 10000000
+196: native_capsule_and_hull_separation=-0.01 triangulated_heightfield_points=1
+195/208 Test #196: PhysXContactScene_geometry_shapes .....................   Passed    0.01 sec
+test 197
+        Start 197: PhysXContactScene_compliant_twist
+
+197: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactScene "compliant_twist"
+197: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+197: Test timeout computed to be: 10000000
+196/208 Test #197: PhysXContactScene_compliant_twist .....................   Passed    0.01 sec
+test 198
+        Start 198: PhysXContactScene_articulation
+
+198: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactScene "articulation"
+198: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+198: Test timeout computed to be: 10000000
+198: scene_link=0 impulse=5.99801 joint_velocity=-0.000997068
+197/208 Test #198: PhysXContactScene_articulation ........................   Passed    0.01 sec
+test 199
+        Start 199: PhysXContactScene_fallback
+
+199: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactScene "fallback"
+199: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+199: Test timeout computed to be: 10000000
+198/208 Test #199: PhysXContactScene_fallback ............................   Passed    0.01 sec
+test 200
+        Start 200: PhysXContactAcceptance_stack_mixed
+
+200: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactAcceptance "stack" "mixed"
+200: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+200: Test timeout computed to be: 10000000
+200: scene=stack path=mixed steps=768 tgs_steps=768 shared_backend_steps=766 fallback_pairs=0
+200: stack_depth=0.00397934 stack_tail_height_error=0.000779904 stack_tail_speed=0.0192104 floor_load_N=30
+199/208 Test #200: PhysXContactAcceptance_stack_mixed ....................   Passed    0.04 sec
+test 201
+        Start 201: PhysXContactAcceptance_stack_full
+
+201: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactAcceptance "stack" "full"
+201: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+201: Test timeout computed to be: 10000000
+201: scene=stack path=full steps=768 tgs_steps=768 shared_backend_steps=0 fallback_pairs=0
+201: stack_depth=0.000271186 stack_tail_height_error=3.22393e-05 stack_tail_speed=0.00537942 floor_load_N=30
+200/208 Test #201: PhysXContactAcceptance_stack_full .....................   Passed    0.04 sec
+test 202
+        Start 202: PhysXContactAcceptance_materials_mixed
+
+202: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactAcceptance "materials" "mixed"
+202: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+202: Test timeout computed to be: 10000000
+202: scene=materials path=mixed steps=512 tgs_steps=512 shared_backend_steps=512 fallback_pairs=0
+202: bounce_velocity=2.65078 predictive_entry_peak=0
+202: spring=force height=0.459421 floor_load_N=20 tangential_impulse=-1.14527 twist_impulse=1.4 final_spin=-4.74014e-10 single_anchor_steps=262 two_anchor_steps=250
+202: spring=acceleration height=0.484441 floor_load_N=20 tangential_impulse=-1.14494 twist_impulse=1.4 final_spin=7.8479e-10 single_anchor_steps=302 two_anchor_steps=210
+201/208 Test #202: PhysXContactAcceptance_materials_mixed ................   Passed    0.03 sec
+test 203
+        Start 203: PhysXContactAcceptance_materials_full
+
+203: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactAcceptance "materials" "full"
+203: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+203: Test timeout computed to be: 10000000
+203: scene=materials path=full steps=512 tgs_steps=512 shared_backend_steps=0 fallback_pairs=0
+203: bounce_velocity=2.65078 predictive_entry_peak=0
+203: spring=force height=0.459421 floor_load_N=20 tangential_impulse=-1.14527 twist_impulse=1.4 final_spin=-4.74014e-10 single_anchor_steps=262 two_anchor_steps=250
+203: spring=acceleration height=0.484441 floor_load_N=20 tangential_impulse=-1.14494 twist_impulse=1.4 final_spin=7.8479e-10 single_anchor_steps=302 two_anchor_steps=210
+202/208 Test #203: PhysXContactAcceptance_materials_full .................   Passed    0.03 sec
+test 204
+        Start 204: PhysXContactAcceptance_platform_mixed
+
+204: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactAcceptance "platform" "mixed"
+204: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+204: Test timeout computed to be: 10000000
+204: platform_anchor_error=0.000871086 rider_vx=0.399655 platform_net_tangent=0.716926
+203/208 Test #204: PhysXContactAcceptance_platform_mixed .................   Passed    0.01 sec
+test 205
+        Start 205: PhysXContactAcceptance_platform_full
+
+205: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactAcceptance "platform" "full"
+205: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+205: Test timeout computed to be: 10000000
+205: platform_anchor_error=0.000486116 rider_vx=0.399482 platform_net_tangent=0.718315
+204/208 Test #205: PhysXContactAcceptance_platform_full ..................   Passed    0.02 sec
+test 206
+        Start 206: PhysXContactAcceptance_articulation_mixed
+
+206: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactAcceptance "articulation" "mixed"
+206: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+206: Test timeout computed to be: 10000000
+206: cross_tree_impulse=1 self_contact_impulse=0.666667 momentum_error=1.11022e-16 restored_tree_impulse=0.666667
+205/208 Test #206: PhysXContactAcceptance_articulation_mixed .............   Passed    0.02 sec
+test 207
+        Start 207: PhysXContactAcceptance_articulation_full
+
+207: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactAcceptance "articulation" "full"
+207: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+207: Test timeout computed to be: 10000000
+207: cross_tree_impulse=1 self_contact_impulse=0.666667 momentum_error=1.11022e-16 restored_tree_impulse=0.666667
+206/208 Test #207: PhysXContactAcceptance_articulation_full ..............   Passed    0.01 sec
+test 208
+        Start 208: PhysXContactAcceptance_lifecycle_mixed
+
+208: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactAcceptance "lifecycle" "mixed"
+208: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+208: Test timeout computed to be: 10000000
+207/208 Test #208: PhysXContactAcceptance_lifecycle_mixed ................   Passed    0.01 sec
+test 209
+        Start 209: PhysXContactAcceptance_lifecycle_full
+
+209: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact/Test_PhysXContactAcceptance "lifecycle" "full"
+209: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/double/test/PhysXContact
+209: Test timeout computed to be: 10000000
+208/208 Test #209: PhysXContactAcceptance_lifecycle_full .................   Passed    0.01 sec
+
+The following tests passed:
+	Test_Collision_PASS
+	Test_BulletDynamics_PASS
+	ConstraintInterface_math
+	ConstraintInterface_snapshot
+	ConstraintInterface_graph
+	ConstraintInterface_rigid_rows
+	ConstraintInterface_rigid_world
+	ConstraintInterface_multibody_world
+	ConstraintInterface_rejected
+	ConstraintInterface_element
+	DistanceConstraint_rows
+	DistanceConstraint_rigid
+	DistanceConstraint_rigid_modes
+	DistanceConstraint_rigid_offset
+	DistanceConstraint_rigid_equal
+	DistanceConstraint_spring
+	DistanceConstraint_break_scale
+	DistanceConstraint_zero_response
+	DistanceConstraint_multibody
+	DistanceConstraint_multibody_link
+	DistanceConstraint_multibody_mixed
+	DistanceConstraint_multibody_same_tree
+	DistanceConstraint_factory
+	DistanceConstraint_factory_pair
+	DistanceConstraint_factory_mixed
+	DistanceConstraint_factory_multibody_lifecycle
+	DistanceConstraint_graph
+	DistanceConstraint_invalid
+	PhysXFixedConstraint_rows
+	PhysXFixedConstraint_rigid
+	PhysXFixedConstraint_rigid_pair_and_break
+	PhysXFixedConstraint_rigid_offset
+	PhysXFixedConstraint_rigid_residual
+	PhysXFixedConstraint_angular_break
+	PhysXFixedConstraint_multibody_world
+	PhysXFixedConstraint_multibody_mixed
+	PhysXFixedConstraint_multibody_cross_tree
+	PhysXFixedConstraint_multibody_link
+	PhysXFixedConstraint_multibody_same_tree
+	PhysXFixedConstraint_multibody_scale_break
+	PhysXFixedConstraint_factory
+	PhysXFixedConstraint_factory_multibody
+	PhysXFixedConstraint_invalid
+	PhysXRevoluteConstraint_rows
+	PhysXRevoluteConstraint_limit_rows
+	PhysXRevoluteConstraint_coefficients
+	PhysXRevoluteConstraint_rigid_free
+	PhysXRevoluteConstraint_rigid_upper
+	PhysXRevoluteConstraint_rigid_lower
+	PhysXRevoluteConstraint_rigid_soft
+	PhysXRevoluteConstraint_rigid_drive
+	PhysXRevoluteConstraint_rigid_pair
+	PhysXRevoluteConstraint_rigid_break
+	PhysXRevoluteConstraint_extended_limits
+	PhysXRevoluteConstraint_drive_units
+	PhysXRevoluteConstraint_multibody_world
+	PhysXRevoluteConstraint_multibody_drive
+	PhysXRevoluteConstraint_multibody_limit
+	PhysXRevoluteConstraint_multibody_mixed
+	PhysXRevoluteConstraint_multibody_cross_tree
+	PhysXRevoluteConstraint_multibody_same_tree
+	PhysXRevoluteConstraint_factory
+	PhysXRevoluteConstraint_invalid
+	PhysXTgsWorld_hinge_limit
+	PhysXTgsWorld_hinge_drive
+	PhysXTgsWorld_hinge_soft_limit
+	PhysXTgsWorld_hinge_restitution
+	PhysXTgsWorld_hinge_free_spin
+	PhysXTgsWorld_mixed_categories
+	PhysXTgsWorld_active_distance_fixed
+	PhysXTgsWorld_native_reference_scenes
+	PhysXTgsWorld_unsupported_paths
+	PhysXTgsWorld_selectable_backend
+	HybridArmPush_hybrid
+	HybridArmPush_bullet
+	PhysXPrismaticConstraint_rows
+	PhysXPrismaticConstraint_world
+	PhysXPrismaticConstraint_soft_lock
+	PhysXPrismaticConstraint_metadata
+	PhysXPrismaticConstraint_coupled
+	OrdinaryJointTgs_metadata
+	OrdinaryJointTgs_mixed
+	OrdinaryJointTgs_kinematic
+	OrdinaryJointTgs_failure
+	OrdinaryJointTgs_feedback
+	OrdinaryJointTgs_archive
+	OrdinaryJointTgs_extension
+	OrdinaryJointTgs_sleeping
+	OrdinaryJointTgs_zero_response_spring
+	OrdinaryJointTgs_wake_chain
+	OrdinaryJointTgs_collision_lifecycle
+	OrdinaryJointTgs_spherical_rows
+	OrdinaryJointTgs_five_joint_world
+	OrdinaryJointTgs_spherical_break
+	OrdinaryJointTgs_d6_rows
+	OrdinaryJointTgs_eight_joint_world
+	OrdinaryJointTgs_coupling_archive
+	OrdinaryJointTgs_rack_phase_and_references
+	PhysXArticulationState_topology
+	PhysXArticulationState_kinematics
+	PhysXArticulationState_motion
+	PhysXArticulationState_validation
+	PhysXArticulationState_archive
+	PhysXArticulationTgs_response
+	PhysXArticulationTgs_force_timing
+	PhysXArticulationTgs_floating_base
+	PhysXArticulationTgs_momentum
+	PhysXArticulationTgs_phases
+	PhysXArticulationTgs_validation
+	PhysXArticulationTgs_restore
+	PhysXArticulationHybrid_rigid_joint_warmstart
+	PhysXArticulationHybrid_substep_loads
+	PhysXArticulationHybrid_different_tree_schedules
+	PhysXArticulationHybrid_same_tree_row
+	PhysXArticulationHybrid_locked_rigid_axis
+	PhysXArticulationHybrid_static_kinematic_endpoints
+	PhysXArticulationHybrid_normal_and_friction_contact
+	PhysXArticulationHybrid_same_tree_contact
+	PhysXArticulationHybrid_native_coexistence
+	PhysXArticulationHybrid_state_and_lifecycle
+	PhysXArticulationHybrid_contact_filtering
+	PhysXArticulationHybrid_internal_rows
+	PhysXArticulationHybrid_coupled_rows
+	PhysXArticulationRotation_revolute_wrap
+	PhysXArticulationRotation_spherical_position
+	PhysXArticulationRotation_joint_inertia
+	PhysXArticulationRotation_state_archive
+	PhysXArticulationRotation_hybrid_rows
+	PhysXArticulationRotation_hybrid_contact
+	PhysXArticulationInternal_limits
+	PhysXArticulationInternal_drives
+	PhysXArticulationInternal_friction
+	PhysXArticulationInternal_archive
+	PhysXArticulationCouplings_mimic
+	PhysXArticulationCouplings_fixed_tendon
+	PhysXArticulationCouplings_spatial_tendon
+	PhysXArticulationCouplings_validation_archive
+	PhysXArticulationAcceptance_native_defaults_archive
+	PhysXArticulationAcceptance_angular_limits
+	PhysXArticulationAcceptance_scalar_drives
+	PhysXArticulationAcceptance_spherical_drive
+	PhysXArticulationAcceptance_friction
+	PhysXArticulationAcceptance_velocity_cap
+	PhysXArticulationAcceptance_soft_mimic
+	PhysXArticulationAcceptance_tendon_bounds
+	PhysXContactInput_materials
+	PhysXContactInput_frame
+	PhysXContactInput_endpoints
+	PhysXContactInput_patch_cache
+	PhysXHardContactTgs_endpoints
+	PhysXHardContactTgs_prediction
+	PhysXHardContactTgs_limits
+	PhysXHardContactTgs_staged
+	PhysXHardContactTgs_patch_layout
+	PhysXHardContactTgs_compliant_modes
+	PhysXHardContactTgs_compliant_damping
+	PhysXHardContactTgs_compliant_substeps
+	PhysXPatchContactTgs_coulomb
+	PhysXPatchContactTgs_anchor_layout
+	PhysXPatchContactTgs_cache_lifecycle
+	PhysXPatchContactTgs_target_velocity
+	PhysXPatchContactTgs_torsional_radius
+	PhysXPatchContactTgs_torsional_response
+	PhysXPatchContactTgs_torsional_cache
+	PhysXContactHybrid_rigid_pairs
+	PhysXContactHybrid_articulation_world_pairs
+	PhysXContactHybrid_all_tgs_pairs
+	PhysXContactHybrid_two_substeps
+	PhysXContactHybrid_ordinary_joints
+	PhysXContactHybrid_articulation_bridge
+	PhysXContactHybrid_switch_backend
+	PhysXContactHybrid_kinematic_params
+	PhysXContactHybrid_eligibility
+	PhysXContactHybrid_patch_rigid
+	PhysXContactHybrid_patch_articulation
+	PhysXContactHybrid_patch_cache
+	PhysXContactHybrid_torsional_rigid
+	PhysXContactHybrid_torsional_articulation
+	PhysXContactHybrid_compliant_rigid
+	PhysXContactHybrid_compliant_articulation
+	PhysXExtendedContactTgs_cross_tree
+	PhysXExtendedContactTgs_same_tree
+	PhysXExtendedContactTgs_patch_load
+	PhysXExtendedContactTgs_kinematic_lifecycle
+	PhysXContactHybrid_extended_rigid_link
+	PhysXContactHybrid_extended_cross_tree
+	PhysXContactHybrid_extended_self_collision
+	PhysXContactScene_positive_gap
+	PhysXContactScene_mixed_and_full
+	PhysXContactScene_speculative_ccd
+	PhysXContactScene_modify_filter
+	PhysXContactScene_trigger
+	PhysXContactScene_mesh_stream
+	PhysXContactScene_compound
+	PhysXContactScene_geometry_shapes
+	PhysXContactScene_compliant_twist
+	PhysXContactScene_articulation
+	PhysXContactScene_fallback
+	PhysXContactAcceptance_stack_mixed
+	PhysXContactAcceptance_stack_full
+	PhysXContactAcceptance_materials_mixed
+	PhysXContactAcceptance_materials_full
+	PhysXContactAcceptance_platform_mixed
+	PhysXContactAcceptance_platform_full
+	PhysXContactAcceptance_articulation_mixed
+	PhysXContactAcceptance_articulation_full
+	PhysXContactAcceptance_lifecycle_mixed
+	PhysXContactAcceptance_lifecycle_full
+
+100% tests passed out of 208
+
+Total Test time (real) =   1.90 sec

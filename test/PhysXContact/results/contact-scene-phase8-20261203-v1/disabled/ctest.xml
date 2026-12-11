@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="20"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="0"
+	timestamp="2026-12-03T18:03:35"
+	>
+	<testcase name="Test_BulletDynamics_PASS" classname="Test_BulletDynamics_PASS" time="0.030346" status="run">
+		<properties/>
+		<system-out>[==========] Running 1 test from 1 test case.
+[----------] Global test environment set-up.
+[----------] 1 test from BulletDynamicsTest
+[ RUN      ] BulletDynamicsTest.pendulum
+[       OK ] BulletDynamicsTest.pendulum (24 ms)
+[----------] 1 test from BulletDynamicsTest (24 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test case ran. (24 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_rigid_pairs" classname="PhysXContactHybrid_rigid_pairs" time="0.0228538" status="run">
+		<properties/>
+		<system-out>bullet_impulse=2 tgs_impulse=3 shared_final_velocity=-1 bullet_friction_velocity=0.2 free_body_x=4.03906
+split_impulse_pose_y=0.46 split_impulse_velocity_y=0
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_articulation_world_pairs" classname="PhysXContactHybrid_articulation_world_pairs" time="0.0195664" status="run">
+		<properties/>
+		<system-out>bullet_impulse=2 tgs_impulse=3 shared_final_velocity=-1 bullet_friction_velocity=0.2 free_body_x=4.03906
+split_impulse_pose_y=0.46 split_impulse_velocity_y=0
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_all_tgs_pairs" classname="PhysXContactHybrid_all_tgs_pairs" time="0.0226515" status="run">
+		<properties/>
+		<system-out>tgs_manifolds=2 bullet_rows=0 upper_impulse=4.76944 lower_impulse=5.53887 integrated_shared_body_x=0.015625
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_two_substeps" classname="PhysXContactHybrid_two_substeps" time="0.0128115" status="run">
+		<properties/>
+		<system-out>world_substeps=2 normal_impulse_per_step=1 final_velocity_y=-1 final_position_y=0.476562
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_ordinary_joints" classname="PhysXContactHybrid_ordinary_joints" time="0.0109281" status="run">
+		<properties/>
+		<system-out>bullet_joint_rows=3 tgs_joint_rows=1 tgs_normal_impulse=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_articulation_bridge" classname="PhysXContactHybrid_articulation_bridge" time="0.0106699" status="run">
+		<properties/>
+		<system-out>tree_link_bullet_impulse=3 rigid_tgs_impulse=3 coupled_tree_final_velocity=-1
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_switch_backend" classname="PhysXContactHybrid_switch_backend" time="0.0110795" status="run">
+		<properties/>
+		<system-out>switched_bullet_tgs_bullet=1 tgs_cap=0.75 stale_warmstart=0 removed_pair_setting=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_kinematic_params" classname="PhysXContactHybrid_kinematic_params" time="0.0108912" status="run">
+		<properties/>
+		<system-out>kinematic_speed=2 target_relative_speed=0.5 scaled_normal_impulse=14
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_eligibility" classname="PhysXContactHybrid_eligibility" time="0.0111582" status="run">
+		<properties/>
+		<system-out>trigger_passes_through=1 bullet_negative_restitution_fallback=1 ccd_bullet_only=1 ccd_y=0.4
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_patch_rigid" classname="PhysXContactHybrid_patch_rigid" time="0.0114569" status="run">
+		<properties/>
+		<system-out>patch_normal_impulse=3 patch_tangent_norm=1.2 bullet_tangent_norm=0.288 shared_momentum_checked=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_patch_articulation" classname="PhysXContactHybrid_patch_articulation" time="0.0113668" status="run">
+		<properties/>
+		<system-out>patch_normal_impulse=3 patch_tangent_norm=1.2 bullet_tangent_norm=0.48 shared_momentum_checked=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_patch_cache" classname="PhysXContactHybrid_patch_cache" time="0.0104952" status="run">
+		<properties/>
+		<system-out>world_anchor_drift_correction=-0.00499266 switch_invalidate_separate_recreate_cold=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_torsional_rigid" classname="PhysXContactHybrid_torsional_rigid" time="0.0105442" status="run">
+		<properties/>
+		<system-out>bullet_floor=1 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=-0.16 shared_angular_momentum_checked=1
+bullet_floor=0 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=0 shared_angular_momentum_checked=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_torsional_articulation" classname="PhysXContactHybrid_torsional_articulation" time="0.0113226" status="run">
+		<properties/>
+		<system-out>bullet_floor=1 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=-0.16 shared_angular_momentum_checked=1
+bullet_floor=0 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=0 shared_angular_momentum_checked=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_compliant_rigid" classname="PhysXContactHybrid_compliant_rigid" time="0.0111215" status="run">
+		<properties/>
+		<system-out>compliant_world_mode=1 bullet_floor=1 patch=1 tgs_normal=1.30249 floor_normal=0.31143 shared_normal_momentum_checked=1
+compliant_world_mode=1 bullet_floor=0 patch=0 tgs_normal=1.39053 floor_normal=0.769231 shared_normal_momentum_checked=1
+compliant_world_mode=2 bullet_floor=1 patch=0 tgs_normal=0.861953 floor_normal=0.19279 shared_normal_momentum_checked=1
+compliant_world_mode=2 bullet_floor=0 patch=1 tgs_normal=0.895692 floor_normal=0.47619 shared_normal_momentum_checked=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_compliant_articulation" classname="PhysXContactHybrid_compliant_articulation" time="0.0112276" status="run">
+		<properties/>
+		<system-out>compliant_world_mode=1 bullet_floor=1 patch=0 tgs_normal=1.30249 floor_normal=0.31143 shared_normal_momentum_checked=1
+compliant_world_mode=1 bullet_floor=0 patch=1 tgs_normal=1.39053 floor_normal=1.39053 shared_normal_momentum_checked=1
+compliant_world_mode=2 bullet_floor=1 patch=1 tgs_normal=0.861953 floor_normal=0.19279 shared_normal_momentum_checked=1
+compliant_world_mode=2 bullet_floor=0 patch=0 tgs_normal=0.895692 floor_normal=0.895692 shared_normal_momentum_checked=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_extended_rigid_link" classname="PhysXContactHybrid_extended_rigid_link" time="0.0183302" status="run">
+		<properties/>
+		<system-out>extended_shared_bullet_floor=1 tgs_normal=3 floor_normal=2 mid_link_speed=-1 mid_link_displacement=-0.03125
+extended_shared_bullet_floor=0 tgs_normal=3 floor_normal=3 mid_link_speed=0 mid_link_displacement=0
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_extended_cross_tree" classname="PhysXContactHybrid_extended_cross_tree" time="0.0108368" status="run">
+		<properties/>
+		<system-out>extended_cross_world_impulse=1.35435 synchronized_iterations=3+3
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactHybrid_extended_self_collision" classname="PhysXContactHybrid_extended_self_collision" time="0.0101334" status="run">
+		<properties/>
+		<system-out>extended_same_world_manifold_recreated=1 momentum_preserved=1
+</system-out>
+	</testcase>
+</testsuite>

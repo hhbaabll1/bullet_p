@@ -1,0 +1,723 @@
+UpdateCTestConfiguration  from :/home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/DartConfiguration.tcl
+Test project /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 100
+      Start 100: PhysXArticulationState_topology
+
+100: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationState "topology"
+100: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+100: Test timeout computed to be: 10000000
+ 1/77 Test #100: PhysXArticulationState_topology .......................   Passed    0.00 sec
+test 101
+      Start 101: PhysXArticulationState_kinematics
+
+101: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationState "kinematics"
+101: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+101: Test timeout computed to be: 10000000
+ 2/77 Test #101: PhysXArticulationState_kinematics .....................   Passed    0.00 sec
+test 102
+      Start 102: PhysXArticulationState_motion
+
+102: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationState "motion"
+102: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+102: Test timeout computed to be: 10000000
+ 3/77 Test #102: PhysXArticulationState_motion .........................   Passed    0.00 sec
+test 103
+      Start 103: PhysXArticulationState_validation
+
+103: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationState "validation"
+103: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+103: Test timeout computed to be: 10000000
+ 4/77 Test #103: PhysXArticulationState_validation .....................   Passed    0.00 sec
+test 104
+      Start 104: PhysXArticulationState_archive
+
+104: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationState "archive"
+104: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+104: Test timeout computed to be: 10000000
+ 5/77 Test #104: PhysXArticulationState_archive ........................   Passed    0.00 sec
+test 105
+      Start 105: PhysXArticulationTgs_response
+
+105: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "response"
+105: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+105: Test timeout computed to be: 10000000
+ 6/77 Test #105: PhysXArticulationTgs_response .........................   Passed    0.00 sec
+test 106
+      Start 106: PhysXArticulationTgs_force_timing
+
+106: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "force_timing"
+106: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+106: Test timeout computed to be: 10000000
+ 7/77 Test #106: PhysXArticulationTgs_force_timing .....................   Passed    0.00 sec
+test 107
+      Start 107: PhysXArticulationTgs_floating_base
+
+107: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "floating_base"
+107: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+107: Test timeout computed to be: 10000000
+ 8/77 Test #107: PhysXArticulationTgs_floating_base ....................   Passed    0.00 sec
+test 108
+      Start 108: PhysXArticulationTgs_momentum
+
+108: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "momentum"
+108: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+108: Test timeout computed to be: 10000000
+ 9/77 Test #108: PhysXArticulationTgs_momentum .........................   Passed    0.00 sec
+test 109
+      Start 109: PhysXArticulationTgs_phases
+
+109: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "phases"
+109: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+109: Test timeout computed to be: 10000000
+10/77 Test #109: PhysXArticulationTgs_phases ...........................   Passed    0.00 sec
+test 110
+      Start 110: PhysXArticulationTgs_validation
+
+110: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "validation"
+110: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+110: Test timeout computed to be: 10000000
+11/77 Test #110: PhysXArticulationTgs_validation .......................   Passed    0.00 sec
+test 111
+      Start 111: PhysXArticulationTgs_restore
+
+111: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationTgs "restore"
+111: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+111: Test timeout computed to be: 10000000
+12/77 Test #111: PhysXArticulationTgs_restore ..........................   Passed    0.00 sec
+test 112
+      Start 112: PhysXArticulationHybrid_rigid_joint_warmstart
+
+112: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "rigid_joint_warmstart"
+112: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+112: Test timeout computed to be: 10000000
+112: armature_effective_mass=10 first_impulse=10 reversed_velocity=-2
+13/77 Test #112: PhysXArticulationHybrid_rigid_joint_warmstart .........   Passed    0.01 sec
+test 113
+      Start 113: PhysXArticulationHybrid_substep_loads
+
+113: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "substep_loads"
+113: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+113: Test timeout computed to be: 10000000
+113: position_substeps=4 bullet_sweeps=7 first_q=0.000520833 second_velocity=0.0833333
+14/77 Test #113: PhysXArticulationHybrid_substep_loads .................   Passed    0.01 sec
+test 114
+      Start 114: PhysXArticulationHybrid_different_tree_schedules
+
+114: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "different_tree_schedules"
+114: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+114: Test timeout computed to be: 10000000
+114: fast_q=0.000208333 slow_q=0.000520833 shared_velocity=0.05
+15/77 Test #114: PhysXArticulationHybrid_different_tree_schedules ......   Passed    0.01 sec
+test 115
+      Start 115: PhysXArticulationHybrid_same_tree_row
+
+115: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "same_tree_row"
+115: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+115: Test timeout computed to be: 10000000
+115: same_tree_impulse=2.4 tree_momentum=11
+16/77 Test #115: PhysXArticulationHybrid_same_tree_row .................   Passed    0.01 sec
+test 116
+      Start 116: PhysXArticulationHybrid_locked_rigid_axis
+
+116: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "locked_rigid_axis"
+116: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+116: Test timeout computed to be: 10000000
+116: locked_rigid_axis_joint_impulse=12 locked_rigid_axis_contact_impulse=12
+17/77 Test #116: PhysXArticulationHybrid_locked_rigid_axis .............   Passed    0.01 sec
+test 117
+      Start 117: PhysXArticulationHybrid_static_kinematic_endpoints
+
+117: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "static_kinematic_endpoints"
+117: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+117: Test timeout computed to be: 10000000
+117: static_anchor_impulse=12 kinematic_target_velocity=1.5
+18/77 Test #117: PhysXArticulationHybrid_static_kinematic_endpoints ....   Passed    0.01 sec
+test 118
+      Start 118: PhysXArticulationHybrid_normal_and_friction_contact
+
+118: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "normal_and_friction_contact"
+118: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+118: Test timeout computed to be: 10000000
+118: normal_impulse=4.28571 friction_impulse=1.86047 total_linear_momentum=18.0278
+19/77 Test #118: PhysXArticulationHybrid_normal_and_friction_contact ...   Passed    0.01 sec
+test 119
+      Start 119: PhysXArticulationHybrid_same_tree_contact
+
+119: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "same_tree_contact"
+119: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+119: Test timeout computed to be: 10000000
+119: same_tree_contact_impulse=2.4 degenerate_tangents=2
+20/77 Test #119: PhysXArticulationHybrid_same_tree_contact .............   Passed    0.01 sec
+test 120
+      Start 120: PhysXArticulationHybrid_native_coexistence
+
+120: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "native_coexistence"
+120: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+120: Test timeout computed to be: 10000000
+120: native_multibody_velocity=1 detached_multibody_constraints=2
+21/77 Test #120: PhysXArticulationHybrid_native_coexistence ............   Passed    0.01 sec
+test 121
+      Start 121: PhysXArticulationHybrid_state_and_lifecycle
+
+121: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "state_and_lifecycle"
+121: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+121: Test timeout computed to be: 10000000
+121: archive_bytes=2576 standalone_matches_3_world_substeps=1
+22/77 Test #121: PhysXArticulationHybrid_state_and_lifecycle ...........   Passed    0.01 sec
+test 122
+      Start 122: PhysXArticulationHybrid_contact_filtering
+
+122: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "contact_filtering"
+122: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+122: Test timeout computed to be: 10000000
+122: filtered_contact_impulses=0 unfiltered_velocity=0.666667
+23/77 Test #122: PhysXArticulationHybrid_contact_filtering .............   Passed    0.01 sec
+test 123
+      Start 123: PhysXArticulationHybrid_internal_rows
+
+123: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "internal_rows"
+123: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+123: Test timeout computed to be: 10000000
+123: late_bullet_sweeps=9 stopped_bullet_velocity=5.72205e-06 coupled_driven_velocity=0.0165213
+24/77 Test #123: PhysXArticulationHybrid_internal_rows .................   Passed    0.01 sec
+test 124
+      Start 124: PhysXArticulationHybrid_coupled_rows
+
+124: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationHybrid "coupled_rows"
+124: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+124: Test timeout computed to be: 10000000
+124: mixed_body_speed_mimic=1 plus_fixed_tendon=0.974079 plus_spatial_tendon=0.956935 bullet_sweeps=32 tgs_scheduled_sweeps=7
+25/77 Test #124: PhysXArticulationHybrid_coupled_rows ..................   Passed    0.01 sec
+test 125
+      Start 125: PhysXArticulationRotation_revolute_wrap
+
+125: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationRotation "revolute_wrap"
+125: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+125: Test timeout computed to be: 10000000
+125: wrapped_unwrapped_angle_difference=4*pi, both_signs=1
+26/77 Test #125: PhysXArticulationRotation_revolute_wrap ...............   Passed    0.00 sec
+test 126
+      Start 126: PhysXArticulationRotation_spherical_position
+
+126: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationRotation "spherical_position"
+126: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+126: Test timeout computed to be: 10000000
+126: spherical_active_masks=7 partial_pose_retained=1
+27/77 Test #126: PhysXArticulationRotation_spherical_position ..........   Passed    0.00 sec
+test 127
+      Start 127: PhysXArticulationRotation_joint_inertia
+
+127: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationRotation "joint_inertia"
+127: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+127: Test timeout computed to be: 10000000
+127: analytical_joint_inertia_masks=7
+28/77 Test #127: PhysXArticulationRotation_joint_inertia ...............   Passed    0.00 sec
+test 128
+      Start 128: PhysXArticulationRotation_state_archive
+
+128: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationRotation "state_archive"
+128: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+128: Test timeout computed to be: 10000000
+128: archive_v1_v2_v5=ok links=8 packed_dofs=9 partial_spherical_continuation=ok
+29/77 Test #128: PhysXArticulationRotation_state_archive ...............   Passed    0.01 sec
+test 129
+      Start 129: PhysXArticulationRotation_hybrid_rows
+
+129: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationRotation "hybrid_rows"
+129: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+129: Test timeout computed to be: 10000000
+129: spherical_hybrid_angular_velocities=1,1.6 rigid_velocity=-1.6,0,1
+30/77 Test #129: PhysXArticulationRotation_hybrid_rows .................   Passed    0.01 sec
+test 130
+      Start 130: PhysXArticulationRotation_hybrid_contact
+
+130: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationRotation "hybrid_contact"
+130: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+130: Test timeout computed to be: 10000000
+130: all_three_types_contact_impulse=1.75
+31/77 Test #130: PhysXArticulationRotation_hybrid_contact ..............   Passed    0.01 sec
+test 131
+      Start 131: PhysXArticulationInternal_limits
+
+131: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationInternal "limits"
+131: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+131: Test timeout computed to be: 10000000
+131: predictive_limit_joint_types=4 lower_upper_cases=8
+32/77 Test #131: PhysXArticulationInternal_limits ......................   Passed    0.00 sec
+test 132
+      Start 132: PhysXArticulationInternal_drives
+
+132: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationInternal "drives"
+132: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+132: Test timeout computed to be: 10000000
+132: implicit_force_and_acceleration=ok impulse_and_force_caps=ok envelope_and_velocity_caps=ok
+33/77 Test #132: PhysXArticulationInternal_drives ......................   Passed    0.00 sec
+test 133
+      Start 133: PhysXArticulationInternal_friction
+
+133: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationInternal "friction"
+133: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+133: Test timeout computed to be: 10000000
+133: static_stick=ok dynamic_viscous_slide=ok legacy_subtree_force_and_torque=ok
+34/77 Test #133: PhysXArticulationInternal_friction ....................   Passed    0.00 sec
+test 134
+      Start 134: PhysXArticulationInternal_archive
+
+134: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationInternal "archive"
+134: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+134: Test timeout computed to be: 10000000
+134: archive_version=3 step_continuation=30
+35/77 Test #134: PhysXArticulationInternal_archive .....................   Passed    0.01 sec
+test 135
+      Start 135: PhysXArticulationCouplings_mimic
+
+135: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationCouplings "mimic"
+135: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+135: Test timeout computed to be: 10000000
+135: mimic_cross_response=ok hard_soft_signed_ratio=ok velocity_phase=ok
+36/77 Test #135: PhysXArticulationCouplings_mimic ......................   Passed    0.00 sec
+test 136
+      Start 136: PhysXArticulationCouplings_fixed_tendon
+
+136: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationCouplings "fixed_tendon"
+136: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+136: Test timeout computed to be: 10000000
+136: fixed_tendon_branched=ok independent_zero_measure_and_effort=ok upper_lower=ok
+37/77 Test #136: PhysXArticulationCouplings_fixed_tendon ...............   Passed    0.00 sec
+test 137
+      Start 137: PhysXArticulationCouplings_spatial_tendon
+
+137: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationCouplings "spatial_tendon"
+137: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+137: Test timeout computed to be: 10000000
+137: spatial_branch_lengths=ok intermediate_load=0 moving_geometry=ok coincident_leaf=ok
+38/77 Test #137: PhysXArticulationCouplings_spatial_tendon .............   Passed    0.00 sec
+test 138
+      Start 138: PhysXArticulationCouplings_validation_archive
+
+138: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationCouplings "validation_archive"
+138: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+138: Test timeout computed to be: 10000000
+138: archive_v4_v5=ok continuation_each=30 atomic_validation=ok stale_frame=ok
+39/77 Test #138: PhysXArticulationCouplings_validation_archive .........   Passed    0.01 sec
+test 139
+      Start 139: PhysXArticulationAcceptance_native_defaults_archive
+
+139: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "native_defaults_archive"
+139: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+139: Test timeout computed to be: 10000000
+139: native_archive=5 restored_cap=100 old_archive=1 restored_uncapped=140 stale_prepared_step=1
+40/77 Test #139: PhysXArticulationAcceptance_native_defaults_archive ...   Passed    0.00 sec
+test 140
+      Start 140: PhysXArticulationAcceptance_angular_limits
+
+140: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "angular_limits"
+140: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+140: Test timeout computed to be: 10000000
+140: two_sided_angular_limits=10 wrapped+unwrapped+spherical_xyz standalone_and_bullet=ok
+41/77 Test #140: PhysXArticulationAcceptance_angular_limits ............   Passed    0.02 sec
+test 141
+      Start 141: PhysXArticulationAcceptance_scalar_drives
+
+141: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "scalar_drives"
+141: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+141: Test timeout computed to be: 10000000
+141: drive_joint_type=1 drive_case=0 expected_impulse=0.340629 bullet_vx=0.0567716
+141: drive_joint_type=1 drive_case=1 expected_impulse=-1.30367 bullet_vx=-0.217277
+141: drive_joint_type=1 drive_case=2 expected_impulse=0.2 bullet_vx=0.0333333
+141: drive_joint_type=1 drive_case=3 expected_impulse=-0.3 bullet_vx=-0.05
+141: drive_joint_type=1 drive_case=4 expected_impulse=0.129032 bullet_vx=0.0215054
+141: drive_joint_type=1 drive_case=5 expected_impulse=-0.0714286 bullet_vx=-0.0119048
+141: drive_joint_type=2 drive_case=0 expected_impulse=0.340629 bullet_vx=0.0567716
+141: drive_joint_type=2 drive_case=1 expected_impulse=-1.30367 bullet_vx=-0.217277
+141: drive_joint_type=2 drive_case=2 expected_impulse=0.2 bullet_vx=0.0333333
+141: drive_joint_type=2 drive_case=3 expected_impulse=-0.3 bullet_vx=-0.05
+141: drive_joint_type=2 drive_case=4 expected_impulse=0.129032 bullet_vx=0.0215054
+141: drive_joint_type=2 drive_case=5 expected_impulse=-0.0714286 bullet_vx=-0.0119048
+141: drive_joint_type=3 drive_case=0 expected_impulse=0.340629 bullet_vx=0.0567716
+141: drive_joint_type=3 drive_case=1 expected_impulse=-1.30367 bullet_vx=-0.217277
+141: drive_joint_type=3 drive_case=2 expected_impulse=0.2 bullet_vx=0.0333333
+141: drive_joint_type=3 drive_case=3 expected_impulse=-0.3 bullet_vx=-0.05
+141: drive_joint_type=3 drive_case=4 expected_impulse=0.129032 bullet_vx=0.0215054
+141: drive_joint_type=3 drive_case=5 expected_impulse=-0.0714286 bullet_vx=-0.0119048
+42/77 Test #141: PhysXArticulationAcceptance_scalar_drives .............   Passed    0.02 sec
+test 142
+      Start 142: PhysXArticulationAcceptance_spherical_drive
+
+142: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "spherical_drive"
+142: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+142: Test timeout computed to be: 10000000
+142: spherical_drive_xyz=0.0484852,0.00618143,0.0540913 verified_loaded_angular_inertia=1
+43/77 Test #142: PhysXArticulationAcceptance_spherical_drive ...........   Passed    0.01 sec
+test 143
+      Start 143: PhysXArticulationAcceptance_friction
+
+143: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "friction"
+143: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+143: Test timeout computed to be: 10000000
+143: friction_case=0 isolated_vx=0.983333 mixed_vx=0.994444
+143: friction_case=1 isolated_vx=0.918403 mixed_vx=0.944444
+143: friction_case=2 isolated_vx=0 mixed_vx=0
+44/77 Test #143: PhysXArticulationAcceptance_friction ..................   Passed    0.01 sec
+test 144
+      Start 144: PhysXArticulationAcceptance_velocity_cap
+
+144: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "velocity_cap"
+144: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+144: Test timeout computed to be: 10000000
+144: bullet_induced_vx=-106 native_cap_vx=-100
+144: bullet_induced_vx=106 native_cap_vx=100
+45/77 Test #144: PhysXArticulationAcceptance_velocity_cap ..............   Passed    0.01 sec
+test 145
+      Start 145: PhysXArticulationAcceptance_soft_mimic
+
+145: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "soft_mimic"
+145: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+145: Test timeout computed to be: 10000000
+145: soft_mimic_mixed=0 impulse=-0.0288 shared_vx=0
+145: soft_mimic_mixed=1 impulse=-0.0828 shared_vx=0.257143
+46/77 Test #145: PhysXArticulationAcceptance_soft_mimic ................   Passed    0.01 sec
+test 146
+      Start 146: PhysXArticulationAcceptance_tendon_bounds
+
+146: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState/Test_PhysXArticulationAcceptance "tendon_bounds"
+146: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXArticulationState
+146: Test timeout computed to be: 10000000
+146: tendon=fixed lower=0.3 upper=0.5 bullet_vx=0.0330579
+146: tendon=fixed lower=0.1 upper=0.15 bullet_vx=-0.0165289
+146: tendon=fixed lower=0.1 upper=0.3 bullet_vx=0
+146: tendon=spatial lower=0.3 upper=0.5 bullet_vx=0.0330579
+146: tendon=spatial lower=0.1 upper=0.15 bullet_vx=-0.0165289
+146: tendon=spatial lower=0.1 upper=0.3 bullet_vx=0
+47/77 Test #146: PhysXArticulationAcceptance_tendon_bounds .............   Passed    0.01 sec
+test 147
+      Start 147: PhysXContactInput_materials
+
+147: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactInput "materials"
+147: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+147: Test timeout computed to be: 10000000
+147: combine_modes=4 negative_stiffness=ok mixed_damping=ok material_flags=ok
+48/77 Test #147: PhysXContactInput_materials ...........................   Passed    0.00 sec
+test 148
+      Start 148: PhysXContactInput_frame
+
+148: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactInput "frame"
+148: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+148: Test timeout computed to be: 10000000
+148: contact_distance=.12 rest_distance=-.01 retained_points=2 explicit_limit_overrides_body=1
+49/77 Test #148: PhysXContactInput_frame ...............................   Passed    0.00 sec
+test 149
+      Start 149: PhysXContactInput_endpoints
+
+149: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactInput "endpoints"
+149: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+149: Test timeout computed to be: 10000000
+50/77 Test #149: PhysXContactInput_endpoints ...........................   Passed    0.00 sec
+test 150
+      Start 150: PhysXContactInput_patch_cache
+
+150: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactInput "patch_cache"
+150: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+150: Test timeout computed to be: 10000000
+150: patch_retained=1 broken_disabled_empty_removed=1 gap_revision_order_checked=1
+51/77 Test #150: PhysXContactInput_patch_cache .........................   Passed    0.00 sec
+test 151
+      Start 151: PhysXHardContactTgs_endpoints
+
+151: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXHardContactTgs "endpoints"
+151: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+151: Test timeout computed to be: 10000000
+151: dynamic_static_impulse=6 dynamic_dynamic_impulse=16/3 dynamic_kinematic_impulse=8
+52/77 Test #151: PhysXHardContactTgs_endpoints .........................   Passed    0.00 sec
+test 152
+      Start 152: PhysXHardContactTgs_prediction
+
+152: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXHardContactTgs "prediction"
+152: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+152: Test timeout computed to be: 10000000
+152: non_closing_impulse=0 closing_impulse=2 integrated_depenetration=.2*dt velocity_phase_impulse=0
+53/77 Test #152: PhysXHardContactTgs_prediction ........................   Passed    0.00 sec
+test 153
+      Start 153: PhysXHardContactTgs_limits
+
+153: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXHardContactTgs "limits"
+153: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+153: Test timeout computed to be: 10000000
+54/77 Test #153: PhysXHardContactTgs_limits ............................   Passed    0.00 sec
+test 154
+      Start 154: PhysXHardContactTgs_staged
+
+154: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXHardContactTgs "staged"
+154: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+154: Test timeout computed to be: 10000000
+154: shared_middle_body=1 staged_export_impulses=3,3 stale_reprepare_checked=1
+55/77 Test #154: PhysXHardContactTgs_staged ............................   Passed    0.00 sec
+test 155
+      Start 155: PhysXHardContactTgs_patch_layout
+
+155: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXHardContactTgs "patch_layout"
+155: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+155: Test timeout computed to be: 10000000
+155: correlated_source_order=2,0,1 patch_capacity=32 checked_overfull_normal_block=1
+56/77 Test #155: PhysXHardContactTgs_patch_layout ......................   Passed    0.00 sec
+test 156
+      Start 156: PhysXPatchContactTgs_coulomb
+
+156: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXPatchContactTgs "coulomb"
+156: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+156: Test timeout computed to be: 10000000
+156: stick_matches_recurrence=1 slip_limit=0.8 disabled_tangent_rows=0
+57/77 Test #156: PhysXPatchContactTgs_coulomb ..........................   Passed    0.00 sec
+test 157
+      Start 157: PhysXPatchContactTgs_anchor_layout
+
+157: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXPatchContactTgs "anchor_layout"
+157: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+157: Test timeout computed to be: 10000000
+157: separated_threshold_strict=1 farthest_anchor_source_index=2 anchor_cap=0.4 clustered_patch_rebuilt=1
+58/77 Test #157: PhysXPatchContactTgs_anchor_layout ....................   Passed    0.00 sec
+test 158
+      Start 158: PhysXPatchContactTgs_cache_lifecycle
+
+158: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXPatchContactTgs "cache_lifecycle"
+158: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+158: Test timeout computed to be: 10000000
+158: history_drift_correction=-0.399986 stale_writeback_atomic=1 revision_target_slip_cold=1
+59/77 Test #158: PhysXPatchContactTgs_cache_lifecycle ..................   Passed    0.00 sec
+test 159
+      Start 159: PhysXPatchContactTgs_target_velocity
+
+159: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXPatchContactTgs "target_velocity"
+159: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+159: Test timeout computed to be: 10000000
+159: kinematic_tangent_velocity=0.5 authored_target=1 target_skips_import_fresh_anchors_retained=1
+60/77 Test #159: PhysXPatchContactTgs_target_velocity ..................   Passed    0.00 sec
+test 160
+      Start 160: PhysXPatchContactTgs_torsional_radius
+
+160: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXPatchContactTgs "torsional_radius"
+160: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+160: Test timeout computed to be: 10000000
+160: minimum_radius=0.2 deepest_rest_adjusted_radius=0.176777 zero_radius_row_checked=1 zero_two_anchor_and_material_gating_checked=1
+61/77 Test #160: PhysXPatchContactTgs_torsional_radius .................   Passed    0.00 sec
+test 161
+      Start 161: PhysXPatchContactTgs_torsional_response
+
+161: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXPatchContactTgs "torsional_response"
+161: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+161: Test timeout computed to be: 10000000
+161: sticking_angular_impulse=-0.0290909 anisotropic_pair_scales=1 zero_response=1
+62/77 Test #161: PhysXPatchContactTgs_torsional_response ...............   Passed    0.00 sec
+test 162
+      Start 162: PhysXPatchContactTgs_torsional_cache
+
+162: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXPatchContactTgs "torsional_cache"
+162: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+162: Test timeout computed to be: 10000000
+162: sliding_angular_impulse=0.16 twist_breaks_anchor_cache=1 stale_writeback_atomic=1 target_independent=1
+63/77 Test #162: PhysXPatchContactTgs_torsional_cache ..................   Passed    0.00 sec
+test 163
+      Start 163: PhysXContactHybrid_rigid_pairs
+
+163: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "rigid_pairs"
+163: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+163: Test timeout computed to be: 10000000
+163: bullet_impulse=2 tgs_impulse=3 shared_final_velocity=-1 bullet_friction_velocity=0.2 free_body_x=4.03906
+163: split_impulse_pose_y=0.46 split_impulse_velocity_y=0
+64/77 Test #163: PhysXContactHybrid_rigid_pairs ........................   Passed    0.01 sec
+test 164
+      Start 164: PhysXContactHybrid_articulation_world_pairs
+
+164: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "articulation_world_pairs"
+164: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+164: Test timeout computed to be: 10000000
+164: bullet_impulse=2 tgs_impulse=3 shared_final_velocity=-1 bullet_friction_velocity=0.2 free_body_x=4.03906
+164: split_impulse_pose_y=0.46 split_impulse_velocity_y=0
+65/77 Test #164: PhysXContactHybrid_articulation_world_pairs ...........   Passed    0.01 sec
+test 165
+      Start 165: PhysXContactHybrid_all_tgs_pairs
+
+165: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "all_tgs_pairs"
+165: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+165: Test timeout computed to be: 10000000
+165: tgs_manifolds=2 bullet_rows=0 upper_impulse=4.76944 lower_impulse=5.53888 integrated_shared_body_x=0.015625
+66/77 Test #165: PhysXContactHybrid_all_tgs_pairs ......................   Passed    0.01 sec
+test 166
+      Start 166: PhysXContactHybrid_two_substeps
+
+166: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "two_substeps"
+166: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+166: Test timeout computed to be: 10000000
+166: world_substeps=2 normal_impulse_per_step=1 final_velocity_y=-1 final_position_y=0.476562
+67/77 Test #166: PhysXContactHybrid_two_substeps .......................   Passed    0.01 sec
+test 167
+      Start 167: PhysXContactHybrid_ordinary_joints
+
+167: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "ordinary_joints"
+167: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+167: Test timeout computed to be: 10000000
+167: bullet_joint_rows=3 tgs_joint_rows=1 tgs_normal_impulse=1
+68/77 Test #167: PhysXContactHybrid_ordinary_joints ....................   Passed    0.01 sec
+test 168
+      Start 168: PhysXContactHybrid_articulation_bridge
+
+168: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "articulation_bridge"
+168: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+168: Test timeout computed to be: 10000000
+168: tree_link_bullet_impulse=3 rigid_tgs_impulse=3 coupled_tree_final_velocity=-1
+69/77 Test #168: PhysXContactHybrid_articulation_bridge ................   Passed    0.01 sec
+test 169
+      Start 169: PhysXContactHybrid_switch_backend
+
+169: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "switch_backend"
+169: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+169: Test timeout computed to be: 10000000
+169: switched_bullet_tgs_bullet=1 tgs_cap=0.75 stale_warmstart=0 removed_pair_setting=1
+70/77 Test #169: PhysXContactHybrid_switch_backend .....................   Passed    0.01 sec
+test 170
+      Start 170: PhysXContactHybrid_kinematic_params
+
+170: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "kinematic_params"
+170: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+170: Test timeout computed to be: 10000000
+170: kinematic_speed=2 target_relative_speed=0.5 scaled_normal_impulse=14
+71/77 Test #170: PhysXContactHybrid_kinematic_params ...................   Passed    0.01 sec
+test 171
+      Start 171: PhysXContactHybrid_eligibility
+
+171: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "eligibility"
+171: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+171: Test timeout computed to be: 10000000
+171: trigger_passes_through=1 ccd_bullet_only=1 ccd_y=0.4
+72/77 Test #171: PhysXContactHybrid_eligibility ........................   Passed    0.01 sec
+test 172
+      Start 172: PhysXContactHybrid_patch_rigid
+
+172: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "patch_rigid"
+172: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+172: Test timeout computed to be: 10000000
+172: patch_normal_impulse=3 patch_tangent_norm=1.2 bullet_tangent_norm=0.288 shared_momentum_checked=1
+73/77 Test #172: PhysXContactHybrid_patch_rigid ........................   Passed    0.01 sec
+test 173
+      Start 173: PhysXContactHybrid_patch_articulation
+
+173: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "patch_articulation"
+173: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+173: Test timeout computed to be: 10000000
+173: patch_normal_impulse=3 patch_tangent_norm=1.2 bullet_tangent_norm=0.48 shared_momentum_checked=1
+74/77 Test #173: PhysXContactHybrid_patch_articulation .................   Passed    0.01 sec
+test 174
+      Start 174: PhysXContactHybrid_patch_cache
+
+174: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "patch_cache"
+174: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+174: Test timeout computed to be: 10000000
+174: world_anchor_drift_correction=-0.00499266 switch_invalidate_separate_recreate_cold=1
+75/77 Test #174: PhysXContactHybrid_patch_cache ........................   Passed    0.01 sec
+test 175
+      Start 175: PhysXContactHybrid_torsional_rigid
+
+175: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "torsional_rigid"
+175: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+175: Test timeout computed to be: 10000000
+175: bullet_floor=1 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=-0.16 shared_angular_momentum_checked=1
+175: bullet_floor=0 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=0 shared_angular_momentum_checked=1
+76/77 Test #175: PhysXContactHybrid_torsional_rigid ....................   Passed    0.01 sec
+test 176
+      Start 176: PhysXContactHybrid_torsional_articulation
+
+176: Test command: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact/Test_PhysXContactHybrid "torsional_articulation"
+176: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-torsional-phase5-20261203-v1/float/test/PhysXContact
+176: Test timeout computed to be: 10000000
+176: bullet_floor=1 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=-0.16 shared_angular_momentum_checked=1
+176: bullet_floor=0 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=0 shared_angular_momentum_checked=1
+77/77 Test #176: PhysXContactHybrid_torsional_articulation .............   Passed    0.01 sec
+
+The following tests passed:
+	PhysXArticulationState_topology
+	PhysXArticulationState_kinematics
+	PhysXArticulationState_motion
+	PhysXArticulationState_validation
+	PhysXArticulationState_archive
+	PhysXArticulationTgs_response
+	PhysXArticulationTgs_force_timing
+	PhysXArticulationTgs_floating_base
+	PhysXArticulationTgs_momentum
+	PhysXArticulationTgs_phases
+	PhysXArticulationTgs_validation
+	PhysXArticulationTgs_restore
+	PhysXArticulationHybrid_rigid_joint_warmstart
+	PhysXArticulationHybrid_substep_loads
+	PhysXArticulationHybrid_different_tree_schedules
+	PhysXArticulationHybrid_same_tree_row
+	PhysXArticulationHybrid_locked_rigid_axis
+	PhysXArticulationHybrid_static_kinematic_endpoints
+	PhysXArticulationHybrid_normal_and_friction_contact
+	PhysXArticulationHybrid_same_tree_contact
+	PhysXArticulationHybrid_native_coexistence
+	PhysXArticulationHybrid_state_and_lifecycle
+	PhysXArticulationHybrid_contact_filtering
+	PhysXArticulationHybrid_internal_rows
+	PhysXArticulationHybrid_coupled_rows
+	PhysXArticulationRotation_revolute_wrap
+	PhysXArticulationRotation_spherical_position
+	PhysXArticulationRotation_joint_inertia
+	PhysXArticulationRotation_state_archive
+	PhysXArticulationRotation_hybrid_rows
+	PhysXArticulationRotation_hybrid_contact
+	PhysXArticulationInternal_limits
+	PhysXArticulationInternal_drives
+	PhysXArticulationInternal_friction
+	PhysXArticulationInternal_archive
+	PhysXArticulationCouplings_mimic
+	PhysXArticulationCouplings_fixed_tendon
+	PhysXArticulationCouplings_spatial_tendon
+	PhysXArticulationCouplings_validation_archive
+	PhysXArticulationAcceptance_native_defaults_archive
+	PhysXArticulationAcceptance_angular_limits
+	PhysXArticulationAcceptance_scalar_drives
+	PhysXArticulationAcceptance_spherical_drive
+	PhysXArticulationAcceptance_friction
+	PhysXArticulationAcceptance_velocity_cap
+	PhysXArticulationAcceptance_soft_mimic
+	PhysXArticulationAcceptance_tendon_bounds
+	PhysXContactInput_materials
+	PhysXContactInput_frame
+	PhysXContactInput_endpoints
+	PhysXContactInput_patch_cache
+	PhysXHardContactTgs_endpoints
+	PhysXHardContactTgs_prediction
+	PhysXHardContactTgs_limits
+	PhysXHardContactTgs_staged
+	PhysXHardContactTgs_patch_layout
+	PhysXPatchContactTgs_coulomb
+	PhysXPatchContactTgs_anchor_layout
+	PhysXPatchContactTgs_cache_lifecycle
+	PhysXPatchContactTgs_target_velocity
+	PhysXPatchContactTgs_torsional_radius
+	PhysXPatchContactTgs_torsional_response
+	PhysXPatchContactTgs_torsional_cache
+	PhysXContactHybrid_rigid_pairs
+	PhysXContactHybrid_articulation_world_pairs
+	PhysXContactHybrid_all_tgs_pairs
+	PhysXContactHybrid_two_substeps
+	PhysXContactHybrid_ordinary_joints
+	PhysXContactHybrid_articulation_bridge
+	PhysXContactHybrid_switch_backend
+	PhysXContactHybrid_kinematic_params
+	PhysXContactHybrid_eligibility
+	PhysXContactHybrid_patch_rigid
+	PhysXContactHybrid_patch_articulation
+	PhysXContactHybrid_patch_cache
+	PhysXContactHybrid_torsional_rigid
+	PhysXContactHybrid_torsional_articulation
+
+100% tests passed out of 77
+
+Total Test time (real) =   0.48 sec

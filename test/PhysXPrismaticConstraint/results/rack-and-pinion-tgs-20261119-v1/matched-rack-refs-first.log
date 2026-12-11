@@ -1,0 +1,39 @@
+UpdateCTestConfiguration  from :/home/ai/wangky/physics/bullet_p/build/rack-and-pinion-tgs-20261119-v1/double/DartConfiguration.tcl
+Test project /home/ai/wangky/physics/bullet_p/build/rack-and-pinion-tgs-20261119-v1/double
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 292
+    Start 292: OrdinaryJointNativeMatchedRack_negative_ratio
+
+292: Test command: /home/ai/wangky/physics/bullet_p/build/rack-and-pinion-tgs-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "7" "negative_ratio" "matched-rack-state"
+292: Working Directory: /home/ai/wangky/physics/bullet_p/build/rack-and-pinion-tgs-20261119-v1/double/test/PhysXPrismaticConstraint
+292: Test timeout computed to be: 10000000
+292: native_parity type=7 mode=negative_ratio max_position=9.59531168e-09 max_velocity=5.10896955e-08 max_quaternion=9.92717111e-08 max_angular=1.1920929e-07 max_force=0 max_torque=3.02096487e-06 total_impulse_error=0
+292: rack phase synchronized for each input
+1/2 Test #292: OrdinaryJointNativeMatchedRack_negative_ratio ...   Passed    0.02 sec
+test 293
+    Start 293: OrdinaryJointNativeMatchedRack_offcenter
+
+293: Test command: /home/ai/wangky/physics/bullet_p/build/rack-and-pinion-tgs-20261119-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "7" "offcenter" "matched-rack-state"
+293: Working Directory: /home/ai/wangky/physics/bullet_p/build/rack-and-pinion-tgs-20261119-v1/double/test/PhysXPrismaticConstraint
+293: Test timeout computed to be: 10000000
+293: native_parity type=7 mode=offcenter max_position=2.61803534e-06 max_velocity=1.03749041e-05 max_quaternion=1.04613553e-05 max_angular=0.000480637554 max_force=0 max_torque=0.000264674624 total_impulse_error=0
+293: rack phase synchronized for each input
+2/2 Test #293: OrdinaryJointNativeMatchedRack_offcenter ........***Failed    0.02 sec
+
+The following tests passed:
+	OrdinaryJointNativeMatchedRack_negative_ratio
+
+50% tests passed, 1 tests failed out of 2
+
+Total Test time (real) =   0.06 sec
+
+The following tests FAILED:
+	293 - OrdinaryJointNativeMatchedRack_offcenter (Failed)
+Errors while running CTest
+Output from these tests are in: /home/ai/wangky/physics/bullet_p/build/rack-and-pinion-tgs-20261119-v1/double/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.

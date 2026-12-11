@@ -1,0 +1,1 @@
+native_parity type=7 mode=negative_ratio max_position=9.59531168e-09 max_velocity=5.10896955e-08 max_quaternion=9.92717111e-08 max_angular=1.1920929e-07 max_force=0 max_torque=3.02096487e-06 total_impulse_error=0

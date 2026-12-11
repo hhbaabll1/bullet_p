@@ -1,0 +1,963 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="187"
+	failures="4"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="3"
+	timestamp="2026-11-18T17:43:17"
+	>
+	<testcase name="Test_Collision_PASS" classname="Test_Collision_PASS" time="0.0227297" status="run">
+		<properties/>
+		<system-out>[==========] Running 5 tests from 1 test case.
+[----------] Global test environment set-up.
+[----------] 5 tests from BulletCollisionTest
+[ RUN      ] BulletCollisionTest.GjkMPRSphereSphereDistance
+[       OK ] BulletCollisionTest.GjkMPRSphereSphereDistance (2 ms)
+[ RUN      ] BulletCollisionTest.GjkEpaSphereSphereDistance
+[       OK ] BulletCollisionTest.GjkEpaSphereSphereDistance (1 ms)
+[ RUN      ] BulletCollisionTest.GjkEpaSphereSphereRadiusNotFullMarginDistance
+[       OK ] BulletCollisionTest.GjkEpaSphereSphereRadiusNotFullMarginDistance (16 ms)
+[ RUN      ] BulletCollisionTest.AnalyticSphereSphereDistance
+[       OK ] BulletCollisionTest.AnalyticSphereSphereDistance (0 ms)
+[ RUN      ] BulletCollisionTest.Heightfield_ProcessAllTriangles_FiltersByUpAxis
+[       OK ] BulletCollisionTest.Heightfield_ProcessAllTriangles_FiltersByUpAxis (0 ms)
+[----------] 5 tests from BulletCollisionTest (19 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test case ran. (19 ms total)
+[...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="Test_btKinematicCharacterController_PASS" classname="Test_btKinematicCharacterController_PASS" time="0.00326293" status="run">
+		<properties/>
+		<system-out>[==========] Running 1 test from 1 test case.
+[----------] Global test environment set-up.
+[----------] 1 test from BulletDynamics
+[ RUN      ] BulletDynamics.KinematicCharacterController
+[       OK ] BulletDynamics.KinematicCharacterController (0 ms)
+[----------] 1 test from BulletDynamics (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test case ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="Test_BulletDynamics_PASS" classname="Test_BulletDynamics_PASS" time="0.013884" status="run">
+		<properties/>
+		<system-out>[==========] Running 1 test from 1 test case.
+[----------] Global test environment set-up.
+[----------] 1 test from BulletDynamicsTest
+[ RUN      ] BulletDynamicsTest.pendulum
+[       OK ] BulletDynamicsTest.pendulum (11 ms)
+[----------] 1 test from BulletDynamicsTest (11 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test case ran. (11 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_math" classname="ConstraintInterface_math" time="0.00276415" status="run">
+		<properties/>
+		<system-out>PASS math (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_snapshot" classname="ConstraintInterface_snapshot" time="0.00253285" status="run">
+		<properties/>
+		<system-out>PASS snapshot (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_graph" classname="ConstraintInterface_graph" time="0.00338885" status="run">
+		<properties/>
+		<system-out>PASS graph (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_rigid_rows" classname="ConstraintInterface_rigid_rows" time="0.00224268" status="run">
+		<properties/>
+		<system-out>PASS rigid_rows (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_rigid_world" classname="ConstraintInterface_rigid_world" time="0.010379" status="run">
+		<properties/>
+		<system-out>PASS rigid_world (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_multibody_world" classname="ConstraintInterface_multibody_world" time="0.0163044" status="run">
+		<properties/>
+		<system-out>PASS multibody_world (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_rejected" classname="ConstraintInterface_rejected" time="0.00356771" status="run">
+		<properties/>
+		<system-out>PASS rejected (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_element" classname="ConstraintInterface_element" time="0.0033224" status="run">
+		<properties/>
+		<system-out>PASS element (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_rows" classname="DistanceConstraint_rows" time="0.00344283" status="run">
+		<properties/>
+		<system-out>PASS rows (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_rigid" classname="DistanceConstraint_rigid" time="0.011884" status="run">
+		<properties/>
+		<system-out>PASS rigid (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_rigid_modes" classname="DistanceConstraint_rigid_modes" time="0.0109007" status="run">
+		<properties/>
+		<system-out>PASS rigid_modes (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_rigid_offset" classname="DistanceConstraint_rigid_offset" time="0.0111585" status="run">
+		<properties/>
+		<system-out>PASS rigid_offset (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_rigid_equal" classname="DistanceConstraint_rigid_equal" time="0.0100299" status="run">
+		<properties/>
+		<system-out>PASS rigid_equal (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_spring" classname="DistanceConstraint_spring" time="0.0106085" status="run">
+		<properties/>
+		<system-out>PASS spring (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_break_scale" classname="DistanceConstraint_break_scale" time="0.0108481" status="run">
+		<properties/>
+		<system-out>PASS break_scale (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_zero_response" classname="DistanceConstraint_zero_response" time="0.0101244" status="run">
+		<properties/>
+		<system-out>PASS zero_response (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_multibody" classname="DistanceConstraint_multibody" time="0.00839687" status="run">
+		<properties/>
+		<system-out>PASS multibody (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_multibody_link" classname="DistanceConstraint_multibody_link" time="0.0105536" status="run">
+		<properties/>
+		<system-out>PASS multibody_link (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_multibody_mixed" classname="DistanceConstraint_multibody_mixed" time="0.0112394" status="run">
+		<properties/>
+		<system-out>PASS multibody_mixed (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_multibody_same_tree" classname="DistanceConstraint_multibody_same_tree" time="0.00994506" status="run">
+		<properties/>
+		<system-out>PASS multibody_same_tree (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_factory" classname="DistanceConstraint_factory" time="0.0107315" status="run">
+		<properties/>
+		<system-out>PASS factory (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_factory_pair" classname="DistanceConstraint_factory_pair" time="0.0108528" status="run">
+		<properties/>
+		<system-out>PASS factory_pair (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_factory_mixed" classname="DistanceConstraint_factory_mixed" time="0.0110354" status="run">
+		<properties/>
+		<system-out>PASS factory_mixed (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_factory_multibody_lifecycle" classname="DistanceConstraint_factory_multibody_lifecycle" time="0.0110546" status="run">
+		<properties/>
+		<system-out>PASS factory_multibody_lifecycle (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_graph" classname="DistanceConstraint_graph" time="0.0113499" status="run">
+		<properties/>
+		<system-out>PASS graph (double)
+</system-out>
+	</testcase>
+	<testcase name="DistanceConstraint_invalid" classname="DistanceConstraint_invalid" time="0.0108354" status="run">
+		<properties/>
+		<system-out>PASS invalid (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_rows" classname="PhysXFixedConstraint_rows" time="0.00339167" status="run">
+		<properties/>
+		<system-out>PASS rows (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_rigid" classname="PhysXFixedConstraint_rigid" time="0.0101401" status="run">
+		<properties/>
+		<system-out>PASS rigid (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_rigid_pair_and_break" classname="PhysXFixedConstraint_rigid_pair_and_break" time="0.0120058" status="run">
+		<properties/>
+		<system-out>PASS rigid_pair_and_break (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_rigid_offset" classname="PhysXFixedConstraint_rigid_offset" time="0.00913079" status="run">
+		<properties/>
+		<system-out>PASS rigid_offset (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_rigid_residual" classname="PhysXFixedConstraint_rigid_residual" time="0.0108224" status="run">
+		<properties/>
+		<system-out>PASS rigid_residual (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_angular_break" classname="PhysXFixedConstraint_angular_break" time="0.0115116" status="run">
+		<properties/>
+		<system-out>PASS angular_break (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_multibody_world" classname="PhysXFixedConstraint_multibody_world" time="0.0112554" status="run">
+		<properties/>
+		<system-out>PASS multibody_world (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_multibody_mixed" classname="PhysXFixedConstraint_multibody_mixed" time="0.0122198" status="run">
+		<properties/>
+		<system-out>PASS multibody_mixed (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_multibody_cross_tree" classname="PhysXFixedConstraint_multibody_cross_tree" time="0.00963896" status="run">
+		<properties/>
+		<system-out>PASS multibody_cross_tree (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_multibody_link" classname="PhysXFixedConstraint_multibody_link" time="0.00976142" status="run">
+		<properties/>
+		<system-out>PASS multibody_link (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_multibody_same_tree" classname="PhysXFixedConstraint_multibody_same_tree" time="0.0119904" status="run">
+		<properties/>
+		<system-out>PASS multibody_same_tree (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_multibody_scale_break" classname="PhysXFixedConstraint_multibody_scale_break" time="0.0108267" status="run">
+		<properties/>
+		<system-out>PASS multibody_scale_break (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_factory" classname="PhysXFixedConstraint_factory" time="0.0116836" status="run">
+		<properties/>
+		<system-out>PASS factory (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_factory_multibody" classname="PhysXFixedConstraint_factory_multibody" time="0.0117261" status="run">
+		<properties/>
+		<system-out>PASS factory_multibody (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXFixedConstraint_invalid" classname="PhysXFixedConstraint_invalid" time="0.011718" status="run">
+		<properties/>
+		<system-out>PASS invalid (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rows" classname="PhysXRevoluteConstraint_rows" time="0.00327881" status="run">
+		<properties/>
+		<system-out>PASS rows (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_limit_rows" classname="PhysXRevoluteConstraint_limit_rows" time="0.0031413" status="run">
+		<properties/>
+		<system-out>PASS limit_rows (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_coefficients" classname="PhysXRevoluteConstraint_coefficients" time="0.00346516" status="run">
+		<properties/>
+		<system-out>PASS coefficients (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_free" classname="PhysXRevoluteConstraint_rigid_free" time="0.0105598" status="run">
+		<properties/>
+		<system-out>PASS rigid_free (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_upper" classname="PhysXRevoluteConstraint_rigid_upper" time="0.0122094" status="run">
+		<properties/>
+		<system-out>PASS rigid_upper (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_lower" classname="PhysXRevoluteConstraint_rigid_lower" time="0.0111917" status="run">
+		<properties/>
+		<system-out>PASS rigid_lower (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_soft" classname="PhysXRevoluteConstraint_rigid_soft" time="0.010913" status="run">
+		<properties/>
+		<system-out>PASS rigid_soft (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_drive" classname="PhysXRevoluteConstraint_rigid_drive" time="0.00822036" status="run">
+		<properties/>
+		<system-out>PASS rigid_drive (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_pair" classname="PhysXRevoluteConstraint_rigid_pair" time="0.00789641" status="run">
+		<properties/>
+		<system-out>PASS rigid_pair (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_rigid_break" classname="PhysXRevoluteConstraint_rigid_break" time="0.00924547" status="run">
+		<properties/>
+		<system-out>PASS rigid_break (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_extended_limits" classname="PhysXRevoluteConstraint_extended_limits" time="0.00798822" status="run">
+		<properties/>
+		<system-out>PASS extended_limits (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_drive_units" classname="PhysXRevoluteConstraint_drive_units" time="0.0146947" status="run">
+		<properties/>
+		<system-out>PASS drive_units (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_multibody_world" classname="PhysXRevoluteConstraint_multibody_world" time="0.0110631" status="run">
+		<properties/>
+		<system-out>PASS multibody_world (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_multibody_drive" classname="PhysXRevoluteConstraint_multibody_drive" time="0.0092251" status="run">
+		<properties/>
+		<system-out>PASS multibody_drive (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_multibody_limit" classname="PhysXRevoluteConstraint_multibody_limit" time="0.00938224" status="run">
+		<properties/>
+		<system-out>PASS multibody_limit (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_multibody_mixed" classname="PhysXRevoluteConstraint_multibody_mixed" time="0.00825535" status="run">
+		<properties/>
+		<system-out>PASS multibody_mixed (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_multibody_cross_tree" classname="PhysXRevoluteConstraint_multibody_cross_tree" time="0.00861124" status="run">
+		<properties/>
+		<system-out>PASS multibody_cross_tree (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_multibody_same_tree" classname="PhysXRevoluteConstraint_multibody_same_tree" time="0.0104521" status="run">
+		<properties/>
+		<system-out>PASS multibody_same_tree (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_factory" classname="PhysXRevoluteConstraint_factory" time="0.00755258" status="run">
+		<properties/>
+		<system-out>PASS factory (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXRevoluteConstraint_invalid" classname="PhysXRevoluteConstraint_invalid" time="0.00910628" status="run">
+		<properties/>
+		<system-out>PASS invalid (double)
+</system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_hinge_limit" classname="PhysXTgsWorld_hinge_limit" time="0.0107716" status="run">
+		<properties/>
+		<system-out>hinge_limit omega=0 angle=0.52469513
+</system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_hinge_drive" classname="PhysXTgsWorld_hinge_drive" time="0.00776852" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_hinge_soft_limit" classname="PhysXTgsWorld_hinge_soft_limit" time="0.00967715" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_hinge_restitution" classname="PhysXTgsWorld_hinge_restitution" time="0.00803777" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_hinge_free_spin" classname="PhysXTgsWorld_hinge_free_spin" time="0.00766535" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_mixed_categories" classname="PhysXTgsWorld_mixed_categories" time="0.00764979" status="run">
+		<properties/>
+		<system-out>mixed_tgs arm_y=0.00054207636 tool_y=0.034708125 arm_vy=0.022281636 tool_vy=1.4270157 rows=12
+</system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_active_distance_fixed" classname="PhysXTgsWorld_active_distance_fixed" time="0.0156481" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_native_reference_scenes" classname="PhysXTgsWorld_native_reference_scenes" time="0.016444" status="run">
+		<properties/>
+		<system-out>ported_tgs_drive angular_x=2 angle=0.2
+ported_tgs_limit angle=0.25 angular_x=-2.3991898e-17
+</system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_unsupported_paths" classname="PhysXTgsWorld_unsupported_paths" time="0.0161488" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXTgsWorld_selectable_backend" classname="PhysXTgsWorld_selectable_backend" time="0.0108148" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="HybridArmPush_hybrid" classname="HybridArmPush_hybrid" time="0.0210094" status="run">
+		<properties/>
+		<system-out>hybrid frames=360 first_contact=0 contact_frames=25 box_start=(1.52,0.18,0.58) box_end=(2.06043,0.17999,0.405288) horizontal_displacement=0.567973 max_camera_error=0.00390346 max_abs_hinge_angle=0.8 max_bullet_contact_rows=4
+</system-out>
+	</testcase>
+	<testcase name="HybridArmPush_bullet" classname="HybridArmPush_bullet" time="0.0153596" status="run">
+		<properties/>
+		<system-out>bullet frames=360 first_contact=0 contact_frames=25 box_start=(1.52,0.18,0.58) box_end=(2.0425,0.18,0.421145) horizontal_displacement=0.546113 max_camera_error=0.00039333 max_abs_hinge_angle=0.8 max_bullet_contact_rows=0
+</system-out>
+	</testcase>
+	<testcase name="PhysXPrismaticConstraint_rows" classname="PhysXPrismaticConstraint_rows" time="0.00253285" status="run">
+		<properties/>
+		<system-out>PASS rows
+</system-out>
+	</testcase>
+	<testcase name="PhysXPrismaticConstraint_world" classname="PhysXPrismaticConstraint_world" time="0.0107287" status="run">
+		<properties/>
+		<system-out>PASS world
+</system-out>
+	</testcase>
+	<testcase name="PhysXPrismaticConstraint_soft_lock" classname="PhysXPrismaticConstraint_soft_lock" time="0.00877228" status="run">
+		<properties/>
+		<system-out>PASS soft_lock
+</system-out>
+	</testcase>
+	<testcase name="PhysXPrismaticConstraint_metadata" classname="PhysXPrismaticConstraint_metadata" time="0.0110522" status="run">
+		<properties/>
+		<system-out>PASS metadata
+</system-out>
+	</testcase>
+	<testcase name="PhysXPrismaticConstraint_coupled" classname="PhysXPrismaticConstraint_coupled" time="0.0306581" status="run">
+		<properties/>
+		<system-out>PASS coupled
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_metadata" classname="OrdinaryJointTgs_metadata" time="0.0116065" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_mixed" classname="OrdinaryJointTgs_mixed" time="0.0415359" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_kinematic" classname="OrdinaryJointTgs_kinematic" time="0.0111243" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_failure" classname="OrdinaryJointTgs_failure" time="0.00802631" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_feedback" classname="OrdinaryJointTgs_feedback" time="0.00983637" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_archive" classname="OrdinaryJointTgs_archive" time="0.017054" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_extension" classname="OrdinaryJointTgs_extension" time="0.00654276" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_sleeping" classname="OrdinaryJointTgs_sleeping" time="0.0105603" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_zero_response_spring" classname="OrdinaryJointTgs_zero_response_spring" time="0.0108527" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_wake_chain" classname="OrdinaryJointTgs_wake_chain" time="0.0111927" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_collision_lifecycle" classname="OrdinaryJointTgs_collision_lifecycle" time="0.00832518" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_spherical_rows" classname="OrdinaryJointTgs_spherical_rows" time="0.0108113" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_five_joint_world" classname="OrdinaryJointTgs_five_joint_world" time="0.0169034" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_spherical_break" classname="OrdinaryJointTgs_spherical_break" time="0.0157623" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_d6_rows" classname="OrdinaryJointTgs_d6_rows" time="0.010699" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_eight_joint_world" classname="OrdinaryJointTgs_eight_joint_world" time="0.0226239" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_coupling_archive" classname="OrdinaryJointTgs_coupling_archive" time="0.0111432" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_0_hard" classname="OrdinaryJointNativeOperator_0_hard" time="0.0183728" status="run">
+		<properties/>
+		<system-out>native_parity type=0 mode=hard max_position=4.57739518e-08 max_velocity=5.14335028e-07 max_quaternion=1.89632169e-15 max_angular=6.81786723e-37 max_force=0.000491429226 max_torque=3.41060491e-12 total_impulse_error=4.09524355e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_0_soft" classname="OrdinaryJointNativeOperator_0_soft" time="0.0138647" status="run">
+		<properties/>
+		<system-out>native_parity type=0 mode=soft max_position=5.15863063e-08 max_velocity=1.21324504e-07 max_quaternion=2.08565075e-11 max_angular=8.84737348e-09 max_force=2.15752987e-06 max_torque=6.15380885e-08 total_impulse_error=6.57683882e-08
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_0_bounce" classname="OrdinaryJointNativeOperator_0_bounce" time="0.0178637" status="run">
+		<properties/>
+		<system-out>native_parity type=0 mode=bounce max_position=1.22539654e-07 max_velocity=2.51797785e-05 max_quaternion=1.90079957e-07 max_angular=6.30040839e-05 max_force=0.00604659798 max_torque=3.57627846e-06 total_impulse_error=2.38084281e-05
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_0_pair" classname="OrdinaryJointNativeOperator_0_pair" time="0.0190214" status="run">
+		<properties/>
+		<system-out>native_parity type=0 mode=pair max_position=4.21227627e-08 max_velocity=1.55229767e-06 max_quaternion=3.20817618e-13 max_angular=2.16840434e-18 max_force=5.76781458e-13 max_torque=1.18329136e-29 total_impulse_error=4.80651215e-15
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_0_offset" classname="OrdinaryJointNativeOperator_0_offset" time="0.0187454" status="run">
+		<properties/>
+		<system-out>native_parity type=0 mode=offset max_position=1.12158039e-07 max_velocity=4.23530708e-05 max_quaternion=6.29090484e-07 max_angular=0.000192253027 max_force=0.0101600722 max_torque=0.000910193594 total_impulse_error=0.000271350078
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_0_scaled" classname="OrdinaryJointNativeOperator_0_scaled" time="0.0163707" status="run">
+		<properties/>
+		<system-out>native_parity type=0 mode=scaled max_position=4.57631344e-08 max_velocity=5.14335028e-07 max_quaternion=3.36385348e-15 max_angular=2.71050543e-19 max_force=0.00191521842 max_torque=0 total_impulse_error=1.59601535e-05
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_0_preprocess_off" classname="OrdinaryJointNativeOperator_0_preprocess_off" time="0.0170331" status="run">
+		<properties/>
+		<system-out>native_parity type=0 mode=preprocess_off max_position=4.57739518e-08 max_velocity=5.14335028e-07 max_quaternion=1.89632169e-15 max_angular=6.81786723e-37 max_force=0.000491429226 max_torque=3.41060491e-12 total_impulse_error=4.09524355e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_0_free" classname="OrdinaryJointNativeOperator_0_free" time="0.0198779" status="run">
+		<properties/>
+		<system-out>native_parity type=0 mode=free max_position=0 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_0_forces" classname="OrdinaryJointNativeOperator_0_forces" time="0.0209507" status="run">
+		<properties/>
+		<system-out>native_parity type=0 mode=forces max_position=1.16535339e-07 max_velocity=2.54787139e-05 max_quaternion=1.02956815e-07 max_angular=3.32257408e-05 max_force=0.00611509885 max_torque=1.18090994e-07 total_impulse_error=1.24983124e-05
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_0_damping" classname="OrdinaryJointNativeOperator_0_damping" time="0.0224789" status="run">
+		<properties/>
+		<system-out>native_parity type=0 mode=damping max_position=1.3376465e-07 max_velocity=4.79700067e-05 max_quaternion=1.45105504e-07 max_angular=9.6869446e-05 max_force=0.01152072 max_torque=1.78813922e-06 total_impulse_error=0.000946581174
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_0_speed_cap" classname="OrdinaryJointNativeOperator_0_speed_cap" time="0.0231886" status="run">
+		<properties/>
+		<system-out>native_parity type=0 mode=speed_cap max_position=1.13946641e-07 max_velocity=2.69710835e-05 max_quaternion=5.06872945e-07 max_angular=0.000118170985 max_force=0.00646830018 max_torque=2.51414644e-06 total_impulse_error=8.15230957e-05
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_1_hard" classname="OrdinaryJointNativeOperator_1_hard" time="0.0273705" status="run">
+		<properties/>
+		<system-out>native_parity type=1 mode=hard max_position=3.12503078e-09 max_velocity=1.61100974e-14 max_quaternion=6.8244109e-09 max_angular=2.00971808e-13 max_force=0.00023843243 max_torque=2.60510242e-05 total_impulse_error=1.94390469e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_1_soft" classname="OrdinaryJointNativeOperator_1_soft" time="0.0229329" status="run">
+		<properties/>
+		<system-out>native_parity type=1 mode=soft max_position=3.12503078e-09 max_velocity=1.61100974e-14 max_quaternion=6.8244109e-09 max_angular=2.00971808e-13 max_force=0.00023843243 max_torque=2.60510242e-05 total_impulse_error=1.94390469e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_1_bounce" classname="OrdinaryJointNativeOperator_1_bounce" time="0.0245111" status="run">
+		<properties/>
+		<system-out>native_parity type=1 mode=bounce max_position=2.32482757e-09 max_velocity=8.94069672e-08 max_quaternion=6.8244109e-09 max_angular=1.43049817e-07 max_force=0.000245185688 max_torque=1.85879706e-05 total_impulse_error=2.00139222e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_1_pair" classname="OrdinaryJointNativeOperator_1_pair" time="0.024718" status="run">
+		<properties/>
+		<system-out>native_parity type=1 mode=pair max_position=1.80372654e-09 max_velocity=1.51684745e-07 max_quaternion=8.43626949e-08 max_angular=5.97474897e-08 max_force=6.99639261e-05 max_torque=7.11399102e-06 total_impulse_error=5.7634971e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_1_offset" classname="OrdinaryJointNativeOperator_1_offset" time="0.0237919" status="run">
+		<properties/>
+		<system-out>native_parity type=1 mode=offset max_position=1.61099123e-08 max_velocity=3.88969724e-09 max_quaternion=3.65436549e-08 max_angular=9.43912225e-09 max_force=0.000609907696 max_torque=5.56188341e-05 total_impulse_error=5.00458847e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_1_scaled" classname="OrdinaryJointNativeOperator_1_scaled" time="0.0233095" status="run">
+		<properties/>
+		<system-out>native_parity type=1 mode=scaled max_position=1.04343571e-09 max_velocity=1.98602732e-15 max_quaternion=2.66124127e-08 max_angular=7.01205553e-13 max_force=0.000237543588 max_torque=4.99115602e-05 total_impulse_error=1.98658491e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_1_preprocess_off" classname="OrdinaryJointNativeOperator_1_preprocess_off" time="0.0223506" status="run">
+		<properties/>
+		<system-out>native_parity type=1 mode=preprocess_off max_position=2.10561414e-09 max_velocity=1.77635684e-15 max_quaternion=6.82503256e-09 max_angular=2.89098743e-09 max_force=0.000118179625 max_torque=2.68668053e-05 total_impulse_error=1.00938913e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_1_free" classname="OrdinaryJointNativeOperator_1_free" time="0.0188539" status="run">
+		<properties/>
+		<system-out>native_parity type=1 mode=free max_position=3.12503078e-09 max_velocity=1.61100974e-14 max_quaternion=6.8244109e-09 max_angular=2.00971808e-13 max_force=0.00023843243 max_torque=2.60510242e-05 total_impulse_error=1.94390469e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_1_forces" classname="OrdinaryJointNativeOperator_1_forces" time="0.0240433" status="run">
+		<properties/>
+		<system-out>native_parity type=1 mode=forces max_position=2.12633742e-09 max_velocity=4.38912385e-10 max_quaternion=6.82441092e-09 max_angular=3.45431851e-10 max_force=0.000154609511 max_torque=2.20018591e-05 total_impulse_error=1.2977081e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_1_damping" classname="OrdinaryJointNativeOperator_1_damping" time="0.0225677" status="run">
+		<properties/>
+		<system-out>native_parity type=1 mode=damping max_position=1.98936953e-09 max_velocity=8.02452075e-08 max_quaternion=2.66123962e-08 max_angular=3.87714141e-08 max_force=7.45380495e-05 max_torque=1.95389019e-05 total_impulse_error=6.30354734e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_1_speed_cap" classname="OrdinaryJointNativeOperator_1_speed_cap" time="0.0248374" status="run">
+		<properties/>
+		<system-out>native_parity type=1 mode=speed_cap max_position=3.12503078e-09 max_velocity=1.61100974e-14 max_quaternion=6.8244109e-09 max_angular=5.29763474e-06 max_force=0.00023843243 max_torque=4.62630962e-05 total_impulse_error=1.94390469e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_hard" classname="OrdinaryJointNativeOperator_2_hard" time="0.0237314" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=hard max_position=1.33300545e-09 max_velocity=0 max_quaternion=5.45020299e-07 max_angular=4.2146844e-06 max_force=0 max_torque=6.66133815e-15 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_soft" classname="OrdinaryJointNativeOperator_2_soft" time="0.0238612" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=soft max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.13007944e-07 max_angular=9.19021495e-06 max_force=0 max_torque=1.88140232e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_bounce" classname="OrdinaryJointNativeOperator_2_bounce" time="0.0196898" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=bounce max_position=1.7861249e-09 max_velocity=0 max_quaternion=5.97720183e-07 max_angular=1.77713779e-05 max_force=3.05175781e-05 max_torque=4.24009674e-05 total_impulse_error=2.54313151e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_pair" classname="OrdinaryJointNativeOperator_2_pair" time="0.0259366" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=pair max_position=1.64284663e-09 max_velocity=6.93184376e-08 max_quaternion=1.19375385e-07 max_angular=6.21639291e-07 max_force=1.66364223e-05 max_torque=2.32084122e-06 total_impulse_error=1.31862027e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_offset" classname="OrdinaryJointNativeOperator_2_offset" time="0.0234854" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=offset max_position=5.12227419e-08 max_velocity=7.79705363e-09 max_quaternion=8.4423398e-07 max_angular=3.02642035e-07 max_force=5.81617377e-05 max_torque=2.25522827e-05 total_impulse_error=4.73930805e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_scaled" classname="OrdinaryJointNativeOperator_2_scaled" time="0.0244815" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=scaled max_position=1.11034433e-09 max_velocity=1.03397577e-24 max_quaternion=5.45020299e-07 max_angular=5.26835116e-08 max_force=0.000117962991 max_torque=4.71269279e-05 total_impulse_error=1.0009638e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_preprocess_off" classname="OrdinaryJointNativeOperator_2_preprocess_off" time="0.0225195" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=preprocess_off max_position=1.33300545e-09 max_velocity=0 max_quaternion=5.45020299e-07 max_angular=4.2146844e-06 max_force=0 max_torque=6.66133815e-15 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_free" classname="OrdinaryJointNativeOperator_2_free" time="0.0238842" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=free max_position=1.33300545e-09 max_velocity=0 max_quaternion=3.48626951e-09 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_forces" classname="OrdinaryJointNativeOperator_2_forces" time="0.0249135" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=forces max_position=1.33300545e-09 max_velocity=0 max_quaternion=8.81379985e-07 max_angular=4.16468174e-06 max_force=3.42529695e-05 max_torque=1.1709043e-05 total_impulse_error=3.04322751e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_damping" classname="OrdinaryJointNativeOperator_2_damping" time="0.0248087" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=damping max_position=1.33300545e-09 max_velocity=0 max_quaternion=5.45020299e-07 max_angular=2.37076023e-07 max_force=4.77675657e-05 max_torque=2.88978858e-06 total_impulse_error=3.98063048e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_speed_cap" classname="OrdinaryJointNativeOperator_2_speed_cap" time="0.0244702" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=speed_cap max_position=1.33300545e-09 max_velocity=0 max_quaternion=5.59474043e-07 max_angular=1.68587371e-06 max_force=0 max_torque=1.52587891e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_3_hard" classname="OrdinaryJointNativeOperator_3_hard" time="0.026017" status="run">
+		<properties/>
+		<system-out>native_parity type=3 mode=hard max_position=3.44706146e-08 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_3_soft" classname="OrdinaryJointNativeOperator_3_soft" time="0.0233006" status="run">
+		<properties/>
+		<system-out>native_parity type=3 mode=soft max_position=5.81700851e-08 max_velocity=4.98473358e-08 max_quaternion=0 max_angular=0 max_force=6.99359619e-07 max_torque=2.59158537e-08 total_impulse_error=2.35371925e-08
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_3_bounce" classname="OrdinaryJointNativeOperator_3_bounce" time="0.0254453" status="run">
+		<properties/>
+		<system-out>native_parity type=3 mode=bounce max_position=1.11299084e-07 max_velocity=6.75997371e-07 max_quaternion=0 max_angular=0 max_force=0.000163193043 max_torque=2.3620592e-06 total_impulse_error=1.22016364e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_3_pair" classname="OrdinaryJointNativeOperator_3_pair" time="0.0238751" status="run">
+		<properties/>
+		<system-out>native_parity type=3 mode=pair max_position=5.3172773e-08 max_velocity=5.72973323e-07 max_quaternion=1.38148708e-07 max_angular=4.11220707e-06 max_force=0.000127682039 max_torque=4.92377414e-05 total_impulse_error=2.69816967e-05
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_3_offset" classname="OrdinaryJointNativeOperator_3_offset" time="0.02221" status="run">
+		<properties/>
+		<system-out>native_parity type=3 mode=offset max_position=2.74604673e-08 max_velocity=1.1890042e-08 max_quaternion=9.41955395e-08 max_angular=2.18340417e-08 max_force=0.000413880113 max_torque=0.000280148938 total_impulse_error=3.41591312e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_3_scaled" classname="OrdinaryJointNativeOperator_3_scaled" time="0.0266555" status="run">
+		<properties/>
+		<system-out>native_parity type=3 mode=scaled max_position=3.44311352e-08 max_velocity=1.31130219e-06 max_quaternion=0 max_angular=0 max_force=6.39744144e-05 max_torque=3.8384651e-05 total_impulse_error=5.49877618e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_3_preprocess_off" classname="OrdinaryJointNativeOperator_3_preprocess_off" time="0.0258133" status="run">
+		<properties/>
+		<system-out>native_parity type=3 mode=preprocess_off max_position=3.44706146e-08 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_3_free" classname="OrdinaryJointNativeOperator_3_free" time="0.020507" status="run">
+		<properties/>
+		<system-out>native_parity type=3 mode=free max_position=2.87274393e-09 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_3_forces" classname="OrdinaryJointNativeOperator_3_forces" time="0.0235426" status="run">
+		<properties/>
+		<system-out>native_parity type=3 mode=forces max_position=3.44706146e-08 max_velocity=0 max_quaternion=4.36210379e-13 max_angular=1.21191502e-10 max_force=0.000246233687 max_torque=1.28535364e-05 total_impulse_error=1.946076e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_3_damping" classname="OrdinaryJointNativeOperator_3_damping" time="0.0210665" status="run">
+		<properties/>
+		<system-out>native_parity type=3 mode=damping max_position=3.44706146e-08 max_velocity=0 max_quaternion=1.0195722e-10 max_angular=2.44697274e-08 max_force=0.000109396047 max_torque=2.36052113e-05 total_impulse_error=9.11633728e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_3_speed_cap" classname="OrdinaryJointNativeOperator_3_speed_cap" time="0.0193524" status="run">
+		<properties/>
+		<system-out>native_parity type=3 mode=speed_cap max_position=3.44706146e-08 max_velocity=0 max_quaternion=2.94618641e-09 max_angular=5.1774332e-06 max_force=0 max_torque=1.52587891e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_4_hard" classname="OrdinaryJointNativeOperator_4_hard" time="0.0218533" status="run">
+		<properties/>
+		<system-out>native_parity type=4 mode=hard max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.32742063e-07 max_angular=4.40230627e-06 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_4_soft" classname="OrdinaryJointNativeOperator_4_soft" time="0.0224357" status="run">
+		<properties/>
+		<system-out>native_parity type=4 mode=soft max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.17388719e-07 max_angular=3.52855596e-06 max_force=0 max_torque=3.27594469e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_4_bounce" classname="OrdinaryJointNativeOperator_4_bounce" time="0.0208833" status="run">
+		<properties/>
+		<system-out>native_parity type=4 mode=bounce max_position=1.7861249e-09 max_velocity=0 max_quaternion=1.09847906e-07 max_angular=2.07725608e-06 max_force=3.05175781e-05 max_torque=5.79282142e-06 total_impulse_error=2.54313151e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_4_pair" classname="OrdinaryJointNativeOperator_4_pair" time="0.0218152" status="run">
+		<properties/>
+		<system-out>native_parity type=4 mode=pair max_position=1.84289643e-09 max_velocity=6.93184376e-08 max_quaternion=9.88164326e-08 max_angular=2.68812977e-06 max_force=1.66364223e-05 max_torque=9.56382402e-06 total_impulse_error=1.47450452e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_4_offset" classname="OrdinaryJointNativeOperator_4_offset" time="0.0235883" status="run">
+		<properties/>
+		<system-out>native_parity type=4 mode=offset max_position=3.40739813e-08 max_velocity=1.44122242e-06 max_quaternion=1.84099344e-07 max_angular=2.0684867e-05 max_force=0.000426256396 max_torque=3.60337911e-05 total_impulse_error=8.06216634e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_4_scaled" classname="OrdinaryJointNativeOperator_4_scaled" time="0.0244938" status="run">
+		<properties/>
+		<system-out>native_parity type=4 mode=scaled max_position=1.11034433e-09 max_velocity=1.03397577e-24 max_quaternion=1.29437204e-07 max_angular=4.30207325e-06 max_force=0.000117962991 max_torque=0.000174141665 total_impulse_error=1.0009638e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_4_preprocess_off" classname="OrdinaryJointNativeOperator_4_preprocess_off" time="0.0236195" status="run">
+		<properties/>
+		<system-out>native_parity type=4 mode=preprocess_off max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.32742063e-07 max_angular=4.40230627e-06 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_4_free" classname="OrdinaryJointNativeOperator_4_free" time="0.0241411" status="run">
+		<properties/>
+		<system-out>native_parity type=4 mode=free max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.88395736e-09 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_4_forces" classname="OrdinaryJointNativeOperator_4_forces" time="0.0239368" status="run">
+		<properties/>
+		<system-out>native_parity type=4 mode=forces max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.37060357e-07 max_angular=4.77634678e-05 max_force=3.42529695e-05 max_torque=0.000181877441 total_impulse_error=3.04322751e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_4_damping" classname="OrdinaryJointNativeOperator_4_damping" time="0.0210516" status="run">
+		<properties/>
+		<system-out>native_parity type=4 mode=damping max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.24319094e-07 max_angular=3.64628953e-06 max_force=4.77675657e-05 max_torque=1.14395518e-05 total_impulse_error=3.98063048e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_4_speed_cap" classname="OrdinaryJointNativeOperator_4_speed_cap" time="0.0228158" status="run">
+		<properties/>
+		<system-out>native_parity type=4 mode=speed_cap max_position=1.33300545e-09 max_velocity=0 max_quaternion=6.96769158e-07 max_angular=0.000178936909 max_force=0 max_torque=0.000566540873 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_locked" classname="OrdinaryJointNativeOperator_2_locked" time="0.0217611" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=locked max_position=1.33300545e-09 max_velocity=0 max_quaternion=6.8244109e-09 max_angular=2.00971808e-13 max_force=0 max_torque=2.48526194e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_3_locked" classname="OrdinaryJointNativeOperator_3_locked" time="0.024559" status="run">
+		<properties/>
+		<system-out>native_parity type=3 mode=locked max_position=1.35040033e-08 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_drive" classname="OrdinaryJointNativeOperator_2_drive" time="0.0211339" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=drive max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.19456863e-07 max_angular=2.24510829e-06 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_freespin" classname="OrdinaryJointNativeOperator_2_freespin" time="0.0248754" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=freespin max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.03081654e-07 max_angular=6.19888306e-06 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_2_impulse" classname="OrdinaryJointNativeOperator_2_impulse" time="0.0225282" status="run">
+		<properties/>
+		<system-out>native_parity type=2 mode=impulse max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.26643304e-07 max_angular=2.38418579e-07 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_locked" classname="OrdinaryJointNativeOperator_5_locked" time="0.0238983" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=locked max_position=6.12920138e-09 max_velocity=0 max_quaternion=9.02683071e-08 max_angular=6.1563474e-13 max_force=0 max_torque=6.50227982e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_linear" classname="OrdinaryJointNativeOperator_5_linear" time="0.0241303" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=linear max_position=1.34894646e-08 max_velocity=0 max_quaternion=1.13592826e-07 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_radial" classname="OrdinaryJointNativeOperator_5_radial" time="0.0219194" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=radial max_position=9.45977373e-09 max_velocity=8.92214771e-07 max_quaternion=1.13592826e-07 max_angular=0 max_force=0.000242696735 max_torque=1.21348373e-05 total_impulse_error=2.02247257e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_cone" classname="OrdinaryJointNativeOperator_5_cone" time="0.0235738" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=cone max_position=0 max_velocity=0 max_quaternion=1.13031588e-07 max_angular=3.29734098e-06 max_force=0 max_torque=2.70752447e-14 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_pyramid" classname="OrdinaryJointNativeOperator_5_pyramid" time="0.0204997" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=pyramid max_position=0 max_velocity=0 max_quaternion=3.63939236e-08 max_angular=9.21983175e-07 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_cone_pyramid" classname="OrdinaryJointNativeOperator_5_cone_pyramid" time="0.0193811" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=cone_pyramid max_position=0 max_velocity=0 max_quaternion=9.8013148e-08 max_angular=3.6982894e-06 max_force=0 max_torque=1.72590903e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_single_locked" classname="OrdinaryJointNativeOperator_5_single_locked" time="0.019281" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=single_locked max_position=0 max_velocity=0 max_quaternion=1.17748685e-07 max_angular=1.1595727e-05 max_force=0 max_torque=2.89215595e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_dual" classname="OrdinaryJointNativeOperator_5_dual" time="0.0163076" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=dual max_position=0 max_velocity=0 max_quaternion=5.63316426e-08 max_angular=1.85081335e-06 max_force=0 max_torque=5.82340846e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_soft" classname="OrdinaryJointNativeOperator_5_soft" time="0.0197989" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=soft max_position=2.09368351e-08 max_velocity=3.02379318e-08 max_quaternion=1.13592826e-07 max_angular=0 max_force=1.39880503e-07 max_torque=2.64073465e-08 total_impulse_error=1.24233354e-08
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_twist" classname="OrdinaryJointNativeOperator_5_twist" time="0.0147076" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=twist max_position=0 max_velocity=0 max_quaternion=7.96066226e-07 max_angular=6.65693534e-07 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_linear_drive" classname="OrdinaryJointNativeOperator_5_linear_drive" time="0.0151923" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=linear_drive max_position=2.24978322e-08 max_velocity=3.17441161e-08 max_quaternion=1.13592826e-07 max_angular=0 max_force=2.16751165e-07 max_torque=4.63419845e-08 total_impulse_error=4.805366e-08
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_accel_drive" classname="OrdinaryJointNativeOperator_5_accel_drive" time="0.0141204" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=accel_drive max_position=4.45411831e-08 max_velocity=4.07697546e-08 max_quaternion=1.13592826e-07 max_angular=0 max_force=1.99340538e-07 max_torque=2.74869213e-08 total_impulse_error=2.15196445e-08
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_drive_impulse" classname="OrdinaryJointNativeOperator_5_drive_impulse" time="0.0163717" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=drive_impulse max_position=2.77168254e-08 max_velocity=3.46635476e-08 max_quaternion=1.13592826e-07 max_angular=0 max_force=2.58640919e-07 max_torque=7.36860607e-08 total_impulse_error=4.83167803e-08
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_swing_twist" classname="OrdinaryJointNativeOperator_5_swing_twist" time="0.0150474" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=swing_twist max_position=0 max_velocity=0 max_quaternion=1.09461351e-07 max_angular=1.32901703e-06 max_force=0 max_torque=1.51676409e-07 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_legacy_swing" classname="OrdinaryJointNativeOperator_5_legacy_swing" time="0.0153875" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=legacy_swing max_position=0 max_velocity=0 max_quaternion=1.11371263e-07 max_angular=1.20448539e-06 max_force=0 max_torque=1.83806966e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_slerp" classname="OrdinaryJointNativeOperator_5_slerp" time="0.0149147" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=slerp max_position=0 max_velocity=0 max_quaternion=1.0837227e-07 max_angular=1.5106696e-06 max_force=0 max_torque=2.06119054e-07 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_improved_slerp" classname="OrdinaryJointNativeOperator_5_improved_slerp" time="0.0159247" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=improved_slerp max_position=0 max_velocity=0 max_quaternion=1.1018052e-07 max_angular=1.59411293e-06 max_force=0 max_torque=2.49136404e-07 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_offset" classname="OrdinaryJointNativeOperator_5_offset" time="0.0153916" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=offset max_position=2.99541119e-08 max_velocity=2.16669909e-09 max_quaternion=7.93958424e-08 max_angular=1.25128184e-09 max_force=0.000388971919 max_torque=8.87700666e-05 total_impulse_error=3.34369283e-06
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_pair" classname="OrdinaryJointNativeOperator_5_pair" time="0.0239185" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=pair max_position=6.71584214e-09 max_velocity=3.73802392e-07 max_quaternion=1.81621378e-07 max_angular=3.86794945e-06 max_force=8.97125668e-05 max_torque=2.96346454e-05 total_impulse_error=6.95818791e-07
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_free" classname="OrdinaryJointNativeOperator_5_free" time="0.0152808" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=free max_position=0 max_velocity=0 max_quaternion=1.13592826e-07 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_5_extended" classname="OrdinaryJointNativeOperator_5_extended" time="0.0189303" status="run">
+		<properties/>
+		<system-out>native_parity type=5 mode=extended max_position=0 max_velocity=0 max_quaternion=7.96066226e-07 max_angular=6.65693534e-07 max_force=0 max_torque=0 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_6_hard" classname="OrdinaryJointNativeOperator_6_hard" time="0.0224428" status="fail">
+		<failure message="Failed"/>
+		<properties/>
+		<system-out>native_parity type=6 mode=hard max_position=7.81325634e-10 max_velocity=0 max_quaternion=9.91162884e-06 max_angular=1.50387104e-06 max_force=0 max_torque=6.29587077e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_6_negative" classname="OrdinaryJointNativeOperator_6_negative" time="0.0256451" status="fail">
+		<failure message="Failed"/>
+		<properties/>
+		<system-out>native_parity type=6 mode=negative max_position=7.81325634e-10 max_velocity=0 max_quaternion=9.91162884e-06 max_angular=1.50387104e-06 max_force=0 max_torque=6.29587077e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_6_wrap" classname="OrdinaryJointNativeOperator_6_wrap" time="0.0259856" status="fail">
+		<failure message="Failed"/>
+		<properties/>
+		<system-out>native_parity type=6 mode=wrap max_position=7.81325634e-10 max_velocity=0 max_quaternion=1.7232777e-05 max_angular=1.92202055e-05 max_force=0 max_torque=8.21945729e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_6_d6_reference" classname="OrdinaryJointNativeOperator_6_d6_reference" time="0.026752" status="fail">
+		<failure message="Failed"/>
+		<properties/>
+		<system-out>native_parity type=6 mode=d6_reference max_position=7.81325634e-10 max_velocity=0 max_quaternion=9.91162884e-06 max_angular=1.50387104e-06 max_force=0 max_torque=6.29587077e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_7_hard" classname="OrdinaryJointNativeOperator_7_hard" time="0.0235026" status="run">
+		<properties/>
+		<system-out>native_parity type=7 mode=hard max_position=7.11281616e-07 max_velocity=1.23285124e-07 max_quaternion=1.51229968e-06 max_angular=8.51839248e-07 max_force=0 max_torque=3.18383211e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_7_wrap" classname="OrdinaryJointNativeOperator_7_wrap" time="0.0241984" status="run">
+		<properties/>
+		<system-out>native_parity type=7 mode=wrap max_position=7.9789658e-07 max_velocity=2.15708174e-06 max_quaternion=1.62404094e-06 max_angular=1.47630343e-05 max_force=0 max_torque=5.53243139e-05 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_7_d6_reference" classname="OrdinaryJointNativeOperator_7_d6_reference" time="0.0264553" status="run">
+		<properties/>
+		<system-out>native_parity type=7 mode=d6_reference max_position=7.11281616e-07 max_velocity=1.23285124e-07 max_quaternion=1.51229968e-06 max_angular=8.51839248e-07 max_force=0 max_torque=3.18383211e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeOperator_7_opposite_side" classname="OrdinaryJointNativeOperator_7_opposite_side" time="0.0288766" status="run">
+		<properties/>
+		<system-out>native_parity type=7 mode=opposite_side max_position=7.07039396e-07 max_velocity=1.17121234e-07 max_quaternion=1.51403678e-06 max_angular=8.75494199e-07 max_force=0 max_torque=3.06126732e-06 total_impulse_error=0
+</system-out>
+	</testcase>
+</testsuite>

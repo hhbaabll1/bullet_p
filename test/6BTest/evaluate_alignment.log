@@ -1,0 +1,282 @@
+{
+  "protocol": "estimated_initialization_v1",
+  "real_repeats": 20,
+  "frames_per_repeat": 400,
+  "physics_steps_per_repeat": 2000,
+  "strict_physical_alignment_verified": false,
+  "warning": "Joints, mounting extrinsics, zero initial velocities and command times are estimated/assumed; encoder and hardware calibration logs are absent. Do not claim exact real initial conditions or solver-only causality.",
+  "statistics": "mean of 20 per-trial time-series RMSEs; standard deviation between real trials",
+  "calibration": "leave-one-repeat-out initial [0,.25] s windows with nominal zero-joint prior; fixed tracker transform per repeat",
+  "prediction_window": "3.00..19.95 s; initial pose/onset estimation uses no later data",
+  "initial_wrist_position_error_max_m": 8.166968353859776e-05,
+  "initial_wrist_orientation_error_max_rad": 0.08539012082767757,
+  "initial_cube_max_abs_error": 1.1102230246251565e-16,
+  "motion_onset_range_s": [
+    1.25,
+    2.58
+  ],
+  "full_window": {
+    "baseline_raw": {
+      "wrist_position_rmse_m": {
+        "mean": 0.14370931362760384,
+        "std_between_trials": 0.016438822767419165
+      },
+      "wrist_orientation_rmse_rad": {
+        "mean": 3.0521016541342703,
+        "std_between_trials": 0.00882576800744308
+      },
+      "wrist_final_position_error_m": {
+        "mean": 0.013654337145116663,
+        "std_between_trials": 0.0003936185415732081
+      },
+      "cube_position_rmse_m": {
+        "mean": 0.04172589511842674,
+        "std_between_trials": 0.0020223996440756177
+      },
+      "cube_orientation_rmse_rad": {
+        "mean": 0.025364111376993896,
+        "std_between_trials": 0.0019583629228181326
+      },
+      "cube_final_position_error_m": {
+        "mean": 0.09748411332693019,
+        "std_between_trials": 0.0027343889714746433
+      }
+    },
+    "baseline_common_frame": {
+      "wrist_position_rmse_m": {
+        "mean": 0.14351657911949742,
+        "std_between_trials": 0.01637384369432348
+      },
+      "wrist_orientation_rmse_rad": {
+        "mean": 0.543083336905286,
+        "std_between_trials": 0.06558759351952714
+      },
+      "wrist_final_position_error_m": {
+        "mean": 0.01651996983720728,
+        "std_between_trials": 0.00041408642991346993
+      },
+      "cube_position_rmse_m": {
+        "mean": 0.04172589511842674,
+        "std_between_trials": 0.0020223996440756177
+      },
+      "cube_orientation_rmse_rad": {
+        "mean": 0.025364111376993896,
+        "std_between_trials": 0.0019583629228181326
+      },
+      "cube_final_position_error_m": {
+        "mean": 0.09748411332693019,
+        "std_between_trials": 0.0027343889714746433
+      }
+    },
+    "initial_only": {
+      "wrist_position_rmse_m": {
+        "mean": 0.1479870855329161,
+        "std_between_trials": 0.017533874263342988
+      },
+      "wrist_orientation_rmse_rad": {
+        "mean": 0.5207628556430218,
+        "std_between_trials": 0.07355594522279493
+      },
+      "wrist_final_position_error_m": {
+        "mean": 0.016519962019638307,
+        "std_between_trials": 0.00041408651459933323
+      },
+      "cube_position_rmse_m": {
+        "mean": 0.04041687513610519,
+        "std_between_trials": 0.0019929550069954826
+      },
+      "cube_orientation_rmse_rad": {
+        "mean": 0.01825367248472489,
+        "std_between_trials": 0.0012447453234496178
+      },
+      "cube_final_position_error_m": {
+        "mean": 0.09477170609145324,
+        "std_between_trials": 0.0027236932769052857
+      }
+    },
+    "initial_and_onset": {
+      "wrist_position_rmse_m": {
+        "mean": 0.038471394271790166,
+        "std_between_trials": 0.0018801627138178931
+      },
+      "wrist_orientation_rmse_rad": {
+        "mean": 0.17875630415585336,
+        "std_between_trials": 0.004322108935075328
+      },
+      "wrist_final_position_error_m": {
+        "mean": 0.01651996188745373,
+        "std_between_trials": 0.00041408660131923885
+      },
+      "cube_position_rmse_m": {
+        "mean": 0.04040860088513666,
+        "std_between_trials": 0.0019940484008845183
+      },
+      "cube_orientation_rmse_rad": {
+        "mean": 0.018183178041590312,
+        "std_between_trials": 0.001257758630899461
+      },
+      "cube_final_position_error_m": {
+        "mean": 0.0947684828952051,
+        "std_between_trials": 0.002725970182259608
+      }
+    },
+    "archived_common_frame": {
+      "wrist_position_rmse_m": {
+        "mean": 0.1430362977156733,
+        "std_between_trials": 0.01641680976477916
+      },
+      "wrist_orientation_rmse_rad": {
+        "mean": 0.5428497468041024,
+        "std_between_trials": 0.06563558769237407
+      },
+      "wrist_final_position_error_m": {
+        "mean": 0.016478607034796384,
+        "std_between_trials": 0.00041385490937978096
+      },
+      "cube_position_rmse_m": {
+        "mean": 0.04167424603124244,
+        "std_between_trials": 0.00202080013302775
+      },
+      "cube_orientation_rmse_rad": {
+        "mean": 0.025340469120695173,
+        "std_between_trials": 0.001956637521748484
+      },
+      "cube_final_position_error_m": {
+        "mean": 0.09736481934877768,
+        "std_between_trials": 0.002734358370902241
+      }
+    }
+  },
+  "prediction_window_t_ge_3s": {
+    "baseline_raw": {
+      "wrist_position_rmse_m": {
+        "mean": 0.1442769063781656,
+        "std_between_trials": 0.01916339701253444
+      },
+      "wrist_orientation_rmse_rad": {
+        "mean": 3.107276824237685,
+        "std_between_trials": 0.005252926515719172
+      },
+      "wrist_final_position_error_m": {
+        "mean": 0.013654337145116663,
+        "std_between_trials": 0.0003936185415732081
+      },
+      "cube_position_rmse_m": {
+        "mean": 0.04520866472076696,
+        "std_between_trials": 0.002195505518175191
+      },
+      "cube_orientation_rmse_rad": {
+        "mean": 0.025982354464683506,
+        "std_between_trials": 0.0022135529650116744
+      },
+      "cube_final_position_error_m": {
+        "mean": 0.09748411332693019,
+        "std_between_trials": 0.0027343889714746433
+      }
+    },
+    "baseline_common_frame": {
+      "wrist_position_rmse_m": {
+        "mean": 0.1445532553477503,
+        "std_between_trials": 0.018995789768496016
+      },
+      "wrist_orientation_rmse_rad": {
+        "mean": 0.4591537793580465,
+        "std_between_trials": 0.0675117729523813
+      },
+      "wrist_final_position_error_m": {
+        "mean": 0.01651996983720728,
+        "std_between_trials": 0.00041408642991346993
+      },
+      "cube_position_rmse_m": {
+        "mean": 0.04520866472076696,
+        "std_between_trials": 0.002195505518175191
+      },
+      "cube_orientation_rmse_rad": {
+        "mean": 0.025982354464683506,
+        "std_between_trials": 0.0022135529650116744
+      },
+      "cube_final_position_error_m": {
+        "mean": 0.09748411332693019,
+        "std_between_trials": 0.0027343889714746433
+      }
+    },
+    "initial_only": {
+      "wrist_position_rmse_m": {
+        "mean": 0.14751227745290751,
+        "std_between_trials": 0.019582452721391107
+      },
+      "wrist_orientation_rmse_rad": {
+        "mean": 0.4674675402676257,
+        "std_between_trials": 0.07104389516093441
+      },
+      "wrist_final_position_error_m": {
+        "mean": 0.016519962019638307,
+        "std_between_trials": 0.00041408651459933323
+      },
+      "cube_position_rmse_m": {
+        "mean": 0.043828265138028774,
+        "std_between_trials": 0.0021616464889253227
+      },
+      "cube_orientation_rmse_rad": {
+        "mean": 0.018232558191980545,
+        "std_between_trials": 0.0013692585341300097
+      },
+      "cube_final_position_error_m": {
+        "mean": 0.09477170609145324,
+        "std_between_trials": 0.0027236932769052857
+      }
+    },
+    "initial_and_onset": {
+      "wrist_position_rmse_m": {
+        "mean": 0.04153813479823569,
+        "std_between_trials": 0.002056982198485548
+      },
+      "wrist_orientation_rmse_rad": {
+        "mean": 0.17505132035281645,
+        "std_between_trials": 0.009251287707039575
+      },
+      "wrist_final_position_error_m": {
+        "mean": 0.01651996188745373,
+        "std_between_trials": 0.00041408660131923885
+      },
+      "cube_position_rmse_m": {
+        "mean": 0.04381928840801501,
+        "std_between_trials": 0.0021628324197137715
+      },
+      "cube_orientation_rmse_rad": {
+        "mean": 0.018149344273340057,
+        "std_between_trials": 0.00138520227029757
+      },
+      "cube_final_position_error_m": {
+        "mean": 0.0947684828952051,
+        "std_between_trials": 0.002725970182259608
+      }
+    },
+    "archived_common_frame": {
+      "wrist_position_rmse_m": {
+        "mean": 0.14408064516501956,
+        "std_between_trials": 0.01904426544098999
+      },
+      "wrist_orientation_rmse_rad": {
+        "mean": 0.4582419242171949,
+        "std_between_trials": 0.0676078009630292
+      },
+      "wrist_final_position_error_m": {
+        "mean": 0.016478607034796384,
+        "std_between_trials": 0.00041385490937978096
+      },
+      "cube_position_rmse_m": {
+        "mean": 0.04515258198270374,
+        "std_between_trials": 0.0021937745378816853
+      },
+      "cube_orientation_rmse_rad": {
+        "mean": 0.025955201919688763,
+        "std_between_trials": 0.0022117387084058843
+      },
+      "cube_final_position_error_m": {
+        "mean": 0.09736481934877768,
+        "std_between_trials": 0.002734358370902241
+      }
+    }
+  }
+}

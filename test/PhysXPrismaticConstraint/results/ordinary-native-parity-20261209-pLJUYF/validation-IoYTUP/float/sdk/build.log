@@ -1,0 +1,6 @@
+[  7%] Built target LinearMath
+[ 45%] Built target BulletDynamics
+[ 98%] Built target BulletCollision
+[100%] Building CXX object test/PhysXPrismaticConstraint/CMakeFiles/Test_OrdinaryJointNative.dir/test_ordinary_joint_native.cpp.o
+[100%] Linking CXX executable Test_OrdinaryJointNative
+[100%] Built target Test_OrdinaryJointNative

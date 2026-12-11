@@ -1,0 +1,8 @@
+scene=materials path=full steps=512 tgs_steps=512 shared_backend_steps=0 fallback_pairs=0
+sdk_scene=materials body=0 frames=512 max_position=1.28895e-05 max_rotation=9.64738e-13 max_linear=0.0130023 max_angular=9.61074e-12 max_normal_impulse=0.0130029 contact_presence_diff_frames=0 mean_tail_load_diff_N=-1.19209e-06 mean_tail_height_diff=1.00813e-08
+rebound_body=0 rebound_peak_port=2.65078 rebound_peak_sdk=2.65078
+sdk_scene=materials body=1 frames=512 max_position=9.17789e-05 max_rotation=0.000140858 max_linear=0.000108696 max_angular=0.000471211 max_normal_impulse=1.0787e-06 contact_presence_diff_frames=0 mean_tail_load_diff_N=-2.83363e-06 mean_tail_height_diff=-3.4945e-07
+sdk_scene=materials body=2 frames=512 max_position=0.000156767 max_rotation=0.000124831 max_linear=8.23508e-05 max_angular=0.00039172 max_normal_impulse=7.5283e-07 contact_presence_diff_frames=0 mean_tail_load_diff_N=-3.18246e-06 mean_tail_height_diff=6.57188e-07
+sdk_scene=materials body=3 frames=512 max_position=9.53674e-07 max_rotation=2.70722e-06 max_linear=4.37543e-06 max_angular=2.18772e-05 max_normal_impulse=9.31323e-09 contact_presence_diff_frames=0 mean_tail_load_diff_N=-1.19209e-06 mean_tail_height_diff=-7.09488e-13
+sdk_scene=materials body=4 frames=512 max_position=3.82592e-08 max_rotation=1.32552e-12 max_linear=1.9765e-06 max_angular=1.57718e-11 max_normal_impulse=2.1092e-06 contact_presence_diff_frames=0 mean_tail_load_diff_N=-1.19209e-06 mean_tail_height_diff=9.90577e-09
+rebound_body=4 rebound_peak_port=0 rebound_peak_sdk=0

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="1"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="0"
+	timestamp="2026-11-19T14:50:08"
+	>
+	<testcase name="Test_BulletDynamics_PASS" classname="Test_BulletDynamics_PASS" time="0.0167289" status="run">
+		<properties/>
+		<system-out>[==========] Running 1 test from 1 test case.
+[----------] Global test environment set-up.
+[----------] 1 test from BulletDynamicsTest
+[ RUN      ] BulletDynamicsTest.pendulum
+[       OK ] BulletDynamicsTest.pendulum (13 ms)
+[----------] 1 test from BulletDynamicsTest (13 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test case ran. (13 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+</testsuite>

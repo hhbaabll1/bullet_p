@@ -1,0 +1,11 @@
+commit 2b21d34a506199eefb72c640ff1571dbb433ffea
+Author:     erwincoumans <erwin.coumans@gmail.com>
+AuthorDate: Wed Nov 7 09:33:28 2018 -0800
+Commit:     erwincoumans <erwin.coumans@gmail.com>
+CommitDate: Wed Nov 7 09:33:28 2018 -0800
+
+    write desired control for 6 links, not 7.
+    disable dummy end-effector link fully in urdf/m1n6s300.urdf
+    remove the if simulator == "PyBullet": exception, deal with this inside kinova_pb.py
+    add experimental/slow kinova_pb_pdcontrol.py (requires newer PyBullet with PD_CONTROL support in setJointMotorControlArray)
+    remove precompiled binary Python files (pyc) they don't belong in git

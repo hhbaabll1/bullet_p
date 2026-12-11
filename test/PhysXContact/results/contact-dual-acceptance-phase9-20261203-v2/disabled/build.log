@@ -1,0 +1,12 @@
+[  8%] Built target LinearMath
+[ 45%] Built target BulletDynamics
+[ 98%] Built target BulletCollision
+[100%] Built target Test_PhysXContactHybrid
+[ 10%] Built target LinearMath
+[ 10%] Built target gtest
+[ 47%] Built target BulletDynamics
+[100%] Built target BulletCollision
+[100%] Built target Test_BulletDynamics
+[  8%] Built target gtest
+[ 58%] Built target LinearMath
+[100%] Built target Test_Collision

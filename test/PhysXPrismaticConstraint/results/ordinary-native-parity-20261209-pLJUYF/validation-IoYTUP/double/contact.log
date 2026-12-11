@@ -1,0 +1,131 @@
+Test project /home/ai/wangky/physics/bullet_p/build/ordinary-native-parity-20261209-pLJUYF/after-double
+      Start 372: PhysXContactInput_materials
+      Start 373: PhysXContactInput_frame
+      Start 374: PhysXContactInput_endpoints
+      Start 375: PhysXContactInput_patch_cache
+      Start 376: PhysXHardContactTgs_endpoints
+      Start 377: PhysXHardContactTgs_prediction
+ 1/63 Test #374: PhysXContactInput_endpoints ...................   Passed    0.00 sec
+      Start 378: PhysXHardContactTgs_limits
+ 2/63 Test #372: PhysXContactInput_materials ...................   Passed    0.01 sec
+ 3/63 Test #373: PhysXContactInput_frame .......................   Passed    0.01 sec
+ 4/63 Test #375: PhysXContactInput_patch_cache .................   Passed    0.01 sec
+      Start 379: PhysXHardContactTgs_staged
+      Start 380: PhysXHardContactTgs_patch_layout
+      Start 381: PhysXHardContactTgs_compliant_modes
+ 5/63 Test #376: PhysXHardContactTgs_endpoints .................   Passed    0.01 sec
+ 6/63 Test #378: PhysXHardContactTgs_limits ....................   Passed    0.00 sec
+      Start 382: PhysXHardContactTgs_compliant_damping
+      Start 383: PhysXHardContactTgs_compliant_substeps
+ 7/63 Test #377: PhysXHardContactTgs_prediction ................   Passed    0.01 sec
+ 8/63 Test #379: PhysXHardContactTgs_staged ....................   Passed    0.01 sec
+      Start 384: PhysXPatchContactTgs_coulomb
+      Start 385: PhysXPatchContactTgs_anchor_layout
+ 9/63 Test #380: PhysXHardContactTgs_patch_layout ..............   Passed    0.01 sec
+10/63 Test #381: PhysXHardContactTgs_compliant_modes ...........   Passed    0.01 sec
+      Start 386: PhysXPatchContactTgs_cache_lifecycle
+      Start 387: PhysXPatchContactTgs_target_velocity
+11/63 Test #382: PhysXHardContactTgs_compliant_damping .........   Passed    0.01 sec
+12/63 Test #383: PhysXHardContactTgs_compliant_substeps ........   Passed    0.01 sec
+      Start 388: PhysXPatchContactTgs_torsional_radius
+      Start 389: PhysXPatchContactTgs_torsional_response
+13/63 Test #384: PhysXPatchContactTgs_coulomb ..................   Passed    0.01 sec
+14/63 Test #385: PhysXPatchContactTgs_anchor_layout ............   Passed    0.01 sec
+      Start 390: PhysXPatchContactTgs_torsional_cache
+      Start 391: PhysXContactHybrid_rigid_pairs
+15/63 Test #386: PhysXPatchContactTgs_cache_lifecycle ..........   Passed    0.01 sec
+16/63 Test #387: PhysXPatchContactTgs_target_velocity ..........   Passed    0.01 sec
+      Start 392: PhysXContactHybrid_articulation_world_pairs
+      Start 393: PhysXContactHybrid_all_tgs_pairs
+17/63 Test #388: PhysXPatchContactTgs_torsional_radius .........   Passed    0.01 sec
+18/63 Test #389: PhysXPatchContactTgs_torsional_response .......   Passed    0.01 sec
+19/63 Test #390: PhysXPatchContactTgs_torsional_cache ..........   Passed    0.01 sec
+      Start 394: PhysXContactHybrid_two_substeps
+      Start 395: PhysXContactHybrid_ordinary_joints
+      Start 396: PhysXContactHybrid_articulation_bridge
+20/63 Test #391: PhysXContactHybrid_rigid_pairs ................   Passed    0.01 sec
+      Start 397: PhysXContactHybrid_switch_backend
+21/63 Test #392: PhysXContactHybrid_articulation_world_pairs ...   Passed    0.01 sec
+      Start 398: PhysXContactHybrid_kinematic_params
+22/63 Test #393: PhysXContactHybrid_all_tgs_pairs ..............   Passed    0.01 sec
+      Start 399: PhysXContactHybrid_eligibility
+23/63 Test #394: PhysXContactHybrid_two_substeps ...............   Passed    0.01 sec
+      Start 400: PhysXContactHybrid_patch_rigid
+24/63 Test #395: PhysXContactHybrid_ordinary_joints ............   Passed    0.01 sec
+      Start 401: PhysXContactHybrid_patch_articulation
+25/63 Test #396: PhysXContactHybrid_articulation_bridge ........   Passed    0.01 sec
+      Start 402: PhysXContactHybrid_patch_cache
+26/63 Test #397: PhysXContactHybrid_switch_backend .............   Passed    0.01 sec
+      Start 403: PhysXContactHybrid_torsional_rigid
+27/63 Test #398: PhysXContactHybrid_kinematic_params ...........   Passed    0.01 sec
+      Start 404: PhysXContactHybrid_torsional_articulation
+28/63 Test #399: PhysXContactHybrid_eligibility ................   Passed    0.01 sec
+      Start 405: PhysXContactHybrid_compliant_rigid
+29/63 Test #400: PhysXContactHybrid_patch_rigid ................   Passed    0.01 sec
+      Start 406: PhysXContactHybrid_compliant_articulation
+30/63 Test #401: PhysXContactHybrid_patch_articulation .........   Passed    0.01 sec
+      Start 407: PhysXExtendedContactTgs_cross_tree
+31/63 Test #402: PhysXContactHybrid_patch_cache ................   Passed    0.01 sec
+      Start 408: PhysXExtendedContactTgs_same_tree
+32/63 Test #407: PhysXExtendedContactTgs_cross_tree ............   Passed    0.00 sec
+      Start 409: PhysXExtendedContactTgs_patch_load
+33/63 Test #403: PhysXContactHybrid_torsional_rigid ............   Passed    0.01 sec
+      Start 410: PhysXExtendedContactTgs_kinematic_lifecycle
+34/63 Test #408: PhysXExtendedContactTgs_same_tree .............   Passed    0.00 sec
+      Start 411: PhysXContactHybrid_extended_rigid_link
+35/63 Test #404: PhysXContactHybrid_torsional_articulation .....   Passed    0.01 sec
+36/63 Test #409: PhysXExtendedContactTgs_patch_load ............   Passed    0.00 sec
+      Start 412: PhysXContactHybrid_extended_cross_tree
+      Start 413: PhysXContactHybrid_extended_self_collision
+37/63 Test #405: PhysXContactHybrid_compliant_rigid ............   Passed    0.01 sec
+38/63 Test #410: PhysXExtendedContactTgs_kinematic_lifecycle ...   Passed    0.01 sec
+      Start 414: PhysXContactScene_positive_gap
+      Start 415: PhysXContactScene_mixed_and_full
+39/63 Test #406: PhysXContactHybrid_compliant_articulation .....   Passed    0.02 sec
+      Start 416: PhysXContactScene_speculative_ccd
+40/63 Test #412: PhysXContactHybrid_extended_cross_tree ........   Passed    0.01 sec
+      Start 417: PhysXContactScene_modify_filter
+41/63 Test #414: PhysXContactScene_positive_gap ................   Passed    0.01 sec
+      Start 418: PhysXContactScene_trigger
+42/63 Test #413: PhysXContactHybrid_extended_self_collision ....   Passed    0.01 sec
+      Start 419: PhysXContactScene_mesh_stream
+43/63 Test #411: PhysXContactHybrid_extended_rigid_link ........   Passed    0.02 sec
+44/63 Test #415: PhysXContactScene_mixed_and_full ..............   Passed    0.01 sec
+      Start 420: PhysXContactScene_compound
+      Start 421: PhysXContactScene_geometry_shapes
+45/63 Test #416: PhysXContactScene_speculative_ccd .............   Passed    0.01 sec
+      Start 422: PhysXContactScene_compliant_twist
+46/63 Test #418: PhysXContactScene_trigger .....................   Passed    0.01 sec
+      Start 423: PhysXContactScene_articulation
+47/63 Test #417: PhysXContactScene_modify_filter ...............   Passed    0.01 sec
+48/63 Test #420: PhysXContactScene_compound ....................   Passed    0.01 sec
+      Start 424: PhysXContactScene_fallback
+      Start 425: PhysXContactAcceptance_stack_mixed
+49/63 Test #419: PhysXContactScene_mesh_stream .................   Passed    0.01 sec
+50/63 Test #422: PhysXContactScene_compliant_twist .............   Passed    0.01 sec
+      Start 426: PhysXContactAcceptance_stack_full
+      Start 427: PhysXContactAcceptance_materials_mixed
+51/63 Test #421: PhysXContactScene_geometry_shapes .............   Passed    0.01 sec
+      Start 428: PhysXContactAcceptance_materials_full
+52/63 Test #424: PhysXContactScene_fallback ....................   Passed    0.01 sec
+      Start 429: PhysXContactAcceptance_platform_mixed
+53/63 Test #423: PhysXContactScene_articulation ................   Passed    0.01 sec
+      Start 430: PhysXContactAcceptance_platform_full
+54/63 Test #429: PhysXContactAcceptance_platform_mixed .........   Passed    0.02 sec
+      Start 431: PhysXContactAcceptance_articulation_mixed
+55/63 Test #430: PhysXContactAcceptance_platform_full ..........   Passed    0.02 sec
+      Start 432: PhysXContactAcceptance_articulation_full
+56/63 Test #427: PhysXContactAcceptance_materials_mixed ........   Passed    0.03 sec
+      Start 433: PhysXContactAcceptance_lifecycle_mixed
+57/63 Test #428: PhysXContactAcceptance_materials_full .........   Passed    0.04 sec
+      Start 434: PhysXContactAcceptance_lifecycle_full
+58/63 Test #425: PhysXContactAcceptance_stack_mixed ............   Passed    0.05 sec
+59/63 Test #433: PhysXContactAcceptance_lifecycle_mixed ........   Passed    0.01 sec
+60/63 Test #431: PhysXContactAcceptance_articulation_mixed .....   Passed    0.02 sec
+61/63 Test #426: PhysXContactAcceptance_stack_full .............   Passed    0.05 sec
+62/63 Test #432: PhysXContactAcceptance_articulation_full ......   Passed    0.02 sec
+63/63 Test #434: PhysXContactAcceptance_lifecycle_full .........   Passed    0.01 sec
+
+100% tests passed out of 63
+
+Total Test time (real) =   0.15 sec

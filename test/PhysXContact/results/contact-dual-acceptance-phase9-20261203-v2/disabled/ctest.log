@@ -1,0 +1,240 @@
+UpdateCTestConfiguration  from :/home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/DartConfiguration.tcl
+Test project /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+      Start   1: Test_Collision_PASS
+
+1: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/collision/Test_Collision
+1: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/collision
+1: Test timeout computed to be: 10000000
+1: [==========] Running 5 tests from 1 test case.
+1: [----------] Global test environment set-up.
+1: [----------] 5 tests from BulletCollisionTest
+1: [ RUN      ] BulletCollisionTest.GjkMPRSphereSphereDistance
+1: [       OK ] BulletCollisionTest.GjkMPRSphereSphereDistance (1 ms)
+1: [ RUN      ] BulletCollisionTest.GjkEpaSphereSphereDistance
+1: [       OK ] BulletCollisionTest.GjkEpaSphereSphereDistance (1 ms)
+1: [ RUN      ] BulletCollisionTest.GjkEpaSphereSphereRadiusNotFullMarginDistance
+1: [       OK ] BulletCollisionTest.GjkEpaSphereSphereRadiusNotFullMarginDistance (17 ms)
+1: [ RUN      ] BulletCollisionTest.AnalyticSphereSphereDistance
+1: [       OK ] BulletCollisionTest.AnalyticSphereSphereDistance (0 ms)
+1: [ RUN      ] BulletCollisionTest.Heightfield_ProcessAllTriangles_FiltersByUpAxis
+1: [       OK ] BulletCollisionTest.Heightfield_ProcessAllTriangles_FiltersByUpAxis (0 ms)
+1: [----------] 5 tests from BulletCollisionTest (19 ms total)
+1: 
+1: [----------] Global test environment tear-down
+1: [==========] 5 tests from 1 test case ran. (19 ms total)
+1: [  PASSED  ] 5 tests.
+ 1/21 Test   #1: Test_Collision_PASS ...........................   Passed    0.02 sec
+test 3
+      Start   3: Test_BulletDynamics_PASS
+
+3: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/BulletDynamics/pendulum/Test_BulletDynamics
+3: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/BulletDynamics/pendulum
+3: Test timeout computed to be: 10000000
+3: [==========] Running 1 test from 1 test case.
+3: [----------] Global test environment set-up.
+3: [----------] 1 test from BulletDynamicsTest
+3: [ RUN      ] BulletDynamicsTest.pendulum
+3: [       OK ] BulletDynamicsTest.pendulum (12 ms)
+3: [----------] 1 test from BulletDynamicsTest (12 ms total)
+3: 
+3: [----------] Global test environment tear-down
+3: [==========] 1 test from 1 test case ran. (12 ms total)
+3: [  PASSED  ] 1 test.
+ 2/21 Test   #3: Test_BulletDynamics_PASS ......................   Passed    0.02 sec
+test 166
+      Start 166: PhysXContactHybrid_rigid_pairs
+
+166: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "rigid_pairs"
+166: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+166: Test timeout computed to be: 10000000
+166: bullet_impulse=2 tgs_impulse=3 shared_final_velocity=-1 bullet_friction_velocity=0.2 free_body_x=4.03906
+166: split_impulse_pose_y=0.46 split_impulse_velocity_y=0
+ 3/21 Test #166: PhysXContactHybrid_rigid_pairs ................   Passed    0.01 sec
+test 167
+      Start 167: PhysXContactHybrid_articulation_world_pairs
+
+167: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "articulation_world_pairs"
+167: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+167: Test timeout computed to be: 10000000
+167: bullet_impulse=2 tgs_impulse=3 shared_final_velocity=-1 bullet_friction_velocity=0.2 free_body_x=4.03906
+167: split_impulse_pose_y=0.46 split_impulse_velocity_y=0
+ 4/21 Test #167: PhysXContactHybrid_articulation_world_pairs ...   Passed    0.01 sec
+test 168
+      Start 168: PhysXContactHybrid_all_tgs_pairs
+
+168: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "all_tgs_pairs"
+168: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+168: Test timeout computed to be: 10000000
+168: tgs_manifolds=2 bullet_rows=0 upper_impulse=4.76944 lower_impulse=5.53887 integrated_shared_body_x=0.015625
+ 5/21 Test #168: PhysXContactHybrid_all_tgs_pairs ..............   Passed    0.01 sec
+test 169
+      Start 169: PhysXContactHybrid_two_substeps
+
+169: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "two_substeps"
+169: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+169: Test timeout computed to be: 10000000
+169: world_substeps=2 normal_impulse_per_step=1 final_velocity_y=-1 final_position_y=0.476562
+ 6/21 Test #169: PhysXContactHybrid_two_substeps ...............   Passed    0.01 sec
+test 170
+      Start 170: PhysXContactHybrid_ordinary_joints
+
+170: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "ordinary_joints"
+170: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+170: Test timeout computed to be: 10000000
+170: bullet_joint_rows=3 tgs_joint_rows=1 tgs_normal_impulse=1
+ 7/21 Test #170: PhysXContactHybrid_ordinary_joints ............   Passed    0.01 sec
+test 171
+      Start 171: PhysXContactHybrid_articulation_bridge
+
+171: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "articulation_bridge"
+171: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+171: Test timeout computed to be: 10000000
+171: tree_link_bullet_impulse=3 rigid_tgs_impulse=3 coupled_tree_final_velocity=-1
+ 8/21 Test #171: PhysXContactHybrid_articulation_bridge ........   Passed    0.01 sec
+test 172
+      Start 172: PhysXContactHybrid_switch_backend
+
+172: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "switch_backend"
+172: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+172: Test timeout computed to be: 10000000
+172: switched_bullet_tgs_bullet=1 tgs_cap=0.75 stale_warmstart=0 removed_pair_setting=1
+ 9/21 Test #172: PhysXContactHybrid_switch_backend .............   Passed    0.01 sec
+test 173
+      Start 173: PhysXContactHybrid_kinematic_params
+
+173: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "kinematic_params"
+173: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+173: Test timeout computed to be: 10000000
+173: kinematic_speed=2 target_relative_speed=0.5 scaled_normal_impulse=14
+10/21 Test #173: PhysXContactHybrid_kinematic_params ...........   Passed    0.01 sec
+test 174
+      Start 174: PhysXContactHybrid_eligibility
+
+174: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "eligibility"
+174: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+174: Test timeout computed to be: 10000000
+174: trigger_passes_through=1 bullet_negative_restitution_fallback=1 ccd_bullet_only=1 ccd_y=0.4
+11/21 Test #174: PhysXContactHybrid_eligibility ................   Passed    0.01 sec
+test 175
+      Start 175: PhysXContactHybrid_patch_rigid
+
+175: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "patch_rigid"
+175: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+175: Test timeout computed to be: 10000000
+175: patch_normal_impulse=3 patch_tangent_norm=1.2 bullet_tangent_norm=0.288 shared_momentum_checked=1
+12/21 Test #175: PhysXContactHybrid_patch_rigid ................   Passed    0.01 sec
+test 176
+      Start 176: PhysXContactHybrid_patch_articulation
+
+176: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "patch_articulation"
+176: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+176: Test timeout computed to be: 10000000
+176: patch_normal_impulse=3 patch_tangent_norm=1.2 bullet_tangent_norm=0.48 shared_momentum_checked=1
+13/21 Test #176: PhysXContactHybrid_patch_articulation .........   Passed    0.01 sec
+test 177
+      Start 177: PhysXContactHybrid_patch_cache
+
+177: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "patch_cache"
+177: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+177: Test timeout computed to be: 10000000
+177: world_anchor_drift_correction=-0.00499266 switch_invalidate_separate_recreate_cold=1
+14/21 Test #177: PhysXContactHybrid_patch_cache ................   Passed    0.01 sec
+test 178
+      Start 178: PhysXContactHybrid_torsional_rigid
+
+178: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "torsional_rigid"
+178: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+178: Test timeout computed to be: 10000000
+178: bullet_floor=1 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=-0.16 shared_angular_momentum_checked=1
+178: bullet_floor=0 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=0 shared_angular_momentum_checked=1
+15/21 Test #178: PhysXContactHybrid_torsional_rigid ............   Passed    0.01 sec
+test 179
+      Start 179: PhysXContactHybrid_torsional_articulation
+
+179: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "torsional_articulation"
+179: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+179: Test timeout computed to be: 10000000
+179: bullet_floor=1 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=-0.16 shared_angular_momentum_checked=1
+179: bullet_floor=0 tgs_normal=3 tgs_twist=-0.24 floor_angular_impulse=0 shared_angular_momentum_checked=1
+16/21 Test #179: PhysXContactHybrid_torsional_articulation .....   Passed    0.01 sec
+test 180
+      Start 180: PhysXContactHybrid_compliant_rigid
+
+180: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "compliant_rigid"
+180: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+180: Test timeout computed to be: 10000000
+180: compliant_world_mode=1 bullet_floor=1 patch=1 tgs_normal=1.30249 floor_normal=0.31143 shared_normal_momentum_checked=1
+180: compliant_world_mode=1 bullet_floor=0 patch=0 tgs_normal=1.39053 floor_normal=0.769231 shared_normal_momentum_checked=1
+180: compliant_world_mode=2 bullet_floor=1 patch=0 tgs_normal=0.861953 floor_normal=0.19279 shared_normal_momentum_checked=1
+180: compliant_world_mode=2 bullet_floor=0 patch=1 tgs_normal=0.895692 floor_normal=0.47619 shared_normal_momentum_checked=1
+17/21 Test #180: PhysXContactHybrid_compliant_rigid ............   Passed    0.01 sec
+test 181
+      Start 181: PhysXContactHybrid_compliant_articulation
+
+181: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "compliant_articulation"
+181: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+181: Test timeout computed to be: 10000000
+181: compliant_world_mode=1 bullet_floor=1 patch=0 tgs_normal=1.30249 floor_normal=0.31143 shared_normal_momentum_checked=1
+181: compliant_world_mode=1 bullet_floor=0 patch=1 tgs_normal=1.39053 floor_normal=1.39053 shared_normal_momentum_checked=1
+181: compliant_world_mode=2 bullet_floor=1 patch=1 tgs_normal=0.861953 floor_normal=0.19279 shared_normal_momentum_checked=1
+181: compliant_world_mode=2 bullet_floor=0 patch=0 tgs_normal=0.895692 floor_normal=0.895692 shared_normal_momentum_checked=1
+18/21 Test #181: PhysXContactHybrid_compliant_articulation .....   Passed    0.01 sec
+test 186
+      Start 186: PhysXContactHybrid_extended_rigid_link
+
+186: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "extended_rigid_link"
+186: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+186: Test timeout computed to be: 10000000
+186: extended_shared_bullet_floor=1 tgs_normal=3 floor_normal=2 mid_link_speed=-1 mid_link_displacement=-0.03125
+186: extended_shared_bullet_floor=0 tgs_normal=3 floor_normal=3 mid_link_speed=0 mid_link_displacement=0
+19/21 Test #186: PhysXContactHybrid_extended_rigid_link ........   Passed    0.02 sec
+test 187
+      Start 187: PhysXContactHybrid_extended_cross_tree
+
+187: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "extended_cross_tree"
+187: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+187: Test timeout computed to be: 10000000
+187: extended_cross_world_impulse=1.35435 synchronized_iterations=3+3
+20/21 Test #187: PhysXContactHybrid_extended_cross_tree ........   Passed    0.01 sec
+test 188
+      Start 188: PhysXContactHybrid_extended_self_collision
+
+188: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact/Test_PhysXContactHybrid "extended_self_collision"
+188: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/disabled/test/PhysXContact
+188: Test timeout computed to be: 10000000
+188: extended_same_world_manifold_recreated=1 momentum_preserved=1
+21/21 Test #188: PhysXContactHybrid_extended_self_collision ....   Passed    0.01 sec
+
+The following tests passed:
+	Test_Collision_PASS
+	Test_BulletDynamics_PASS
+	PhysXContactHybrid_rigid_pairs
+	PhysXContactHybrid_articulation_world_pairs
+	PhysXContactHybrid_all_tgs_pairs
+	PhysXContactHybrid_two_substeps
+	PhysXContactHybrid_ordinary_joints
+	PhysXContactHybrid_articulation_bridge
+	PhysXContactHybrid_switch_backend
+	PhysXContactHybrid_kinematic_params
+	PhysXContactHybrid_eligibility
+	PhysXContactHybrid_patch_rigid
+	PhysXContactHybrid_patch_articulation
+	PhysXContactHybrid_patch_cache
+	PhysXContactHybrid_torsional_rigid
+	PhysXContactHybrid_torsional_articulation
+	PhysXContactHybrid_compliant_rigid
+	PhysXContactHybrid_compliant_articulation
+	PhysXContactHybrid_extended_rigid_link
+	PhysXContactHybrid_extended_cross_tree
+	PhysXContactHybrid_extended_self_collision
+
+100% tests passed out of 21
+
+Total Test time (real) =   0.24 sec

@@ -1,0 +1,199 @@
+Test project /home/ai/wangky/physics/bullet_p/build/ordinary-native-parity-20261209-pLJUYF/after-double
+      Start  83: OrdinaryJointTgs_mixed
+      Start  98: OrdinaryJointTgs_eight_joint_world_native_float
+      Start  97: OrdinaryJointTgs_eight_joint_world
+      Start  94: OrdinaryJointTgs_five_joint_world
+      Start  87: OrdinaryJointTgs_archive
+      Start  99: OrdinaryJointTgs_coupling_archive
+ 1/97 Test  #99: OrdinaryJointTgs_coupling_archive .................   Passed    0.02 sec
+      Start  95: OrdinaryJointTgs_spherical_break
+ 2/97 Test  #94: OrdinaryJointTgs_five_joint_world .................   Passed    0.02 sec
+ 3/97 Test  #87: OrdinaryJointTgs_archive ..........................   Passed    0.02 sec
+      Start  90: OrdinaryJointTgs_zero_response_spring
+      Start  86: OrdinaryJointTgs_feedback
+ 4/97 Test  #98: OrdinaryJointTgs_eight_joint_world_native_float ...   Passed    0.03 sec
+ 5/97 Test  #97: OrdinaryJointTgs_eight_joint_world ................   Passed    0.02 sec
+      Start  91: OrdinaryJointTgs_wake_chain
+      Start  82: OrdinaryJointTgs_metadata
+ 6/97 Test  #86: OrdinaryJointTgs_feedback .........................   Passed    0.01 sec
+      Start  88: OrdinaryJointTgs_extension
+ 7/97 Test  #90: OrdinaryJointTgs_zero_response_spring .............   Passed    0.01 sec
+      Start  89: OrdinaryJointTgs_sleeping
+ 8/97 Test  #82: OrdinaryJointTgs_metadata .........................   Passed    0.01 sec
+      Start  85: OrdinaryJointTgs_failure
+ 9/97 Test  #95: OrdinaryJointTgs_spherical_break ..................   Passed    0.02 sec
+      Start  96: OrdinaryJointTgs_d6_rows
+10/97 Test  #91: OrdinaryJointTgs_wake_chain .......................   Passed    0.01 sec
+      Start 100: OrdinaryJointTgs_rack_phase_and_references
+11/97 Test  #89: OrdinaryJointTgs_sleeping .........................   Passed    0.01 sec
+12/97 Test  #85: OrdinaryJointTgs_failure ..........................   Passed    0.01 sec
+      Start  84: OrdinaryJointTgs_kinematic
+      Start  93: OrdinaryJointTgs_spherical_rows
+13/97 Test  #83: OrdinaryJointTgs_mixed ............................   Passed    0.05 sec
+14/97 Test  #88: OrdinaryJointTgs_extension ........................   Passed    0.01 sec
+      Start  92: OrdinaryJointTgs_collision_lifecycle
+      Start   4: ConstraintInterface_math
+15/97 Test  #96: OrdinaryJointTgs_d6_rows ..........................   Passed    0.01 sec
+16/97 Test #100: OrdinaryJointTgs_rack_phase_and_references ........   Passed    0.01 sec
+      Start   5: ConstraintInterface_snapshot
+      Start   6: ConstraintInterface_graph
+17/97 Test   #4: ConstraintInterface_math ..........................   Passed    0.00 sec
+      Start   7: ConstraintInterface_rigid_rows
+18/97 Test   #5: ConstraintInterface_snapshot ......................   Passed    0.00 sec
+19/97 Test   #6: ConstraintInterface_graph .........................   Passed    0.00 sec
+      Start   8: ConstraintInterface_rigid_world
+      Start   9: ConstraintInterface_multibody_world
+20/97 Test  #84: OrdinaryJointTgs_kinematic ........................   Passed    0.01 sec
+21/97 Test  #93: OrdinaryJointTgs_spherical_rows ...................   Passed    0.01 sec
+      Start  10: ConstraintInterface_rejected
+      Start  11: ConstraintInterface_element
+22/97 Test   #7: ConstraintInterface_rigid_rows ....................   Passed    0.01 sec
+23/97 Test  #92: OrdinaryJointTgs_collision_lifecycle ..............   Passed    0.01 sec
+      Start  12: DistanceConstraint_rows
+      Start  13: DistanceConstraint_rigid
+24/97 Test  #10: ConstraintInterface_rejected ......................   Passed    0.01 sec
+      Start  14: DistanceConstraint_rigid_modes
+25/97 Test  #11: ConstraintInterface_element .......................   Passed    0.01 sec
+26/97 Test  #12: DistanceConstraint_rows ...........................   Passed    0.00 sec
+      Start  15: DistanceConstraint_rigid_offset
+      Start  16: DistanceConstraint_rigid_equal
+27/97 Test   #8: ConstraintInterface_rigid_world ...................   Passed    0.01 sec
+      Start  17: DistanceConstraint_spring
+28/97 Test  #13: DistanceConstraint_rigid ..........................   Passed    0.01 sec
+      Start  18: DistanceConstraint_break_scale
+29/97 Test   #9: ConstraintInterface_multibody_world ...............   Passed    0.02 sec
+30/97 Test  #14: DistanceConstraint_rigid_modes ....................   Passed    0.01 sec
+31/97 Test  #15: DistanceConstraint_rigid_offset ...................   Passed    0.01 sec
+      Start  19: DistanceConstraint_zero_response
+      Start  20: DistanceConstraint_multibody
+      Start  21: DistanceConstraint_multibody_link
+32/97 Test  #16: DistanceConstraint_rigid_equal ....................   Passed    0.01 sec
+33/97 Test  #17: DistanceConstraint_spring .........................   Passed    0.01 sec
+      Start  22: DistanceConstraint_multibody_mixed
+      Start  23: DistanceConstraint_multibody_same_tree
+34/97 Test  #18: DistanceConstraint_break_scale ....................   Passed    0.01 sec
+      Start  24: DistanceConstraint_factory
+35/97 Test  #20: DistanceConstraint_multibody ......................   Passed    0.01 sec
+      Start  25: DistanceConstraint_factory_pair
+36/97 Test  #19: DistanceConstraint_zero_response ..................   Passed    0.01 sec
+      Start  26: DistanceConstraint_factory_mixed
+37/97 Test  #22: DistanceConstraint_multibody_mixed ................   Passed    0.01 sec
+38/97 Test  #23: DistanceConstraint_multibody_same_tree ............   Passed    0.01 sec
+39/97 Test  #21: DistanceConstraint_multibody_link .................   Passed    0.01 sec
+      Start  27: DistanceConstraint_factory_multibody_lifecycle
+      Start  28: DistanceConstraint_graph
+      Start  29: DistanceConstraint_invalid
+40/97 Test  #24: DistanceConstraint_factory ........................   Passed    0.01 sec
+      Start  30: PhysXFixedConstraint_rows
+41/97 Test  #25: DistanceConstraint_factory_pair ...................   Passed    0.01 sec
+      Start  31: PhysXFixedConstraint_rigid
+42/97 Test  #30: PhysXFixedConstraint_rows .........................   Passed    0.00 sec
+      Start  32: PhysXFixedConstraint_rigid_pair_and_break
+43/97 Test  #26: DistanceConstraint_factory_mixed ..................   Passed    0.01 sec
+      Start  33: PhysXFixedConstraint_rigid_offset
+44/97 Test  #28: DistanceConstraint_graph ..........................   Passed    0.01 sec
+45/97 Test  #27: DistanceConstraint_factory_multibody_lifecycle ....   Passed    0.01 sec
+      Start  34: PhysXFixedConstraint_rigid_residual
+      Start  35: PhysXFixedConstraint_angular_break
+46/97 Test  #29: DistanceConstraint_invalid ........................   Passed    0.01 sec
+      Start  36: PhysXFixedConstraint_multibody_world
+47/97 Test  #31: PhysXFixedConstraint_rigid ........................   Passed    0.01 sec
+      Start  37: PhysXFixedConstraint_multibody_mixed
+48/97 Test  #32: PhysXFixedConstraint_rigid_pair_and_break .........   Passed    0.01 sec
+      Start  38: PhysXFixedConstraint_multibody_cross_tree
+49/97 Test  #33: PhysXFixedConstraint_rigid_offset .................   Passed    0.01 sec
+      Start  39: PhysXFixedConstraint_multibody_link
+50/97 Test  #34: PhysXFixedConstraint_rigid_residual ...............   Passed    0.01 sec
+      Start  40: PhysXFixedConstraint_multibody_same_tree
+51/97 Test  #35: PhysXFixedConstraint_angular_break ................   Passed    0.01 sec
+52/97 Test  #36: PhysXFixedConstraint_multibody_world ..............   Passed    0.01 sec
+      Start  41: PhysXFixedConstraint_multibody_scale_break
+      Start  42: PhysXFixedConstraint_factory
+53/97 Test  #37: PhysXFixedConstraint_multibody_mixed ..............   Passed    0.01 sec
+      Start  43: PhysXFixedConstraint_factory_multibody
+54/97 Test  #38: PhysXFixedConstraint_multibody_cross_tree .........   Passed    0.01 sec
+      Start  44: PhysXFixedConstraint_invalid
+55/97 Test  #39: PhysXFixedConstraint_multibody_link ...............   Passed    0.01 sec
+      Start  45: PhysXRevoluteConstraint_rows
+56/97 Test  #40: PhysXFixedConstraint_multibody_same_tree ..........   Passed    0.01 sec
+      Start  46: PhysXRevoluteConstraint_limit_rows
+57/97 Test  #45: PhysXRevoluteConstraint_rows ......................   Passed    0.00 sec
+58/97 Test  #42: PhysXFixedConstraint_factory ......................   Passed    0.01 sec
+      Start  47: PhysXRevoluteConstraint_coefficients
+      Start  48: PhysXRevoluteConstraint_rigid_free
+59/97 Test  #41: PhysXFixedConstraint_multibody_scale_break ........   Passed    0.01 sec
+60/97 Test  #46: PhysXRevoluteConstraint_limit_rows ................   Passed    0.00 sec
+61/97 Test  #47: PhysXRevoluteConstraint_coefficients ..............   Passed    0.00 sec
+      Start  49: PhysXRevoluteConstraint_rigid_upper
+      Start  50: PhysXRevoluteConstraint_rigid_lower
+      Start  51: PhysXRevoluteConstraint_rigid_soft
+62/97 Test  #43: PhysXFixedConstraint_factory_multibody ............   Passed    0.01 sec
+63/97 Test  #44: PhysXFixedConstraint_invalid ......................   Passed    0.01 sec
+      Start  52: PhysXRevoluteConstraint_rigid_drive
+      Start  53: PhysXRevoluteConstraint_rigid_pair
+64/97 Test  #48: PhysXRevoluteConstraint_rigid_free ................   Passed    0.01 sec
+      Start  54: PhysXRevoluteConstraint_rigid_break
+65/97 Test  #49: PhysXRevoluteConstraint_rigid_upper ...............   Passed    0.01 sec
+      Start  55: PhysXRevoluteConstraint_extended_limits
+66/97 Test  #50: PhysXRevoluteConstraint_rigid_lower ...............   Passed    0.01 sec
+      Start  56: PhysXRevoluteConstraint_drive_units
+67/97 Test  #51: PhysXRevoluteConstraint_rigid_soft ................   Passed    0.01 sec
+      Start  57: PhysXRevoluteConstraint_multibody_world
+68/97 Test  #52: PhysXRevoluteConstraint_rigid_drive ...............   Passed    0.01 sec
+      Start  58: PhysXRevoluteConstraint_multibody_drive
+69/97 Test  #53: PhysXRevoluteConstraint_rigid_pair ................   Passed    0.01 sec
+      Start  59: PhysXRevoluteConstraint_multibody_limit
+70/97 Test  #54: PhysXRevoluteConstraint_rigid_break ...............   Passed    0.01 sec
+      Start  60: PhysXRevoluteConstraint_multibody_mixed
+71/97 Test  #55: PhysXRevoluteConstraint_extended_limits ...........   Passed    0.01 sec
+      Start  61: PhysXRevoluteConstraint_multibody_cross_tree
+72/97 Test  #57: PhysXRevoluteConstraint_multibody_world ...........   Passed    0.01 sec
+      Start  62: PhysXRevoluteConstraint_multibody_same_tree
+73/97 Test  #58: PhysXRevoluteConstraint_multibody_drive ...........   Passed    0.01 sec
+      Start  63: PhysXRevoluteConstraint_factory
+74/97 Test  #56: PhysXRevoluteConstraint_drive_units ...............   Passed    0.02 sec
+      Start  64: PhysXRevoluteConstraint_invalid
+75/97 Test  #59: PhysXRevoluteConstraint_multibody_limit ...........   Passed    0.01 sec
+      Start  65: PhysXTgsWorld_hinge_limit
+76/97 Test  #60: PhysXRevoluteConstraint_multibody_mixed ...........   Passed    0.01 sec
+      Start  66: PhysXTgsWorld_hinge_drive
+77/97 Test  #61: PhysXRevoluteConstraint_multibody_cross_tree ......   Passed    0.01 sec
+      Start  67: PhysXTgsWorld_hinge_soft_limit
+78/97 Test  #62: PhysXRevoluteConstraint_multibody_same_tree .......   Passed    0.01 sec
+      Start  68: PhysXTgsWorld_hinge_restitution
+79/97 Test  #63: PhysXRevoluteConstraint_factory ...................   Passed    0.01 sec
+      Start  69: PhysXTgsWorld_hinge_free_spin
+80/97 Test  #64: PhysXRevoluteConstraint_invalid ...................   Passed    0.01 sec
+      Start  70: PhysXTgsWorld_mixed_categories
+81/97 Test  #65: PhysXTgsWorld_hinge_limit .........................   Passed    0.01 sec
+      Start  71: PhysXTgsWorld_active_distance_fixed
+82/97 Test  #66: PhysXTgsWorld_hinge_drive .........................   Passed    0.01 sec
+      Start  72: PhysXTgsWorld_native_reference_scenes
+83/97 Test  #67: PhysXTgsWorld_hinge_soft_limit ....................   Passed    0.01 sec
+      Start  73: PhysXTgsWorld_unsupported_paths
+84/97 Test  #68: PhysXTgsWorld_hinge_restitution ...................   Passed    0.01 sec
+      Start  74: PhysXTgsWorld_selectable_backend
+85/97 Test  #69: PhysXTgsWorld_hinge_free_spin .....................   Passed    0.01 sec
+      Start  75: HybridArmPush_hybrid
+86/97 Test  #70: PhysXTgsWorld_mixed_categories ....................   Passed    0.01 sec
+      Start  76: HybridArmPush_bullet
+87/97 Test  #74: PhysXTgsWorld_selectable_backend ..................   Passed    0.01 sec
+      Start  77: PhysXPrismaticConstraint_rows
+88/97 Test  #71: PhysXTgsWorld_active_distance_fixed ...............   Passed    0.02 sec
+      Start  78: PhysXPrismaticConstraint_world
+89/97 Test  #72: PhysXTgsWorld_native_reference_scenes .............   Passed    0.02 sec
+90/97 Test  #77: PhysXPrismaticConstraint_rows .....................   Passed    0.00 sec
+      Start  79: PhysXPrismaticConstraint_soft_lock
+      Start  80: PhysXPrismaticConstraint_metadata
+91/97 Test  #73: PhysXTgsWorld_unsupported_paths ...................   Passed    0.02 sec
+      Start  81: PhysXPrismaticConstraint_coupled
+92/97 Test  #76: HybridArmPush_bullet ..............................   Passed    0.01 sec
+93/97 Test  #78: PhysXPrismaticConstraint_world ....................   Passed    0.01 sec
+94/97 Test  #75: HybridArmPush_hybrid ..............................   Passed    0.02 sec
+95/97 Test  #79: PhysXPrismaticConstraint_soft_lock ................   Passed    0.01 sec
+96/97 Test  #80: PhysXPrismaticConstraint_metadata .................   Passed    0.01 sec
+97/97 Test  #81: PhysXPrismaticConstraint_coupled ..................   Passed    0.03 sec
+
+100% tests passed out of 97
+
+Total Test time (real) =   0.23 sec

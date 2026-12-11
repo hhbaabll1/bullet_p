@@ -1,0 +1,53 @@
+/bin
+/build3/gmake
+/build3/vs2010
+/build_cmake/
+
+*.pyc
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Pip
+pip-selfcheck.json
+*.whl
+*.egg
+*.egg-info
+
+# Setuptools
+/build
+/dist
+*.eggs
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestFile.cmake
+
+# Visual Studio build files
+*.vcxproj
+*.vcxproj.filters
+*.sln
+
+# Apple Finder metadata
+*.DS_Store
+
+# vim temp files
+*.swp
+
+.vscode/
+.idea/
+cmake-build-debug/
+
+# Local installation-test build artifacts
+/bullet_install_test/build/
+
+# Large test datasets and simulation results
+/test/3BTest/10161.tar.gz
+/test/3BTest/10161.zip
+/test/3BTest/inputs/robot.csv
+/test/3BTest/results/bullet_closed_loop/joints.csv
+/test/3BTest/results/bullet_closed_loop_tip_mu1/joints.csv
+/test/3BTest/results/bullet_native/joints.csv

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="5"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="0"
+	timestamp="2026-11-19T14:42:45"
+	>
+	<testcase name="PhysXArticulationStateNative_root" classname="PhysXArticulationStateNative_root" time="0.00345603" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.11242563e-07 max_pose_basis=4.43125588e-07 max_linear_velocity=5.46285591e-08 max_angular_velocity=4.62310777e-08 max_joint_coordinate=0 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationStateNative_fixed_links" classname="PhysXArticulationStateNative_fixed_links" time="0.004238" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.07416369e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.08672279e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=0 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationStateNative_fixed" classname="PhysXArticulationStateNative_fixed" time="0.00331755" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=9.10431501e-07 max_angular_velocity=0 max_joint_coordinate=9.53674313e-08 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationStateNative_floating" classname="PhysXArticulationStateNative_floating" time="0.00282966" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.32005719e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=9.53674313e-08 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationStateNative_fixed_state_write" classname="PhysXArticulationStateNative_fixed_state_write" time="0.00321769" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.32005719e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=9.53674313e-08 limit=2e-05
+</system-out>
+	</testcase>
+</testsuite>

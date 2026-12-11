@@ -1,0 +1,620 @@
+UpdateCTestConfiguration  from :/home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/DartConfiguration.tcl
+Test project /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 147
+      Start 147: PhysXArticulationStateNative_root
+
+147: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "root"
+147: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+147: Test timeout computed to be: 10000000
+147: max_pose_position=1.11242563e-07 max_pose_basis=4.43125588e-07 max_linear_velocity=5.46285591e-08 max_angular_velocity=4.62310777e-08 max_joint_coordinate=0 limit=2e-05
+ 1/51 Test #147: PhysXArticulationStateNative_root ...........................   Passed    0.00 sec
+test 148
+      Start 148: PhysXArticulationStateNative_fixed_links
+
+148: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "fixed_links"
+148: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+148: Test timeout computed to be: 10000000
+148: max_pose_position=1.07416369e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.08672279e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=0 limit=2e-05
+ 2/51 Test #148: PhysXArticulationStateNative_fixed_links ....................   Passed    0.00 sec
+test 149
+      Start 149: PhysXArticulationStateNative_fixed
+
+149: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "fixed"
+149: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+149: Test timeout computed to be: 10000000
+149: max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=9.10431501e-07 max_angular_velocity=0 max_joint_coordinate=9.53674313e-08 limit=2e-05
+ 3/51 Test #149: PhysXArticulationStateNative_fixed ..........................   Passed    0.00 sec
+test 150
+      Start 150: PhysXArticulationStateNative_floating
+
+150: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "floating"
+150: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+150: Test timeout computed to be: 10000000
+150: max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.32005719e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=9.53674313e-08 limit=2e-05
+ 4/51 Test #150: PhysXArticulationStateNative_floating .......................   Passed    0.00 sec
+test 151
+      Start 151: PhysXArticulationStateNative_fixed_state_write
+
+151: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "fixed_state_write"
+151: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+151: Test timeout computed to be: 10000000
+151: max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.32005719e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=9.53674313e-08 limit=2e-05
+ 5/51 Test #151: PhysXArticulationStateNative_fixed_state_write ..............   Passed    0.00 sec
+test 152
+      Start 152: PhysXArticulationTgsNative_response_fixed
+
+152: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "response_fixed"
+152: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+152: Test timeout computed to be: 10000000
+152: impulse_response_max=2.12523706e-08 cases=37 limit=2e-05
+ 6/51 Test #152: PhysXArticulationTgsNative_response_fixed ...................   Passed    0.00 sec
+test 153
+      Start 153: PhysXArticulationTgsNative_response_floating
+
+153: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "response_floating"
+153: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+153: Test timeout computed to be: 10000000
+153: impulse_response_max=8.97222906e-08 cases=37 limit=2e-05
+ 7/51 Test #153: PhysXArticulationTgsNative_response_floating ................   Passed    0.00 sec
+test 154
+      Start 154: PhysXArticulationTgsNative_tgs_fixed
+
+154: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "tgs_fixed"
+154: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+154: Test timeout computed to be: 10000000
+154: one_step max_pose_position=8.68719986e-07 max_pose_basis=5.02867746e-07 max_linear_velocity=3.97027391e-07 max_angular_velocity=0 max_joint_coordinate=1.71362011e-07 limit=2e-05
+154: independent_steps=180
+154: rollout max_pose_position=1.13755718e-06 max_pose_basis=5.02867746e-07 max_linear_velocity=2.75642727e-06 max_angular_velocity=0 max_joint_coordinate=2.07720771e-06 limit=0.0003
+ 8/51 Test #154: PhysXArticulationTgsNative_tgs_fixed ........................   Passed    0.02 sec
+test 155
+      Start 155: PhysXArticulationTgsNative_tgs_floating
+
+155: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "tgs_floating"
+155: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+155: Test timeout computed to be: 10000000
+155: one_step max_pose_position=9.93258744e-07 max_pose_basis=7.13036184e-07 max_linear_velocity=5.15706159e-07 max_angular_velocity=1.45164551e-07 max_joint_coordinate=2.44738737e-07 limit=2e-05
+155: independent_steps=180
+155: rollout max_pose_position=1.23245966e-05 max_pose_basis=8.74861376e-06 max_linear_velocity=1.04264819e-05 max_angular_velocity=1.83550556e-06 max_joint_coordinate=4.05422512e-06 limit=0.0003
+ 9/51 Test #155: PhysXArticulationTgsNative_tgs_floating .....................   Passed    0.03 sec
+test 156
+      Start 156: PhysXArticulationTgsNative_tgs_substeps
+
+156: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "tgs_substeps"
+156: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+156: Test timeout computed to be: 10000000
+156: one_step max_pose_position=1.06270841e-06 max_pose_basis=7.24814798e-07 max_linear_velocity=7.82877894e-07 max_angular_velocity=2.12952313e-07 max_joint_coordinate=3.69054008e-07 limit=2e-05
+156: independent_steps=180
+156: rollout max_pose_position=2.91770647e-05 max_pose_basis=1.99245047e-05 max_linear_velocity=2.3488732e-05 max_angular_velocity=3.7233891e-06 max_joint_coordinate=3.48883415e-06 limit=0.0003
+10/51 Test #156: PhysXArticulationTgsNative_tgs_substeps .....................   Passed    0.03 sec
+test 157
+      Start 157: PhysXArticulationTgsNative_tgs_rigid_tree
+
+157: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "tgs_rigid_tree"
+157: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+157: Test timeout computed to be: 10000000
+157: one_step max_pose_position=1.12142099e-06 max_pose_basis=9.90204137e-07 max_linear_velocity=6.96334417e-07 max_angular_velocity=3.00630034e-07 max_joint_coordinate=0 limit=2e-05
+157: independent_steps=180
+157: rollout max_pose_position=1.14272813e-05 max_pose_basis=7.62160588e-06 max_linear_velocity=8.99366417e-06 max_angular_velocity=1.74430131e-06 max_joint_coordinate=0 limit=0.0003
+11/51 Test #157: PhysXArticulationTgsNative_tgs_rigid_tree ...................   Passed    0.02 sec
+test 158
+      Start 158: PhysXArticulationRotationNative_angular_state_fixed
+
+158: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_state_fixed"
+158: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+158: Test timeout computed to be: 10000000
+158: max_pose_position=2.1870828e-06 max_pose_basis=9.23292235e-07 max_linear_velocity=5.78317722e-06 max_angular_velocity=2.82344312e-06 max_joint_coordinate=9.44121766e-07 limit=2e-05
+12/51 Test #158: PhysXArticulationRotationNative_angular_state_fixed .........   Passed    0.00 sec
+test 159
+      Start 159: PhysXArticulationRotationNative_angular_state_floating
+
+159: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_state_floating"
+159: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+159: Test timeout computed to be: 10000000
+159: max_pose_position=2.1870828e-06 max_pose_basis=9.23292235e-07 max_linear_velocity=5.70887737e-06 max_angular_velocity=2.85533076e-06 max_joint_coordinate=9.44121766e-07 limit=2e-05
+13/51 Test #159: PhysXArticulationRotationNative_angular_state_floating ......   Passed    0.00 sec
+test 160
+      Start 160: PhysXArticulationRotationNative_angular_response_fixed
+
+160: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_response_fixed"
+160: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+160: Test timeout computed to be: 10000000
+160: impulse_response_max=4.99834585e-07 cases=49 limit=2e-05
+14/51 Test #160: PhysXArticulationRotationNative_angular_response_fixed ......   Passed    0.00 sec
+test 161
+      Start 161: PhysXArticulationRotationNative_angular_response_floating
+
+161: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_response_floating"
+161: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+161: Test timeout computed to be: 10000000
+161: impulse_response_max=5.71825054e-07 cases=49 limit=2e-05
+15/51 Test #161: PhysXArticulationRotationNative_angular_response_floating ...   Passed    0.01 sec
+test 162
+      Start 162: PhysXArticulationRotationNative_angular_tgs_fixed
+
+162: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_tgs_fixed"
+162: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+162: Test timeout computed to be: 10000000
+162: one_step max_pose_position=1.30126033e-06 max_pose_basis=7.93009599e-07 max_linear_velocity=5.90974204e-06 max_angular_velocity=2.99076378e-06 max_joint_coordinate=4.30322675e-07 limit=2e-05
+162: independent_steps=180
+162: rollout max_pose_position=1.21115176e-05 max_pose_basis=1.61036582e-05 max_linear_velocity=2.83688485e-05 max_angular_velocity=5.34255673e-05 max_joint_coordinate=5.33789297e-05 limit=0.0003
+16/51 Test #162: PhysXArticulationRotationNative_angular_tgs_fixed ...........   Passed    0.04 sec
+test 163
+      Start 163: PhysXArticulationRotationNative_angular_tgs_floating
+
+163: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_tgs_floating"
+163: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+163: Test timeout computed to be: 10000000
+163: one_step max_pose_position=1.53548018e-06 max_pose_basis=9.65550376e-07 max_linear_velocity=7.86501348e-06 max_angular_velocity=3.12754727e-06 max_joint_coordinate=7.44400695e-07 limit=2e-05
+163: independent_steps=180
+163: rollout max_pose_position=1.90962494e-05 max_pose_basis=2.04091561e-05 max_linear_velocity=3.07406233e-05 max_angular_velocity=3.57204671e-05 max_joint_coordinate=2.6836583e-05 limit=0.0003
+17/51 Test #163: PhysXArticulationRotationNative_angular_tgs_floating ........   Passed    0.04 sec
+test 164
+      Start 164: PhysXArticulationRotationNative_angular_tgs_substeps
+
+164: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_tgs_substeps"
+164: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+164: Test timeout computed to be: 10000000
+164: one_step max_pose_position=2.14994569e-06 max_pose_basis=1.22041307e-06 max_linear_velocity=1.18079368e-05 max_angular_velocity=4.95215563e-06 max_joint_coordinate=7.98912183e-07 limit=2e-05
+164: independent_steps=180
+164: rollout max_pose_position=4.03336765e-05 max_pose_basis=2.40208362e-05 max_linear_velocity=8.79930029e-05 max_angular_velocity=5.15565802e-05 max_joint_coordinate=6.50354944e-05 limit=0.0003
+18/51 Test #164: PhysXArticulationRotationNative_angular_tgs_substeps ........   Passed    0.06 sec
+test 165
+      Start 165: PhysXArticulationInternalNative_limits
+
+165: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "internal_limits"
+165: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+165: Test timeout computed to be: 10000000
+165: first_internal_step max_pose_position=2.86908306e-07 max_pose_basis=9.30920843e-07 max_linear_velocity=7.19948125e-06 max_angular_velocity=0 max_joint_coordinate=7.19948125e-06 limit=2e-05
+165: independent_internal_steps=90
+165: internal_rollout max_pose_position=2.86908306e-07 max_pose_basis=9.30920843e-07 max_linear_velocity=7.19948125e-06 max_angular_velocity=2.98023259e-08 max_joint_coordinate=7.19948125e-06 limit=0.0003
+19/51 Test #165: PhysXArticulationInternalNative_limits ......................   Passed    0.01 sec
+test 166
+      Start 166: PhysXArticulationInternalNative_drives
+
+166: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "internal_drives"
+166: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+166: Test timeout computed to be: 10000000
+166: first_internal_step max_pose_position=3.91412247e-07 max_pose_basis=2.00742995e-07 max_linear_velocity=7.54326949e-08 max_angular_velocity=3.28967452e-07 max_joint_coordinate=1.97382514e-07 limit=2e-05
+166: independent_internal_steps=90
+166: internal_rollout max_pose_position=2.72849682e-06 max_pose_basis=3.81757006e-06 max_linear_velocity=2.0539796e-06 max_angular_velocity=1.55986756e-05 max_joint_coordinate=1.63581728e-05 limit=0.0003
+20/51 Test #166: PhysXArticulationInternalNative_drives ......................   Passed    0.02 sec
+test 167
+      Start 167: PhysXArticulationInternalNative_envelope_substeps
+
+167: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "internal_envelope_substeps"
+167: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+167: Test timeout computed to be: 10000000
+167: first_internal_step max_pose_position=5.91018451e-07 max_pose_basis=4.00280388e-07 max_linear_velocity=1.19209287e-09 max_angular_velocity=7.86781311e-08 max_joint_coordinate=1.90734863e-08 limit=2e-05
+167: independent_internal_steps=90
+167: internal_rollout max_pose_position=2.89958655e-06 max_pose_basis=4.4865962e-06 max_linear_velocity=1.19209287e-09 max_angular_velocity=7.74963655e-07 max_joint_coordinate=4.48004404e-06 limit=0.0003
+21/51 Test #167: PhysXArticulationInternalNative_envelope_substeps ...........   Passed    0.02 sec
+test 168
+      Start 168: PhysXArticulationInternalNative_friction_full
+
+168: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "internal_friction_full"
+168: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+168: Test timeout computed to be: 10000000
+168: first_internal_step max_pose_position=3.16424325e-07 max_pose_basis=1.1920929e-07 max_linear_velocity=6.58987096e-08 max_angular_velocity=4.64865145e-08 max_joint_coordinate=6.58987096e-08 limit=2e-05
+168: independent_internal_steps=90
+168: internal_rollout max_pose_position=9.59930907e-07 max_pose_basis=4.26958959e-06 max_linear_velocity=1.34043267e-06 max_angular_velocity=1.30381828e-06 max_joint_coordinate=4.39905641e-06 limit=0.0003
+22/51 Test #168: PhysXArticulationInternalNative_friction_full ...............   Passed    0.02 sec
+test 169
+      Start 169: PhysXArticulationInternalNative_friction_substeps
+
+169: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "internal_friction_substeps"
+169: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+169: Test timeout computed to be: 10000000
+169: first_internal_step max_pose_position=6.66181293e-07 max_pose_basis=2.38429717e-07 max_linear_velocity=2.08932542e-08 max_angular_velocity=2.82646494e-07 max_joint_coordinate=3.47801929e-08 limit=2e-05
+169: independent_internal_steps=90
+169: internal_rollout max_pose_position=2.94602295e-06 max_pose_basis=3.29854912e-06 max_linear_velocity=2.80843911e-06 max_angular_velocity=5.82029843e-07 max_joint_coordinate=3.16805329e-06 limit=0.0003
+23/51 Test #169: PhysXArticulationInternalNative_friction_substeps ...........   Passed    0.02 sec
+test 170
+      Start 170: PhysXArticulationInternalNative_native_defaults
+
+170: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "internal_native_defaults"
+170: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+170: Test timeout computed to be: 10000000
+170: sdk_default_friction=.05 axis_cap=100 initial_speed=1 speed_after_10_steps=0.804688
+170: sdk_default_friction=.05 axis_cap=100 initial_speed=-1 speed_after_10_steps=-0.804688
+170: sdk_default_friction=.05 axis_cap=100 initial_speed=140 speed_after_10_steps=99.8047
+170: sdk_default_friction=.05 axis_cap=100 initial_speed=-140 speed_after_10_steps=-99.8047
+170: default_joint_rollout max_pose_position=0 max_pose_basis=0 max_linear_velocity=0 max_angular_velocity=0 max_joint_coordinate=0 limit=2e-05
+24/51 Test #170: PhysXArticulationInternalNative_native_defaults .............   Passed    0.01 sec
+test 171
+      Start 171: PhysXArticulationCouplingsNative_mimic_hard
+
+171: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "coupling_mimic_hard"
+171: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+171: Test timeout computed to be: 10000000
+171: first_coupled_step max_pose_position=3.8851104e-07 max_pose_basis=5.16579587e-07 max_linear_velocity=3.73061717e-08 max_angular_velocity=2.02114264e-07 max_joint_coordinate=3.08084862e-07 limit=2e-05
+171: independent_coupled_steps=100
+171: coupled_rollout max_pose_position=9.48566319e-07 max_pose_basis=5.46336764e-06 max_linear_velocity=8.64077507e-08 max_angular_velocity=7.277258e-07 max_joint_coordinate=4.97845193e-06 limit=0.0003
+25/51 Test #171: PhysXArticulationCouplingsNative_mimic_hard .................   Passed    0.03 sec
+test 172
+      Start 172: PhysXArticulationCouplingsNative_mimic_soft
+
+172: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "coupling_mimic_soft"
+172: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+172: Test timeout computed to be: 10000000
+172: first_coupled_step max_pose_position=3.2600056e-07 max_pose_basis=7.10835958e-07 max_linear_velocity=5.17153323e-08 max_angular_velocity=3.62405102e-08 max_joint_coordinate=3.42622011e-07 limit=2e-05
+172: independent_coupled_steps=100
+172: coupled_rollout max_pose_position=1.21995715e-06 max_pose_basis=6.6782165e-06 max_linear_velocity=3.0143929e-07 max_angular_velocity=1.01102251e-06 max_joint_coordinate=4.93874667e-06 limit=0.0003
+26/51 Test #172: PhysXArticulationCouplingsNative_mimic_soft .................   Passed    0.02 sec
+test 173
+      Start 173: PhysXArticulationCouplingsNative_mimic_same_joint
+
+173: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "coupling_mimic_same_joint"
+173: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+173: Test timeout computed to be: 10000000
+173: first_coupled_step max_pose_position=3.67298559e-07 max_pose_basis=6.61928607e-07 max_linear_velocity=3.65822154e-08 max_angular_velocity=1.84919099e-07 max_joint_coordinate=1.1724301e-07 limit=2e-05
+173: independent_coupled_steps=100
+173: coupled_rollout max_pose_position=1.01503585e-06 max_pose_basis=4.77586027e-06 max_linear_velocity=9.88480492e-08 max_angular_velocity=4.09096962e-07 max_joint_coordinate=4.17750153e-06 limit=0.0003
+27/51 Test #173: PhysXArticulationCouplingsNative_mimic_same_joint ...........   Passed    0.02 sec
+test 174
+      Start 174: PhysXArticulationCouplingsNative_fixed_tendon
+
+174: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "coupling_fixed_tendon"
+174: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+174: Test timeout computed to be: 10000000
+174: first_coupled_step max_pose_position=3.61371338e-07 max_pose_basis=5.16579587e-07 max_linear_velocity=2.84805502e-08 max_angular_velocity=1.7998905e-08 max_joint_coordinate=1.77502712e-07 limit=2e-05
+174: independent_coupled_steps=100
+174: coupled_rollout max_pose_position=2.3888174e-06 max_pose_basis=1.44319607e-05 max_linear_velocity=3.2464241e-07 max_angular_velocity=9.76565984e-07 max_joint_coordinate=1.43295966e-05 limit=0.0003
+28/51 Test #174: PhysXArticulationCouplingsNative_fixed_tendon ...............   Passed    0.02 sec
+test 175
+      Start 175: PhysXArticulationCouplingsNative_spatial_tendon
+
+175: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "coupling_spatial_tendon"
+175: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+175: Test timeout computed to be: 10000000
+175: first_coupled_step max_pose_position=4.6734939e-07 max_pose_basis=5.34498046e-07 max_linear_velocity=4.27058611e-08 max_angular_velocity=1.92579652e-08 max_joint_coordinate=1.26964582e-07 limit=2e-05
+175: independent_coupled_steps=100
+175: coupled_rollout max_pose_position=3.13813453e-06 max_pose_basis=1.19446732e-05 max_linear_velocity=7.73032472e-06 max_angular_velocity=1.21820006e-05 max_joint_coordinate=9.17767619e-06 limit=0.0003
+29/51 Test #175: PhysXArticulationCouplingsNative_spatial_tendon .............   Passed    0.03 sec
+test 176
+      Start 176: PhysXArticulationCouplingsNative_combined
+
+176: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "coupling_combined"
+176: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXArticulationState
+176: Test timeout computed to be: 10000000
+176: first_coupled_step max_pose_position=2.5882057e-07 max_pose_basis=6.93159232e-07 max_linear_velocity=4.63303015e-08 max_angular_velocity=5.09676983e-08 max_joint_coordinate=3.74568527e-07 limit=2e-05
+176: independent_coupled_steps=100
+176: coupled_rollout max_pose_position=2.03804861e-06 max_pose_basis=1.37278632e-05 max_linear_velocity=7.82207569e-06 max_angular_velocity=1.36774478e-05 max_joint_coordinate=1.36144191e-05 limit=0.0003
+30/51 Test #176: PhysXArticulationCouplingsNative_combined ...................   Passed    0.04 sec
+test 240
+      Start 240: PhysXContactNative_endpoints
+
+240: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "endpoints"
+240: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+240: Test timeout computed to be: 10000000
+240: native_case=dynamic_static step=1 bytes=144 patches=1 seeded=0 posA=0,0,0 quatA=0,0,0,1 vA=0,0,0 vB=0,0,0 wA=0,0,0 normal_impulses=6
+240: native_case=dynamic_dynamic step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00555555616,0 quatA=0,0,0,1 vA=0,-0.333333254,0 vB=0,-0.333333373,0 wA=0,0,0 normal_impulses=5.33333349
+240: native_case=dynamic_kinematic step=1 bytes=144 patches=1 seeded=0 posA=0,0.0166666675,0 quatA=0,0,0,1 vA=0,1,0 vB=0,1,0 wA=0,0,0 normal_impulses=8
+31/51 Test #240: PhysXContactNative_endpoints ................................   Passed    0.00 sec
+test 241
+      Start 241: PhysXContactNative_hard_limits
+
+241: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "hard_limits"
+241: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+241: Test timeout computed to be: 10000000
+241: native_case=body_impulse_limit step=1 bytes=144 patches=1 seeded=0 posA=0,-0.043750003,0 quatA=0,0,0,1 vA=0,-2.625,0 vB=0,0,0 wA=0,0,0 normal_impulses=0.75
+241: native_case=point_override step=1 bytes=144 patches=1 seeded=0 posA=0,-0.0333333351,0 quatA=0,0,0,1 vA=0,-2,0 vB=0,0,0 wA=0,0,0 normal_impulses=2
+241: native_case=normal_target_mass_scale step=1 bytes=144 patches=1 seeded=0 posA=0,0.0166666675,0 quatA=0,0,0,1 vA=0,1,0 vB=0,0,0 wA=0,0,0 normal_impulses=32
+241: native_case=depenetration_speed_limit step=1 bytes=144 patches=1 seeded=0 posA=0,0.00333333365,0 quatA=0,0,0,1 vA=0,0,0 vB=0,0,0 wA=0,0,0 normal_impulses=0
+241: native_case=zero_impulse_removes_point step=1 bytes=0 patches=0 seeded=0 posA=0,-0.0500000045,0 quatA=0,0,0,1 vA=0,-3,0 vB=0,0,0 wA=0,0,0 normal_impulses=
+241: native_case=normal_inertia_scale step=1 bytes=144 patches=1 seeded=0 posA=0,-0.0166666675,0 quatA=0,0,0.00833323708,0.999965278 vA=0,-1,0 vB=0,0,0 wA=0,0,0.99999994 normal_impulses=2
+32/51 Test #241: PhysXContactNative_hard_limits ..............................   Passed    0.00 sec
+test 242
+      Start 242: PhysXContactNative_restitution_prediction
+
+242: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "restitution_prediction"
+242: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+242: Test timeout computed to be: 10000000
+242: native_case=bounce_above_threshold_at_rest_distance step=1 bytes=144 patches=1 seeded=0 posA=0,6.66677952e-05,0 quatA=0,0,0,1 vA=0,1.98719978,0 vB=0,0,0 wA=0,0,0 normal_impulses=5.98719978
+242: native_case=bounce_below_threshold step=1 bytes=144 patches=1 seeded=0 posA=0,0,0 quatA=0,0,0,1 vA=0,0,0 vB=0,0,0 wA=0,0,0 normal_impulses=1
+242: native_case=separated_non_closing step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00500000035,0 quatA=0,0,0,1 vA=0,-0.300000012,0 vB=0,0,0 wA=0,0,0 normal_impulses=0
+242: native_case=separated_predictive_closure step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00999999978,0 quatA=0,0,0,1 vA=0,0,0 vB=0,0,0 wA=0,0,0 normal_impulses=2
+33/51 Test #242: PhysXContactNative_restitution_prediction ...................   Passed    0.00 sec
+test 243
+      Start 243: PhysXContactNative_patch
+
+243: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "patch"
+243: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+243: Test timeout computed to be: 10000000
+243: native_case=patch_stick step=1 bytes=272 patches=1 seeded=0 posA=-4.83840813e-06,0,-6.45120599e-06 quatA=0,0,0,1 vA=0.00092127017,0,0.0012283593 vB=0,0,0 wA=0,0,0 normal_impulses=2
+243: native_case=patch_slip step=1 bytes=272 patches=1 seeded=0 posA=0.0420000032,0,0.0560000017 quatA=0,0,0,1 vA=2.51999998,0,3.3599999 vB=0,0,0 wA=0,0,0 normal_impulses=2
+243: native_case=patch_disabled step=1 bytes=144 patches=1 seeded=0 posA=0.0500000045,0,0.0666666701 quatA=0,0,0,1 vA=3,0,4 vB=0,0,0 wA=0,0,0 normal_impulses=2
+34/51 Test #243: PhysXContactNative_patch ....................................   Passed    0.00 sec
+test 244
+      Start 244: PhysXContactNative_spin
+
+244: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "spin"
+244: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+244: Test timeout computed to be: 10000000
+244: native_case=spin_radius_zero step=1 bytes=272 patches=1 seeded=0 posA=0,0,0 quatA=0,0.0333271626,0,0.999444496 vA=0,0,0 vB=0,0,0 wA=0,4,0 normal_impulses=2
+244: native_case=spin_min_radius step=1 bytes=336 patches=1 seeded=0 posA=0,0,0 quatA=0,0.0319945417,0,0.999488044 vA=0,0,0 vB=0,0,0 wA=0,3.83999991,0 normal_impulses=2
+244: native_case=spin_two_anchors_radius_present step=1 bytes=448 patches=1 seeded=0 posA=0,0.000667675224,-0.000838264357 quatA=-1.7855546e-05,0.0318840456,-0.00166890757,0.999490181 vA=0,-0.0567660332,2.98023224e-08 vB=0,0,0 wA=0,3.84454107,0.283830374 normal_impulses=0.262041092,1.68119287
+244: native_case=spin_two_anchors_radius_zero step=1 bytes=448 patches=1 seeded=0 posA=0,0.000667675224,-0.000838264357 quatA=-1.7855546e-05,0.0318840456,-0.00166890757,0.999490181 vA=0,-0.0567660332,2.98023224e-08 vB=0,0,0 wA=0,3.84454107,0.283830374 normal_impulses=0.262041092,1.68119287
+35/51 Test #244: PhysXContactNative_spin .....................................   Passed    0.00 sec
+test 245
+      Start 245: PhysXContactNative_compliance
+
+245: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "compliance"
+245: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+245: Test timeout computed to be: 10000000
+245: native_case=force_spring_light step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00154702831,0 quatA=0,0,0,1 vA=0,0.0501651764,0 vB=0,0,0 wA=0,0,0 normal_impulses=0.450165182
+245: native_case=force_spring_heavy step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00517418236,0 quatA=0,0,0,1 vA=0,-0.231493667,0 vB=0,0,0 wA=0,0,0 normal_impulses=0.674025476
+245: native_case=acceleration_spring_heavy step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00154702831,0 quatA=0,0,0,1 vA=0,0.0501651764,0 vB=0,0,0 wA=0,0,0 normal_impulses=1.80066073
+245: native_case=acceleration_spring_light step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00154702831,0 quatA=0,0,0,1 vA=0,0.0501651764,0 vB=0,0,0 wA=0,0,0 normal_impulses=0.450165182
+36/51 Test #245: PhysXContactNative_compliance ...............................   Passed    0.00 sec
+test 246
+      Start 246: PhysXContactNative_patch_history
+
+246: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "patch_history"
+246: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+246: Test timeout computed to be: 10000000
+246: native_case=history_first step=1 bytes=272 patches=1 seeded=0 posA=0,0,0 quatA=0,0,0,1 vA=0,0,0 vB=0,0,0 wA=0,0,0 normal_impulses=2
+246: native_case=history_correlated step=2 bytes=400 patches=1 seeded=1 posA=0.00601612777,-1.20004029e-06,0 quatA=0,0,-9.99964027e-05,0.999999995 vA=-0.0030708015,-7.20024109e-05,0 vB=0,0,0 wA=0,0,-0.011999568 normal_impulses=1.999928
+246: native_case=history_rebuilt step=2 bytes=272 patches=1 seeded=0 posA=0.00600000005,-1.20004029e-06,0 quatA=0,0,-9.99964027e-05,0.999999995 vA=0,-7.20024109e-05,0 vB=0,0,0 wA=0,0,-0.011999568 normal_impulses=1.999928
+246: native_case=history_disabled_by_target_stream step=3 bytes=272 patches=1 seeded=0 posA=0.00600000005,-1.20004029e-06,0 quatA=0,0,-9.99964027e-05,0.999999995 vA=0,-7.20024109e-05,0 vB=0,0,0 wA=0,0,-0.011999568 normal_impulses=1.999928
+37/51 Test #246: PhysXContactNative_patch_history ............................   Passed    0.00 sec
+test 247
+      Start 247: PhysXContactNative_hard_normal_match
+
+247: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "hard_normal_match"
+247: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+247: Test timeout computed to be: 10000000
+247: hard_parity=static_contact positions=4 velocities=4 steps=1 max_position=0 max_basis=0 max_linear=0 max_angular=0 max_impulse=0 tolerance=5e-05
+247: hard_parity=dynamic_masses positions=1 velocities=1 steps=1 max_position=1.26245949e-09 max_basis=0 max_linear=1.58945719e-07 max_angular=0 max_impulse=3.17891439e-07 tolerance=5e-05
+247: hard_parity=kinematic_offset_target positions=8 velocities=2 steps=1 max_position=3.22917908e-10 max_basis=6.22127441e-09 max_linear=3.650428e-08 max_angular=8.44161478e-08 max_impulse=7.30085601e-08 tolerance=5e-05
+247: hard_parity=restitution_first_substep positions=1 velocities=1 steps=1 max_position=2.02407439e-09 max_basis=0 max_linear=1.71661377e-07 max_angular=0 max_impulse=1.71661377e-07 tolerance=5e-05
+247: hard_parity=restitution_positions_and_velocities positions=4 velocities=4 steps=1 max_position=1.12851461e-09 max_basis=0 max_linear=2.16674804e-07 max_angular=0 max_impulse=2.16674804e-07 tolerance=5e-05
+247: hard_parity=restitution_scale_below_point8 positions=12 velocities=2 steps=1 max_position=1.15317152e-09 max_basis=0 max_linear=1.14907855e-06 max_angular=0 max_impulse=1.14907855e-06 tolerance=5e-05
+247: hard_parity=restitution_below_threshold positions=4 velocities=4 steps=1 max_position=0 max_basis=0 max_linear=0 max_angular=0 max_impulse=0 tolerance=5e-05
+247: hard_parity=separated_open positions=4 velocities=4 steps=1 max_position=3.53902578e-10 max_basis=0 max_linear=1.1920929e-08 max_angular=0 max_impulse=0 tolerance=5e-05
+247: hard_parity=separated_closes positions=4 velocities=4 steps=1 max_position=1.63912773e-09 max_basis=0 max_linear=0 max_angular=0 max_impulse=0 tolerance=5e-05
+247: hard_parity=depenetration_min_endpoint_limit positions=4 velocities=4 steps=1 max_position=1.76951289e-10 max_basis=0 max_linear=0 max_angular=0 max_impulse=0 tolerance=5e-05
+247: hard_parity=retained_point_order_and_impulse_caps positions=4 velocities=4 steps=1 max_position=6.20881718e-10 max_basis=0 max_linear=0 max_angular=0 max_impulse=0 tolerance=5e-05
+247: hard_parity=anisotropic_reordered_patches positions=4 velocities=2 steps=1 max_position=4.22429916e-09 max_basis=3.54718627e-08 max_linear=1.55243446e-07 max_angular=1.47984557e-06 max_impulse=2.07993543e-07 tolerance=5e-05
+247: hard_parity=angular_approach_offset_slop positions=4 velocities=4 steps=1 max_position=2.39501241e-11 max_basis=3.60113409e-09 max_linear=6.0391426e-09 max_angular=0 max_impulse=6.0391426e-09 tolerance=5e-05
+247: hard_parity=angular_approach_full_lever positions=4 velocities=4 steps=1 max_position=3.24616488e-11 max_basis=7.85917733e-09 max_linear=4.36298384e-09 max_angular=5.42221046e-08 max_impulse=4.36298384e-09 tolerance=5e-05
+247: hard_parity=zero_response positions=4 velocities=4 steps=1 max_position=1.73846881e-09 max_basis=0 max_linear=0 max_angular=0 max_impulse=0 tolerance=5e-05
+247: hard_parity=plane_stream_rollout positions=4 velocities=1 steps=24 max_position=5.3946828e-08 max_basis=8.43184446e-09 max_linear=1.30602347e-08 max_angular=7.79407719e-08 max_impulse=3.33786011e-08 tolerance=5e-05
+38/51 Test #247: PhysXContactNative_hard_normal_match ........................   Passed    0.00 sec
+test 248
+      Start 248: PhysXContactNative_patch_match
+
+248: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "patch_match"
+248: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+248: Test timeout computed to be: 10000000
+248: patch_parity=sticking_bias steps=1 max_position=1.00996409e-11 max_basis=0 max_linear=5.80168723e-09 max_angular=0 max_normal_impulse=0 max_tangent_impulse=1.36094654e-08 max_net_tangent_impulse=1.36094654e-08 tolerance=5e-05 anchor_tolerance=5e-05
+248: patch_parity=dynamic_disk steps=1 max_position=3.60102832e-09 max_basis=0 max_linear=1.0662403e-07 max_angular=0 max_normal_impulse=0 max_tangent_impulse=4.91512491e-08 max_net_tangent_impulse=4.91512491e-08 tolerance=5e-05 anchor_tolerance=5e-05
+248: patch_parity=disabled_friction steps=1 max_position=5.6633126e-09 max_basis=0 max_linear=0 max_angular=0 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+248: patch_parity=material_disable_strong steps=1 max_position=1.00996409e-11 max_basis=0 max_linear=5.80168723e-09 max_angular=0 max_normal_impulse=0 max_tangent_impulse=1.36094654e-08 max_net_tangent_impulse=1.36094654e-08 tolerance=5e-05 anchor_tolerance=5e-05
+248: patch_parity=stream_disable_strong steps=1 max_position=7.62917365e-11 max_basis=0 max_linear=2.77162002e-09 max_angular=0 max_normal_impulse=0 max_tangent_impulse=3.81412522e-09 max_net_tangent_impulse=3.81412522e-09 tolerance=5e-05 anchor_tolerance=5e-05
+248: patch_parity=anchor_offset_boundary steps=1 max_position=9.91954487e-11 max_basis=0 max_linear=4.47034836e-09 max_angular=0 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+248: patch_parity=two_anchors_anisotropic steps=1 max_position=2.46624584e-09 max_basis=1.06682055e-08 max_linear=1.78463214e-07 max_angular=1.46929106e-07 max_normal_impulse=3.63233434e-07 max_tangent_impulse=2.23445009e-06 max_net_tangent_impulse=3.86006298e-07 tolerance=5e-05 anchor_tolerance=5e-05
+248: patch_parity=two_point_targets steps=1 max_position=6.80509227e-10 max_basis=1.770302e-08 max_linear=9.39539132e-08 max_angular=2.62941127e-07 max_normal_impulse=9.06171354e-07 max_tangent_impulse=6.73227873e-08 max_net_tangent_impulse=3.90553116e-08 tolerance=5e-05 anchor_tolerance=5e-05
+248: patch_parity=dynamic_dynamic_targets steps=1 max_position=8.71756503e-10 max_basis=2.91681748e-08 max_linear=8.50685839e-08 max_angular=1.4471971e-07 max_normal_impulse=8.00419064e-08 max_tangent_impulse=2.6608215e-08 max_net_tangent_impulse=3.43712144e-08 tolerance=5e-05 anchor_tolerance=5e-05
+248: patch_parity=kinematic_tangent_targets steps=1 max_position=1.77203045e-09 max_basis=3.50554374e-08 max_linear=4.30154297e-08 max_angular=2.06076028e-07 max_normal_impulse=9.2373873e-08 max_tangent_impulse=8.03512907e-08 max_net_tangent_impulse=1.03776631e-07 tolerance=5e-05 anchor_tolerance=5e-05
+248: patch_parity=interleaved_material_patches steps=1 max_position=1.22101248e-09 max_basis=3.64194658e-08 max_linear=8.29956517e-08 max_angular=1.60101218e-07 max_normal_impulse=2.30189426e-07 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+39/51 Test #248: PhysXContactNative_patch_match ..............................   Passed    0.00 sec
+test 249
+      Start 249: PhysXContactNative_patch_history_match
+
+249: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "patch_history_match"
+249: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+249: Test timeout computed to be: 10000000
+249: patch_history_step=1 migrated_vx=0 native_vx=0
+249: patch_history_step=2 migrated_vx=-0.00307078 native_vx=-0.0030708
+249: patch_history_step=3 migrated_vx=0 native_vx=0
+249: patch_history_step=4 migrated_vx=4.20026 native_vx=4.20026
+249: patch_history_step=5 migrated_vx=0 native_vx=0
+249: patch_history_step=6 migrated_vx=0 native_vx=0
+249: patch_history_step=7 migrated_vx=0.00355885 native_vx=0.00355885
+249: patch_history_step=8 migrated_vx=0 native_vx=0
+249: patch_history_step=9 migrated_vx=0 native_vx=0
+249: patch_parity=seeded_anchors_and_invalidation steps=9 max_position=5.62387428e-09 max_basis=8.48569084e-09 max_linear=9.2884737e-08 max_angular=1.72498948e-08 max_normal_impulse=5.11095837e-08 max_tangent_impulse=1.3597707e-08 max_net_tangent_impulse=2.65764912e-08 tolerance=5e-05 anchor_tolerance=5e-05
+40/51 Test #249: PhysXContactNative_patch_history_match ......................   Passed    0.00 sec
+test 250
+      Start 250: PhysXContactNative_patch_rollout
+
+250: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "patch_rollout"
+250: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+250: Test timeout computed to be: 10000000
+250: patch_parity=plane_stream_aligned_body_states steps=48 max_position=6.98845202e-08 max_basis=1.40724782e-08 max_linear=3.33456071e-06 max_angular=3.16506292e-06 max_normal_impulse=4.1986888e-06 max_tangent_impulse=0.000105610652 max_net_tangent_impulse=3.32103359e-06 tolerance=5e-05 anchor_tolerance=0.0002
+250: patch_parity=plane_stream_independent_body_states steps=48 max_position=2.20393615e-07 max_basis=2.82380986e-07 max_linear=3.2991747e-06 max_angular=3.52049833e-06 max_normal_impulse=1.14455642e-05 max_tangent_impulse=0.000105550091 max_net_tangent_impulse=2.99448853e-06 tolerance=5e-05 anchor_tolerance=0.0002
+41/51 Test #250: PhysXContactNative_patch_rollout ............................   Passed    0.00 sec
+test 251
+      Start 251: PhysXContactNative_torsional_match
+
+251: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "torsional_match"
+251: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+251: Test timeout computed to be: 10000000
+251: patch_parity=torsion_default_zero steps=1 max_position=0 max_basis=3.60113409e-09 max_linear=0 max_angular=0 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+251: patch_parity=torsion_minimum_saturation steps=1 max_position=0 max_basis=5.45856496e-09 max_linear=0 max_angular=8.58306883e-08 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+251: patch_parity=torsion_static_stick steps=1 max_position=0 max_basis=1.18843473e-11 max_linear=0 max_angular=2.98023231e-10 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+251: patch_parity=torsion_zero_response steps=1 max_position=0 max_basis=3.60113409e-09 max_linear=0 max_angular=0 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+251: patch_parity=torsion_unloaded steps=1 max_position=0 max_basis=3.60113409e-09 max_linear=0 max_angular=0 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+251: patch_parity=torsion_speculative_zero_effective_radius steps=1 max_position=2.23517418e-10 max_basis=3.60113409e-09 max_linear=0 max_angular=0 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+251: patch_parity=torsion_deepest_rest_adjusted steps=1 max_position=1.58524513e-09 max_basis=7.10329971e-10 max_linear=0 max_angular=1.40123334e-07 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+251: patch_parity=torsion_two_anchors steps=1 max_position=6.45474517e-10 max_basis=3.05836082e-09 max_linear=3.87550846e-08 max_angular=1.12566947e-07 max_normal_impulse=2.47745466e-08 max_tangent_impulse=2.4847413e-08 max_net_tangent_impulse=2.98023224e-08 tolerance=5e-05 anchor_tolerance=5e-05
+251: patch_parity=torsion_disabled_material steps=1 max_position=3.87239456e-10 max_basis=3.60113409e-09 max_linear=0 max_angular=0 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+251: patch_parity=torsion_anisotropic_pair_with_tangent_target steps=1 max_position=1.20868243e-09 max_basis=3.94200903e-08 max_linear=1.80898159e-07 max_angular=1.23329066e-06 max_normal_impulse=1.51161464e-07 max_tangent_impulse=6.55079978e-08 max_net_tangent_impulse=6.55079978e-08 tolerance=5e-05 anchor_tolerance=5e-05
+251: patch_parity=torsion_kinematic_slot_1 steps=1 max_position=0 max_basis=2.52250883e-10 max_linear=0 max_angular=1.37860107e-07 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+251: patch_parity=torsion_kinematic_slot_0 steps=1 max_position=0 max_basis=2.52250883e-10 max_linear=0 max_angular=1.37860107e-07 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+42/51 Test #251: PhysXContactNative_torsional_match ..........................   Passed    0.00 sec
+test 252
+      Start 252: PhysXContactNative_torsional_history_match
+
+252: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "torsional_history_match"
+252: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+252: Test timeout computed to be: 10000000
+252: torsional_history_step=1 migrated_vx=0 native_vx=0 native_spin=0
+252: torsional_history_step=2 migrated_vx=-0.00307084 native_vx=-0.0030708 native_spin=0
+252: torsional_history_step=3 migrated_vx=0 native_vx=0 native_spin=3.84
+252: torsional_history_step=4 migrated_vx=0 native_vx=0 native_spin=0
+252: torsional_history_step=5 migrated_vx=-0.00307045 native_vx=-0.00307044 native_spin=0
+252: patch_parity=torsion_breaks_reused_anchors steps=5 max_position=4.09652957e-10 max_basis=5.45856496e-09 max_linear=6.32704247e-08 max_angular=8.58306883e-08 max_normal_impulse=5.13984086e-08 max_tangent_impulse=6.50575551e-08 max_net_tangent_impulse=3.689648e-08 tolerance=5e-05 anchor_tolerance=5e-05
+43/51 Test #252: PhysXContactNative_torsional_history_match ..................   Passed    0.00 sec
+test 253
+      Start 253: PhysXContactNative_compliant_match
+
+253: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "compliant_match"
+253: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+253: Test timeout computed to be: 10000000
+253: compliant_parity=force_light positions=4 velocities=4 steps=1 max_position=3.93472186e-10 max_basis=0 max_linear=3.32574376e-08 max_angular=0 max_impulse=3.92179021e-08 tolerance=5e-05
+253: compliant_parity=force_heavy positions=4 velocities=4 steps=1 max_position=6.5757448e-10 max_basis=0 max_linear=2.2016013e-08 max_angular=0 max_impulse=5.49870952e-08 tolerance=5e-05
+253: compliant_parity=acceleration_heavy positions=4 velocities=4 steps=1 max_position=3.93472186e-10 max_basis=0 max_linear=3.32574376e-08 max_angular=0 max_impulse=1.56871608e-07 tolerance=5e-05
+253: compliant_parity=acceleration_light positions=4 velocities=4 steps=1 max_position=3.93472186e-10 max_basis=0 max_linear=3.32574376e-08 max_angular=0 max_impulse=3.92179021e-08 tolerance=5e-05
+253: compliant_parity=separated_ignores_target_for_damping_prediction positions=1 velocities=2 steps=1 max_position=3.33656436e-10 max_basis=0 max_linear=6.054229e-08 max_angular=0 max_impulse=8.43841479e-08 tolerance=5e-05
+253: compliant_parity=predicted_closure_enables_damping positions=6 velocities=2 steps=1 max_position=1.78183545e-09 max_basis=0 max_linear=8.94444985e-09 max_angular=0 max_impulse=1.57948555e-07 tolerance=5e-05
+253: compliant_parity=rest_distance_and_impulse_cap positions=4 velocities=1 steps=1 max_position=7.4505806e-10 max_basis=0 max_linear=0 max_angular=0 max_impulse=2.98023224e-09 tolerance=5e-05
+253: compliant_parity=force_zero_response positions=4 velocities=4 steps=1 max_position=1.41561031e-09 max_basis=0 max_linear=4.76837159e-08 max_angular=0 max_impulse=1.11262004e-07 tolerance=5e-05
+253: compliant_parity=kinematic_slot_1_with_moment_arm positions=3 velocities=1 steps=1 max_position=2.10359927e-09 max_basis=1.07134635e-10 max_linear=7.84590542e-08 max_angular=3.82443199e-08 max_impulse=5.35227245e-08 tolerance=5e-05
+253: compliant_parity=kinematic_slot_0_with_moment_arm positions=3 velocities=1 steps=1 max_position=2.10359927e-09 max_basis=1.07134635e-10 max_linear=7.84590542e-08 max_angular=3.82443199e-08 max_impulse=5.35227245e-08 tolerance=5e-05
+253: compliant_parity=anisotropic_rigid_pair positions=7 velocities=2 steps=1 max_position=1.90434418e-09 max_basis=4.19602899e-08 max_linear=1.74401168e-07 max_angular=5.83412539e-08 max_impulse=1.59588165e-08 tolerance=5e-05
+253: compliant_parity=hard_and_compliant_patches_with_shared_material_key positions=5 velocities=3 steps=1 max_position=9.62121397e-10 max_basis=1.85184524e-08 max_linear=1.0020211e-07 max_angular=1.16045279e-07 max_impulse=1.79638965e-07 tolerance=5e-05
+44/51 Test #253: PhysXContactNative_compliant_match ..........................   Passed    0.00 sec
+test 254
+      Start 254: PhysXContactNative_compliant_patch_match
+
+254: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "compliant_patch_match"
+254: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+254: Test timeout computed to be: 10000000
+254: patch_parity=compliant_force_with_patch_twist steps=1 max_position=1.82926181e-09 max_basis=1.77644876e-08 max_linear=1.73835877e-07 max_angular=1.32296645e-07 max_normal_impulse=1.56030326e-08 max_tangent_impulse=5.67971592e-09 max_net_tangent_impulse=5.67971592e-09 tolerance=5e-05 anchor_tolerance=5e-05
+254: patch_parity=compliant_acceleration_with_patch_twist steps=1 max_position=1.82926181e-09 max_basis=1.77644876e-08 max_linear=1.73835877e-07 max_angular=1.32296645e-07 max_normal_impulse=1.56030326e-08 max_tangent_impulse=5.67971592e-09 max_net_tangent_impulse=5.67971592e-09 tolerance=5e-05 anchor_tolerance=5e-05
+254: compliant_rollout_mode=0 deepest=-0.0152744651 final_vy=0.049187061
+254: patch_parity=compliant_force_rollout steps=48 max_position=1.12523862e-06 max_basis=1.45255286e-05 max_linear=3.12977036e-06 max_angular=3.80716248e-05 max_normal_impulse=6.27370472e-08 max_tangent_impulse=4.9339709e-07 max_net_tangent_impulse=4.9339709e-07 tolerance=5e-05 anchor_tolerance=5e-05
+254: compliant_rollout_mode=1 deepest=-0.0112805963 final_vy=0.0455460298
+254: patch_parity=compliant_acceleration_rollout steps=48 max_position=1.15758019e-06 max_basis=1.86528548e-05 max_linear=4.07480472e-06 max_angular=4.29183926e-05 max_normal_impulse=6.21716871e-08 max_tangent_impulse=6.20363762e-07 max_net_tangent_impulse=6.20363762e-07 tolerance=5e-05 anchor_tolerance=5e-05
+45/51 Test #254: PhysXContactNative_compliant_patch_match ....................   Passed    0.00 sec
+test 255
+      Start 255: PhysXContactNative_extended_endpoint_match
+
+255: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "extended_endpoint_match"
+255: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+255: Test timeout computed to be: 10000000
+255: patch_parity=extended_static_bounce steps=1 max_position=3.38412676e-09 max_basis=0 max_linear=6.03427344e-08 max_angular=0 max_normal_impulse=1.20685469e-07 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+255: patch_parity=extended_force_cap steps=1 max_position=9.25171195e-09 max_basis=0 max_linear=7.41446886e-08 max_angular=0 max_normal_impulse=9.01292028e-08 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+255: patch_parity=extended_acceleration steps=1 max_position=3.22358862e-09 max_basis=0 max_linear=1.13618844e-07 max_angular=0 max_normal_impulse=1.11808913e-08 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+255: patch_parity=extended_kinematic_with_slop steps=1 max_position=1.84772138e-08 max_basis=0 max_linear=3.38814487e-06 max_angular=0 max_normal_impulse=6.77628975e-06 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+255: patch_parity=extended_rigid_with_local_scales steps=1 max_position=1.21868538e-08 max_basis=1.28228954e-09 max_linear=1.22137377e-07 max_angular=1.82155132e-07 max_normal_impulse=2.97814643e-07 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+255: patch_parity=extended_cross_tree steps=1 max_position=1.53341864e-08 max_basis=0 max_linear=7.11168147e-08 max_angular=0 max_normal_impulse=1.42233629e-07 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+255: patch_parity=extended_same_tree_moving_joint steps=1 max_position=1.34232825e-08 max_basis=0 max_linear=2.95836214e-06 max_angular=0 max_normal_impulse=2.95836214e-06 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+46/51 Test #255: PhysXContactNative_extended_endpoint_match ..................   Passed    0.00 sec
+test 256
+      Start 256: PhysXContactNative_extended_patch_match
+
+256: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactNative "extended_patch_match"
+256: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+256: Test timeout computed to be: 10000000
+256: patch_parity=extended_patch_prediction_floor steps=1 max_position=4.3011513e-09 max_basis=4.49792721e-09 max_linear=1.15021192e-07 max_angular=7.44331174e-08 max_normal_impulse=7.45058057e-10 max_tangent_impulse=1.52646041e-08 max_net_tangent_impulse=1.52646041e-08 tolerance=5e-05 anchor_tolerance=5e-05
+256: patch_parity=extended_force_patch_raw_twist_depth steps=1 max_position=3.29700173e-09 max_basis=1.21286906e-08 max_linear=2.24321836e-07 max_angular=7.03612351e-08 max_normal_impulse=7.06952008e-08 max_tangent_impulse=4.01990092e-08 max_net_tangent_impulse=4.01990092e-08 tolerance=5e-05 anchor_tolerance=5e-05
+256: patch_parity=extended_acceleration_patch_representative_target steps=1 max_position=9.47966039e-09 max_basis=5.83142043e-09 max_linear=5.6226337e-07 max_angular=7.37705576e-08 max_normal_impulse=1.78820927e-07 max_tangent_impulse=2.83538365e-08 max_net_tangent_impulse=3.47383232e-08 tolerance=5e-05 anchor_tolerance=5e-05
+47/51 Test #256: PhysXContactNative_extended_patch_match .....................   Passed    0.00 sec
+test 257
+      Start 257: PhysXContactSceneNative_sdk_pcm
+
+257: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactSceneNative "sdk_pcm"
+257: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+257: Test timeout computed to be: 10000000
+257: pcm_frames=24 pcm_points=80 empty_frames=4 max_error=2.98023e-07
+48/51 Test #257: PhysXContactSceneNative_sdk_pcm .............................   Passed    0.01 sec
+test 258
+      Start 258: PhysXContactAcceptanceNative_rest_offset
+
+258: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactAcceptanceNative "rest_offset"
+258: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+258: Test timeout computed to be: 10000000
+258: scene=rest_offset path=full steps=256 tgs_steps=256 shared_backend_steps=0 fallback_pairs=0
+258: sdk_scene=rest_offset body=0 frames=256 max_position=3.81459e-08 max_rotation=1.72517e-13 max_linear=2.30244e-11 max_angular=8.95065e-13 max_normal_impulse=9.31323e-09 contact_presence_diff_frames=0 mean_tail_load_diff_N=-1.19209e-06 mean_tail_height_diff=9.32789e-09
+49/51 Test #258: PhysXContactAcceptanceNative_rest_offset ....................   Passed    0.02 sec
+test 259
+      Start 259: PhysXContactAcceptanceNative_stack
+
+259: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactAcceptanceNative "stack"
+259: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+259: Test timeout computed to be: 10000000
+259: scene=stack path=full steps=768 tgs_steps=768 shared_backend_steps=0 fallback_pairs=0
+259: sdk_scene=stack body=0 frames=768 max_position=0.000219032 max_rotation=0.00013282 max_linear=0.0907821 max_angular=0.128612 max_normal_impulse=0.159136 contact_presence_diff_frames=0 mean_tail_load_diff_N=-0.000119103 mean_tail_height_diff=1.85259e-05
+259: sdk_scene=stack body=1 frames=768 max_position=0.0001729 max_rotation=0.00015058 max_linear=0.0688216 max_angular=0.118364 max_normal_impulse=0.0891713 contact_presence_diff_frames=0 mean_tail_load_diff_N=-8.58641e-05 mean_tail_height_diff=4.53124e-06
+259: sdk_scene=stack body=2 frames=768 max_position=0.000432464 max_rotation=0.000101404 max_linear=0.023638 max_angular=0.0671602 max_normal_impulse=0.0231629 contact_presence_diff_frames=0 mean_tail_load_diff_N=-4.46766e-05 mean_tail_height_diff=-1.87351e-05
+50/51 Test #259: PhysXContactAcceptanceNative_stack ..........................   Passed    0.07 sec
+test 260
+      Start 260: PhysXContactAcceptanceNative_materials
+
+260: Test command: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact/Test_PhysXContactAcceptanceNative "materials"
+260: Working Directory: /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/native/test/PhysXContact
+260: Test timeout computed to be: 10000000
+260: scene=materials path=full steps=512 tgs_steps=512 shared_backend_steps=0 fallback_pairs=0
+260: sdk_scene=materials body=0 frames=512 max_position=1.28895e-05 max_rotation=9.64738e-13 max_linear=0.0130023 max_angular=9.61074e-12 max_normal_impulse=0.0130029 contact_presence_diff_frames=0 mean_tail_load_diff_N=-1.19209e-06 mean_tail_height_diff=1.00813e-08
+260: rebound_body=0 rebound_peak_port=2.65078 rebound_peak_sdk=2.65078
+260: sdk_scene=materials body=1 frames=512 max_position=9.17789e-05 max_rotation=0.000140858 max_linear=0.000108696 max_angular=0.000471211 max_normal_impulse=1.0787e-06 contact_presence_diff_frames=0 mean_tail_load_diff_N=-2.83363e-06 mean_tail_height_diff=-3.4945e-07
+260: sdk_scene=materials body=2 frames=512 max_position=0.000156767 max_rotation=0.000124831 max_linear=8.23508e-05 max_angular=0.00039172 max_normal_impulse=7.5283e-07 contact_presence_diff_frames=0 mean_tail_load_diff_N=-3.18246e-06 mean_tail_height_diff=6.57188e-07
+260: sdk_scene=materials body=3 frames=512 max_position=9.53674e-07 max_rotation=2.70722e-06 max_linear=4.37543e-06 max_angular=2.18772e-05 max_normal_impulse=9.31323e-09 contact_presence_diff_frames=0 mean_tail_load_diff_N=-1.19209e-06 mean_tail_height_diff=-7.09488e-13
+260: sdk_scene=materials body=4 frames=512 max_position=3.82592e-08 max_rotation=1.32552e-12 max_linear=1.9765e-06 max_angular=1.57718e-11 max_normal_impulse=2.1092e-06 contact_presence_diff_frames=0 mean_tail_load_diff_N=-1.19209e-06 mean_tail_height_diff=9.90577e-09
+260: rebound_body=4 rebound_peak_port=0 rebound_peak_sdk=0
+51/51 Test #260: PhysXContactAcceptanceNative_materials ......................   Passed    0.05 sec
+
+The following tests passed:
+	PhysXArticulationStateNative_root
+	PhysXArticulationStateNative_fixed_links
+	PhysXArticulationStateNative_fixed
+	PhysXArticulationStateNative_floating
+	PhysXArticulationStateNative_fixed_state_write
+	PhysXArticulationTgsNative_response_fixed
+	PhysXArticulationTgsNative_response_floating
+	PhysXArticulationTgsNative_tgs_fixed
+	PhysXArticulationTgsNative_tgs_floating
+	PhysXArticulationTgsNative_tgs_substeps
+	PhysXArticulationTgsNative_tgs_rigid_tree
+	PhysXArticulationRotationNative_angular_state_fixed
+	PhysXArticulationRotationNative_angular_state_floating
+	PhysXArticulationRotationNative_angular_response_fixed
+	PhysXArticulationRotationNative_angular_response_floating
+	PhysXArticulationRotationNative_angular_tgs_fixed
+	PhysXArticulationRotationNative_angular_tgs_floating
+	PhysXArticulationRotationNative_angular_tgs_substeps
+	PhysXArticulationInternalNative_limits
+	PhysXArticulationInternalNative_drives
+	PhysXArticulationInternalNative_envelope_substeps
+	PhysXArticulationInternalNative_friction_full
+	PhysXArticulationInternalNative_friction_substeps
+	PhysXArticulationInternalNative_native_defaults
+	PhysXArticulationCouplingsNative_mimic_hard
+	PhysXArticulationCouplingsNative_mimic_soft
+	PhysXArticulationCouplingsNative_mimic_same_joint
+	PhysXArticulationCouplingsNative_fixed_tendon
+	PhysXArticulationCouplingsNative_spatial_tendon
+	PhysXArticulationCouplingsNative_combined
+	PhysXContactNative_endpoints
+	PhysXContactNative_hard_limits
+	PhysXContactNative_restitution_prediction
+	PhysXContactNative_patch
+	PhysXContactNative_spin
+	PhysXContactNative_compliance
+	PhysXContactNative_patch_history
+	PhysXContactNative_hard_normal_match
+	PhysXContactNative_patch_match
+	PhysXContactNative_patch_history_match
+	PhysXContactNative_patch_rollout
+	PhysXContactNative_torsional_match
+	PhysXContactNative_torsional_history_match
+	PhysXContactNative_compliant_match
+	PhysXContactNative_compliant_patch_match
+	PhysXContactNative_extended_endpoint_match
+	PhysXContactNative_extended_patch_match
+	PhysXContactSceneNative_sdk_pcm
+	PhysXContactAcceptanceNative_rest_offset
+	PhysXContactAcceptanceNative_stack
+	PhysXContactAcceptanceNative_materials
+
+100% tests passed out of 51
+
+Total Test time (real) =   0.77 sec

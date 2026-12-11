@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="65"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="5"
+	timestamp="2026-12-02T15:14:26"
+	>
+	<testcase name="ConstraintInterface_math" classname="ConstraintInterface_math" time="0.0324305" status="run">
+		<properties/>
+		<system-out>PASS math (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_snapshot" classname="ConstraintInterface_snapshot" time="0.0329113" status="run">
+		<properties/>
+		<system-out>PASS snapshot (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_graph" classname="ConstraintInterface_graph" time="0.0289312" status="run">
+		<properties/>
+		<system-out>PASS graph (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_rigid_rows" classname="ConstraintInterface_rigid_rows" time="0.0302531" status="run">
+		<properties/>
+		<system-out>PASS rigid_rows (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_rigid_world" classname="ConstraintInterface_rigid_world" time="0.0396557" status="run">
+		<properties/>
+		<system-out>PASS rigid_world (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_multibody_world" classname="ConstraintInterface_multibody_world" time="0.0615782" status="run">
+		<properties/>
+		<system-out>PASS multibody_world (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_rejected" classname="ConstraintInterface_rejected" time="0.029652" status="run">
+		<properties/>
+		<system-out>PASS rejected (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_element" classname="ConstraintInterface_element" time="0.0308835" status="run">
+		<properties/>
+		<system-out>PASS element (double)
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_metadata" classname="OrdinaryJointTgs_metadata" time="0.0475516" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_mixed" classname="OrdinaryJointTgs_mixed" time="1.17779" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_kinematic" classname="OrdinaryJointTgs_kinematic" time="0.0462145" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_failure" classname="OrdinaryJointTgs_failure" time="0.0469663" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_feedback" classname="OrdinaryJointTgs_feedback" time="0.0442733" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_archive" classname="OrdinaryJointTgs_archive" time="0.300302" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_extension" classname="OrdinaryJointTgs_extension" time="0.0515655" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_sleeping" classname="OrdinaryJointTgs_sleeping" time="0.0454176" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_zero_response_spring" classname="OrdinaryJointTgs_zero_response_spring" time="0.047707" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_wake_chain" classname="OrdinaryJointTgs_wake_chain" time="0.0514578" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_collision_lifecycle" classname="OrdinaryJointTgs_collision_lifecycle" time="0.0523396" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_spherical_rows" classname="OrdinaryJointTgs_spherical_rows" time="0.0474949" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_five_joint_world" classname="OrdinaryJointTgs_five_joint_world" time="0.378557" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_spherical_break" classname="OrdinaryJointTgs_spherical_break" time="0.0599683" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_d6_rows" classname="OrdinaryJointTgs_d6_rows" time="0.0503076" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_eight_joint_world" classname="OrdinaryJointTgs_eight_joint_world" time="0.498797" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_coupling_archive" classname="OrdinaryJointTgs_coupling_archive" time="0.262475" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_rack_phase_and_references" classname="OrdinaryJointTgs_rack_phase_and_references" time="0.0630094" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_topology" classname="PhysXArticulationState_topology" time="0.0169385" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_kinematics" classname="PhysXArticulationState_kinematics" time="0.0176414" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_motion" classname="PhysXArticulationState_motion" time="0.067578" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_validation" classname="PhysXArticulationState_validation" time="0.0188534" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_archive" classname="PhysXArticulationState_archive" time="0.0188451" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_response" classname="PhysXArticulationTgs_response" time="0.0163651" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_force_timing" classname="PhysXArticulationTgs_force_timing" time="0.0162118" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_floating_base" classname="PhysXArticulationTgs_floating_base" time="0.0197494" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_momentum" classname="PhysXArticulationTgs_momentum" time="0.0170298" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_phases" classname="PhysXArticulationTgs_phases" time="0.0188271" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_validation" classname="PhysXArticulationTgs_validation" time="0.0188169" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_restore" classname="PhysXArticulationTgs_restore" time="0.0238874" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_rigid_joint_warmstart" classname="PhysXArticulationHybrid_rigid_joint_warmstart" time="0.0522112" status="run">
+		<properties/>
+		<system-out>armature_effective_mass=10 first_impulse=10 reversed_velocity=-2
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_substep_loads" classname="PhysXArticulationHybrid_substep_loads" time="0.0504618" status="run">
+		<properties/>
+		<system-out>position_substeps=4 bullet_sweeps=7 first_q=0.000520833 second_velocity=0.0833333
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_different_tree_schedules" classname="PhysXArticulationHybrid_different_tree_schedules" time="0.0488446" status="run">
+		<properties/>
+		<system-out>fast_q=0.000208333 slow_q=0.000520833 shared_velocity=0.05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_same_tree_row" classname="PhysXArticulationHybrid_same_tree_row" time="0.0500572" status="run">
+		<properties/>
+		<system-out>same_tree_impulse=2.4 tree_momentum=11
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_locked_rigid_axis" classname="PhysXArticulationHybrid_locked_rigid_axis" time="0.0514399" status="run">
+		<properties/>
+		<system-out>locked_rigid_axis_joint_impulse=12 locked_rigid_axis_contact_impulse=12
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_static_kinematic_endpoints" classname="PhysXArticulationHybrid_static_kinematic_endpoints" time="0.0520258" status="run">
+		<properties/>
+		<system-out>static_anchor_impulse=12 kinematic_target_velocity=1.5
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_normal_and_friction_contact" classname="PhysXArticulationHybrid_normal_and_friction_contact" time="0.0477034" status="run">
+		<properties/>
+		<system-out>normal_impulse=4.28571 friction_impulse=1.86047 total_linear_momentum=18.0278
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_same_tree_contact" classname="PhysXArticulationHybrid_same_tree_contact" time="0.0442607" status="run">
+		<properties/>
+		<system-out>same_tree_contact_impulse=2.4 degenerate_tangents=2
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_native_coexistence" classname="PhysXArticulationHybrid_native_coexistence" time="0.0529731" status="run">
+		<properties/>
+		<system-out>native_multibody_velocity=1 detached_multibody_constraints=2
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_state_and_lifecycle" classname="PhysXArticulationHybrid_state_and_lifecycle" time="0.0625645" status="run">
+		<properties/>
+		<system-out>archive_bytes=2536 standalone_matches_3_world_substeps=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_contact_filtering" classname="PhysXArticulationHybrid_contact_filtering" time="0.0489766" status="run">
+		<properties/>
+		<system-out>filtered_contact_impulses=0 unfiltered_velocity=0.666667
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_internal_rows" classname="PhysXArticulationHybrid_internal_rows" time="0.0544602" status="run">
+		<properties/>
+		<system-out>late_bullet_sweeps=9 stopped_bullet_velocity=5.64503e-06 coupled_driven_velocity=0.0165213
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_coupled_rows" classname="PhysXArticulationHybrid_coupled_rows" time="0.0600544" status="run">
+		<properties/>
+		<system-out>mixed_body_speed_mimic=1 plus_fixed_tendon=0.974079 plus_spatial_tendon=0.956935 bullet_sweeps=32 tgs_scheduled_sweeps=7
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotation_revolute_wrap" classname="PhysXArticulationRotation_revolute_wrap" time="0.0519816" status="run">
+		<properties/>
+		<system-out>wrapped_unwrapped_angle_difference=4*pi, both_signs=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotation_spherical_position" classname="PhysXArticulationRotation_spherical_position" time="0.0424788" status="run">
+		<properties/>
+		<system-out>spherical_active_masks=7 partial_pose_retained=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotation_joint_inertia" classname="PhysXArticulationRotation_joint_inertia" time="0.0369457" status="run">
+		<properties/>
+		<system-out>analytical_joint_inertia_masks=7
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotation_state_archive" classname="PhysXArticulationRotation_state_archive" time="0.0981273" status="run">
+		<properties/>
+		<system-out>archive_versions=2 links=8 packed_dofs=9
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotation_hybrid_rows" classname="PhysXArticulationRotation_hybrid_rows" time="0.050169" status="run">
+		<properties/>
+		<system-out>spherical_hybrid_angular_velocities=1,1.6 rigid_velocity=-1.6,0,1
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotation_hybrid_contact" classname="PhysXArticulationRotation_hybrid_contact" time="0.0689262" status="run">
+		<properties/>
+		<system-out>all_three_types_contact_impulse=1.75
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternal_limits" classname="PhysXArticulationInternal_limits" time="0.0247812" status="run">
+		<properties/>
+		<system-out>predictive_limit_joint_types=4 lower_upper_cases=8
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternal_drives" classname="PhysXArticulationInternal_drives" time="0.0266337" status="run">
+		<properties/>
+		<system-out>implicit_force_and_acceleration=ok impulse_and_force_caps=ok envelope_and_velocity_caps=ok
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternal_friction" classname="PhysXArticulationInternal_friction" time="0.0226755" status="run">
+		<properties/>
+		<system-out>static_stick=ok dynamic_viscous_slide=ok legacy_subtree_force_and_torque=ok
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternal_archive" classname="PhysXArticulationInternal_archive" time="0.162668" status="run">
+		<properties/>
+		<system-out>archive_version=3 step_continuation=30
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplings_mimic" classname="PhysXArticulationCouplings_mimic" time="0.0268101" status="run">
+		<properties/>
+		<system-out>mimic_cross_response=ok hard_soft_signed_ratio=ok velocity_phase=ok
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplings_fixed_tendon" classname="PhysXArticulationCouplings_fixed_tendon" time="0.0204022" status="run">
+		<properties/>
+		<system-out>fixed_tendon_branched=ok independent_zero_measure_and_effort=ok upper_lower=ok
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplings_spatial_tendon" classname="PhysXArticulationCouplings_spatial_tendon" time="0.0240932" status="run">
+		<properties/>
+		<system-out>spatial_branch_lengths=ok intermediate_load=0 moving_geometry=ok coincident_leaf=ok
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplings_validation_archive" classname="PhysXArticulationCouplings_validation_archive" time="0.143206" status="run">
+		<properties/>
+		<system-out>archive_v4=ok continuation=30 atomic_validation=ok stale_frame=ok
+</system-out>
+	</testcase>
+</testsuite>

@@ -1,0 +1,162 @@
+Test project /home/ai/wangky/physics/bullet_p/build/ordinary-eight-tgs-20261118-v1/double
+      Start  96: OrdinaryJointTgs_d6_rows
+ 1/61 Test  #96: OrdinaryJointTgs_d6_rows .......................   Passed    0.01 sec
+      Start  97: OrdinaryJointTgs_eight_joint_world
+ 2/61 Test  #97: OrdinaryJointTgs_eight_joint_world .............   Passed    0.02 sec
+      Start  98: OrdinaryJointTgs_coupling_archive
+ 3/61 Test  #98: OrdinaryJointTgs_coupling_archive ..............   Passed    0.02 sec
+      Start 219: OrdinaryJointNativeRollout_5_locked
+ 4/61 Test #219: OrdinaryJointNativeRollout_5_locked ............   Passed    0.02 sec
+      Start 220: OrdinaryJointNativeOperator_5_locked
+ 5/61 Test #220: OrdinaryJointNativeOperator_5_locked ...........   Passed    0.02 sec
+      Start 221: OrdinaryJointNativeRollout_5_linear
+ 6/61 Test #221: OrdinaryJointNativeRollout_5_linear ............   Passed    0.02 sec
+      Start 222: OrdinaryJointNativeOperator_5_linear
+ 7/61 Test #222: OrdinaryJointNativeOperator_5_linear ...........   Passed    0.02 sec
+      Start 223: OrdinaryJointNativeRollout_5_radial
+ 8/61 Test #223: OrdinaryJointNativeRollout_5_radial ............   Passed    0.02 sec
+      Start 224: OrdinaryJointNativeOperator_5_radial
+ 9/61 Test #224: OrdinaryJointNativeOperator_5_radial ...........   Passed    0.02 sec
+      Start 225: OrdinaryJointNativeRollout_5_cone
+10/61 Test #225: OrdinaryJointNativeRollout_5_cone ..............   Passed    0.02 sec
+      Start 226: OrdinaryJointNativeOperator_5_cone
+11/61 Test #226: OrdinaryJointNativeOperator_5_cone .............   Passed    0.02 sec
+      Start 227: OrdinaryJointNativeRollout_5_pyramid
+12/61 Test #227: OrdinaryJointNativeRollout_5_pyramid ...........   Passed    0.02 sec
+      Start 228: OrdinaryJointNativeOperator_5_pyramid
+13/61 Test #228: OrdinaryJointNativeOperator_5_pyramid ..........   Passed    0.02 sec
+      Start 229: OrdinaryJointNativeRollout_5_cone_pyramid
+14/61 Test #229: OrdinaryJointNativeRollout_5_cone_pyramid ......   Passed    0.02 sec
+      Start 230: OrdinaryJointNativeOperator_5_cone_pyramid
+15/61 Test #230: OrdinaryJointNativeOperator_5_cone_pyramid .....   Passed    0.02 sec
+      Start 231: OrdinaryJointNativeRollout_5_single_locked
+16/61 Test #231: OrdinaryJointNativeRollout_5_single_locked .....   Passed    0.02 sec
+      Start 232: OrdinaryJointNativeOperator_5_single_locked
+17/61 Test #232: OrdinaryJointNativeOperator_5_single_locked ....   Passed    0.02 sec
+      Start 233: OrdinaryJointNativeRollout_5_dual
+18/61 Test #233: OrdinaryJointNativeRollout_5_dual ..............   Passed    0.02 sec
+      Start 234: OrdinaryJointNativeOperator_5_dual
+19/61 Test #234: OrdinaryJointNativeOperator_5_dual .............   Passed    0.02 sec
+      Start 235: OrdinaryJointNativeRollout_5_soft
+20/61 Test #235: OrdinaryJointNativeRollout_5_soft ..............   Passed    0.02 sec
+      Start 236: OrdinaryJointNativeOperator_5_soft
+21/61 Test #236: OrdinaryJointNativeOperator_5_soft .............   Passed    0.02 sec
+      Start 237: OrdinaryJointNativeRollout_5_twist
+22/61 Test #237: OrdinaryJointNativeRollout_5_twist .............   Passed    0.02 sec
+      Start 238: OrdinaryJointNativeOperator_5_twist
+23/61 Test #238: OrdinaryJointNativeOperator_5_twist ............   Passed    0.02 sec
+      Start 239: OrdinaryJointNativeRollout_5_linear_drive
+24/61 Test #239: OrdinaryJointNativeRollout_5_linear_drive ......   Passed    0.02 sec
+      Start 240: OrdinaryJointNativeOperator_5_linear_drive
+25/61 Test #240: OrdinaryJointNativeOperator_5_linear_drive .....   Passed    0.02 sec
+      Start 241: OrdinaryJointNativeRollout_5_accel_drive
+26/61 Test #241: OrdinaryJointNativeRollout_5_accel_drive .......   Passed    0.02 sec
+      Start 242: OrdinaryJointNativeOperator_5_accel_drive
+27/61 Test #242: OrdinaryJointNativeOperator_5_accel_drive ......   Passed    0.02 sec
+      Start 243: OrdinaryJointNativeRollout_5_drive_impulse
+28/61 Test #243: OrdinaryJointNativeRollout_5_drive_impulse .....   Passed    0.02 sec
+      Start 244: OrdinaryJointNativeOperator_5_drive_impulse
+29/61 Test #244: OrdinaryJointNativeOperator_5_drive_impulse ....   Passed    0.02 sec
+      Start 245: OrdinaryJointNativeRollout_5_swing_twist
+30/61 Test #245: OrdinaryJointNativeRollout_5_swing_twist .......   Passed    0.02 sec
+      Start 246: OrdinaryJointNativeOperator_5_swing_twist
+31/61 Test #246: OrdinaryJointNativeOperator_5_swing_twist ......   Passed    0.02 sec
+      Start 247: OrdinaryJointNativeRollout_5_legacy_swing
+32/61 Test #247: OrdinaryJointNativeRollout_5_legacy_swing ......***Failed    0.02 sec
+frame=0 f=(0,0,0) oracle=(0,0,0) t=(0.052236,1,1) oracle=(0.0522897,1.01093,1.22786)
+native_parity type=5 mode=legacy_swing max_position=4.86574825e-09 max_velocity=0 max_quaternion=0.00050345799 max_angular=0.062691571 max_force=0 max_torque=0.228122619 total_impulse_error=0
+
+      Start 248: OrdinaryJointNativeOperator_5_legacy_swing
+33/61 Test #248: OrdinaryJointNativeOperator_5_legacy_swing .....***Failed    0.02 sec
+frame=0 f=(0,0,0) oracle=(0,0,0) t=(0.052236,1,1) oracle=(0.0522897,1.01093,1.22786)
+native_parity type=5 mode=legacy_swing max_position=0 max_velocity=0 max_quaternion=4.7777299e-05 max_angular=0.0626915709 max_force=0 max_torque=0.228122619 total_impulse_error=0
+
+      Start 249: OrdinaryJointNativeRollout_5_slerp
+34/61 Test #249: OrdinaryJointNativeRollout_5_slerp .............   Passed    0.02 sec
+      Start 250: OrdinaryJointNativeOperator_5_slerp
+35/61 Test #250: OrdinaryJointNativeOperator_5_slerp ............   Passed    0.02 sec
+      Start 251: OrdinaryJointNativeRollout_5_improved_slerp
+36/61 Test #251: OrdinaryJointNativeRollout_5_improved_slerp ....   Passed    0.02 sec
+      Start 252: OrdinaryJointNativeOperator_5_improved_slerp
+37/61 Test #252: OrdinaryJointNativeOperator_5_improved_slerp ...   Passed    0.02 sec
+      Start 253: OrdinaryJointNativeRollout_5_offset
+38/61 Test #253: OrdinaryJointNativeRollout_5_offset ............   Passed    0.02 sec
+      Start 254: OrdinaryJointNativeOperator_5_offset
+39/61 Test #254: OrdinaryJointNativeOperator_5_offset ...........   Passed    0.02 sec
+      Start 255: OrdinaryJointNativeRollout_5_pair
+40/61 Test #255: OrdinaryJointNativeRollout_5_pair ..............   Passed    0.02 sec
+      Start 256: OrdinaryJointNativeOperator_5_pair
+41/61 Test #256: OrdinaryJointNativeOperator_5_pair .............   Passed    0.02 sec
+      Start 257: OrdinaryJointNativeRollout_5_free
+42/61 Test #257: OrdinaryJointNativeRollout_5_free ..............   Passed    0.02 sec
+      Start 258: OrdinaryJointNativeOperator_5_free
+43/61 Test #258: OrdinaryJointNativeOperator_5_free .............   Passed    0.02 sec
+      Start 259: OrdinaryJointNativeRollout_5_extended
+44/61 Test #259: OrdinaryJointNativeRollout_5_extended ..........   Passed    0.02 sec
+      Start 260: OrdinaryJointNativeOperator_5_extended
+45/61 Test #260: OrdinaryJointNativeOperator_5_extended .........   Passed    0.02 sec
+      Start 261: OrdinaryJointNativeRollout_6_hard
+46/61 Test #261: OrdinaryJointNativeRollout_6_hard ..............   Passed    0.03 sec
+      Start 262: OrdinaryJointNativeOperator_6_hard
+47/61 Test #262: OrdinaryJointNativeOperator_6_hard .............***Failed    0.03 sec
+native_parity type=6 mode=hard max_position=7.81325634e-10 max_velocity=0 max_quaternion=9.80120953e-06 max_angular=1.50387104e-06 max_force=0 max_torque=6.29587077e-06 total_impulse_error=0
+
+      Start 263: OrdinaryJointNativeRollout_6_negative
+48/61 Test #263: OrdinaryJointNativeRollout_6_negative ..........   Passed    0.03 sec
+      Start 264: OrdinaryJointNativeOperator_6_negative
+49/61 Test #264: OrdinaryJointNativeOperator_6_negative .........***Failed    0.03 sec
+native_parity type=6 mode=negative max_position=7.81325634e-10 max_velocity=0 max_quaternion=9.80120953e-06 max_angular=1.50387104e-06 max_force=0 max_torque=6.29587077e-06 total_impulse_error=0
+
+      Start 265: OrdinaryJointNativeRollout_6_wrap
+50/61 Test #265: OrdinaryJointNativeRollout_6_wrap ..............   Passed    0.03 sec
+      Start 266: OrdinaryJointNativeOperator_6_wrap
+51/61 Test #266: OrdinaryJointNativeOperator_6_wrap .............***Failed    0.03 sec
+native_parity type=6 mode=wrap max_position=7.81325634e-10 max_velocity=0 max_quaternion=1.58249413e-05 max_angular=1.92202055e-05 max_force=0 max_torque=8.21945729e-05 total_impulse_error=0
+
+      Start 267: OrdinaryJointNativeRollout_6_d6_reference
+52/61 Test #267: OrdinaryJointNativeRollout_6_d6_reference ......   Passed    0.03 sec
+      Start 268: OrdinaryJointNativeOperator_6_d6_reference
+53/61 Test #268: OrdinaryJointNativeOperator_6_d6_reference .....***Failed    0.03 sec
+native_parity type=6 mode=d6_reference max_position=7.81325634e-10 max_velocity=0 max_quaternion=9.80120953e-06 max_angular=1.50387104e-06 max_force=0 max_torque=6.29587077e-06 total_impulse_error=0
+
+      Start 269: OrdinaryJointNativeRollout_7_hard
+54/61 Test #269: OrdinaryJointNativeRollout_7_hard ..............   Passed    0.03 sec
+      Start 270: OrdinaryJointNativeOperator_7_hard
+55/61 Test #270: OrdinaryJointNativeOperator_7_hard .............***Failed    0.03 sec
+native_parity type=7 mode=hard max_position=3.60134398e-06 max_velocity=1.23285124e-07 max_quaternion=7.64021271e-06 max_angular=8.51839248e-07 max_force=0 max_torque=3.18383211e-06 total_impulse_error=0
+
+      Start 271: OrdinaryJointNativeRollout_7_wrap
+56/61 Test #271: OrdinaryJointNativeRollout_7_wrap ..............   Passed    0.03 sec
+      Start 272: OrdinaryJointNativeOperator_7_wrap
+57/61 Test #272: OrdinaryJointNativeOperator_7_wrap .............   Passed    0.02 sec
+      Start 273: OrdinaryJointNativeRollout_7_d6_reference
+58/61 Test #273: OrdinaryJointNativeRollout_7_d6_reference ......   Passed    0.03 sec
+      Start 274: OrdinaryJointNativeOperator_7_d6_reference
+59/61 Test #274: OrdinaryJointNativeOperator_7_d6_reference .....***Failed    0.03 sec
+native_parity type=7 mode=d6_reference max_position=3.60134398e-06 max_velocity=1.23285124e-07 max_quaternion=7.64021271e-06 max_angular=8.51839248e-07 max_force=0 max_torque=3.18383211e-06 total_impulse_error=0
+
+      Start 275: OrdinaryJointNativeRollout_7_opposite_side
+60/61 Test #275: OrdinaryJointNativeRollout_7_opposite_side .....   Passed    0.03 sec
+      Start 276: OrdinaryJointNativeOperator_7_opposite_side
+61/61 Test #276: OrdinaryJointNativeOperator_7_opposite_side ....***Failed    0.03 sec
+native_parity type=7 mode=opposite_side max_position=3.59979917e-06 max_velocity=1.17121234e-07 max_quaternion=7.64157014e-06 max_angular=8.75494199e-07 max_force=0 max_torque=3.06126732e-06 total_impulse_error=0
+
+
+85% tests passed, 9 tests failed out of 61
+
+Label Time Summary:
+strict-rollout-parity    =   0.66 sec*proc (29 tests)
+
+Total Test time (real) =   1.41 sec
+
+The following tests FAILED:
+	247 - OrdinaryJointNativeRollout_5_legacy_swing (Failed) strict-rollout-parity
+	248 - OrdinaryJointNativeOperator_5_legacy_swing (Failed)
+	262 - OrdinaryJointNativeOperator_6_hard (Failed)
+	264 - OrdinaryJointNativeOperator_6_negative (Failed)
+	266 - OrdinaryJointNativeOperator_6_wrap (Failed)
+	268 - OrdinaryJointNativeOperator_6_d6_reference (Failed)
+	270 - OrdinaryJointNativeOperator_7_hard (Failed)
+	274 - OrdinaryJointNativeOperator_7_d6_reference (Failed)
+	276 - OrdinaryJointNativeOperator_7_opposite_side (Failed)
+Errors while running CTest

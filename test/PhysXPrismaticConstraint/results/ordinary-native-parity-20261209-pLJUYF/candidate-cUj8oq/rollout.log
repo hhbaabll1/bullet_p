@@ -1,0 +1,200 @@
+Test project /home/ai/wangky/physics/bullet_p/build/ordinary-native-parity-20261209-pLJUYF/after-double
+      Start 101: OrdinaryJointNativeRollout_0_hard
+      Start 103: OrdinaryJointNativeRollout_0_soft
+      Start 105: OrdinaryJointNativeRollout_0_bounce
+      Start 107: OrdinaryJointNativeRollout_0_pair
+      Start 109: OrdinaryJointNativeRollout_0_offset
+      Start 111: OrdinaryJointNativeRollout_0_scaled
+ 1/96 Test #103: OrdinaryJointNativeRollout_0_soft .................   Passed    0.01 sec
+      Start 113: OrdinaryJointNativeRollout_0_preprocess_off
+ 2/96 Test #101: OrdinaryJointNativeRollout_0_hard .................   Passed    0.02 sec
+      Start 115: OrdinaryJointNativeRollout_0_free
+ 3/96 Test #107: OrdinaryJointNativeRollout_0_pair .................   Passed    0.02 sec
+      Start 117: OrdinaryJointNativeRollout_0_forces
+ 4/96 Test #105: OrdinaryJointNativeRollout_0_bounce ...............   Passed    0.02 sec
+      Start 119: OrdinaryJointNativeRollout_0_damping
+ 5/96 Test #109: OrdinaryJointNativeRollout_0_offset ...............   Passed    0.02 sec
+      Start 121: OrdinaryJointNativeRollout_0_speed_cap
+ 6/96 Test #111: OrdinaryJointNativeRollout_0_scaled ...............   Passed    0.02 sec
+      Start 123: OrdinaryJointNativeRollout_1_hard
+ 7/96 Test #113: OrdinaryJointNativeRollout_0_preprocess_off .......   Passed    0.02 sec
+      Start 125: OrdinaryJointNativeRollout_1_soft
+ 8/96 Test #115: OrdinaryJointNativeRollout_0_free .................   Passed    0.02 sec
+      Start 127: OrdinaryJointNativeRollout_1_bounce
+ 9/96 Test #117: OrdinaryJointNativeRollout_0_forces ...............   Passed    0.02 sec
+      Start 129: OrdinaryJointNativeRollout_1_pair
+10/96 Test #119: OrdinaryJointNativeRollout_0_damping ..............   Passed    0.02 sec
+      Start 131: OrdinaryJointNativeRollout_1_offset
+11/96 Test #121: OrdinaryJointNativeRollout_0_speed_cap ............   Passed    0.02 sec
+      Start 133: OrdinaryJointNativeRollout_1_scaled
+12/96 Test #123: OrdinaryJointNativeRollout_1_hard .................   Passed    0.02 sec
+      Start 135: OrdinaryJointNativeRollout_1_preprocess_off
+13/96 Test #127: OrdinaryJointNativeRollout_1_bounce ...............   Passed    0.02 sec
+      Start 137: OrdinaryJointNativeRollout_1_free
+14/96 Test #125: OrdinaryJointNativeRollout_1_soft .................   Passed    0.02 sec
+      Start 139: OrdinaryJointNativeRollout_1_forces
+15/96 Test #131: OrdinaryJointNativeRollout_1_offset ...............   Passed    0.02 sec
+      Start 141: OrdinaryJointNativeRollout_1_damping
+16/96 Test #129: OrdinaryJointNativeRollout_1_pair .................   Passed    0.02 sec
+      Start 143: OrdinaryJointNativeRollout_1_speed_cap
+17/96 Test #133: OrdinaryJointNativeRollout_1_scaled ...............   Passed    0.02 sec
+      Start 145: OrdinaryJointNativeRollout_2_hard
+18/96 Test #135: OrdinaryJointNativeRollout_1_preprocess_off .......   Passed    0.02 sec
+      Start 147: OrdinaryJointNativeRollout_2_soft
+19/96 Test #137: OrdinaryJointNativeRollout_1_free .................   Passed    0.02 sec
+      Start 149: OrdinaryJointNativeRollout_2_bounce
+20/96 Test #141: OrdinaryJointNativeRollout_1_damping ..............   Passed    0.02 sec
+21/96 Test #139: OrdinaryJointNativeRollout_1_forces ...............   Passed    0.02 sec
+      Start 151: OrdinaryJointNativeRollout_2_pair
+      Start 153: OrdinaryJointNativeRollout_2_offset
+22/96 Test #143: OrdinaryJointNativeRollout_1_speed_cap ............   Passed    0.02 sec
+      Start 155: OrdinaryJointNativeRollout_2_scaled
+23/96 Test #145: OrdinaryJointNativeRollout_2_hard .................   Passed    0.02 sec
+      Start 157: OrdinaryJointNativeRollout_2_preprocess_off
+24/96 Test #147: OrdinaryJointNativeRollout_2_soft .................   Passed    0.02 sec
+      Start 159: OrdinaryJointNativeRollout_2_free
+25/96 Test #153: OrdinaryJointNativeRollout_2_offset ...............   Passed    0.02 sec
+      Start 161: OrdinaryJointNativeRollout_2_forces
+26/96 Test #149: OrdinaryJointNativeRollout_2_bounce ...............   Passed    0.02 sec
+      Start 163: OrdinaryJointNativeRollout_2_damping
+27/96 Test #157: OrdinaryJointNativeRollout_2_preprocess_off .......   Passed    0.02 sec
+      Start 165: OrdinaryJointNativeRollout_2_speed_cap
+28/96 Test #155: OrdinaryJointNativeRollout_2_scaled ...............   Passed    0.02 sec
+      Start 167: OrdinaryJointNativeRollout_3_hard
+29/96 Test #151: OrdinaryJointNativeRollout_2_pair .................   Passed    0.02 sec
+      Start 169: OrdinaryJointNativeRollout_3_soft
+30/96 Test #159: OrdinaryJointNativeRollout_2_free .................   Passed    0.02 sec
+      Start 171: OrdinaryJointNativeRollout_3_bounce
+31/96 Test #161: OrdinaryJointNativeRollout_2_forces ...............   Passed    0.02 sec
+      Start 173: OrdinaryJointNativeRollout_3_pair
+32/96 Test #167: OrdinaryJointNativeRollout_3_hard .................   Passed    0.02 sec
+      Start 175: OrdinaryJointNativeRollout_3_offset
+33/96 Test #165: OrdinaryJointNativeRollout_2_speed_cap ............   Passed    0.02 sec
+      Start 177: OrdinaryJointNativeRollout_3_scaled
+34/96 Test #169: OrdinaryJointNativeRollout_3_soft .................   Passed    0.02 sec
+      Start 179: OrdinaryJointNativeRollout_3_preprocess_off
+35/96 Test #171: OrdinaryJointNativeRollout_3_bounce ...............   Passed    0.02 sec
+      Start 181: OrdinaryJointNativeRollout_3_free
+36/96 Test #173: OrdinaryJointNativeRollout_3_pair .................   Passed    0.02 sec
+      Start 183: OrdinaryJointNativeRollout_3_forces
+37/96 Test #175: OrdinaryJointNativeRollout_3_offset ...............   Passed    0.02 sec
+      Start 185: OrdinaryJointNativeRollout_3_damping
+38/96 Test #163: OrdinaryJointNativeRollout_2_damping ..............   Passed    0.04 sec
+39/96 Test #177: OrdinaryJointNativeRollout_3_scaled ...............   Passed    0.02 sec
+      Start 187: OrdinaryJointNativeRollout_3_speed_cap
+      Start 189: OrdinaryJointNativeRollout_4_hard
+40/96 Test #181: OrdinaryJointNativeRollout_3_free .................   Passed    0.02 sec
+      Start 191: OrdinaryJointNativeRollout_4_soft
+41/96 Test #179: OrdinaryJointNativeRollout_3_preprocess_off .......   Passed    0.02 sec
+      Start 193: OrdinaryJointNativeRollout_4_bounce
+42/96 Test #183: OrdinaryJointNativeRollout_3_forces ...............   Passed    0.02 sec
+      Start 195: OrdinaryJointNativeRollout_4_pair
+43/96 Test #189: OrdinaryJointNativeRollout_4_hard .................   Passed    0.02 sec
+      Start 197: OrdinaryJointNativeRollout_4_offset
+44/96 Test #187: OrdinaryJointNativeRollout_3_speed_cap ............   Passed    0.02 sec
+      Start 199: OrdinaryJointNativeRollout_4_scaled
+45/96 Test #193: OrdinaryJointNativeRollout_4_bounce ...............   Passed    0.02 sec
+      Start 201: OrdinaryJointNativeRollout_4_preprocess_off
+46/96 Test #191: OrdinaryJointNativeRollout_4_soft .................   Passed    0.02 sec
+      Start 203: OrdinaryJointNativeRollout_4_free
+47/96 Test #185: OrdinaryJointNativeRollout_3_damping ..............   Passed    0.03 sec
+      Start 205: OrdinaryJointNativeRollout_4_forces
+48/96 Test #199: OrdinaryJointNativeRollout_4_scaled ...............   Passed    0.02 sec
+      Start 207: OrdinaryJointNativeRollout_4_damping
+49/96 Test #197: OrdinaryJointNativeRollout_4_offset ...............   Passed    0.02 sec
+50/96 Test #195: OrdinaryJointNativeRollout_4_pair .................   Passed    0.02 sec
+      Start 209: OrdinaryJointNativeRollout_4_speed_cap
+      Start 211: OrdinaryJointNativeRollout_2_locked
+51/96 Test #205: OrdinaryJointNativeRollout_4_forces ...............   Passed    0.01 sec
+      Start 213: OrdinaryJointNativeRollout_3_locked
+52/96 Test #201: OrdinaryJointNativeRollout_4_preprocess_off .......   Passed    0.02 sec
+53/96 Test #203: OrdinaryJointNativeRollout_4_free .................   Passed    0.02 sec
+      Start 215: OrdinaryJointNativeRollout_2_drive
+      Start 217: OrdinaryJointNativeRollout_2_freespin
+54/96 Test #211: OrdinaryJointNativeRollout_2_locked ...............   Passed    0.02 sec
+      Start 219: OrdinaryJointNativeRollout_2_impulse
+55/96 Test #207: OrdinaryJointNativeRollout_4_damping ..............   Passed    0.02 sec
+      Start 221: OrdinaryJointNativeRollout_5_locked
+56/96 Test #209: OrdinaryJointNativeRollout_4_speed_cap ............   Passed    0.02 sec
+      Start 223: OrdinaryJointNativeRollout_5_linear
+57/96 Test #215: OrdinaryJointNativeRollout_2_drive ................   Passed    0.02 sec
+      Start 225: OrdinaryJointNativeRollout_5_radial
+58/96 Test #213: OrdinaryJointNativeRollout_3_locked ...............   Passed    0.02 sec
+      Start 227: OrdinaryJointNativeRollout_5_cone
+59/96 Test #217: OrdinaryJointNativeRollout_2_freespin .............   Passed    0.02 sec
+      Start 229: OrdinaryJointNativeRollout_5_pyramid
+60/96 Test #219: OrdinaryJointNativeRollout_2_impulse ..............   Passed    0.02 sec
+      Start 231: OrdinaryJointNativeRollout_5_cone_pyramid
+61/96 Test #221: OrdinaryJointNativeRollout_5_locked ...............   Passed    0.02 sec
+      Start 233: OrdinaryJointNativeRollout_5_single_locked
+62/96 Test #223: OrdinaryJointNativeRollout_5_linear ...............   Passed    0.02 sec
+63/96 Test #225: OrdinaryJointNativeRollout_5_radial ...............   Passed    0.02 sec
+      Start 235: OrdinaryJointNativeRollout_5_dual
+      Start 237: OrdinaryJointNativeRollout_5_soft
+64/96 Test #227: OrdinaryJointNativeRollout_5_cone .................   Passed    0.02 sec
+      Start 239: OrdinaryJointNativeRollout_5_twist
+65/96 Test #229: OrdinaryJointNativeRollout_5_pyramid ..............   Passed    0.02 sec
+      Start 241: OrdinaryJointNativeRollout_5_linear_drive
+66/96 Test #231: OrdinaryJointNativeRollout_5_cone_pyramid .........   Passed    0.02 sec
+      Start 243: OrdinaryJointNativeRollout_5_accel_drive
+67/96 Test #233: OrdinaryJointNativeRollout_5_single_locked ........   Passed    0.02 sec
+      Start 245: OrdinaryJointNativeRollout_5_drive_impulse
+68/96 Test #237: OrdinaryJointNativeRollout_5_soft .................   Passed    0.02 sec
+      Start 247: OrdinaryJointNativeRollout_5_swing_twist
+69/96 Test #235: OrdinaryJointNativeRollout_5_dual .................   Passed    0.02 sec
+70/96 Test #239: OrdinaryJointNativeRollout_5_twist ................   Passed    0.02 sec
+      Start 249: OrdinaryJointNativeRollout_5_legacy_swing
+      Start 251: OrdinaryJointNativeRollout_5_slerp
+71/96 Test #241: OrdinaryJointNativeRollout_5_linear_drive .........   Passed    0.02 sec
+      Start 253: OrdinaryJointNativeRollout_5_improved_slerp
+72/96 Test #243: OrdinaryJointNativeRollout_5_accel_drive ..........   Passed    0.02 sec
+      Start 255: OrdinaryJointNativeRollout_5_offset
+73/96 Test #247: OrdinaryJointNativeRollout_5_swing_twist ..........   Passed    0.02 sec
+      Start 257: OrdinaryJointNativeRollout_5_pair
+74/96 Test #245: OrdinaryJointNativeRollout_5_drive_impulse ........   Passed    0.02 sec
+75/96 Test #249: OrdinaryJointNativeRollout_5_legacy_swing .........   Passed    0.02 sec
+      Start 259: OrdinaryJointNativeRollout_5_free
+      Start 261: OrdinaryJointNativeRollout_5_extended
+76/96 Test #251: OrdinaryJointNativeRollout_5_slerp ................   Passed    0.02 sec
+      Start 263: OrdinaryJointNativeRollout_6_hard
+77/96 Test #253: OrdinaryJointNativeRollout_5_improved_slerp .......   Passed    0.02 sec
+      Start 265: OrdinaryJointNativeRollout_6_negative
+78/96 Test #259: OrdinaryJointNativeRollout_5_free .................   Passed    0.02 sec
+      Start 267: OrdinaryJointNativeRollout_6_wrap
+79/96 Test #255: OrdinaryJointNativeRollout_5_offset ...............   Passed    0.03 sec
+      Start 269: OrdinaryJointNativeRollout_6_d6_reference
+80/96 Test #257: OrdinaryJointNativeRollout_5_pair .................   Passed    0.02 sec
+      Start 271: OrdinaryJointNativeRollout_7_hard
+81/96 Test #261: OrdinaryJointNativeRollout_5_extended .............   Passed    0.02 sec
+      Start 273: OrdinaryJointNativeRollout_7_wrap
+82/96 Test #263: OrdinaryJointNativeRollout_6_hard .................   Passed    0.02 sec
+      Start 275: OrdinaryJointNativeRollout_7_d6_reference
+83/96 Test #265: OrdinaryJointNativeRollout_6_negative .............   Passed    0.02 sec
+      Start 277: OrdinaryJointNativeRollout_7_opposite_side
+84/96 Test #269: OrdinaryJointNativeRollout_6_d6_reference .........   Passed    0.02 sec
+      Start 279: OrdinaryJointNativeRollout_7_negative_ratio
+85/96 Test #267: OrdinaryJointNativeRollout_6_wrap .................   Passed    0.02 sec
+      Start 281: OrdinaryJointNativeRollout_7_negative_direction
+86/96 Test #271: OrdinaryJointNativeRollout_7_hard .................   Passed    0.02 sec
+      Start 283: OrdinaryJointNativeRollout_7_offcenter
+87/96 Test #273: OrdinaryJointNativeRollout_7_wrap .................   Passed    0.02 sec
+      Start 285: OrdinaryJointNativeRollout_7_reverse_refs
+88/96 Test #277: OrdinaryJointNativeRollout_7_opposite_side ........   Passed    0.02 sec
+      Start 287: OrdinaryJointNativeRollout_7_d6_hinge
+89/96 Test #275: OrdinaryJointNativeRollout_7_d6_reference .........   Passed    0.03 sec
+      Start 289: OrdinaryJointNativeRollout_7_partial
+90/96 Test #281: OrdinaryJointNativeRollout_7_negative_direction ...   Passed    0.02 sec
+      Start 291: OrdinaryJointNativeRollout_7_detach
+91/96 Test #279: OrdinaryJointNativeRollout_7_negative_ratio .......   Passed    0.02 sec
+92/96 Test #285: OrdinaryJointNativeRollout_7_reverse_refs .........   Passed    0.02 sec
+93/96 Test #283: OrdinaryJointNativeRollout_7_offcenter ............   Passed    0.02 sec
+94/96 Test #287: OrdinaryJointNativeRollout_7_d6_hinge .............   Passed    0.02 sec
+95/96 Test #289: OrdinaryJointNativeRollout_7_partial ..............   Passed    0.02 sec
+96/96 Test #291: OrdinaryJointNativeRollout_7_detach ...............   Passed    0.02 sec
+
+100% tests passed out of 96
+
+Label Time Summary:
+strict-rollout-parity    =   1.89 sec*proc (96 tests)
+
+Total Test time (real) =   0.35 sec

@@ -1,0 +1,27 @@
+Test project /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/sanitize
+      Start 82: OrdinaryJointTgs_metadata
+ 1/11 Test #82: OrdinaryJointTgs_metadata ...............   Passed    0.08 sec
+      Start 83: OrdinaryJointTgs_mixed
+ 2/11 Test #83: OrdinaryJointTgs_mixed ..................   Passed    0.99 sec
+      Start 84: OrdinaryJointTgs_kinematic
+ 3/11 Test #84: OrdinaryJointTgs_kinematic ..............   Passed    0.07 sec
+      Start 85: OrdinaryJointTgs_failure
+ 4/11 Test #85: OrdinaryJointTgs_failure ................   Passed    0.07 sec
+      Start 86: OrdinaryJointTgs_feedback
+ 5/11 Test #86: OrdinaryJointTgs_feedback ...............   Passed    0.07 sec
+      Start 87: OrdinaryJointTgs_archive
+ 6/11 Test #87: OrdinaryJointTgs_archive ................   Passed    0.27 sec
+      Start 88: OrdinaryJointTgs_extension
+ 7/11 Test #88: OrdinaryJointTgs_extension ..............   Passed    0.07 sec
+      Start 89: OrdinaryJointTgs_sleeping
+ 8/11 Test #89: OrdinaryJointTgs_sleeping ...............   Passed    0.06 sec
+      Start 90: OrdinaryJointTgs_zero_response_spring
+ 9/11 Test #90: OrdinaryJointTgs_zero_response_spring ...   Passed    0.07 sec
+      Start 91: OrdinaryJointTgs_wake_chain
+10/11 Test #91: OrdinaryJointTgs_wake_chain .............   Passed    0.07 sec
+      Start 92: OrdinaryJointTgs_collision_lifecycle
+11/11 Test #92: OrdinaryJointTgs_collision_lifecycle ....   Passed    0.07 sec
+
+100% tests passed out of 11
+
+Total Test time (real) =   1.89 sec

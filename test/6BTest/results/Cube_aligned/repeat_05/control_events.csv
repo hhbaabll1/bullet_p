@@ -1,0 +1,4 @@
+time_s,phase,target_joint2_deg,target_joint3_deg,target_joint4_deg
+1.9399999999999999,1,30,120,90
+9.9399999999999995,2,-60,65,90
+15.94,3,-67,30,90

@@ -1,0 +1,2 @@
+scene=rest_offset path=full steps=256 tgs_steps=256 shared_backend_steps=0 fallback_pairs=0
+sdk_scene=rest_offset body=0 frames=256 max_position=3.81459e-08 max_rotation=1.72517e-13 max_linear=2.30244e-11 max_angular=8.95065e-13 max_normal_impulse=9.31323e-09 contact_presence_diff_frames=0 mean_tail_load_diff_N=-1.19209e-06 mean_tail_height_diff=9.32789e-09

@@ -1,0 +1,6 @@
+Usage and report file links verified
+Fixed-input and both world documentation examples passed without SDK
+double: 100% tests passed out of 5
+float: 100% tests passed out of 5
+sanitizer: 100% tests passed out of 5
+native: 100% tests passed out of 2

@@ -1,0 +1,6 @@
+Usage and report file links verified
+Both compliant modes passed in fixed-input and both world examples without SDK
+double: 100% tests passed out of 5
+float: 100% tests passed out of 5
+sanitizer: 100% tests passed out of 5
+native: 100% tests passed out of 2

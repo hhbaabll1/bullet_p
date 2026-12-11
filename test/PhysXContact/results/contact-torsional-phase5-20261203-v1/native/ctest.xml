@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="43"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="0"
+	timestamp="2026-12-03T14:13:24"
+	>
+	<testcase name="PhysXArticulationStateNative_root" classname="PhysXArticulationStateNative_root" time="0.00358055" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.11242563e-07 max_pose_basis=4.43125588e-07 max_linear_velocity=5.46285591e-08 max_angular_velocity=4.62310777e-08 max_joint_coordinate=0 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationStateNative_fixed_links" classname="PhysXArticulationStateNative_fixed_links" time="0.00314002" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.07416369e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.08672279e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=0 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationStateNative_fixed" classname="PhysXArticulationStateNative_fixed" time="0.00329108" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=9.10431501e-07 max_angular_velocity=0 max_joint_coordinate=9.53674313e-08 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationStateNative_floating" classname="PhysXArticulationStateNative_floating" time="0.00371679" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.32005719e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=9.53674313e-08 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationStateNative_fixed_state_write" classname="PhysXArticulationStateNative_fixed_state_write" time="0.00322204" status="run">
+		<properties/>
+		<system-out>max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.32005719e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=9.53674313e-08 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgsNative_response_fixed" classname="PhysXArticulationTgsNative_response_fixed" time="0.00314466" status="run">
+		<properties/>
+		<system-out>impulse_response_max=2.12523706e-08 cases=37 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgsNative_response_floating" classname="PhysXArticulationTgsNative_response_floating" time="0.0030529" status="run">
+		<properties/>
+		<system-out>impulse_response_max=8.97222906e-08 cases=37 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgsNative_tgs_fixed" classname="PhysXArticulationTgsNative_tgs_fixed" time="0.0188868" status="run">
+		<properties/>
+		<system-out>one_step max_pose_position=8.68719986e-07 max_pose_basis=5.02867746e-07 max_linear_velocity=3.97027391e-07 max_angular_velocity=0 max_joint_coordinate=1.71362011e-07 limit=2e-05
+independent_steps=180
+rollout max_pose_position=1.13755718e-06 max_pose_basis=5.02867746e-07 max_linear_velocity=2.75642727e-06 max_angular_velocity=0 max_joint_coordinate=2.07720771e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgsNative_tgs_floating" classname="PhysXArticulationTgsNative_tgs_floating" time="0.0199807" status="run">
+		<properties/>
+		<system-out>one_step max_pose_position=9.93258744e-07 max_pose_basis=7.13036184e-07 max_linear_velocity=5.15706159e-07 max_angular_velocity=1.45164551e-07 max_joint_coordinate=2.44738737e-07 limit=2e-05
+independent_steps=180
+rollout max_pose_position=1.23245966e-05 max_pose_basis=8.74861376e-06 max_linear_velocity=1.04264819e-05 max_angular_velocity=1.83550556e-06 max_joint_coordinate=4.05422512e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgsNative_tgs_substeps" classname="PhysXArticulationTgsNative_tgs_substeps" time="0.0257227" status="run">
+		<properties/>
+		<system-out>one_step max_pose_position=1.06270841e-06 max_pose_basis=7.24814798e-07 max_linear_velocity=7.82877894e-07 max_angular_velocity=2.12952313e-07 max_joint_coordinate=3.69054008e-07 limit=2e-05
+independent_steps=180
+rollout max_pose_position=2.91770647e-05 max_pose_basis=1.99245047e-05 max_linear_velocity=2.3488732e-05 max_angular_velocity=3.7233891e-06 max_joint_coordinate=3.48883415e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgsNative_tgs_rigid_tree" classname="PhysXArticulationTgsNative_tgs_rigid_tree" time="0.0160499" status="run">
+		<properties/>
+		<system-out>one_step max_pose_position=1.12142099e-06 max_pose_basis=9.90204137e-07 max_linear_velocity=6.96334417e-07 max_angular_velocity=3.00630034e-07 max_joint_coordinate=0 limit=2e-05
+independent_steps=180
+rollout max_pose_position=1.14272813e-05 max_pose_basis=7.62160588e-06 max_linear_velocity=8.99366417e-06 max_angular_velocity=1.74430131e-06 max_joint_coordinate=0 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotationNative_angular_state_fixed" classname="PhysXArticulationRotationNative_angular_state_fixed" time="0.00416479" status="run">
+		<properties/>
+		<system-out>max_pose_position=2.1870828e-06 max_pose_basis=9.23292235e-07 max_linear_velocity=5.78317722e-06 max_angular_velocity=2.82344312e-06 max_joint_coordinate=9.44121766e-07 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotationNative_angular_state_floating" classname="PhysXArticulationRotationNative_angular_state_floating" time="0.00403992" status="run">
+		<properties/>
+		<system-out>max_pose_position=2.1870828e-06 max_pose_basis=9.23292235e-07 max_linear_velocity=5.70887737e-06 max_angular_velocity=2.85533076e-06 max_joint_coordinate=9.44121766e-07 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotationNative_angular_response_fixed" classname="PhysXArticulationRotationNative_angular_response_fixed" time="0.0033465" status="run">
+		<properties/>
+		<system-out>impulse_response_max=4.99834585e-07 cases=49 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotationNative_angular_response_floating" classname="PhysXArticulationRotationNative_angular_response_floating" time="0.00305646" status="run">
+		<properties/>
+		<system-out>impulse_response_max=5.71825054e-07 cases=49 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotationNative_angular_tgs_fixed" classname="PhysXArticulationRotationNative_angular_tgs_fixed" time="0.0406302" status="run">
+		<properties/>
+		<system-out>one_step max_pose_position=1.30126033e-06 max_pose_basis=7.93009599e-07 max_linear_velocity=5.90974204e-06 max_angular_velocity=2.99076378e-06 max_joint_coordinate=4.30322675e-07 limit=2e-05
+independent_steps=180
+rollout max_pose_position=1.21115176e-05 max_pose_basis=1.61036582e-05 max_linear_velocity=2.83688485e-05 max_angular_velocity=5.34255673e-05 max_joint_coordinate=5.33789297e-05 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotationNative_angular_tgs_floating" classname="PhysXArticulationRotationNative_angular_tgs_floating" time="0.0413983" status="run">
+		<properties/>
+		<system-out>one_step max_pose_position=1.53548018e-06 max_pose_basis=9.65550376e-07 max_linear_velocity=7.86501348e-06 max_angular_velocity=3.12754727e-06 max_joint_coordinate=7.44400695e-07 limit=2e-05
+independent_steps=180
+rollout max_pose_position=1.90962494e-05 max_pose_basis=2.04091561e-05 max_linear_velocity=3.07406233e-05 max_angular_velocity=3.57204671e-05 max_joint_coordinate=2.6836583e-05 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotationNative_angular_tgs_substeps" classname="PhysXArticulationRotationNative_angular_tgs_substeps" time="0.0577823" status="run">
+		<properties/>
+		<system-out>one_step max_pose_position=2.14994569e-06 max_pose_basis=1.22041307e-06 max_linear_velocity=1.18079368e-05 max_angular_velocity=4.95215563e-06 max_joint_coordinate=7.98912183e-07 limit=2e-05
+independent_steps=180
+rollout max_pose_position=4.03336765e-05 max_pose_basis=2.40208362e-05 max_linear_velocity=8.79930029e-05 max_angular_velocity=5.15565802e-05 max_joint_coordinate=6.50354944e-05 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternalNative_limits" classname="PhysXArticulationInternalNative_limits" time="0.0195406" status="run">
+		<properties/>
+		<system-out>first_internal_step max_pose_position=2.86908306e-07 max_pose_basis=9.30920843e-07 max_linear_velocity=7.19948125e-06 max_angular_velocity=0 max_joint_coordinate=7.19948125e-06 limit=2e-05
+independent_internal_steps=90
+internal_rollout max_pose_position=2.86908306e-07 max_pose_basis=9.30920843e-07 max_linear_velocity=7.19948125e-06 max_angular_velocity=2.98023259e-08 max_joint_coordinate=7.19948125e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternalNative_drives" classname="PhysXArticulationInternalNative_drives" time="0.020253" status="run">
+		<properties/>
+		<system-out>first_internal_step max_pose_position=3.91412247e-07 max_pose_basis=2.00742995e-07 max_linear_velocity=7.54326949e-08 max_angular_velocity=3.28967452e-07 max_joint_coordinate=1.97382514e-07 limit=2e-05
+independent_internal_steps=90
+internal_rollout max_pose_position=2.72849682e-06 max_pose_basis=3.81757006e-06 max_linear_velocity=2.0539796e-06 max_angular_velocity=1.55986756e-05 max_joint_coordinate=1.63581728e-05 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternalNative_envelope_substeps" classname="PhysXArticulationInternalNative_envelope_substeps" time="0.0186822" status="run">
+		<properties/>
+		<system-out>first_internal_step max_pose_position=5.91018451e-07 max_pose_basis=4.00280388e-07 max_linear_velocity=1.19209287e-09 max_angular_velocity=7.86781311e-08 max_joint_coordinate=1.90734863e-08 limit=2e-05
+independent_internal_steps=90
+internal_rollout max_pose_position=2.89958655e-06 max_pose_basis=4.4865962e-06 max_linear_velocity=1.19209287e-09 max_angular_velocity=7.74963655e-07 max_joint_coordinate=4.48004404e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternalNative_friction_full" classname="PhysXArticulationInternalNative_friction_full" time="0.0185877" status="run">
+		<properties/>
+		<system-out>first_internal_step max_pose_position=3.16424325e-07 max_pose_basis=1.1920929e-07 max_linear_velocity=6.58987096e-08 max_angular_velocity=4.64865145e-08 max_joint_coordinate=6.58987096e-08 limit=2e-05
+independent_internal_steps=90
+internal_rollout max_pose_position=9.59930907e-07 max_pose_basis=4.26958959e-06 max_linear_velocity=1.34043267e-06 max_angular_velocity=1.30381828e-06 max_joint_coordinate=4.39905641e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternalNative_friction_substeps" classname="PhysXArticulationInternalNative_friction_substeps" time="0.0213178" status="run">
+		<properties/>
+		<system-out>first_internal_step max_pose_position=6.66181293e-07 max_pose_basis=2.38429717e-07 max_linear_velocity=2.08932542e-08 max_angular_velocity=2.82646494e-07 max_joint_coordinate=3.47801929e-08 limit=2e-05
+independent_internal_steps=90
+internal_rollout max_pose_position=2.94602295e-06 max_pose_basis=3.29854912e-06 max_linear_velocity=2.80843911e-06 max_angular_velocity=5.82029843e-07 max_joint_coordinate=3.16805329e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternalNative_native_defaults" classname="PhysXArticulationInternalNative_native_defaults" time="0.00811923" status="run">
+		<properties/>
+		<system-out>sdk_default_friction=.05 axis_cap=100 initial_speed=1 speed_after_10_steps=0.804688
+sdk_default_friction=.05 axis_cap=100 initial_speed=-1 speed_after_10_steps=-0.804688
+sdk_default_friction=.05 axis_cap=100 initial_speed=140 speed_after_10_steps=99.8047
+sdk_default_friction=.05 axis_cap=100 initial_speed=-140 speed_after_10_steps=-99.8047
+default_joint_rollout max_pose_position=0 max_pose_basis=0 max_linear_velocity=0 max_angular_velocity=0 max_joint_coordinate=0 limit=2e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplingsNative_mimic_hard" classname="PhysXArticulationCouplingsNative_mimic_hard" time="0.0372167" status="run">
+		<properties/>
+		<system-out>first_coupled_step max_pose_position=3.8851104e-07 max_pose_basis=5.16579587e-07 max_linear_velocity=3.73061717e-08 max_angular_velocity=2.02114264e-07 max_joint_coordinate=3.08084862e-07 limit=2e-05
+independent_coupled_steps=100
+coupled_rollout max_pose_position=9.48566319e-07 max_pose_basis=5.46336764e-06 max_linear_velocity=8.64077507e-08 max_angular_velocity=7.277258e-07 max_joint_coordinate=4.97845193e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplingsNative_mimic_soft" classname="PhysXArticulationCouplingsNative_mimic_soft" time="0.0280778" status="run">
+		<properties/>
+		<system-out>first_coupled_step max_pose_position=3.2600056e-07 max_pose_basis=7.10835958e-07 max_linear_velocity=5.17153323e-08 max_angular_velocity=3.62405102e-08 max_joint_coordinate=3.42622011e-07 limit=2e-05
+independent_coupled_steps=100
+coupled_rollout max_pose_position=1.21995715e-06 max_pose_basis=6.6782165e-06 max_linear_velocity=3.0143929e-07 max_angular_velocity=1.01102251e-06 max_joint_coordinate=4.93874667e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplingsNative_mimic_same_joint" classname="PhysXArticulationCouplingsNative_mimic_same_joint" time="0.0388874" status="run">
+		<properties/>
+		<system-out>first_coupled_step max_pose_position=3.67298559e-07 max_pose_basis=6.61928607e-07 max_linear_velocity=3.65822154e-08 max_angular_velocity=1.84919099e-07 max_joint_coordinate=1.1724301e-07 limit=2e-05
+independent_coupled_steps=100
+coupled_rollout max_pose_position=1.01503585e-06 max_pose_basis=4.77586027e-06 max_linear_velocity=9.88480492e-08 max_angular_velocity=4.09096962e-07 max_joint_coordinate=4.17750153e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplingsNative_fixed_tendon" classname="PhysXArticulationCouplingsNative_fixed_tendon" time="0.0251923" status="run">
+		<properties/>
+		<system-out>first_coupled_step max_pose_position=3.61371338e-07 max_pose_basis=5.16579587e-07 max_linear_velocity=2.84805502e-08 max_angular_velocity=1.7998905e-08 max_joint_coordinate=1.77502712e-07 limit=2e-05
+independent_coupled_steps=100
+coupled_rollout max_pose_position=2.3888174e-06 max_pose_basis=1.44319607e-05 max_linear_velocity=3.2464241e-07 max_angular_velocity=9.76565984e-07 max_joint_coordinate=1.43295966e-05 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplingsNative_spatial_tendon" classname="PhysXArticulationCouplingsNative_spatial_tendon" time="0.0302124" status="run">
+		<properties/>
+		<system-out>first_coupled_step max_pose_position=4.6734939e-07 max_pose_basis=5.34498046e-07 max_linear_velocity=4.27058611e-08 max_angular_velocity=1.92579652e-08 max_joint_coordinate=1.26964582e-07 limit=2e-05
+independent_coupled_steps=100
+coupled_rollout max_pose_position=3.13813453e-06 max_pose_basis=1.19446732e-05 max_linear_velocity=7.73032472e-06 max_angular_velocity=1.21820006e-05 max_joint_coordinate=9.17767619e-06 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplingsNative_combined" classname="PhysXArticulationCouplingsNative_combined" time="0.0364499" status="run">
+		<properties/>
+		<system-out>first_coupled_step max_pose_position=2.5882057e-07 max_pose_basis=6.93159232e-07 max_linear_velocity=4.63303015e-08 max_angular_velocity=5.09676983e-08 max_joint_coordinate=3.74568527e-07 limit=2e-05
+independent_coupled_steps=100
+coupled_rollout max_pose_position=2.03804861e-06 max_pose_basis=1.37278632e-05 max_linear_velocity=7.82207569e-06 max_angular_velocity=1.36774478e-05 max_joint_coordinate=1.36144191e-05 limit=0.0003
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactNative_endpoints" classname="PhysXContactNative_endpoints" time="0.00373133" status="run">
+		<properties/>
+		<system-out>native_case=dynamic_static step=1 bytes=144 patches=1 seeded=0 posA=0,0,0 quatA=0,0,0,1 vA=0,0,0 vB=0,0,0 wA=0,0,0 normal_impulses=6
+native_case=dynamic_dynamic step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00555555616,0 quatA=0,0,0,1 vA=0,-0.333333254,0 vB=0,-0.333333373,0 wA=0,0,0 normal_impulses=5.33333349
+native_case=dynamic_kinematic step=1 bytes=144 patches=1 seeded=0 posA=0,0.0166666675,0 quatA=0,0,0,1 vA=0,1,0 vB=0,1,0 wA=0,0,0 normal_impulses=8
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactNative_hard_limits" classname="PhysXContactNative_hard_limits" time="0.00323073" status="run">
+		<properties/>
+		<system-out>native_case=body_impulse_limit step=1 bytes=144 patches=1 seeded=0 posA=0,-0.043750003,0 quatA=0,0,0,1 vA=0,-2.625,0 vB=0,0,0 wA=0,0,0 normal_impulses=0.75
+native_case=point_override step=1 bytes=144 patches=1 seeded=0 posA=0,-0.0333333351,0 quatA=0,0,0,1 vA=0,-2,0 vB=0,0,0 wA=0,0,0 normal_impulses=2
+native_case=normal_target_mass_scale step=1 bytes=144 patches=1 seeded=0 posA=0,0.0166666675,0 quatA=0,0,0,1 vA=0,1,0 vB=0,0,0 wA=0,0,0 normal_impulses=32
+native_case=depenetration_speed_limit step=1 bytes=144 patches=1 seeded=0 posA=0,0.00333333365,0 quatA=0,0,0,1 vA=0,0,0 vB=0,0,0 wA=0,0,0 normal_impulses=0
+native_case=zero_impulse_removes_point step=1 bytes=0 patches=0 seeded=0 posA=0,-0.0500000045,0 quatA=0,0,0,1 vA=0,-3,0 vB=0,0,0 wA=0,0,0 normal_impulses=
+native_case=normal_inertia_scale step=1 bytes=144 patches=1 seeded=0 posA=0,-0.0166666675,0 quatA=0,0,0.00833323708,0.999965278 vA=0,-1,0 vB=0,0,0 wA=0,0,0.99999994 normal_impulses=2
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactNative_restitution_prediction" classname="PhysXContactNative_restitution_prediction" time="0.00353339" status="run">
+		<properties/>
+		<system-out>native_case=bounce_above_threshold_at_rest_distance step=1 bytes=144 patches=1 seeded=0 posA=0,6.66677952e-05,0 quatA=0,0,0,1 vA=0,1.98719978,0 vB=0,0,0 wA=0,0,0 normal_impulses=5.98719978
+native_case=bounce_below_threshold step=1 bytes=144 patches=1 seeded=0 posA=0,0,0 quatA=0,0,0,1 vA=0,0,0 vB=0,0,0 wA=0,0,0 normal_impulses=1
+native_case=separated_non_closing step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00500000035,0 quatA=0,0,0,1 vA=0,-0.300000012,0 vB=0,0,0 wA=0,0,0 normal_impulses=0
+native_case=separated_predictive_closure step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00999999978,0 quatA=0,0,0,1 vA=0,0,0 vB=0,0,0 wA=0,0,0 normal_impulses=2
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactNative_patch" classname="PhysXContactNative_patch" time="0.00304696" status="run">
+		<properties/>
+		<system-out>native_case=patch_stick step=1 bytes=272 patches=1 seeded=0 posA=-4.83840813e-06,0,-6.45120599e-06 quatA=0,0,0,1 vA=0.00092127017,0,0.0012283593 vB=0,0,0 wA=0,0,0 normal_impulses=2
+native_case=patch_slip step=1 bytes=272 patches=1 seeded=0 posA=0.0420000032,0,0.0560000017 quatA=0,0,0,1 vA=2.51999998,0,3.3599999 vB=0,0,0 wA=0,0,0 normal_impulses=2
+native_case=patch_disabled step=1 bytes=144 patches=1 seeded=0 posA=0.0500000045,0,0.0666666701 quatA=0,0,0,1 vA=3,0,4 vB=0,0,0 wA=0,0,0 normal_impulses=2
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactNative_spin" classname="PhysXContactNative_spin" time="0.00251124" status="run">
+		<properties/>
+		<system-out>native_case=spin_radius_zero step=1 bytes=272 patches=1 seeded=0 posA=0,0,0 quatA=0,0.0333271626,0,0.999444496 vA=0,0,0 vB=0,0,0 wA=0,4,0 normal_impulses=2
+native_case=spin_min_radius step=1 bytes=336 patches=1 seeded=0 posA=0,0,0 quatA=0,0.0319945417,0,0.999488044 vA=0,0,0 vB=0,0,0 wA=0,3.83999991,0 normal_impulses=2
+native_case=spin_two_anchors_radius_present step=1 bytes=448 patches=1 seeded=0 posA=0,0.000667675224,-0.000838264357 quatA=-1.7855546e-05,0.0318840456,-0.00166890757,0.999490181 vA=0,-0.0567660332,2.98023224e-08 vB=0,0,0 wA=0,3.84454107,0.283830374 normal_impulses=0.262041092,1.68119287
+native_case=spin_two_anchors_radius_zero step=1 bytes=448 patches=1 seeded=0 posA=0,0.000667675224,-0.000838264357 quatA=-1.7855546e-05,0.0318840456,-0.00166890757,0.999490181 vA=0,-0.0567660332,2.98023224e-08 vB=0,0,0 wA=0,3.84454107,0.283830374 normal_impulses=0.262041092,1.68119287
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactNative_compliance" classname="PhysXContactNative_compliance" time="0.00341182" status="run">
+		<properties/>
+		<system-out>native_case=force_spring_light step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00154702831,0 quatA=0,0,0,1 vA=0,0.0501651764,0 vB=0,0,0 wA=0,0,0 normal_impulses=0.450165182
+native_case=force_spring_heavy step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00517418236,0 quatA=0,0,0,1 vA=0,-0.231493667,0 vB=0,0,0 wA=0,0,0 normal_impulses=0.674025476
+native_case=acceleration_spring_heavy step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00154702831,0 quatA=0,0,0,1 vA=0,0.0501651764,0 vB=0,0,0 wA=0,0,0 normal_impulses=1.80066073
+native_case=acceleration_spring_light step=1 bytes=144 patches=1 seeded=0 posA=0,-0.00154702831,0 quatA=0,0,0,1 vA=0,0.0501651764,0 vB=0,0,0 wA=0,0,0 normal_impulses=0.450165182
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactNative_patch_history" classname="PhysXContactNative_patch_history" time="0.00255694" status="run">
+		<properties/>
+		<system-out>native_case=history_first step=1 bytes=272 patches=1 seeded=0 posA=0,0,0 quatA=0,0,0,1 vA=0,0,0 vB=0,0,0 wA=0,0,0 normal_impulses=2
+native_case=history_correlated step=2 bytes=400 patches=1 seeded=1 posA=0.00601612777,-1.20004029e-06,0 quatA=0,0,-9.99964027e-05,0.999999995 vA=-0.0030708015,-7.20024109e-05,0 vB=0,0,0 wA=0,0,-0.011999568 normal_impulses=1.999928
+native_case=history_rebuilt step=2 bytes=272 patches=1 seeded=0 posA=0.00600000005,-1.20004029e-06,0 quatA=0,0,-9.99964027e-05,0.999999995 vA=0,-7.20024109e-05,0 vB=0,0,0 wA=0,0,-0.011999568 normal_impulses=1.999928
+native_case=history_disabled_by_target_stream step=3 bytes=272 patches=1 seeded=0 posA=0.00600000005,-1.20004029e-06,0 quatA=0,0,-9.99964027e-05,0.999999995 vA=0,-7.20024109e-05,0 vB=0,0,0 wA=0,0,-0.011999568 normal_impulses=1.999928
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactNative_hard_normal_match" classname="PhysXContactNative_hard_normal_match" time="0.00352837" status="run">
+		<properties/>
+		<system-out>hard_parity=static_contact positions=4 velocities=4 steps=1 max_position=0 max_basis=0 max_linear=0 max_angular=0 max_impulse=0 tolerance=5e-05
+hard_parity=dynamic_masses positions=1 velocities=1 steps=1 max_position=1.26245949e-09 max_basis=0 max_linear=1.58945719e-07 max_angular=0 max_impulse=3.17891439e-07 tolerance=5e-05
+hard_parity=kinematic_offset_target positions=8 velocities=2 steps=1 max_position=3.22917908e-10 max_basis=6.2212744e-09 max_linear=3.650428e-08 max_angular=8.44161476e-08 max_impulse=7.30085601e-08 tolerance=5e-05
+hard_parity=restitution_first_substep positions=1 velocities=1 steps=1 max_position=2.02407439e-09 max_basis=0 max_linear=1.71661377e-07 max_angular=0 max_impulse=1.71661377e-07 tolerance=5e-05
+hard_parity=restitution_positions_and_velocities positions=4 velocities=4 steps=1 max_position=1.12851461e-09 max_basis=0 max_linear=2.16674804e-07 max_angular=0 max_impulse=2.16674804e-07 tolerance=5e-05
+hard_parity=restitution_scale_below_point8 positions=12 velocities=2 steps=1 max_po...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactNative_patch_match" classname="PhysXContactNative_patch_match" time="0.00349814" status="run">
+		<properties/>
+		<system-out>patch_parity=sticking_bias steps=1 max_position=1.00996409e-11 max_basis=0 max_linear=5.80168723e-09 max_angular=0 max_normal_impulse=0 max_tangent_impulse=1.36094654e-08 max_net_tangent_impulse=1.36094654e-08 tolerance=5e-05 anchor_tolerance=5e-05
+patch_parity=dynamic_disk steps=1 max_position=3.60102832e-09 max_basis=0 max_linear=1.0662403e-07 max_angular=0 max_normal_impulse=0 max_tangent_impulse=4.91512491e-08 max_net_tangent_impulse=4.91512491e-08 tolerance=5e-05 anchor_tolerance=5e-05
+patch_parity=disabled_friction steps=1 max_position=5.6633126e-09 max_basis=0 max_linear=0 max_angular=0 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+patch_parity=material_disable_strong steps=1 max_position=1.00996409e-11 max_basis=0 max_linear=5.80168723e-09 max_angular=0 max_normal_impulse=0 max_tangent_impulse=1.36094654e-08 max_net_tangent_impulse=1.36094654e-08 tolerance=5e-05 anchor_tolerance=5e-05
+patch_parity=stream_disable_strong steps=1 max_position=...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactNative_patch_history_match" classname="PhysXContactNative_patch_history_match" time="0.00325709" status="run">
+		<properties/>
+		<system-out>patch_history_step=1 migrated_vx=0 native_vx=0
+patch_history_step=2 migrated_vx=-0.00307078 native_vx=-0.0030708
+patch_history_step=3 migrated_vx=0 native_vx=0
+patch_history_step=4 migrated_vx=4.20026 native_vx=4.20026
+patch_history_step=5 migrated_vx=0 native_vx=0
+patch_history_step=6 migrated_vx=0 native_vx=0
+patch_history_step=7 migrated_vx=0.00355885 native_vx=0.00355885
+patch_history_step=8 migrated_vx=0 native_vx=0
+patch_history_step=9 migrated_vx=0 native_vx=0
+patch_parity=seeded_anchors_and_invalidation steps=9 max_position=5.62387428e-09 max_basis=8.48569084e-09 max_linear=9.2884737e-08 max_angular=1.72498948e-08 max_normal_impulse=5.11095837e-08 max_tangent_impulse=1.3597707e-08 max_net_tangent_impulse=2.65764912e-08 tolerance=5e-05 anchor_tolerance=5e-05
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactNative_patch_rollout" classname="PhysXContactNative_patch_rollout" time="0.00422338" status="run">
+		<properties/>
+		<system-out>patch_parity=plane_stream_aligned_body_states steps=48 max_position=6.98845202e-08 max_basis=1.40724782e-08 max_linear=3.33456071e-06 max_angular=3.16506292e-06 max_normal_impulse=4.1986888e-06 max_tangent_impulse=0.000105610652 max_net_tangent_impulse=3.32103359e-06 tolerance=5e-05 anchor_tolerance=0.0002
+patch_parity=plane_stream_independent_body_states steps=48 max_position=2.20393615e-07 max_basis=2.82380986e-07 max_linear=3.2991747e-06 max_angular=3.52049833e-06 max_normal_impulse=1.14455642e-05 max_tangent_impulse=0.000105550091 max_net_tangent_impulse=2.99448853e-06 tolerance=5e-05 anchor_tolerance=0.0002
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactNative_torsional_match" classname="PhysXContactNative_torsional_match" time="0.00261608" status="run">
+		<properties/>
+		<system-out>patch_parity=torsion_default_zero steps=1 max_position=0 max_basis=3.60113409e-09 max_linear=0 max_angular=0 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+patch_parity=torsion_minimum_saturation steps=1 max_position=0 max_basis=5.45856496e-09 max_linear=0 max_angular=8.58306883e-08 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+patch_parity=torsion_static_stick steps=1 max_position=0 max_basis=1.18843473e-11 max_linear=0 max_angular=2.98023231e-10 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+patch_parity=torsion_zero_response steps=1 max_position=0 max_basis=3.60113409e-09 max_linear=0 max_angular=0 max_normal_impulse=0 max_tangent_impulse=0 max_net_tangent_impulse=0 tolerance=5e-05 anchor_tolerance=5e-05
+patch_parity=torsion_unloaded steps=1 max_position=0 max_basis=3.60113409e-09 max_linear=0 max_angular=0 max_normal_impulse...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="PhysXContactNative_torsional_history_match" classname="PhysXContactNative_torsional_history_match" time="0.00335812" status="run">
+		<properties/>
+		<system-out>torsional_history_step=1 migrated_vx=0 native_vx=0 native_spin=0
+torsional_history_step=2 migrated_vx=-0.00307084 native_vx=-0.0030708 native_spin=0
+torsional_history_step=3 migrated_vx=0 native_vx=0 native_spin=3.84
+torsional_history_step=4 migrated_vx=0 native_vx=0 native_spin=0
+torsional_history_step=5 migrated_vx=-0.00307045 native_vx=-0.00307044 native_spin=0
+patch_parity=torsion_breaks_reused_anchors steps=5 max_position=4.09652957e-10 max_basis=5.45856496e-09 max_linear=6.32704247e-08 max_angular=8.58306883e-08 max_normal_impulse=5.13984086e-08 max_tangent_impulse=6.50575551e-08 max_net_tangent_impulse=3.689648e-08 tolerance=5e-05 anchor_tolerance=5e-05
+</system-out>
+	</testcase>
+</testsuite>

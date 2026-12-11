@@ -1,0 +1,5 @@
+physx/bin/linux.x86_64/release/libPhysXExtensions_static_64.a: OK
+physx/bin/linux.x86_64/release/libPhysX_static_64.a: OK
+physx/bin/linux.x86_64/release/libPhysXCommon_static_64.a: OK
+physx/bin/linux.x86_64/release/libPhysXPvdSDK_static_64.a: OK
+physx/bin/linux.x86_64/release/libPhysXFoundation_static_64.a: OK

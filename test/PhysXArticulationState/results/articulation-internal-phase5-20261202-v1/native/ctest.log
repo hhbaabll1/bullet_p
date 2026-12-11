@@ -1,0 +1,245 @@
+UpdateCTestConfiguration  from :/home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/DartConfiguration.tcl
+Test project /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 134
+      Start 134: PhysXArticulationStateNative_root
+
+134: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "root"
+134: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+134: Test timeout computed to be: 10000000
+134: max_pose_position=1.11242563e-07 max_pose_basis=4.43125588e-07 max_linear_velocity=5.46285591e-08 max_angular_velocity=4.62310777e-08 max_joint_coordinate=0 limit=2e-05
+ 1/23 Test #134: PhysXArticulationStateNative_root ...........................   Passed    0.00 sec
+test 135
+      Start 135: PhysXArticulationStateNative_fixed_links
+
+135: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "fixed_links"
+135: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+135: Test timeout computed to be: 10000000
+135: max_pose_position=1.07416369e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.08672279e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=0 limit=2e-05
+ 2/23 Test #135: PhysXArticulationStateNative_fixed_links ....................   Passed    0.00 sec
+test 136
+      Start 136: PhysXArticulationStateNative_fixed
+
+136: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "fixed"
+136: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+136: Test timeout computed to be: 10000000
+136: max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=9.10431501e-07 max_angular_velocity=0 max_joint_coordinate=9.53674313e-08 limit=2e-05
+ 3/23 Test #136: PhysXArticulationStateNative_fixed ..........................   Passed    0.00 sec
+test 137
+      Start 137: PhysXArticulationStateNative_floating
+
+137: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "floating"
+137: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+137: Test timeout computed to be: 10000000
+137: max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.32005719e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=9.53674313e-08 limit=2e-05
+ 4/23 Test #137: PhysXArticulationStateNative_floating .......................   Passed    0.00 sec
+test 138
+      Start 138: PhysXArticulationStateNative_fixed_state_write
+
+138: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "fixed_state_write"
+138: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+138: Test timeout computed to be: 10000000
+138: max_pose_position=1.15031673e-06 max_pose_basis=6.31085495e-07 max_linear_velocity=1.32005719e-06 max_angular_velocity=4.62310777e-08 max_joint_coordinate=9.53674313e-08 limit=2e-05
+ 5/23 Test #138: PhysXArticulationStateNative_fixed_state_write ..............   Passed    0.00 sec
+test 139
+      Start 139: PhysXArticulationTgsNative_response_fixed
+
+139: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "response_fixed"
+139: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+139: Test timeout computed to be: 10000000
+139: impulse_response_max=2.12523706e-08 cases=37 limit=2e-05
+ 6/23 Test #139: PhysXArticulationTgsNative_response_fixed ...................   Passed    0.00 sec
+test 140
+      Start 140: PhysXArticulationTgsNative_response_floating
+
+140: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "response_floating"
+140: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+140: Test timeout computed to be: 10000000
+140: impulse_response_max=8.97222906e-08 cases=37 limit=2e-05
+ 7/23 Test #140: PhysXArticulationTgsNative_response_floating ................   Passed    0.00 sec
+test 141
+      Start 141: PhysXArticulationTgsNative_tgs_fixed
+
+141: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "tgs_fixed"
+141: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+141: Test timeout computed to be: 10000000
+141: one_step max_pose_position=8.36863326e-07 max_pose_basis=5.02867746e-07 max_linear_velocity=3.07964214e-07 max_angular_velocity=0 max_joint_coordinate=7.28815039e-08 limit=2e-05
+141: independent_steps=180
+141: rollout max_pose_position=1.08926194e-06 max_pose_basis=5.02867746e-07 max_linear_velocity=1.16356978e-06 max_angular_velocity=0 max_joint_coordinate=1.04992037e-06 limit=0.0003
+ 8/23 Test #141: PhysXArticulationTgsNative_tgs_fixed ........................   Passed    0.01 sec
+test 142
+      Start 142: PhysXArticulationTgsNative_tgs_floating
+
+142: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "tgs_floating"
+142: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+142: Test timeout computed to be: 10000000
+142: one_step max_pose_position=9.56148949e-07 max_pose_basis=7.85344778e-07 max_linear_velocity=4.14553052e-07 max_angular_velocity=3.48994067e-07 max_joint_coordinate=9.45966694e-08 limit=2e-05
+142: independent_steps=180
+142: rollout max_pose_position=1.5471337e-05 max_pose_basis=1.02000236e-05 max_linear_velocity=1.18033711e-05 max_angular_velocity=3.14061882e-06 max_joint_coordinate=2.74714321e-06 limit=0.0003
+ 9/23 Test #142: PhysXArticulationTgsNative_tgs_floating .....................   Passed    0.02 sec
+test 143
+      Start 143: PhysXArticulationTgsNative_tgs_substeps
+
+143: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "tgs_substeps"
+143: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+143: Test timeout computed to be: 10000000
+143: one_step max_pose_position=1.03972201e-06 max_pose_basis=7.06697676e-07 max_linear_velocity=5.07616864e-07 max_angular_velocity=1.18961009e-07 max_joint_coordinate=2.26969275e-07 limit=2e-05
+143: independent_steps=180
+143: rollout max_pose_position=2.45425752e-05 max_pose_basis=1.77527632e-05 max_linear_velocity=2.12208402e-05 max_angular_velocity=3.73005681e-06 max_joint_coordinate=5.18164855e-06 limit=0.0003
+10/23 Test #143: PhysXArticulationTgsNative_tgs_substeps .....................   Passed    0.02 sec
+test 144
+      Start 144: PhysXArticulationTgsNative_tgs_rigid_tree
+
+144: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "tgs_rigid_tree"
+144: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+144: Test timeout computed to be: 10000000
+144: one_step max_pose_position=1.12142099e-06 max_pose_basis=9.90204137e-07 max_linear_velocity=6.96334417e-07 max_angular_velocity=3.00630034e-07 max_joint_coordinate=0 limit=2e-05
+144: independent_steps=180
+144: rollout max_pose_position=1.14272813e-05 max_pose_basis=7.62160588e-06 max_linear_velocity=8.99366417e-06 max_angular_velocity=1.74430131e-06 max_joint_coordinate=0 limit=0.0003
+11/23 Test #144: PhysXArticulationTgsNative_tgs_rigid_tree ...................   Passed    0.02 sec
+test 145
+      Start 145: PhysXArticulationRotationNative_angular_state_fixed
+
+145: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_state_fixed"
+145: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+145: Test timeout computed to be: 10000000
+145: max_pose_position=2.1870828e-06 max_pose_basis=9.23292235e-07 max_linear_velocity=5.78317722e-06 max_angular_velocity=2.82344312e-06 max_joint_coordinate=9.44121766e-07 limit=2e-05
+12/23 Test #145: PhysXArticulationRotationNative_angular_state_fixed .........   Passed    0.00 sec
+test 146
+      Start 146: PhysXArticulationRotationNative_angular_state_floating
+
+146: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_state_floating"
+146: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+146: Test timeout computed to be: 10000000
+146: max_pose_position=2.1870828e-06 max_pose_basis=9.23292235e-07 max_linear_velocity=5.70887737e-06 max_angular_velocity=2.85533076e-06 max_joint_coordinate=9.44121766e-07 limit=2e-05
+13/23 Test #146: PhysXArticulationRotationNative_angular_state_floating ......   Passed    0.00 sec
+test 147
+      Start 147: PhysXArticulationRotationNative_angular_response_fixed
+
+147: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_response_fixed"
+147: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+147: Test timeout computed to be: 10000000
+147: impulse_response_max=4.99834585e-07 cases=49 limit=2e-05
+14/23 Test #147: PhysXArticulationRotationNative_angular_response_fixed ......   Passed    0.00 sec
+test 148
+      Start 148: PhysXArticulationRotationNative_angular_response_floating
+
+148: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_response_floating"
+148: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+148: Test timeout computed to be: 10000000
+148: impulse_response_max=5.71825054e-07 cases=49 limit=2e-05
+15/23 Test #148: PhysXArticulationRotationNative_angular_response_floating ...   Passed    0.00 sec
+test 149
+      Start 149: PhysXArticulationRotationNative_angular_tgs_fixed
+
+149: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_tgs_fixed"
+149: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+149: Test timeout computed to be: 10000000
+149: one_step max_pose_position=1.89695955e-06 max_pose_basis=1.82595209e-06 max_linear_velocity=5.80785742e-06 max_angular_velocity=3.00437284e-06 max_joint_coordinate=1.66649031e-06 limit=2e-05
+149: independent_steps=180
+149: rollout max_pose_position=1.92771732e-05 max_pose_basis=2.45038461e-05 max_linear_velocity=6.25132851e-05 max_angular_velocity=8.06728684e-05 max_joint_coordinate=8.06383858e-05 limit=0.0003
+16/23 Test #149: PhysXArticulationRotationNative_angular_tgs_fixed ...........   Passed    0.02 sec
+test 150
+      Start 150: PhysXArticulationRotationNative_angular_tgs_floating
+
+150: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_tgs_floating"
+150: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+150: Test timeout computed to be: 10000000
+150: one_step max_pose_position=2.40557878e-06 max_pose_basis=1.78301614e-06 max_linear_velocity=9.40727633e-06 max_angular_velocity=4.03968339e-06 max_joint_coordinate=2.28083972e-06 limit=2e-05
+150: independent_steps=180
+150: rollout max_pose_position=1.39205848e-05 max_pose_basis=1.89025321e-05 max_linear_velocity=6.37970028e-05 max_angular_velocity=6.9374548e-05 max_joint_coordinate=6.90022039e-05 limit=0.0003
+17/23 Test #150: PhysXArticulationRotationNative_angular_tgs_floating ........   Passed    0.02 sec
+test 151
+      Start 151: PhysXArticulationRotationNative_angular_tgs_substeps
+
+151: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "angular_tgs_substeps"
+151: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+151: Test timeout computed to be: 10000000
+151: one_step max_pose_position=1.75180314e-06 max_pose_basis=3.19403488e-06 max_linear_velocity=6.4991314e-06 max_angular_velocity=3.82979758e-06 max_joint_coordinate=3.22316756e-06 limit=2e-05
+151: independent_steps=180
+151: rollout max_pose_position=2.34535648e-05 max_pose_basis=2.15606348e-05 max_linear_velocity=6.18684354e-05 max_angular_velocity=5.24418527e-05 max_joint_coordinate=6.02662026e-05 limit=0.0003
+18/23 Test #151: PhysXArticulationRotationNative_angular_tgs_substeps ........   Passed    0.03 sec
+test 152
+      Start 152: PhysXArticulationInternalNative_limits
+
+152: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "internal_limits"
+152: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+152: Test timeout computed to be: 10000000
+152: first_internal_step max_pose_position=2.86908306e-07 max_pose_basis=9.30920843e-07 max_linear_velocity=7.19948125e-06 max_angular_velocity=0 max_joint_coordinate=7.19948125e-06 limit=2e-05
+152: independent_internal_steps=90
+152: internal_rollout max_pose_position=2.86908306e-07 max_pose_basis=9.30920843e-07 max_linear_velocity=7.19948125e-06 max_angular_velocity=2.98023259e-08 max_joint_coordinate=7.19948125e-06 limit=0.0003
+19/23 Test #152: PhysXArticulationInternalNative_limits ......................   Passed    0.02 sec
+test 153
+      Start 153: PhysXArticulationInternalNative_drives
+
+153: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "internal_drives"
+153: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+153: Test timeout computed to be: 10000000
+153: first_internal_step max_pose_position=3.91412247e-07 max_pose_basis=2.00742995e-07 max_linear_velocity=7.54326949e-08 max_angular_velocity=3.28967452e-07 max_joint_coordinate=1.97382514e-07 limit=2e-05
+153: independent_internal_steps=90
+153: internal_rollout max_pose_position=2.72849682e-06 max_pose_basis=3.81757006e-06 max_linear_velocity=2.0539796e-06 max_angular_velocity=1.55986756e-05 max_joint_coordinate=1.63581728e-05 limit=0.0003
+20/23 Test #153: PhysXArticulationInternalNative_drives ......................   Passed    0.02 sec
+test 154
+      Start 154: PhysXArticulationInternalNative_envelope_substeps
+
+154: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "internal_envelope_substeps"
+154: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+154: Test timeout computed to be: 10000000
+154: first_internal_step max_pose_position=5.91018451e-07 max_pose_basis=4.00280388e-07 max_linear_velocity=1.19209287e-09 max_angular_velocity=7.86781311e-08 max_joint_coordinate=1.90734863e-08 limit=2e-05
+154: independent_internal_steps=90
+154: internal_rollout max_pose_position=2.89958655e-06 max_pose_basis=4.4865962e-06 max_linear_velocity=1.19209287e-09 max_angular_velocity=7.74963655e-07 max_joint_coordinate=4.48004404e-06 limit=0.0003
+21/23 Test #154: PhysXArticulationInternalNative_envelope_substeps ...........   Passed    0.02 sec
+test 155
+      Start 155: PhysXArticulationInternalNative_friction_full
+
+155: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "internal_friction_full"
+155: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+155: Test timeout computed to be: 10000000
+155: first_internal_step max_pose_position=3.16424325e-07 max_pose_basis=1.1920929e-07 max_linear_velocity=6.58987096e-08 max_angular_velocity=4.64865145e-08 max_joint_coordinate=6.58987096e-08 limit=2e-05
+155: independent_internal_steps=90
+155: internal_rollout max_pose_position=9.59930907e-07 max_pose_basis=4.26958959e-06 max_linear_velocity=1.34043267e-06 max_angular_velocity=1.30381828e-06 max_joint_coordinate=4.39905641e-06 limit=0.0003
+22/23 Test #155: PhysXArticulationInternalNative_friction_full ...............   Passed    0.02 sec
+test 156
+      Start 156: PhysXArticulationInternalNative_friction_substeps
+
+156: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState/Test_PhysXArticulationStateNative "internal_friction_substeps"
+156: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-internal-phase5-20261202-v1/native/test/PhysXArticulationState
+156: Test timeout computed to be: 10000000
+156: first_internal_step max_pose_position=6.66181293e-07 max_pose_basis=2.38429717e-07 max_linear_velocity=2.08932542e-08 max_angular_velocity=2.82646494e-07 max_joint_coordinate=3.47801929e-08 limit=2e-05
+156: independent_internal_steps=90
+156: internal_rollout max_pose_position=2.94602295e-06 max_pose_basis=3.29854912e-06 max_linear_velocity=2.80843911e-06 max_angular_velocity=5.82029843e-07 max_joint_coordinate=3.16805329e-06 limit=0.0003
+23/23 Test #156: PhysXArticulationInternalNative_friction_substeps ...........   Passed    0.02 sec
+
+The following tests passed:
+	PhysXArticulationStateNative_root
+	PhysXArticulationStateNative_fixed_links
+	PhysXArticulationStateNative_fixed
+	PhysXArticulationStateNative_floating
+	PhysXArticulationStateNative_fixed_state_write
+	PhysXArticulationTgsNative_response_fixed
+	PhysXArticulationTgsNative_response_floating
+	PhysXArticulationTgsNative_tgs_fixed
+	PhysXArticulationTgsNative_tgs_floating
+	PhysXArticulationTgsNative_tgs_substeps
+	PhysXArticulationTgsNative_tgs_rigid_tree
+	PhysXArticulationRotationNative_angular_state_fixed
+	PhysXArticulationRotationNative_angular_state_floating
+	PhysXArticulationRotationNative_angular_response_fixed
+	PhysXArticulationRotationNative_angular_response_floating
+	PhysXArticulationRotationNative_angular_tgs_fixed
+	PhysXArticulationRotationNative_angular_tgs_floating
+	PhysXArticulationRotationNative_angular_tgs_substeps
+	PhysXArticulationInternalNative_limits
+	PhysXArticulationInternalNative_drives
+	PhysXArticulationInternalNative_envelope_substeps
+	PhysXArticulationInternalNative_friction_full
+	PhysXArticulationInternalNative_friction_substeps
+
+100% tests passed out of 23
+
+Total Test time (real) =   0.29 sec

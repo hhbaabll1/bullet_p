@@ -1,0 +1,60 @@
+{
+  "episode": "RRC2020_phase2_level4_10161",
+  "goal": {
+    "difficulty": 4,
+    "goal": {
+      "orientation": [
+        -0.3559386807230554,
+        -0.6253019180273887,
+        -0.6859471218083966,
+        0.10854359934688203
+      ],
+      "position": [
+        0.08781652362534631,
+        0.025341379299537108,
+        0.0993048212373781
+      ]
+    }
+  },
+  "source_metrics": {
+    "baseline_reward": -65668.14502819868,
+    "cumulative_reward": -19904.492430545528,
+    "furthest_from_start": 0.12876805258330443,
+    "furthest_from_start_10": 0.11761593415025876,
+    "furthest_from_start_30": 0.11608213698366764,
+    "initial_distance_to_goal": 0.11107007290506944,
+    "max_height": 0.11186166107654572,
+    "max_height_10": 0.10584235191345215,
+    "max_height_30": 0.10416414588689804,
+    "min_distance_to_goal": 0.0005330597299726838,
+    "min_distance_to_goal_10": 0.0006750662257802026,
+    "min_distance_to_goal_30": 0.0011098443360364038
+  },
+  "robot_steps": 120000,
+  "camera_frames": 1338,
+  "robot_start_index": 21,
+  "camera_start_index": 15,
+  "timestamp_unit": "milliseconds",
+  "torque_semantics": "applied_action/torque is the real robot's post-control torque; closed-loop replay recomputes torque from desired action using simulated joint state",
+  "closed_loop_control": {
+    "pre_and_post_velocity_damping_torque_limit_Nm": 0.396,
+    "safety_velocity_damping_per_finger": [
+      0.09,
+      0.09,
+      0.05
+    ],
+    "source": "identified by recomputing applied_action/torque from logged desired action and observations"
+  },
+  "initial_cube_linear_and_angular_velocity": "not recorded; initialized to zero",
+  "initial_cube_position": [
+    0.006117441225796938,
+    -0.008105714805424213,
+    0.03205787017941475
+  ],
+  "initial_cube_quaternion_xyzw": [
+    0.9612522125244141,
+    0.27326932549476624,
+    0.02389303594827652,
+    0.02733350731432438
+  ]
+}

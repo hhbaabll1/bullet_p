@@ -1,0 +1,523 @@
+UpdateCTestConfiguration  from :/home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/DartConfiguration.tcl
+Test project /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 96
+      Start  96: OrdinaryJointNativeRollout_0_hard
+
+96: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "hard"
+96: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+96: Test timeout computed to be: 10000000
+96: native_parity type=0 mode=hard max_position=1.58452206e-07 max_velocity=5.23124994e-07 max_quaternion=5.68896438e-15 max_angular=5.42022293e-35 max_force=0.000491429226 max_torque=3.41060491e-12 total_impulse_error=4.09524355e-06
+ 1/60 Test  #96: OrdinaryJointNativeRollout_0_hard .............   Passed    0.02 sec
+test 98
+      Start  98: OrdinaryJointNativeRollout_0_soft
+
+98: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "soft"
+98: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+98: Test timeout computed to be: 10000000
+98: native_parity type=0 mode=soft max_position=9.31774543e-07 max_velocity=3.32917887e-07 max_quaternion=6.40448497e-09 max_angular=2.24408439e-08 max_force=4.24979783e-06 max_torque=6.15380883e-08 total_impulse_error=2.99166699e-07
+ 2/60 Test  #98: OrdinaryJointNativeRollout_0_soft .............   Passed    0.02 sec
+test 100
+      Start 100: OrdinaryJointNativeRollout_0_bounce
+
+100: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "bounce"
+100: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+100: Test timeout computed to be: 10000000
+100: frame=97 f=(0.520417,0.781937,0) oracle=(0,0,0) t=(0,0,2.60704e-17) oracle=(0,0,0)
+100: native_parity type=0 mode=bounce max_position=0.000572481396 max_velocity=0.00365207559 max_quaternion=0.000947731324 max_angular=0.010004155 max_force=0.939286729 max_torque=3.57627846e-06 total_impulse_error=0.00669693646
+ 3/60 Test #100: OrdinaryJointNativeRollout_0_bounce ...........   Passed    0.02 sec
+test 102
+      Start 102: OrdinaryJointNativeRollout_0_pair
+
+102: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "pair"
+102: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+102: Test timeout computed to be: 10000000
+102: native_parity type=0 mode=pair max_position=5.85353813e-08 max_velocity=1.55229767e-06 max_quaternion=3.20817638e-13 max_angular=2.16840434e-18 max_force=2.39813297e-13 max_torque=2.95822839e-30 total_impulse_error=2.02048423e-15
+ 4/60 Test #102: OrdinaryJointNativeRollout_0_pair .............   Passed    0.02 sec
+test 104
+      Start 104: OrdinaryJointNativeRollout_0_offset
+
+104: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "offset"
+104: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+104: Test timeout computed to be: 10000000
+104: frame=20 f=(-11.2546,8.10876,5.89396) oracle=(-10.9498,7.88911,5.73414) t=(1.05309,0.758673,0.967139) oracle=(1.02456,0.738166,0.940897)
+104: frame=21 f=(-43.3747,33.7446,24.7156) oracle=(-44.1303,34.3326,25.1457) t=(4.42939,3.05882,3.5971) oracle=(4.50655,3.11226,3.6596)
+104: frame=24 f=(-74.5709,70.2488,56.0732) oracle=(-72.1691,67.9884,54.2684) t=(8.28457,4.94946,4.81682) oracle=(8.01785,4.7899,4.6617)
+104: frame=27 f=(-66.1802,72.9909,67.5524) oracle=(-75.368,83.1185,76.9185) t=(5.36995,2.81399,2.22033) oracle=(6.11528,3.20656,2.52699)
+104: frame=29 f=(-31.7916,38.8931,40.143) oracle=(0,0,0) t=(1.11608,0.625851,0.277523) oracle=(0,0,0)
+104: frame=30 f=(-16.3615,21.1655,23.0332) oracle=(-69.1983,89.5961,97.4619) t=(0.0701878,0.126242,-0.0661482) oracle=(0.320654,0.531236,-0.260696)
+104: frame=33 f=(-27.8741,44.3871,55.1313) oracle=(0,0,0) t=(-3.16803,-0.621697,-1.1012) oracle=(0,0,0)
+104: frame=34 f=(0,0,0) oracle=(-30.4301,53.0326,68.261) t=(0,0,0) oracle=(-4.98692,-0.880633,-1.53895)
+104: native_parity type=0 mode=offset max_position=0.00953434606 max_velocity=0.293502724 max_quaternion=0.0438880382 max_angular=1.57159223 max_force=114.079402 max_torque=5.29275675 total_impulse_error=0.0880594952
+ 5/60 Test #104: OrdinaryJointNativeRollout_0_offset ...........***Failed    0.02 sec
+test 106
+      Start 106: OrdinaryJointNativeRollout_0_scaled
+
+106: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "scaled"
+106: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+106: Test timeout computed to be: 10000000
+106: native_parity type=0 mode=scaled max_position=1.58452206e-07 max_velocity=5.14335026e-07 max_quaternion=1.00934524e-14 max_angular=5.42101086e-19 max_force=0.00191521842 max_torque=0 total_impulse_error=1.59601535e-05
+ 6/60 Test #106: OrdinaryJointNativeRollout_0_scaled ...........   Passed    0.02 sec
+test 108
+      Start 108: OrdinaryJointNativeRollout_0_preprocess_off
+
+108: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "preprocess_off"
+108: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+108: Test timeout computed to be: 10000000
+108: native_parity type=0 mode=preprocess_off max_position=1.58452206e-07 max_velocity=5.23124994e-07 max_quaternion=5.68896438e-15 max_angular=5.42022293e-35 max_force=0.000491429226 max_torque=3.41060491e-12 total_impulse_error=4.09524355e-06
+ 7/60 Test #108: OrdinaryJointNativeRollout_0_preprocess_off ...   Passed    0.02 sec
+test 110
+      Start 110: OrdinaryJointNativeRollout_0_free
+
+110: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "free"
+110: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+110: Test timeout computed to be: 10000000
+110: native_parity type=0 mode=free max_position=1.49011611e-09 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+ 8/60 Test #110: OrdinaryJointNativeRollout_0_free .............   Passed    0.02 sec
+test 112
+      Start 112: OrdinaryJointNativeRollout_0_forces
+
+112: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "forces"
+112: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+112: Test timeout computed to be: 10000000
+112: native_parity type=0 mode=forces max_position=5.10002533e-07 max_velocity=2.62800681e-05 max_quaternion=2.3894952e-05 max_angular=7.29040791e-05 max_force=0.00912596126 max_torque=1.18090994e-07 total_impulse_error=2.73630827e-06
+ 9/60 Test #112: OrdinaryJointNativeRollout_0_forces ...........   Passed    0.02 sec
+test 114
+      Start 114: OrdinaryJointNativeRollout_0_damping
+
+114: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "damping"
+114: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+114: Test timeout computed to be: 10000000
+114: frame=49 f=(17.5089,-9.45499,0) oracle=(17.7328,-9.57591,0) t=(0,0,4.16334e-16) oracle=(0,0,0)
+114: frame=50 f=(18.2235,-8.72975,0) oracle=(17.7722,-8.5136,0) t=(0,0,-2.80422e-16) oracle=(0,0,0)
+114: frame=51 f=(18.1573,-7.63999,0) oracle=(19.0677,-8.02304,0) t=(0,0,-4.16334e-16) oracle=(0,0,0)
+114: frame=52 f=(19.5246,-7.12175,0) oracle=(17.7034,-6.45751,0) t=(0,0,2.88421e-16) oracle=(0,0,1.11759e-07)
+114: frame=53 f=(17.8863,-5.55627,0) oracle=(21.5335,-6.68918,0) t=(0,0,2.08167e-16) oracle=(0,0,0)
+114: frame=54 f=(22.1089,-5.70583,0) oracle=(14.8164,-3.82389,0) t=(0,0,2.08167e-16) oracle=(0,0,2.25766e-07)
+114: frame=55 f=(14.5094,-3.0002,0) oracle=(29.0385,-6.00415,0) t=(0,0,2.06892e-16) oracle=(0,0,-1.10465e-07)
+114: frame=56 f=(30.2747,-4.73591,0) oracle=(1.39582,-0.218387,0) t=(0,0,-2.12627e-16) oracle=(0,0,0)
+114: frame=57 f=(0,0,0) oracle=(49.1967,-5.25409,0) t=(0,0,0) oracle=(0,0,0)
+114: frame=58 f=(50.7731,-2.92743,0) oracle=(0,0,0) t=(0,0,1.04083e-16) oracle=(0,0,0)
+114: frame=60 f=(0.283251,0.011375,0) oracle=(62.7548,2.52455,0) t=(0,0,-4.91758e-19) oracle=(0,0,0)
+114: frame=61 f=(66.1793,5.91305,0) oracle=(0,0,0) t=(0,0,2.08167e-16) oracle=(0,0,0)
+114: native_parity type=0 mode=damping max_position=0.000783971602 max_velocity=0.188364176 max_quaternion=0.00459039659 max_angular=0.330708039 max_force=66.4428962 max_torque=1.78813923e-06 total_impulse_error=0.00421458672
+10/60 Test #114: OrdinaryJointNativeRollout_0_damping ..........***Failed    0.02 sec
+test 116
+      Start 116: OrdinaryJointNativeRollout_0_speed_cap
+
+116: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "speed_cap"
+116: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+116: Test timeout computed to be: 10000000
+116: native_parity type=0 mode=speed_cap max_position=2.15808524e-05 max_velocity=2.85674869e-05 max_quaternion=0.000461949889 max_angular=0.00192121342 max_force=0.0098887381 max_torque=2.51414644e-06 total_impulse_error=5.67918998e-05
+11/60 Test #116: OrdinaryJointNativeRollout_0_speed_cap ........   Passed    0.02 sec
+test 118
+      Start 118: OrdinaryJointNativeRollout_1_hard
+
+118: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "hard"
+118: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+118: Test timeout computed to be: 10000000
+118: native_parity type=1 mode=hard max_position=3.14935187e-09 max_velocity=1.61100974e-14 max_quaternion=7.1166162e-09 max_angular=2.00971808e-13 max_force=0.000238432431 max_torque=2.60510242e-05 total_impulse_error=1.94390469e-06
+12/60 Test #118: OrdinaryJointNativeRollout_1_hard .............   Passed    0.02 sec
+test 120
+      Start 120: OrdinaryJointNativeRollout_1_soft
+
+120: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "soft"
+120: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+120: Test timeout computed to be: 10000000
+120: native_parity type=1 mode=soft max_position=3.14935187e-09 max_velocity=1.61100974e-14 max_quaternion=7.1166162e-09 max_angular=2.00971808e-13 max_force=0.000238432431 max_torque=2.60510242e-05 total_impulse_error=1.94390469e-06
+13/60 Test #120: OrdinaryJointNativeRollout_1_soft .............   Passed    0.02 sec
+test 122
+      Start 122: OrdinaryJointNativeRollout_1_bounce
+
+122: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "bounce"
+122: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+122: Test timeout computed to be: 10000000
+122: native_parity type=1 mode=bounce max_position=2.34594557e-09 max_velocity=8.94069672e-08 max_quaternion=7.1166162e-09 max_angular=1.43049817e-07 max_force=0.000245185688 max_torque=1.84592347e-05 total_impulse_error=1.94028267e-06
+14/60 Test #122: OrdinaryJointNativeRollout_1_bounce ...........   Passed    0.02 sec
+test 124
+      Start 124: OrdinaryJointNativeRollout_1_pair
+
+124: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "pair"
+124: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+124: Test timeout computed to be: 10000000
+124: native_parity type=1 mode=pair max_position=2.96049009e-08 max_velocity=1.53378213e-07 max_quaternion=8.45009988e-08 max_angular=5.9747482e-08 max_force=6.9963926e-05 max_torque=7.11399096e-06 total_impulse_error=5.76349722e-07
+15/60 Test #124: OrdinaryJointNativeRollout_1_pair .............   Passed    0.02 sec
+test 126
+      Start 126: OrdinaryJointNativeRollout_1_offset
+
+126: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "offset"
+126: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+126: Test timeout computed to be: 10000000
+126: native_parity type=1 mode=offset max_position=1.60855099e-08 max_velocity=3.88656293e-09 max_quaternion=3.68207299e-08 max_angular=9.43912221e-09 max_force=0.000609908973 max_torque=5.56191526e-05 total_impulse_error=5.00770428e-06
+16/60 Test #126: OrdinaryJointNativeRollout_1_offset ...........   Passed    0.02 sec
+test 128
+      Start 128: OrdinaryJointNativeRollout_1_scaled
+
+128: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "scaled"
+128: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+128: Test timeout computed to be: 10000000
+128: native_parity type=1 mode=scaled max_position=1.06611786e-09 max_velocity=1.98602732e-15 max_quaternion=2.60998594e-08 max_angular=7.01205553e-13 max_force=0.000237543588 max_torque=4.99115604e-05 total_impulse_error=1.98658491e-06
+17/60 Test #128: OrdinaryJointNativeRollout_1_scaled ...........   Passed    0.02 sec
+test 130
+      Start 130: OrdinaryJointNativeRollout_1_preprocess_off
+
+130: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "preprocess_off"
+130: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+130: Test timeout computed to be: 10000000
+130: native_parity type=1 mode=preprocess_off max_position=2.12143953e-09 max_velocity=1.77635684e-15 max_quaternion=7.11721234e-09 max_angular=2.89098743e-09 max_force=0.000118179625 max_torque=2.68668053e-05 total_impulse_error=1.00938913e-06
+18/60 Test #130: OrdinaryJointNativeRollout_1_preprocess_off ...   Passed    0.02 sec
+test 132
+      Start 132: OrdinaryJointNativeRollout_1_free
+
+132: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "free"
+132: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+132: Test timeout computed to be: 10000000
+132: native_parity type=1 mode=free max_position=3.14935187e-09 max_velocity=1.61100974e-14 max_quaternion=7.1166162e-09 max_angular=2.00971808e-13 max_force=0.000238432431 max_torque=2.60510242e-05 total_impulse_error=1.94390469e-06
+19/60 Test #132: OrdinaryJointNativeRollout_1_free .............   Passed    0.02 sec
+test 134
+      Start 134: OrdinaryJointNativeRollout_1_forces
+
+134: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "forces"
+134: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+134: Test timeout computed to be: 10000000
+134: native_parity type=1 mode=forces max_position=2.14200971e-09 max_velocity=4.38912385e-10 max_quaternion=7.11661622e-09 max_angular=3.45431851e-10 max_force=0.000154609511 max_torque=2.20021944e-05 total_impulse_error=1.29951845e-06
+20/60 Test #134: OrdinaryJointNativeRollout_1_forces ...........   Passed    0.02 sec
+test 136
+      Start 136: OrdinaryJointNativeRollout_1_damping
+
+136: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "damping"
+136: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+136: Test timeout computed to be: 10000000
+136: native_parity type=1 mode=damping max_position=2.00532083e-09 max_velocity=8.02452075e-08 max_quaternion=2.60998427e-08 max_angular=3.87714143e-08 max_force=7.45380497e-05 max_torque=1.95385999e-05 total_impulse_error=7.44857053e-07
+21/60 Test #136: OrdinaryJointNativeRollout_1_damping ..........   Passed    0.02 sec
+test 138
+      Start 138: OrdinaryJointNativeRollout_1_speed_cap
+
+138: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "speed_cap"
+138: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+138: Test timeout computed to be: 10000000
+138: native_parity type=1 mode=speed_cap max_position=3.14935187e-09 max_velocity=1.61100974e-14 max_quaternion=7.11661621e-09 max_angular=5.29763474e-06 max_force=0.000238432431 max_torque=4.62630959e-05 total_impulse_error=1.94390469e-06
+22/60 Test #138: OrdinaryJointNativeRollout_1_speed_cap ........   Passed    0.02 sec
+test 140
+      Start 140: OrdinaryJointNativeRollout_2_hard
+
+140: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "hard"
+140: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+140: Test timeout computed to be: 10000000
+140: native_parity type=2 mode=hard max_position=1.31451046e-09 max_velocity=0 max_quaternion=1.16718589e-06 max_angular=4.2146844e-06 max_force=0 max_torque=1.99840144e-14 total_impulse_error=0
+23/60 Test #140: OrdinaryJointNativeRollout_2_hard .............   Passed    0.02 sec
+test 142
+      Start 142: OrdinaryJointNativeRollout_2_soft
+
+142: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "soft"
+142: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+142: Test timeout computed to be: 10000000
+142: native_parity type=2 mode=soft max_position=1.31451046e-09 max_velocity=0 max_quaternion=3.23415554e-05 max_angular=0.000105473118 max_force=0 max_torque=0.000254588505 total_impulse_error=0
+24/60 Test #142: OrdinaryJointNativeRollout_2_soft .............   Passed    0.02 sec
+test 144
+      Start 144: OrdinaryJointNativeRollout_2_bounce
+
+144: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "bounce"
+144: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+144: Test timeout computed to be: 10000000
+144: native_parity type=2 mode=bounce max_position=1.76877904e-09 max_velocity=0 max_quaternion=3.15098952e-06 max_angular=0.000365740248 max_force=3.05175781e-05 max_torque=0.000975015612 total_impulse_error=2.54313151e-07
+25/60 Test #144: OrdinaryJointNativeRollout_2_bounce ...........   Passed    0.03 sec
+test 146
+      Start 146: OrdinaryJointNativeRollout_2_pair
+
+146: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "pair"
+146: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+146: Test timeout computed to be: 10000000
+146: native_parity type=2 mode=pair max_position=3.00272218e-09 max_velocity=6.93184376e-08 max_quaternion=1.32115109e-07 max_angular=6.74728937e-07 max_force=1.66364223e-05 max_torque=2.32084121e-06 total_impulse_error=1.31862038e-07
+26/60 Test #146: OrdinaryJointNativeRollout_2_pair .............   Passed    0.02 sec
+test 148
+      Start 148: OrdinaryJointNativeRollout_2_offset
+
+148: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "offset"
+148: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+148: Test timeout computed to be: 10000000
+148: native_parity type=2 mode=offset max_position=1.03574913e-07 max_velocity=7.81888642e-09 max_quaternion=1.54468423e-06 max_angular=3.02652512e-07 max_force=5.81546463e-05 max_torque=2.30583667e-05 total_impulse_error=4.65154085e-07
+27/60 Test #148: OrdinaryJointNativeRollout_2_offset ...........   Passed    0.02 sec
+test 150
+      Start 150: OrdinaryJointNativeRollout_2_scaled
+
+150: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "scaled"
+150: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+150: Test timeout computed to be: 10000000
+150: native_parity type=2 mode=scaled max_position=1.09098455e-09 max_velocity=1.03397577e-24 max_quaternion=5.46608208e-07 max_angular=5.26835606e-08 max_force=0.000117962991 max_torque=4.71269278e-05 total_impulse_error=1.0009638e-06
+28/60 Test #150: OrdinaryJointNativeRollout_2_scaled ...........   Passed    0.02 sec
+test 152
+      Start 152: OrdinaryJointNativeRollout_2_preprocess_off
+
+152: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "preprocess_off"
+152: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+152: Test timeout computed to be: 10000000
+152: native_parity type=2 mode=preprocess_off max_position=1.31451046e-09 max_velocity=0 max_quaternion=1.16718589e-06 max_angular=4.2146844e-06 max_force=0 max_torque=1.99840144e-14 total_impulse_error=0
+29/60 Test #152: OrdinaryJointNativeRollout_2_preprocess_off ...   Passed    0.02 sec
+test 154
+      Start 154: OrdinaryJointNativeRollout_2_free
+
+154: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "free"
+154: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+154: Test timeout computed to be: 10000000
+154: native_parity type=2 mode=free max_position=1.31451046e-09 max_velocity=0 max_quaternion=7.33245663e-09 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+30/60 Test #154: OrdinaryJointNativeRollout_2_free .............   Passed    0.02 sec
+test 156
+      Start 156: OrdinaryJointNativeRollout_2_forces
+
+156: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "forces"
+156: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+156: Test timeout computed to be: 10000000
+156: native_parity type=2 mode=forces max_position=1.31451046e-09 max_velocity=0 max_quaternion=9.03048192e-07 max_angular=4.16473722e-06 max_force=3.42529695e-05 max_torque=1.17093811e-05 total_impulse_error=3.04322751e-07
+31/60 Test #156: OrdinaryJointNativeRollout_2_forces ...........   Passed    0.02 sec
+test 158
+      Start 158: OrdinaryJointNativeRollout_2_damping
+
+158: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "damping"
+158: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+158: Test timeout computed to be: 10000000
+158: native_parity type=2 mode=damping max_position=1.31451046e-09 max_velocity=0 max_quaternion=5.46608208e-07 max_angular=2.37076023e-07 max_force=4.77675657e-05 max_torque=2.87692839e-06 total_impulse_error=3.98063048e-07
+32/60 Test #158: OrdinaryJointNativeRollout_2_damping ..........   Passed    0.02 sec
+test 160
+      Start 160: OrdinaryJointNativeRollout_2_speed_cap
+
+160: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "speed_cap"
+160: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+160: Test timeout computed to be: 10000000
+160: native_parity type=2 mode=speed_cap max_position=1.31451046e-09 max_velocity=0 max_quaternion=5.61509361e-07 max_angular=1.68587371e-06 max_force=0 max_torque=1.52587889e-05 total_impulse_error=0
+33/60 Test #160: OrdinaryJointNativeRollout_2_speed_cap ........   Passed    0.02 sec
+test 162
+      Start 162: OrdinaryJointNativeRollout_3_hard
+
+162: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "hard"
+162: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+162: Test timeout computed to be: 10000000
+162: native_parity type=3 mode=hard max_position=3.48304182e-08 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+34/60 Test #162: OrdinaryJointNativeRollout_3_hard .............   Passed    0.02 sec
+test 164
+      Start 164: OrdinaryJointNativeRollout_3_soft
+
+164: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "soft"
+164: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+164: Test timeout computed to be: 10000000
+164: native_parity type=3 mode=soft max_position=5.55821733e-07 max_velocity=7.36489289e-07 max_quaternion=0 max_angular=0 max_force=9.01535021e-06 max_torque=4.31154727e-08 total_impulse_error=1.37456883e-06
+35/60 Test #164: OrdinaryJointNativeRollout_3_soft .............   Passed    0.02 sec
+test 166
+      Start 166: OrdinaryJointNativeRollout_3_bounce
+
+166: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "bounce"
+166: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+166: Test timeout computed to be: 10000000
+166: native_parity type=3 mode=bounce max_position=2.71978449e-07 max_velocity=9.02911457e-05 max_quaternion=0 max_angular=0 max_force=0.0216708286 max_torque=3.05919932e-06 total_impulse_error=8.46657573e-07
+36/60 Test #166: OrdinaryJointNativeRollout_3_bounce ...........   Passed    0.02 sec
+test 168
+      Start 168: OrdinaryJointNativeRollout_3_pair
+
+168: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "pair"
+168: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+168: Test timeout computed to be: 10000000
+168: native_parity type=3 mode=pair max_position=6.61858934e-06 max_velocity=2.32198903e-05 max_quaternion=2.83375914e-05 max_angular=0.000126546682 max_force=0.000200166178 max_torque=5.96075929e-05 total_impulse_error=4.64601614e-05
+37/60 Test #168: OrdinaryJointNativeRollout_3_pair .............   Passed    0.02 sec
+test 170
+      Start 170: OrdinaryJointNativeRollout_3_offset
+
+170: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "offset"
+170: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+170: Test timeout computed to be: 10000000
+170: native_parity type=3 mode=offset max_position=2.75709469e-08 max_velocity=1.1392917e-08 max_quaternion=9.41955395e-08 max_angular=2.18340417e-08 max_force=0.000413723295 max_torque=0.00028001387 total_impulse_error=3.36308527e-06
+38/60 Test #170: OrdinaryJointNativeRollout_3_offset ...........   Passed    0.02 sec
+test 172
+      Start 172: OrdinaryJointNativeRollout_3_scaled
+
+172: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "scaled"
+172: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+172: Test timeout computed to be: 10000000
+172: native_parity type=3 mode=scaled max_position=3.47918033e-08 max_velocity=1.33066965e-06 max_quaternion=0 max_angular=0 max_force=6.3974414e-05 max_torque=3.83846508e-05 total_impulse_error=5.49877615e-07
+39/60 Test #172: OrdinaryJointNativeRollout_3_scaled ...........   Passed    0.02 sec
+test 174
+      Start 174: OrdinaryJointNativeRollout_3_preprocess_off
+
+174: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "preprocess_off"
+174: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+174: Test timeout computed to be: 10000000
+174: native_parity type=3 mode=preprocess_off max_position=3.48304182e-08 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+40/60 Test #174: OrdinaryJointNativeRollout_3_preprocess_off ...   Passed    0.02 sec
+test 176
+      Start 176: OrdinaryJointNativeRollout_3_free
+
+176: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "free"
+176: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+176: Test timeout computed to be: 10000000
+176: native_parity type=3 mode=free max_position=1.22550799e-08 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+41/60 Test #176: OrdinaryJointNativeRollout_3_free .............   Passed    0.02 sec
+test 178
+      Start 178: OrdinaryJointNativeRollout_3_forces
+
+178: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "forces"
+178: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+178: Test timeout computed to be: 10000000
+178: native_parity type=3 mode=forces max_position=3.48304182e-08 max_velocity=0 max_quaternion=4.49060584e-13 max_angular=1.21191502e-10 max_force=0.000246233687 max_torque=1.28125655e-05 total_impulse_error=1.946076e-06
+42/60 Test #178: OrdinaryJointNativeRollout_3_forces ...........   Passed    0.02 sec
+test 180
+      Start 180: OrdinaryJointNativeRollout_3_damping
+
+180: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "damping"
+180: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+180: Test timeout computed to be: 10000000
+180: native_parity type=3 mode=damping max_position=3.48304182e-08 max_velocity=0 max_quaternion=1.0195722e-10 max_angular=2.44697274e-08 max_force=0.000109396047 max_torque=3.52161487e-05 total_impulse_error=9.11633728e-07
+43/60 Test #180: OrdinaryJointNativeRollout_3_damping ..........   Passed    0.03 sec
+test 182
+      Start 182: OrdinaryJointNativeRollout_3_speed_cap
+
+182: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "speed_cap"
+182: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+182: Test timeout computed to be: 10000000
+182: native_parity type=3 mode=speed_cap max_position=3.48304182e-08 max_velocity=0 max_quaternion=2.94618641e-09 max_angular=5.1774332e-06 max_force=0 max_torque=1.52587891e-05 total_impulse_error=0
+44/60 Test #182: OrdinaryJointNativeRollout_3_speed_cap ........   Passed    0.02 sec
+test 184
+      Start 184: OrdinaryJointNativeRollout_4_hard
+
+184: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "4" "hard"
+184: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+184: Test timeout computed to be: 10000000
+184: native_parity type=4 mode=hard max_position=1.31451046e-09 max_velocity=0 max_quaternion=2.3214844e-06 max_angular=4.48344927e-06 max_force=0 max_torque=0 total_impulse_error=0
+45/60 Test #184: OrdinaryJointNativeRollout_4_hard .............   Passed    0.02 sec
+test 186
+      Start 186: OrdinaryJointNativeRollout_4_soft
+
+186: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "4" "soft"
+186: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+186: Test timeout computed to be: 10000000
+186: native_parity type=4 mode=soft max_position=1.31451046e-09 max_velocity=0 max_quaternion=4.57077119e-06 max_angular=3.00534229e-05 max_force=0 max_torque=5.2093773e-05 total_impulse_error=0
+46/60 Test #186: OrdinaryJointNativeRollout_4_soft .............   Passed    0.02 sec
+test 188
+      Start 188: OrdinaryJointNativeRollout_4_bounce
+
+188: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "4" "bounce"
+188: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+188: Test timeout computed to be: 10000000
+188: native_parity type=4 mode=bounce max_position=1.76877904e-09 max_velocity=0 max_quaternion=1.81584538e-06 max_angular=8.81852416e-05 max_force=3.05175781e-05 max_torque=0.000474558032 total_impulse_error=2.54313151e-07
+47/60 Test #188: OrdinaryJointNativeRollout_4_bounce ...........   Passed    0.02 sec
+test 190
+      Start 190: OrdinaryJointNativeRollout_4_pair
+
+190: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "4" "pair"
+190: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+190: Test timeout computed to be: 10000000
+190: native_parity type=4 mode=pair max_position=3.28140742e-09 max_velocity=7.46378214e-08 max_quaternion=1.18070109e-06 max_angular=2.86932007e-06 max_force=1.66364223e-05 max_torque=9.56382402e-06 total_impulse_error=1.4745046e-07
+48/60 Test #190: OrdinaryJointNativeRollout_4_pair .............   Passed    0.02 sec
+test 192
+      Start 192: OrdinaryJointNativeRollout_4_offset
+
+192: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "4" "offset"
+192: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+192: Test timeout computed to be: 10000000
+192: native_parity type=4 mode=offset max_position=8.07610827e-06 max_velocity=9.05766586e-05 max_quaternion=0.000124333237 max_angular=0.000937032274 max_force=0.00365933284 max_torque=0.000935962395 total_impulse_error=0.000180163543
+49/60 Test #192: OrdinaryJointNativeRollout_4_offset ...........   Passed    0.02 sec
+test 194
+      Start 194: OrdinaryJointNativeRollout_4_scaled
+
+194: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "4" "scaled"
+194: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+194: Test timeout computed to be: 10000000
+194: native_parity type=4 mode=scaled max_position=1.09098455e-09 max_velocity=1.03397577e-24 max_quaternion=2.62297112e-06 max_angular=4.30207327e-06 max_force=0.000117962991 max_torque=0.000174141665 total_impulse_error=1.0009638e-06
+50/60 Test #194: OrdinaryJointNativeRollout_4_scaled ...........   Passed    0.02 sec
+test 196
+      Start 196: OrdinaryJointNativeRollout_4_preprocess_off
+
+196: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "4" "preprocess_off"
+196: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+196: Test timeout computed to be: 10000000
+196: native_parity type=4 mode=preprocess_off max_position=1.31451046e-09 max_velocity=0 max_quaternion=2.3214844e-06 max_angular=4.48344927e-06 max_force=0 max_torque=0 total_impulse_error=0
+51/60 Test #196: OrdinaryJointNativeRollout_4_preprocess_off ...   Passed    0.02 sec
+test 198
+      Start 198: OrdinaryJointNativeRollout_4_free
+
+198: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "4" "free"
+198: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+198: Test timeout computed to be: 10000000
+198: native_parity type=4 mode=free max_position=1.31451046e-09 max_velocity=0 max_quaternion=4.30840722e-09 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+52/60 Test #198: OrdinaryJointNativeRollout_4_free .............   Passed    0.02 sec
+test 200
+      Start 200: OrdinaryJointNativeRollout_4_forces
+
+200: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "4" "forces"
+200: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+200: Test timeout computed to be: 10000000
+200: native_parity type=4 mode=forces max_position=1.31451046e-09 max_velocity=0 max_quaternion=1.88233128e-05 max_angular=0.00914578814 max_force=3.42529695e-05 max_torque=0.0682713143 total_impulse_error=3.04322751e-07
+53/60 Test #200: OrdinaryJointNativeRollout_4_forces ...........   Passed    0.02 sec
+test 202
+      Start 202: OrdinaryJointNativeRollout_4_damping
+
+202: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "4" "damping"
+202: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+202: Test timeout computed to be: 10000000
+202: native_parity type=4 mode=damping max_position=1.31451046e-09 max_velocity=0 max_quaternion=2.39888925e-05 max_angular=9.12166321e-05 max_force=4.77675657e-05 max_torque=1.13819212e-05 total_impulse_error=3.98063048e-07
+54/60 Test #202: OrdinaryJointNativeRollout_4_damping ..........   Passed    0.02 sec
+test 204
+      Start 204: OrdinaryJointNativeRollout_4_speed_cap
+
+204: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "4" "speed_cap"
+204: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+204: Test timeout computed to be: 10000000
+204: native_parity type=4 mode=speed_cap max_position=1.31451046e-09 max_velocity=0 max_quaternion=0.000389806971 max_angular=0.025257294 max_force=0 max_torque=0.0996684862 total_impulse_error=0
+55/60 Test #204: OrdinaryJointNativeRollout_4_speed_cap ........   Passed    0.02 sec
+test 206
+      Start 206: OrdinaryJointNativeRollout_2_locked
+
+206: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "locked"
+206: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+206: Test timeout computed to be: 10000000
+206: native_parity type=2 mode=locked max_position=1.31451046e-09 max_velocity=0 max_quaternion=7.1166162e-09 max_angular=2.00971808e-13 max_force=0 max_torque=2.48526194e-05 total_impulse_error=0
+56/60 Test #206: OrdinaryJointNativeRollout_2_locked ...........   Passed    0.02 sec
+test 208
+      Start 208: OrdinaryJointNativeRollout_3_locked
+
+208: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "locked"
+208: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+208: Test timeout computed to be: 10000000
+208: native_parity type=3 mode=locked max_position=1.31423698e-08 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+57/60 Test #208: OrdinaryJointNativeRollout_3_locked ...........   Passed    0.02 sec
+test 210
+      Start 210: OrdinaryJointNativeRollout_2_drive
+
+210: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "drive"
+210: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+210: Test timeout computed to be: 10000000
+210: native_parity type=2 mode=drive max_position=1.31451046e-09 max_velocity=0 max_quaternion=1.65322359e-07 max_angular=2.10603078e-06 max_force=0 max_torque=0 total_impulse_error=0
+58/60 Test #210: OrdinaryJointNativeRollout_2_drive ............   Passed    0.02 sec
+test 212
+      Start 212: OrdinaryJointNativeRollout_2_freespin
+
+212: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "freespin"
+212: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+212: Test timeout computed to be: 10000000
+212: native_parity type=2 mode=freespin max_position=1.31451046e-09 max_velocity=0 max_quaternion=3.1928486e-05 max_angular=0.000148296356 max_force=0 max_torque=0 total_impulse_error=0
+59/60 Test #212: OrdinaryJointNativeRollout_2_freespin .........   Passed    0.02 sec
+test 214
+      Start 214: OrdinaryJointNativeRollout_2_impulse
+
+214: Test command: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "impulse"
+214: Working Directory: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+214: Test timeout computed to be: 10000000
+214: native_parity type=2 mode=impulse max_position=1.31451046e-09 max_velocity=0 max_quaternion=1.85963617e-07 max_angular=2.38418579e-07 max_force=0 max_torque=0 total_impulse_error=0
+60/60 Test #214: OrdinaryJointNativeRollout_2_impulse ..........   Passed    0.02 sec
+
+97% tests passed, 2 tests failed out of 60
+
+Label Time Summary:
+strict-rollout-parity    =   1.26 sec*proc (60 tests)
+
+Total Test time (real) =   1.29 sec
+
+The following tests FAILED:
+	104 - OrdinaryJointNativeRollout_0_offset (Failed)      strict-rollout-parity
+	114 - OrdinaryJointNativeRollout_0_damping (Failed)     strict-rollout-parity
+Errors while running CTest
+Output from these tests are in: /home/ai/wangky/physics/bullet_p/build/spherical-tgs-20261118-v1/double/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.

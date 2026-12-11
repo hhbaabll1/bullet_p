@@ -1,0 +1,728 @@
+{
+  "source_commit": "7845321d31fa3619917ebe127ab5e08e73de0bdb",
+  "suites": {
+    "double_regression": {
+      "total": 98,
+      "passed": 98,
+      "failed": [],
+      "evidence": "double-regression.xml"
+    },
+    "float_no_sdk": {
+      "total": 95,
+      "passed": 95,
+      "failed": [],
+      "evidence": "float.xml"
+    },
+    "sanitizers": {
+      "total": 17,
+      "passed": 17,
+      "failed": [],
+      "evidence": "sanitize.xml"
+    },
+    "operator": {
+      "total": 89,
+      "passed": 85,
+      "failed": [
+        "OrdinaryJointNativeOperator_6_hard",
+        "OrdinaryJointNativeOperator_6_negative",
+        "OrdinaryJointNativeOperator_6_wrap",
+        "OrdinaryJointNativeOperator_6_d6_reference"
+      ],
+      "evidence": "operator.xml"
+    },
+    "strict_rollout": {
+      "total": 89,
+      "passed": 87,
+      "failed": [
+        "OrdinaryJointNativeRollout_0_offset",
+        "OrdinaryJointNativeRollout_0_damping"
+      ],
+      "evidence": "strict-rollout.xml"
+    },
+    "d6_operator": {
+      "total": 21,
+      "passed": 21,
+      "failed": [],
+      "evidence": "operator.xml"
+    },
+    "d6_rollout": {
+      "total": 21,
+      "passed": 21,
+      "failed": [],
+      "evidence": "strict-rollout.xml"
+    },
+    "gear_operator": {
+      "total": 4,
+      "passed": 0,
+      "failed": [
+        "OrdinaryJointNativeOperator_6_hard",
+        "OrdinaryJointNativeOperator_6_negative",
+        "OrdinaryJointNativeOperator_6_wrap",
+        "OrdinaryJointNativeOperator_6_d6_reference"
+      ],
+      "evidence": "operator.xml"
+    },
+    "gear_rollout": {
+      "total": 4,
+      "passed": 4,
+      "failed": [],
+      "evidence": "strict-rollout.xml"
+    },
+    "rack_operator": {
+      "total": 4,
+      "passed": 4,
+      "failed": [],
+      "evidence": "operator.xml"
+    },
+    "rack_rollout": {
+      "total": 4,
+      "passed": 4,
+      "failed": [],
+      "evidence": "strict-rollout.xml"
+    }
+  },
+  "new_operator_metrics": [
+    {
+      "kind": 5,
+      "mode": "locked",
+      "max_position": 6.12920138e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 9.02683071e-08,
+      "max_angular": 6.1563474e-13,
+      "max_force": 0.0,
+      "max_torque": 6.50227982e-05,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "linear",
+      "max_position": 1.34894646e-08,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.13592826e-07,
+      "max_angular": 0.0,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "radial",
+      "max_position": 9.45977373e-09,
+      "max_velocity": 8.92214771e-07,
+      "max_quaternion": 1.13592826e-07,
+      "max_angular": 0.0,
+      "max_force": 0.000242696735,
+      "max_torque": 1.21348373e-05,
+      "total_impulse_error": 2.02247257e-06
+    },
+    {
+      "kind": 5,
+      "mode": "cone",
+      "max_position": 0.0,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.13031588e-07,
+      "max_angular": 3.29734098e-06,
+      "max_force": 0.0,
+      "max_torque": 2.70752447e-14,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "pyramid",
+      "max_position": 0.0,
+      "max_velocity": 0.0,
+      "max_quaternion": 3.63939236e-08,
+      "max_angular": 9.21983175e-07,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "cone_pyramid",
+      "max_position": 0.0,
+      "max_velocity": 0.0,
+      "max_quaternion": 9.8013148e-08,
+      "max_angular": 3.6982894e-06,
+      "max_force": 0.0,
+      "max_torque": 1.72590903e-05,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "single_locked",
+      "max_position": 0.0,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.17748685e-07,
+      "max_angular": 1.1595727e-05,
+      "max_force": 0.0,
+      "max_torque": 2.89215595e-05,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "dual",
+      "max_position": 0.0,
+      "max_velocity": 0.0,
+      "max_quaternion": 5.63316426e-08,
+      "max_angular": 1.85081335e-06,
+      "max_force": 0.0,
+      "max_torque": 5.82340846e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "soft",
+      "max_position": 2.09368351e-08,
+      "max_velocity": 3.02379318e-08,
+      "max_quaternion": 1.13592826e-07,
+      "max_angular": 0.0,
+      "max_force": 1.39880503e-07,
+      "max_torque": 2.64073465e-08,
+      "total_impulse_error": 1.24233354e-08
+    },
+    {
+      "kind": 5,
+      "mode": "twist",
+      "max_position": 0.0,
+      "max_velocity": 0.0,
+      "max_quaternion": 7.96066226e-07,
+      "max_angular": 6.65693534e-07,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "linear_drive",
+      "max_position": 2.24978322e-08,
+      "max_velocity": 3.17441161e-08,
+      "max_quaternion": 1.13592826e-07,
+      "max_angular": 0.0,
+      "max_force": 2.16751165e-07,
+      "max_torque": 4.63419845e-08,
+      "total_impulse_error": 4.805366e-08
+    },
+    {
+      "kind": 5,
+      "mode": "accel_drive",
+      "max_position": 4.45411831e-08,
+      "max_velocity": 4.07697546e-08,
+      "max_quaternion": 1.13592826e-07,
+      "max_angular": 0.0,
+      "max_force": 1.99340538e-07,
+      "max_torque": 2.74869213e-08,
+      "total_impulse_error": 2.15196445e-08
+    },
+    {
+      "kind": 5,
+      "mode": "drive_impulse",
+      "max_position": 2.77168254e-08,
+      "max_velocity": 3.46635476e-08,
+      "max_quaternion": 1.13592826e-07,
+      "max_angular": 0.0,
+      "max_force": 2.58640919e-07,
+      "max_torque": 7.36860607e-08,
+      "total_impulse_error": 4.83167803e-08
+    },
+    {
+      "kind": 5,
+      "mode": "swing_twist",
+      "max_position": 0.0,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.09461351e-07,
+      "max_angular": 1.32901703e-06,
+      "max_force": 0.0,
+      "max_torque": 1.51676409e-07,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "legacy_swing",
+      "max_position": 0.0,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.11371263e-07,
+      "max_angular": 1.20448539e-06,
+      "max_force": 0.0,
+      "max_torque": 1.83806966e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "slerp",
+      "max_position": 0.0,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.0837227e-07,
+      "max_angular": 1.5106696e-06,
+      "max_force": 0.0,
+      "max_torque": 2.06119054e-07,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "improved_slerp",
+      "max_position": 0.0,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.1018052e-07,
+      "max_angular": 1.59411293e-06,
+      "max_force": 0.0,
+      "max_torque": 2.49136404e-07,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "offset",
+      "max_position": 2.99541119e-08,
+      "max_velocity": 2.16669909e-09,
+      "max_quaternion": 7.93958424e-08,
+      "max_angular": 1.25128184e-09,
+      "max_force": 0.000388971919,
+      "max_torque": 8.87700666e-05,
+      "total_impulse_error": 3.34369283e-06
+    },
+    {
+      "kind": 5,
+      "mode": "pair",
+      "max_position": 6.71584214e-09,
+      "max_velocity": 3.73802392e-07,
+      "max_quaternion": 1.81621378e-07,
+      "max_angular": 3.86794945e-06,
+      "max_force": 8.97125668e-05,
+      "max_torque": 2.96346454e-05,
+      "total_impulse_error": 6.95818791e-07
+    },
+    {
+      "kind": 5,
+      "mode": "free",
+      "max_position": 0.0,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.13592826e-07,
+      "max_angular": 0.0,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "extended",
+      "max_position": 0.0,
+      "max_velocity": 0.0,
+      "max_quaternion": 7.96066226e-07,
+      "max_angular": 6.65693534e-07,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 6,
+      "mode": "hard",
+      "max_position": 7.81325634e-10,
+      "max_velocity": 0.0,
+      "max_quaternion": 9.91162884e-06,
+      "max_angular": 1.50387104e-06,
+      "max_force": 0.0,
+      "max_torque": 6.29587077e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 6,
+      "mode": "negative",
+      "max_position": 7.81325634e-10,
+      "max_velocity": 0.0,
+      "max_quaternion": 9.91162884e-06,
+      "max_angular": 1.50387104e-06,
+      "max_force": 0.0,
+      "max_torque": 6.29587077e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 6,
+      "mode": "wrap",
+      "max_position": 7.81325634e-10,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.7232777e-05,
+      "max_angular": 1.92202055e-05,
+      "max_force": 0.0,
+      "max_torque": 8.21945729e-05,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 6,
+      "mode": "d6_reference",
+      "max_position": 7.81325634e-10,
+      "max_velocity": 0.0,
+      "max_quaternion": 9.91162884e-06,
+      "max_angular": 1.50387104e-06,
+      "max_force": 0.0,
+      "max_torque": 6.29587077e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 7,
+      "mode": "hard",
+      "max_position": 7.11281616e-07,
+      "max_velocity": 1.23285124e-07,
+      "max_quaternion": 1.51229968e-06,
+      "max_angular": 8.51839248e-07,
+      "max_force": 0.0,
+      "max_torque": 3.18383211e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 7,
+      "mode": "wrap",
+      "max_position": 7.9789658e-07,
+      "max_velocity": 2.15708174e-06,
+      "max_quaternion": 1.62404094e-06,
+      "max_angular": 1.47630343e-05,
+      "max_force": 0.0,
+      "max_torque": 5.53243139e-05,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 7,
+      "mode": "d6_reference",
+      "max_position": 7.11281616e-07,
+      "max_velocity": 1.23285124e-07,
+      "max_quaternion": 1.51229968e-06,
+      "max_angular": 8.51839248e-07,
+      "max_force": 0.0,
+      "max_torque": 3.18383211e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 7,
+      "mode": "opposite_side",
+      "max_position": 7.07039396e-07,
+      "max_velocity": 1.17121234e-07,
+      "max_quaternion": 1.51403678e-06,
+      "max_angular": 8.75494199e-07,
+      "max_force": 0.0,
+      "max_torque": 3.06126732e-06,
+      "total_impulse_error": 0.0
+    }
+  ],
+  "new_rollout_metrics": [
+    {
+      "kind": 5,
+      "mode": "locked",
+      "max_position": 6.18127924e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 9.09812351e-08,
+      "max_angular": 6.1563474e-13,
+      "max_force": 0.0,
+      "max_torque": 6.50227982e-05,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "linear",
+      "max_position": 1.36351164e-08,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.13720989e-07,
+      "max_angular": 0.0,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "radial",
+      "max_position": 3.2227145e-08,
+      "max_velocity": 8.94211778e-07,
+      "max_quaternion": 1.13720989e-07,
+      "max_angular": 0.0,
+      "max_force": 0.000242696736,
+      "max_torque": 1.21348373e-05,
+      "total_impulse_error": 2.0224728e-06
+    },
+    {
+      "kind": 5,
+      "mode": "cone",
+      "max_position": 4.86574825e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.7021215e-06,
+      "max_angular": 3.4275717e-06,
+      "max_force": 0.0,
+      "max_torque": 8.77084295e-15,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "pyramid",
+      "max_position": 4.86574825e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 4.15786066e-08,
+      "max_angular": 9.21983174e-07,
+      "max_force": 0.0,
+      "max_torque": 4.44804808e-15,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "cone_pyramid",
+      "max_position": 4.86574825e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 2.01809399e-06,
+      "max_angular": 3.71074976e-06,
+      "max_force": 0.0,
+      "max_torque": 1.72590903e-05,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "single_locked",
+      "max_position": 4.86574825e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 5.91814016e-06,
+      "max_angular": 1.1595727e-05,
+      "max_force": 0.0,
+      "max_torque": 2.89215595e-05,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "dual",
+      "max_position": 4.86574825e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 7.81573956e-08,
+      "max_angular": 1.85081335e-06,
+      "max_force": 0.0,
+      "max_torque": 5.82340847e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "soft",
+      "max_position": 2.62667252e-07,
+      "max_velocity": 8.46652298e-08,
+      "max_quaternion": 1.13720989e-07,
+      "max_angular": 0.0,
+      "max_force": 1.76846544e-06,
+      "max_torque": 4.05052698e-07,
+      "total_impulse_error": 2.4776708e-07
+    },
+    {
+      "kind": 5,
+      "mode": "twist",
+      "max_position": 4.86574825e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 8.27174907e-07,
+      "max_angular": 6.65693534e-07,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "linear_drive",
+      "max_position": 1.48519633e-07,
+      "max_velocity": 1.82585827e-07,
+      "max_quaternion": 1.13720989e-07,
+      "max_angular": 0.0,
+      "max_force": 1.41037076e-06,
+      "max_torque": 2.10402611e-07,
+      "total_impulse_error": 4.814407e-07
+    },
+    {
+      "kind": 5,
+      "mode": "accel_drive",
+      "max_position": 7.34972138e-08,
+      "max_velocity": 1.20269943e-07,
+      "max_quaternion": 1.13720989e-07,
+      "max_angular": 0.0,
+      "max_force": 1.50864723e-06,
+      "max_torque": 1.40252649e-07,
+      "total_impulse_error": 6.75678797e-07
+    },
+    {
+      "kind": 5,
+      "mode": "drive_impulse",
+      "max_position": 1.36968088e-07,
+      "max_velocity": 1.56089873e-07,
+      "max_quaternion": 1.13720989e-07,
+      "max_angular": 0.0,
+      "max_force": 1.26257857e-06,
+      "max_torque": 2.80563295e-07,
+      "total_impulse_error": 3.06408453e-07
+    },
+    {
+      "kind": 5,
+      "mode": "swing_twist",
+      "max_position": 4.86574825e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 3.94729864e-06,
+      "max_angular": 1.46975628e-05,
+      "max_force": 0.0,
+      "max_torque": 2.11715563e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "legacy_swing",
+      "max_position": 4.86574825e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 2.95590959e-06,
+      "max_angular": 1.03369413e-05,
+      "max_force": 0.0,
+      "max_torque": 3.10955785e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "slerp",
+      "max_position": 4.86574825e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 3.73751224e-06,
+      "max_angular": 1.17576582e-05,
+      "max_force": 0.0,
+      "max_torque": 1.83760427e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "improved_slerp",
+      "max_position": 4.86574825e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 4.78751282e-06,
+      "max_angular": 1.50481632e-05,
+      "max_force": 0.0,
+      "max_torque": 2.31130694e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "offset",
+      "max_position": 3.07789093e-08,
+      "max_velocity": 2.20080775e-09,
+      "max_quaternion": 7.96320402e-08,
+      "max_angular": 1.25128185e-09,
+      "max_force": 0.00038898017,
+      "max_torque": 8.87697622e-05,
+      "total_impulse_error": 3.33421392e-06
+    },
+    {
+      "kind": 5,
+      "mode": "pair",
+      "max_position": 1.06941344e-08,
+      "max_velocity": 3.81745044e-07,
+      "max_quaternion": 1.85974653e-06,
+      "max_angular": 3.86794943e-06,
+      "max_force": 8.97125668e-05,
+      "max_torque": 2.96346454e-05,
+      "total_impulse_error": 6.95818752e-07
+    },
+    {
+      "kind": 5,
+      "mode": "free",
+      "max_position": 4.86574825e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.13720989e-07,
+      "max_angular": 0.0,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 5,
+      "mode": "extended",
+      "max_position": 4.86574825e-09,
+      "max_velocity": 0.0,
+      "max_quaternion": 8.27174907e-07,
+      "max_angular": 6.65693534e-07,
+      "max_force": 0.0,
+      "max_torque": 0.0,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 6,
+      "mode": "hard",
+      "max_position": 8.05903511e-10,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.62682693e-05,
+      "max_angular": 6.00172923e-05,
+      "max_force": 0.0,
+      "max_torque": 7.39626421e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 6,
+      "mode": "negative",
+      "max_position": 8.05903511e-10,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.62682693e-05,
+      "max_angular": 6.00172923e-05,
+      "max_force": 0.0,
+      "max_torque": 7.39626421e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 6,
+      "mode": "wrap",
+      "max_position": 8.05903511e-10,
+      "max_velocity": 0.0,
+      "max_quaternion": 0.00019056395,
+      "max_angular": 0.000737557044,
+      "max_force": 0.0,
+      "max_torque": 8.79620493e-05,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 6,
+      "mode": "d6_reference",
+      "max_position": 8.05903511e-10,
+      "max_velocity": 0.0,
+      "max_quaternion": 1.62682693e-05,
+      "max_angular": 6.00172923e-05,
+      "max_force": 0.0,
+      "max_torque": 7.39626421e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 7,
+      "mode": "hard",
+      "max_position": 1.88073116e-06,
+      "max_velocity": 3.13045521e-06,
+      "max_quaternion": 8.49235942e-06,
+      "max_angular": 2.92223195e-05,
+      "max_force": 0.0,
+      "max_torque": 3.39439271e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 7,
+      "mode": "wrap",
+      "max_position": 2.02626396e-05,
+      "max_velocity": 4.8821135e-05,
+      "max_quaternion": 0.000103216861,
+      "max_angular": 0.000455824179,
+      "max_force": 0.0,
+      "max_torque": 6.15288591e-05,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 7,
+      "mode": "d6_reference",
+      "max_position": 1.88073116e-06,
+      "max_velocity": 3.13045521e-06,
+      "max_quaternion": 8.49235942e-06,
+      "max_angular": 2.92223195e-05,
+      "max_force": 0.0,
+      "max_torque": 3.39439271e-06,
+      "total_impulse_error": 0.0
+    },
+    {
+      "kind": 7,
+      "mode": "opposite_side",
+      "max_position": 1.65516223e-06,
+      "max_velocity": 2.87716138e-06,
+      "max_quaternion": 8.25308735e-06,
+      "max_angular": 2.70765523e-05,
+      "max_force": 0.0,
+      "max_torque": 3.47779587e-06,
+      "total_impulse_error": 0.0
+    }
+  ],
+  "maximum_gear_phase_difference_rad": 9.25064087e-05,
+  "modified_files": 25
+}

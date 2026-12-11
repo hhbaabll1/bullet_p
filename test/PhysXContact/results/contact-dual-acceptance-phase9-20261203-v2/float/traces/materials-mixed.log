@@ -1,0 +1,4 @@
+scene=materials path=mixed steps=512 tgs_steps=512 shared_backend_steps=512 fallback_pairs=0
+bounce_velocity=2.65078 predictive_entry_peak=0
+spring=force height=0.459421 floor_load_N=20 tangential_impulse=-1.14497 twist_impulse=1.40123 final_spin=-6.96316e-05 single_anchor_steps=262 two_anchor_steps=250
+spring=acceleration height=0.48444 floor_load_N=20 tangential_impulse=-1.14487 twist_impulse=1.40036 final_spin=-2.81865e-05 single_anchor_steps=302 two_anchor_steps=210

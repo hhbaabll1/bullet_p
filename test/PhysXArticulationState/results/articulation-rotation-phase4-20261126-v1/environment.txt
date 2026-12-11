@@ -1,0 +1,7 @@
+UTC 2026-11-26T07:00:38Z
+PhysX source 7845321d31fa3619917ebe127ab5e08e73de0bdb
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+cmake version 4.4.4
+85328014b93d4bcd86e3e7c55d67c917e4b1a97a1405bff7fdb25fac9d17ef8f  src/BulletDynamics/Featherstone/btPhysXArticulationDynamicsWorld.cpp
+465a829e6bdb2fe6081ae2f1171dc461215a45ab0229678162e7d549dcee8b5a  src/BulletDynamics/Featherstone/btPhysXArticulationTgs.cpp
+f7340bc2a424b6638d8a0689db7ec28e6bab9cae84a931fecfb410c2b8f1c7d5  test/PhysXArticulationState/test_physx_articulation_rotation.cpp

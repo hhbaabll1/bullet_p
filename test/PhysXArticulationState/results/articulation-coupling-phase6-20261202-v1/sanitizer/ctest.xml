@@ -1,0 +1,690 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="65"
+	failures="4"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="6"
+	timestamp="2026-12-02T15:10:40"
+	>
+	<testcase name="ConstraintInterface_math" classname="ConstraintInterface_math" time="0.0315284" status="run">
+		<properties/>
+		<system-out>PASS math (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_snapshot" classname="ConstraintInterface_snapshot" time="0.0330071" status="run">
+		<properties/>
+		<system-out>PASS snapshot (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_graph" classname="ConstraintInterface_graph" time="0.0328229" status="run">
+		<properties/>
+		<system-out>PASS graph (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_rigid_rows" classname="ConstraintInterface_rigid_rows" time="0.0293975" status="run">
+		<properties/>
+		<system-out>PASS rigid_rows (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_rigid_world" classname="ConstraintInterface_rigid_world" time="0.0416164" status="run">
+		<properties/>
+		<system-out>PASS rigid_world (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_multibody_world" classname="ConstraintInterface_multibody_world" time="0.0601307" status="run">
+		<properties/>
+		<system-out>PASS multibody_world (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_rejected" classname="ConstraintInterface_rejected" time="0.0324514" status="run">
+		<properties/>
+		<system-out>PASS rejected (double)
+</system-out>
+	</testcase>
+	<testcase name="ConstraintInterface_element" classname="ConstraintInterface_element" time="0.029188" status="run">
+		<properties/>
+		<system-out>PASS element (double)
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_metadata" classname="OrdinaryJointTgs_metadata" time="0.0441064" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_mixed" classname="OrdinaryJointTgs_mixed" time="1.16617" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_kinematic" classname="OrdinaryJointTgs_kinematic" time="0.044692" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_failure" classname="OrdinaryJointTgs_failure" time="0.0478509" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_feedback" classname="OrdinaryJointTgs_feedback" time="0.0483021" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_archive" classname="OrdinaryJointTgs_archive" time="0.291384" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_extension" classname="OrdinaryJointTgs_extension" time="0.0536254" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_sleeping" classname="OrdinaryJointTgs_sleeping" time="0.0442567" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_zero_response_spring" classname="OrdinaryJointTgs_zero_response_spring" time="0.0478169" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_wake_chain" classname="OrdinaryJointTgs_wake_chain" time="0.04675" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_collision_lifecycle" classname="OrdinaryJointTgs_collision_lifecycle" time="0.0490065" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_spherical_rows" classname="OrdinaryJointTgs_spherical_rows" time="0.0487306" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_five_joint_world" classname="OrdinaryJointTgs_five_joint_world" time="0.426063" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_spherical_break" classname="OrdinaryJointTgs_spherical_break" time="0.0564629" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_d6_rows" classname="OrdinaryJointTgs_d6_rows" time="0.0467089" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_eight_joint_world" classname="OrdinaryJointTgs_eight_joint_world" time="0.499943" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_coupling_archive" classname="OrdinaryJointTgs_coupling_archive" time="0.259234" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="OrdinaryJointTgs_rack_phase_and_references" classname="OrdinaryJointTgs_rack_phase_and_references" time="0.0631765" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_topology" classname="PhysXArticulationState_topology" time="0.0174897" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_kinematics" classname="PhysXArticulationState_kinematics" time="0.0148412" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_motion" classname="PhysXArticulationState_motion" time="0.0687139" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_validation" classname="PhysXArticulationState_validation" time="0.0182875" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationState_archive" classname="PhysXArticulationState_archive" time="0.0219662" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_response" classname="PhysXArticulationTgs_response" time="0.0177808" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_force_timing" classname="PhysXArticulationTgs_force_timing" time="0.0172756" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_floating_base" classname="PhysXArticulationTgs_floating_base" time="0.0179738" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_momentum" classname="PhysXArticulationTgs_momentum" time="0.0231269" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_phases" classname="PhysXArticulationTgs_phases" time="0.0198289" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_validation" classname="PhysXArticulationTgs_validation" time="0.0192479" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationTgs_restore" classname="PhysXArticulationTgs_restore" time="0.0243501" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_rigid_joint_warmstart" classname="PhysXArticulationHybrid_rigid_joint_warmstart" time="0.0506728" status="run">
+		<properties/>
+		<system-out>armature_effective_mass=10 first_impulse=10 reversed_velocity=-2
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_substep_loads" classname="PhysXArticulationHybrid_substep_loads" time="0.0484405" status="run">
+		<properties/>
+		<system-out>position_substeps=4 bullet_sweeps=7 first_q=0.000520833 second_velocity=0.0833333
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_different_tree_schedules" classname="PhysXArticulationHybrid_different_tree_schedules" time="0.0509415" status="run">
+		<properties/>
+		<system-out>fast_q=0.000208333 slow_q=0.000520833 shared_velocity=0.05
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_same_tree_row" classname="PhysXArticulationHybrid_same_tree_row" time="0.0473387" status="run">
+		<properties/>
+		<system-out>same_tree_impulse=2.4 tree_momentum=11
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_locked_rigid_axis" classname="PhysXArticulationHybrid_locked_rigid_axis" time="0.0500421" status="run">
+		<properties/>
+		<system-out>locked_rigid_axis_joint_impulse=12 locked_rigid_axis_contact_impulse=12
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_static_kinematic_endpoints" classname="PhysXArticulationHybrid_static_kinematic_endpoints" time="0.046239" status="run">
+		<properties/>
+		<system-out>static_anchor_impulse=12 kinematic_target_velocity=1.5
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_normal_and_friction_contact" classname="PhysXArticulationHybrid_normal_and_friction_contact" time="0.0510058" status="run">
+		<properties/>
+		<system-out>normal_impulse=4.28571 friction_impulse=1.86047 total_linear_momentum=18.0278
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_same_tree_contact" classname="PhysXArticulationHybrid_same_tree_contact" time="0.047591" status="run">
+		<properties/>
+		<system-out>same_tree_contact_impulse=2.4 degenerate_tangents=2
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_native_coexistence" classname="PhysXArticulationHybrid_native_coexistence" time="0.0543139" status="run">
+		<properties/>
+		<system-out>native_multibody_velocity=1 detached_multibody_constraints=2
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_state_and_lifecycle" classname="PhysXArticulationHybrid_state_and_lifecycle" time="0.0654122" status="run">
+		<properties/>
+		<system-out>archive_bytes=2536 standalone_matches_3_world_substeps=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_contact_filtering" classname="PhysXArticulationHybrid_contact_filtering" time="0.0517093" status="run">
+		<properties/>
+		<system-out>filtered_contact_impulses=0 unfiltered_velocity=0.666667
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_internal_rows" classname="PhysXArticulationHybrid_internal_rows" time="0.0473933" status="run">
+		<properties/>
+		<system-out>late_bullet_sweeps=9 stopped_bullet_velocity=5.64503e-06 coupled_driven_velocity=0.0165213
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationHybrid_coupled_rows" classname="PhysXArticulationHybrid_coupled_rows" time="0.383235" status="fail">
+		<failure message="Failed"/>
+		<properties/>
+		<system-out>
+=================================================================
+==2545611==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 119 byte(s) in 1 object(s) allocated from:
+    #0 0x765e932fd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0xb8c808 in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0xb8c8ac in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0xb8caf5 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x4a157e in btAlignedAllocator&lt;btPhysXArticulationTendonJoint, 16u&gt;::allocate(int, btPhysXArticulationTendonJoint const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x49f100 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x491c5b in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x47b892 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::resize(int, btPhysXArticulationTendonJoint const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x4919f7 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x47b2f7 in btPhysXArticulationFixedTendon::btPhysXArticulationFixedTendon(btPhysXArticulationFixedTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:50
+    #10 0x48f657 in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copy(int, int, btPhysXArticulationFixedTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x4f4a79 in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x4f123d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x4eee40 in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x4d3f8c in btPhysXArticulation::setCouplings(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulation.cpp:460
+    #15 0x42f608 in coupledRows /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_hybrid.cpp:529
+    #16 0x43d42d in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_hybrid.cpp:660
+    #17 0x765e9222a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #18 0x765e9222a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #19 0x404bd4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationHybrid+0x404bd4) (BuildId: 3a1871d2fd422bc553f96804acaa49f1d30bd050)
+
+SUMMARY: AddressSanitizer: 119 byte(s) leaked in 1 allocation(s).
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotation_revolute_wrap" classname="PhysXArticulationRotation_revolute_wrap" time="0.0532327" status="run">
+		<properties/>
+		<system-out>wrapped_unwrapped_angle_difference=4*pi, both_signs=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotation_spherical_position" classname="PhysXArticulationRotation_spherical_position" time="0.0395491" status="run">
+		<properties/>
+		<system-out>spherical_active_masks=7 partial_pose_retained=1
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotation_joint_inertia" classname="PhysXArticulationRotation_joint_inertia" time="0.0372933" status="run">
+		<properties/>
+		<system-out>analytical_joint_inertia_masks=7
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotation_state_archive" classname="PhysXArticulationRotation_state_archive" time="0.096666" status="run">
+		<properties/>
+		<system-out>archive_versions=2 links=8 packed_dofs=9
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotation_hybrid_rows" classname="PhysXArticulationRotation_hybrid_rows" time="0.0526008" status="run">
+		<properties/>
+		<system-out>spherical_hybrid_angular_velocities=1,1.6 rigid_velocity=-1.6,0,1
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationRotation_hybrid_contact" classname="PhysXArticulationRotation_hybrid_contact" time="0.0691278" status="run">
+		<properties/>
+		<system-out>all_three_types_contact_impulse=1.75
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternal_limits" classname="PhysXArticulationInternal_limits" time="0.0256942" status="run">
+		<properties/>
+		<system-out>predictive_limit_joint_types=4 lower_upper_cases=8
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternal_drives" classname="PhysXArticulationInternal_drives" time="0.0209016" status="run">
+		<properties/>
+		<system-out>implicit_force_and_acceleration=ok impulse_and_force_caps=ok envelope_and_velocity_caps=ok
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternal_friction" classname="PhysXArticulationInternal_friction" time="0.0211013" status="run">
+		<properties/>
+		<system-out>static_stick=ok dynamic_viscous_slide=ok legacy_subtree_force_and_torque=ok
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationInternal_archive" classname="PhysXArticulationInternal_archive" time="0.145322" status="run">
+		<properties/>
+		<system-out>archive_version=3 step_continuation=30
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplings_mimic" classname="PhysXArticulationCouplings_mimic" time="0.0217212" status="run">
+		<properties/>
+		<system-out>mimic_cross_response=ok hard_soft_signed_ratio=ok velocity_phase=ok
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplings_fixed_tendon" classname="PhysXArticulationCouplings_fixed_tendon" time="0.1734" status="fail">
+		<failure message="Failed"/>
+		<properties/>
+		<system-out>
+=================================================================
+==2545635==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 151 byte(s) in 1 object(s) allocated from:
+    #0 0x7c35bccfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432f44 in btAlignedAllocator&lt;btPhysXArticulationTendonJoint, 16u&gt;::allocate(int, btPhysXArticulationTendonJoint const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f2b8 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x4276a1 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x4200ca in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::resize(int, btPhysXArticulationTendonJoint const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x4206d7 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422887 in btPhysXArticulationFixedTendon::btPhysXArticulationFixedTendon(btPhysXArticulationFixedTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:50
+    #10 0x42b16d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copy(int, int, btPhysXArticulationFixedTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42bcaf in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x42467d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41dfc0 in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x44413a in btPhysXArticulation::setCouplings(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulation.cpp:460
+    #15 0x409042 in fixedTendon /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:168
+    #16 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #17 0x7c35bbc2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #18 0x7c35bbc2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #19 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+SUMMARY: AddressSanitizer: 151 byte(s) leaked in 1 allocation(s).
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplings_spatial_tendon" classname="PhysXArticulationCouplings_spatial_tendon" time="0.16858" status="fail">
+		<failure message="Failed"/>
+		<properties/>
+		<system-out>
+=================================================================
+==2545637==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 343 byte(s) in 1 object(s) allocated from:
+    #0 0x7c0455efd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432fa3 in btAlignedAllocator&lt;btPhysXArticulationAttachment, 16u&gt;::allocate(int, btPhysXArticulationAttachment const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f6fe in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x427fd1 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x420ab7 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::resize(int, btPhysXArticulationAttachment const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x42111b in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422feb in btPhysXArticulationSpatialTendon::btPhysXArticulationSpatialTendon(btPhysXArticulationSpatialTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:73
+    #10 0x42b6e1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copy(int, int, btPhysXArticulationSpatialTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42c012 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x4246f1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41e09f in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x44413a in btPhysXArticulation::setCouplings(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulation.cpp:460
+    #15 0x40c4bf in spatialTendon /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:203
+    #16 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #17 0x7c0454e2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #18 0x7c0454e2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #19 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+SUMMARY: AddressSanitizer: 343 byte(s) leaked in 1 allocation(s).
+</system-out>
+	</testcase>
+	<testcase name="PhysXArticulationCouplings_validation_archive" classname="PhysXArticulationCouplings_validation_archive" time="0.288634" status="fail">
+		<failure message="Failed"/>
+		<properties/>
+		<system-out>
+=================================================================
+==2545639==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 343 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432fa3 in btAlignedAllocator&lt;btPhysXArticulationAttachment, 16u&gt;::allocate(int, btPhysXArticulationAttachment const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f6fe in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x427fd1 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x420ab7 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::resize(int, btPhysXArticulationAttachment const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x42111b in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422feb in btPhysXArticulationSpatialTendon::btPhysXArticulationSpatialTendon(btPhysXArticulationSpatialTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:73
+    #10 0x42b6e1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copy(int, int, btPhysXArticulationSpatialTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42c012 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x4246f1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41e09f in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x4122cb in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:273
+    #15 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #16 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #17 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #18 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+Direct leak of 343 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432fa3 in btAlignedAllocator&lt;btPhysXArticulationAttachment, 16u&gt;::allocate(int, btPhysXArticulationAttachment const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f6fe in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x427fd1 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x420ab7 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::resize(int, btPhysXArticulationAttachment const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x42111b in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422feb in btPhysXArticulationSpatialTendon::btPhysXArticulationSpatialTendon(btPhysXArticulationSpatialTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:73
+    #10 0x42b6e1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copy(int, int, btPhysXArticulationSpatialTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42c012 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x4246f1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41e09f in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x43cc9c in btPhysXArticulation::operator=(btPhysXArticulation const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulation.cpp:273
+    #15 0x452af2 in btPhysXArticulation::readBinary(unsigned char const*, int) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulation.cpp:763
+    #16 0x41036f in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:253
+    #17 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #18 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #19 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #20 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+Direct leak of 343 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432fa3 in btAlignedAllocator&lt;btPhysXArticulationAttachment, 16u&gt;::allocate(int, btPhysXArticulationAttachment const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f6fe in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x427fd1 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x420ab7 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::resize(int, btPhysXArticulationAttachment const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x42111b in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422feb in btPhysXArticulationSpatialTendon::btPhysXArticulationSpatialTendon(btPhysXArticulationSpatialTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:73
+    #10 0x42b6e1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copy(int, int, btPhysXArticulationSpatialTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42c012 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x4246f1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41e09f in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x41299c in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:279
+    #15 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #16 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #17 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #18 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+Direct leak of 343 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432fa3 in btAlignedAllocator&lt;btPhysXArticulationAttachment, 16u&gt;::allocate(int, btPhysXArticulationAttachment const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f6fe in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x427fd1 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x420ab7 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::resize(int, btPhysXArticulationAttachment const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x42111b in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422feb in btPhysXArticulationSpatialTendon::btPhysXArticulationSpatialTendon(btPhysXArticulationSpatialTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:73
+    #10 0x42b6e1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copy(int, int, btPhysXArticulationSpatialTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42c012 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x4246f1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41e09f in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x412624 in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:276
+    #15 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #16 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #17 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #18 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+Direct leak of 343 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432fa3 in btAlignedAllocator&lt;btPhysXArticulationAttachment, 16u&gt;::allocate(int, btPhysXArticulationAttachment const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f6fe in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x427fd1 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x420ab7 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::resize(int, btPhysXArticulationAttachment const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x42111b in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422feb in btPhysXArticulationSpatialTendon::btPhysXArticulationSpatialTendon(btPhysXArticulationSpatialTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:73
+    #10 0x42b6e1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copy(int, int, btPhysXArticulationSpatialTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42c012 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x4246f1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41e09f in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x411fd4 in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:270
+    #15 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #16 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #17 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #18 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+Direct leak of 343 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432fa3 in btAlignedAllocator&lt;btPhysXArticulationAttachment, 16u&gt;::allocate(int, btPhysXArticulationAttachment const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f6fe in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x427fd1 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x420ab7 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::resize(int, btPhysXArticulationAttachment const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x42111b in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422feb in btPhysXArticulationSpatialTendon::btPhysXArticulationSpatialTendon(btPhysXArticulationSpatialTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:73
+    #10 0x42b6e1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copy(int, int, btPhysXArticulationSpatialTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42452f in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x42452f) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+    #12 0x41dd41 in btPhysXArticulationCouplings::btPhysXArticulationCouplings(btPhysXArticulationCouplings const&amp;) (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x41dd41) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+    #13 0x411bfc in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:267
+    #14 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #15 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #16 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #17 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+Direct leak of 343 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432fa3 in btAlignedAllocator&lt;btPhysXArticulationAttachment, 16u&gt;::allocate(int, btPhysXArticulationAttachment const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f6fe in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x427fd1 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x420ab7 in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::resize(int, btPhysXArticulationAttachment const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x42111b in btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationAttachment&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422feb in btPhysXArticulationSpatialTendon::btPhysXArticulationSpatialTendon(btPhysXArticulationSpatialTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:73
+    #10 0x42b6e1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copy(int, int, btPhysXArticulationSpatialTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42c012 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x4246f1 in btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationSpatialTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41e09f in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x44413a in btPhysXArticulation::setCouplings(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulation.cpp:460
+    #15 0x40ff91 in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:252
+    #16 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #17 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #18 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #19 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+Direct leak of 151 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432f44 in btAlignedAllocator&lt;btPhysXArticulationTendonJoint, 16u&gt;::allocate(int, btPhysXArticulationTendonJoint const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f2b8 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x4276a1 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x4200ca in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::resize(int, btPhysXArticulationTendonJoint const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x4206d7 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422887 in btPhysXArticulationFixedTendon::btPhysXArticulationFixedTendon(btPhysXArticulationFixedTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:50
+    #10 0x42b16d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copy(int, int, btPhysXArticulationFixedTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42bcaf in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x42467d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41dfc0 in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x41299c in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:279
+    #15 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #16 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #17 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #18 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+Direct leak of 151 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432f44 in btAlignedAllocator&lt;btPhysXArticulationTendonJoint, 16u&gt;::allocate(int, btPhysXArticulationTendonJoint const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f2b8 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x4276a1 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x4200ca in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::resize(int, btPhysXArticulationTendonJoint const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x4206d7 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422887 in btPhysXArticulationFixedTendon::btPhysXArticulationFixedTendon(btPhysXArticulationFixedTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:50
+    #10 0x42b16d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copy(int, int, btPhysXArticulationFixedTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42bcaf in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x42467d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41dfc0 in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x412624 in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:276
+    #15 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #16 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #17 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #18 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+Direct leak of 151 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432f44 in btAlignedAllocator&lt;btPhysXArticulationTendonJoint, 16u&gt;::allocate(int, btPhysXArticulationTendonJoint const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f2b8 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x4276a1 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x4200ca in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::resize(int, btPhysXArticulationTendonJoint const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x4206d7 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422887 in btPhysXArticulationFixedTendon::btPhysXArticulationFixedTendon(btPhysXArticulationFixedTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:50
+    #10 0x42b16d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copy(int, int, btPhysXArticulationFixedTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42411e in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x42411e) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+    #12 0x41dc62 in btPhysXArticulationCouplings::btPhysXArticulationCouplings(btPhysXArticulationCouplings const&amp;) (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x41dc62) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+    #13 0x411bfc in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:267
+    #14 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #15 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #16 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #17 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+Direct leak of 151 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432f44 in btAlignedAllocator&lt;btPhysXArticulationTendonJoint, 16u&gt;::allocate(int, btPhysXArticulationTendonJoint const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f2b8 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x4276a1 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x4200ca in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::resize(int, btPhysXArticulationTendonJoint const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x4206d7 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422887 in btPhysXArticulationFixedTendon::btPhysXArticulationFixedTendon(btPhysXArticulationFixedTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:50
+    #10 0x42b16d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copy(int, int, btPhysXArticulationFixedTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42bcaf in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x42467d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41dfc0 in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x4122cb in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:273
+    #15 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #16 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #17 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #18 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+Direct leak of 151 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432f44 in btAlignedAllocator&lt;btPhysXArticulationTendonJoint, 16u&gt;::allocate(int, btPhysXArticulationTendonJoint const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f2b8 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x4276a1 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x4200ca in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::resize(int, btPhysXArticulationTendonJoint const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x4206d7 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422887 in btPhysXArticulationFixedTendon::btPhysXArticulationFixedTendon(btPhysXArticulationFixedTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:50
+    #10 0x42b16d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copy(int, int, btPhysXArticulationFixedTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42bcaf in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x42467d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41dfc0 in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x411fd4 in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:270
+    #15 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #16 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #17 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #18 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+Direct leak of 151 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432f44 in btAlignedAllocator&lt;btPhysXArticulationTendonJoint, 16u&gt;::allocate(int, btPhysXArticulationTendonJoint const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f2b8 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x4276a1 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x4200ca in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::resize(int, btPhysXArticulationTendonJoint const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x4206d7 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422887 in btPhysXArticulationFixedTendon::btPhysXArticulationFixedTendon(btPhysXArticulationFixedTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:50
+    #10 0x42b16d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copy(int, int, btPhysXArticulationFixedTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42bcaf in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x42467d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41dfc0 in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x43cc9c in btPhysXArticulation::operator=(btPhysXArticulation const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulation.cpp:273
+    #15 0x452af2 in btPhysXArticulation::readBinary(unsigned char const*, int) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulation.cpp:763
+    #16 0x41036f in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:253
+    #17 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #18 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #19 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #20 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+Direct leak of 151 byte(s) in 1 object(s) allocated from:
+    #0 0x77f45bcfd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x50274b in btAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:27
+    #2 0x5027ef in btAlignedAllocDefault /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:69
+    #3 0x502a38 in btAlignedAllocInternal(unsigned long, int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.cpp:252
+    #4 0x432f44 in btAlignedAllocator&lt;btPhysXArticulationTendonJoint, 16u&gt;::allocate(int, btPhysXArticulationTendonJoint const**) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedAllocator.h:92
+    #5 0x42f2b8 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::allocate(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:103
+    #6 0x4276a1 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::reserve(int) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:284
+    #7 0x4200ca in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::resize(int, btPhysXArticulationTendonJoint const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:218
+    #8 0x4206d7 in btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt;::btAlignedObjectArray(btAlignedObjectArray&lt;btPhysXArticulationTendonJoint&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:137
+    #9 0x422887 in btPhysXArticulationFixedTendon::btPhysXArticulationFixedTendon(btPhysXArticulationFixedTendon const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:50
+    #10 0x42b16d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copy(int, int, btPhysXArticulationFixedTendon*) const /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:77
+    #11 0x42bcaf in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::copyFromArray(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:500
+    #12 0x42467d in btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt;::operator=(btAlignedObjectArray&lt;btPhysXArticulationFixedTendon&gt; const&amp;) /home/ai/wangky/physics/bullet_p/src/LinearMath/btAlignedObjectArray.h:59
+    #13 0x41dfc0 in btPhysXArticulationCouplings::operator=(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulationCouplings.h:79
+    #14 0x44413a in btPhysXArticulation::setCouplings(btPhysXArticulationCouplings const&amp;) /home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulation.cpp:460
+    #15 0x40ff91 in validationArchive /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:252
+    #16 0x415be5 in main /home/ai/wangky/physics/bullet_p/test/PhysXArticulationState/test_physx_articulation_couplings.cpp:311
+    #17 0x77f45ac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #18 0x77f45ac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #19 0x4027f4 in _start (/home/ai/wangky/physics/bullet_p/build/articulation-coupling-phase6-20261202-v1/sanitizer/test/PhysXArticulationState/Test_PhysXArticulationCouplings+0x4027f4) (BuildId: b00121c9b2fa4ae7cbfd4120ec67de17ee9c6a77)
+
+SUMMARY: AddressSanitizer: 3458 byte(s) leaked in 14 allocation(s).
+</system-out>
+	</testcase>
+</testsuite>

@@ -1,0 +1,54 @@
+UpdateCTestConfiguration  from :/home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/float/DartConfiguration.tcl
+Test project /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/float
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 100
+    Start 100: PhysXArticulationState_topology
+
+100: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/float/test/PhysXArticulationState/Test_PhysXArticulationState "topology"
+100: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/float/test/PhysXArticulationState
+100: Test timeout computed to be: 10000000
+1/5 Test #100: PhysXArticulationState_topology .....   Passed    0.00 sec
+test 101
+    Start 101: PhysXArticulationState_kinematics
+
+101: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/float/test/PhysXArticulationState/Test_PhysXArticulationState "kinematics"
+101: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/float/test/PhysXArticulationState
+101: Test timeout computed to be: 10000000
+2/5 Test #101: PhysXArticulationState_kinematics ...   Passed    0.00 sec
+test 102
+    Start 102: PhysXArticulationState_motion
+
+102: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/float/test/PhysXArticulationState/Test_PhysXArticulationState "motion"
+102: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/float/test/PhysXArticulationState
+102: Test timeout computed to be: 10000000
+3/5 Test #102: PhysXArticulationState_motion .......   Passed    0.00 sec
+test 103
+    Start 103: PhysXArticulationState_validation
+
+103: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/float/test/PhysXArticulationState/Test_PhysXArticulationState "validation"
+103: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/float/test/PhysXArticulationState
+103: Test timeout computed to be: 10000000
+4/5 Test #103: PhysXArticulationState_validation ...   Passed    0.00 sec
+test 104
+    Start 104: PhysXArticulationState_archive
+
+104: Test command: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/float/test/PhysXArticulationState/Test_PhysXArticulationState "archive"
+104: Working Directory: /home/ai/wangky/physics/bullet_p/build/articulation-tree-state-20261119-v1/float/test/PhysXArticulationState
+104: Test timeout computed to be: 10000000
+5/5 Test #104: PhysXArticulationState_archive ......   Passed    0.00 sec
+
+The following tests passed:
+	PhysXArticulationState_topology
+	PhysXArticulationState_kinematics
+	PhysXArticulationState_motion
+	PhysXArticulationState_validation
+	PhysXArticulationState_archive
+
+100% tests passed out of 5
+
+Total Test time (real) =   0.02 sec

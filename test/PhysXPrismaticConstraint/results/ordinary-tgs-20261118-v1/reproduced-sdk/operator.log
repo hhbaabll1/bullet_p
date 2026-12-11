@@ -1,0 +1,455 @@
+UpdateCTestConfiguration  from :/home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/DartConfiguration.tcl
+Test project /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 94
+      Start  94: OrdinaryJointNativeOperator_0_hard
+
+94: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "hard" "same-input"
+94: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+94: Test timeout computed to be: 10000000
+94: native_parity type=0 mode=hard max_position=4.57739518e-08 max_velocity=5.14335028e-07 max_quaternion=1.89632169e-15 max_angular=6.81786723e-37 max_force=0.000491429226 max_torque=3.41060491e-12 total_impulse_error=4.09524355e-06
+ 1/49 Test  #94: OrdinaryJointNativeOperator_0_hard .............   Passed    0.02 sec
+test 96
+      Start  96: OrdinaryJointNativeOperator_0_soft
+
+96: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "soft" "same-input"
+96: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+96: Test timeout computed to be: 10000000
+96: native_parity type=0 mode=soft max_position=5.15863063e-08 max_velocity=1.21324504e-07 max_quaternion=2.08565075e-11 max_angular=8.84737348e-09 max_force=2.15752987e-06 max_torque=6.15380885e-08 total_impulse_error=6.57683882e-08
+ 2/49 Test  #96: OrdinaryJointNativeOperator_0_soft .............   Passed    0.02 sec
+test 98
+      Start  98: OrdinaryJointNativeOperator_0_bounce
+
+98: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "bounce" "same-input"
+98: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+98: Test timeout computed to be: 10000000
+98: native_parity type=0 mode=bounce max_position=1.22539654e-07 max_velocity=2.51797785e-05 max_quaternion=1.90079957e-07 max_angular=6.30040839e-05 max_force=0.00604659798 max_torque=3.57627846e-06 total_impulse_error=2.38084281e-05
+ 3/49 Test  #98: OrdinaryJointNativeOperator_0_bounce ...........   Passed    0.02 sec
+test 100
+      Start 100: OrdinaryJointNativeOperator_0_pair
+
+100: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "pair" "same-input"
+100: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+100: Test timeout computed to be: 10000000
+100: native_parity type=0 mode=pair max_position=4.21227627e-08 max_velocity=1.55229767e-06 max_quaternion=3.20817618e-13 max_angular=2.16840434e-18 max_force=5.76781458e-13 max_torque=1.18329136e-29 total_impulse_error=4.80651215e-15
+ 4/49 Test #100: OrdinaryJointNativeOperator_0_pair .............   Passed    0.02 sec
+test 102
+      Start 102: OrdinaryJointNativeOperator_0_offset
+
+102: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "offset" "same-input"
+102: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+102: Test timeout computed to be: 10000000
+102: native_parity type=0 mode=offset max_position=1.12158039e-07 max_velocity=4.23530708e-05 max_quaternion=6.29090484e-07 max_angular=0.000192253027 max_force=0.0101600722 max_torque=0.000910193594 total_impulse_error=0.000271350078
+ 5/49 Test #102: OrdinaryJointNativeOperator_0_offset ...........   Passed    0.02 sec
+test 104
+      Start 104: OrdinaryJointNativeOperator_0_scaled
+
+104: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "scaled" "same-input"
+104: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+104: Test timeout computed to be: 10000000
+104: native_parity type=0 mode=scaled max_position=4.57631344e-08 max_velocity=5.14335028e-07 max_quaternion=3.36385348e-15 max_angular=2.71050543e-19 max_force=0.00191521842 max_torque=0 total_impulse_error=1.59601535e-05
+ 6/49 Test #104: OrdinaryJointNativeOperator_0_scaled ...........   Passed    0.02 sec
+test 106
+      Start 106: OrdinaryJointNativeOperator_0_preprocess_off
+
+106: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "preprocess_off" "same-input"
+106: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+106: Test timeout computed to be: 10000000
+106: native_parity type=0 mode=preprocess_off max_position=4.57739518e-08 max_velocity=5.14335028e-07 max_quaternion=1.89632169e-15 max_angular=6.81786723e-37 max_force=0.000491429226 max_torque=3.41060491e-12 total_impulse_error=4.09524355e-06
+ 7/49 Test #106: OrdinaryJointNativeOperator_0_preprocess_off ...   Passed    0.02 sec
+test 108
+      Start 108: OrdinaryJointNativeOperator_0_free
+
+108: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "free" "same-input"
+108: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+108: Test timeout computed to be: 10000000
+108: native_parity type=0 mode=free max_position=0 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+ 8/49 Test #108: OrdinaryJointNativeOperator_0_free .............   Passed    0.02 sec
+test 110
+      Start 110: OrdinaryJointNativeOperator_0_forces
+
+110: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "forces" "same-input"
+110: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+110: Test timeout computed to be: 10000000
+110: native_parity type=0 mode=forces max_position=1.16535339e-07 max_velocity=2.54787139e-05 max_quaternion=1.02956815e-07 max_angular=3.32257408e-05 max_force=0.00611509885 max_torque=1.18090994e-07 total_impulse_error=1.24983124e-05
+ 9/49 Test #110: OrdinaryJointNativeOperator_0_forces ...........   Passed    0.02 sec
+test 112
+      Start 112: OrdinaryJointNativeOperator_0_damping
+
+112: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "damping" "same-input"
+112: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+112: Test timeout computed to be: 10000000
+112: native_parity type=0 mode=damping max_position=1.3376465e-07 max_velocity=4.79700067e-05 max_quaternion=1.45105504e-07 max_angular=9.6869446e-05 max_force=0.01152072 max_torque=1.78813922e-06 total_impulse_error=0.000946581174
+10/49 Test #112: OrdinaryJointNativeOperator_0_damping ..........   Passed    0.02 sec
+test 114
+      Start 114: OrdinaryJointNativeOperator_0_speed_cap
+
+114: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "0" "speed_cap" "same-input"
+114: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+114: Test timeout computed to be: 10000000
+114: native_parity type=0 mode=speed_cap max_position=1.13946641e-07 max_velocity=2.69710835e-05 max_quaternion=5.06872945e-07 max_angular=0.000118170985 max_force=0.00646830018 max_torque=2.51414644e-06 total_impulse_error=8.15230957e-05
+11/49 Test #114: OrdinaryJointNativeOperator_0_speed_cap ........   Passed    0.02 sec
+test 116
+      Start 116: OrdinaryJointNativeOperator_1_hard
+
+116: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "hard" "same-input"
+116: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+116: Test timeout computed to be: 10000000
+116: native_parity type=1 mode=hard max_position=3.12503078e-09 max_velocity=1.61100974e-14 max_quaternion=6.8244109e-09 max_angular=2.00971808e-13 max_force=0.00023843243 max_torque=2.60510242e-05 total_impulse_error=1.94390469e-06
+12/49 Test #116: OrdinaryJointNativeOperator_1_hard .............   Passed    0.02 sec
+test 118
+      Start 118: OrdinaryJointNativeOperator_1_soft
+
+118: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "soft" "same-input"
+118: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+118: Test timeout computed to be: 10000000
+118: native_parity type=1 mode=soft max_position=3.12503078e-09 max_velocity=1.61100974e-14 max_quaternion=6.8244109e-09 max_angular=2.00971808e-13 max_force=0.00023843243 max_torque=2.60510242e-05 total_impulse_error=1.94390469e-06
+13/49 Test #118: OrdinaryJointNativeOperator_1_soft .............   Passed    0.03 sec
+test 120
+      Start 120: OrdinaryJointNativeOperator_1_bounce
+
+120: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "bounce" "same-input"
+120: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+120: Test timeout computed to be: 10000000
+120: native_parity type=1 mode=bounce max_position=2.32482757e-09 max_velocity=8.94069672e-08 max_quaternion=6.8244109e-09 max_angular=1.43049817e-07 max_force=0.000245185688 max_torque=1.85879706e-05 total_impulse_error=2.00139222e-06
+14/49 Test #120: OrdinaryJointNativeOperator_1_bounce ...........   Passed    0.02 sec
+test 122
+      Start 122: OrdinaryJointNativeOperator_1_pair
+
+122: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "pair" "same-input"
+122: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+122: Test timeout computed to be: 10000000
+122: native_parity type=1 mode=pair max_position=1.80372654e-09 max_velocity=1.51684745e-07 max_quaternion=8.43626949e-08 max_angular=5.97474897e-08 max_force=6.99639261e-05 max_torque=7.11399102e-06 total_impulse_error=5.7634971e-07
+15/49 Test #122: OrdinaryJointNativeOperator_1_pair .............   Passed    0.02 sec
+test 124
+      Start 124: OrdinaryJointNativeOperator_1_offset
+
+124: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "offset" "same-input"
+124: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+124: Test timeout computed to be: 10000000
+124: native_parity type=1 mode=offset max_position=1.61099123e-08 max_velocity=3.88969724e-09 max_quaternion=3.65436549e-08 max_angular=9.43912225e-09 max_force=0.000609907696 max_torque=5.56188341e-05 total_impulse_error=5.00458847e-06
+16/49 Test #124: OrdinaryJointNativeOperator_1_offset ...........   Passed    0.02 sec
+test 126
+      Start 126: OrdinaryJointNativeOperator_1_scaled
+
+126: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "scaled" "same-input"
+126: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+126: Test timeout computed to be: 10000000
+126: native_parity type=1 mode=scaled max_position=1.04343571e-09 max_velocity=1.98602732e-15 max_quaternion=2.66124127e-08 max_angular=7.01205553e-13 max_force=0.000237543588 max_torque=4.99115602e-05 total_impulse_error=1.98658491e-06
+17/49 Test #126: OrdinaryJointNativeOperator_1_scaled ...........   Passed    0.02 sec
+test 128
+      Start 128: OrdinaryJointNativeOperator_1_preprocess_off
+
+128: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "preprocess_off" "same-input"
+128: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+128: Test timeout computed to be: 10000000
+128: native_parity type=1 mode=preprocess_off max_position=2.10561414e-09 max_velocity=1.77635684e-15 max_quaternion=6.82503256e-09 max_angular=2.89098743e-09 max_force=0.000118179625 max_torque=2.68668053e-05 total_impulse_error=1.00938913e-06
+18/49 Test #128: OrdinaryJointNativeOperator_1_preprocess_off ...   Passed    0.02 sec
+test 130
+      Start 130: OrdinaryJointNativeOperator_1_free
+
+130: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "free" "same-input"
+130: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+130: Test timeout computed to be: 10000000
+130: native_parity type=1 mode=free max_position=3.12503078e-09 max_velocity=1.61100974e-14 max_quaternion=6.8244109e-09 max_angular=2.00971808e-13 max_force=0.00023843243 max_torque=2.60510242e-05 total_impulse_error=1.94390469e-06
+19/49 Test #130: OrdinaryJointNativeOperator_1_free .............   Passed    0.02 sec
+test 132
+      Start 132: OrdinaryJointNativeOperator_1_forces
+
+132: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "forces" "same-input"
+132: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+132: Test timeout computed to be: 10000000
+132: native_parity type=1 mode=forces max_position=2.12633742e-09 max_velocity=4.38912385e-10 max_quaternion=6.82441092e-09 max_angular=3.45431851e-10 max_force=0.000154609511 max_torque=2.20018591e-05 total_impulse_error=1.2977081e-06
+20/49 Test #132: OrdinaryJointNativeOperator_1_forces ...........   Passed    0.02 sec
+test 134
+      Start 134: OrdinaryJointNativeOperator_1_damping
+
+134: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "damping" "same-input"
+134: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+134: Test timeout computed to be: 10000000
+134: native_parity type=1 mode=damping max_position=1.98936953e-09 max_velocity=8.02452075e-08 max_quaternion=2.66123962e-08 max_angular=3.87714141e-08 max_force=7.45380495e-05 max_torque=1.95389019e-05 total_impulse_error=6.30354734e-07
+21/49 Test #134: OrdinaryJointNativeOperator_1_damping ..........   Passed    0.02 sec
+test 136
+      Start 136: OrdinaryJointNativeOperator_1_speed_cap
+
+136: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "1" "speed_cap" "same-input"
+136: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+136: Test timeout computed to be: 10000000
+136: native_parity type=1 mode=speed_cap max_position=3.12503078e-09 max_velocity=1.61100974e-14 max_quaternion=6.8244109e-09 max_angular=5.29763474e-06 max_force=0.00023843243 max_torque=4.62630962e-05 total_impulse_error=1.94390469e-06
+22/49 Test #136: OrdinaryJointNativeOperator_1_speed_cap ........   Passed    0.02 sec
+test 138
+      Start 138: OrdinaryJointNativeOperator_2_hard
+
+138: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "hard" "same-input"
+138: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+138: Test timeout computed to be: 10000000
+138: native_parity type=2 mode=hard max_position=1.33300545e-09 max_velocity=0 max_quaternion=5.45020299e-07 max_angular=4.2146844e-06 max_force=0 max_torque=6.66133815e-15 total_impulse_error=0
+23/49 Test #138: OrdinaryJointNativeOperator_2_hard .............   Passed    0.02 sec
+test 140
+      Start 140: OrdinaryJointNativeOperator_2_soft
+
+140: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "soft" "same-input"
+140: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+140: Test timeout computed to be: 10000000
+140: native_parity type=2 mode=soft max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.13007944e-07 max_angular=9.19021495e-06 max_force=0 max_torque=1.88140232e-05 total_impulse_error=0
+24/49 Test #140: OrdinaryJointNativeOperator_2_soft .............   Passed    0.02 sec
+test 142
+      Start 142: OrdinaryJointNativeOperator_2_bounce
+
+142: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "bounce" "same-input"
+142: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+142: Test timeout computed to be: 10000000
+142: native_parity type=2 mode=bounce max_position=1.7861249e-09 max_velocity=0 max_quaternion=5.97720183e-07 max_angular=1.77713779e-05 max_force=3.05175781e-05 max_torque=4.24009674e-05 total_impulse_error=2.54313151e-07
+25/49 Test #142: OrdinaryJointNativeOperator_2_bounce ...........   Passed    0.02 sec
+test 144
+      Start 144: OrdinaryJointNativeOperator_2_pair
+
+144: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "pair" "same-input"
+144: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+144: Test timeout computed to be: 10000000
+144: native_parity type=2 mode=pair max_position=1.64284663e-09 max_velocity=6.93184312e-08 max_quaternion=1.19375385e-07 max_angular=6.21639291e-07 max_force=1.66364223e-05 max_torque=2.32084122e-06 total_impulse_error=1.31862027e-07
+26/49 Test #144: OrdinaryJointNativeOperator_2_pair .............   Passed    0.03 sec
+test 146
+      Start 146: OrdinaryJointNativeOperator_2_offset
+
+146: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "offset" "same-input"
+146: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+146: Test timeout computed to be: 10000000
+146: native_parity type=2 mode=offset max_position=5.12227419e-08 max_velocity=7.79705363e-09 max_quaternion=8.4423398e-07 max_angular=3.02642035e-07 max_force=5.81617377e-05 max_torque=2.25522827e-05 total_impulse_error=4.73930805e-07
+27/49 Test #146: OrdinaryJointNativeOperator_2_offset ...........   Passed    0.02 sec
+test 148
+      Start 148: OrdinaryJointNativeOperator_2_scaled
+
+148: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "scaled" "same-input"
+148: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+148: Test timeout computed to be: 10000000
+148: native_parity type=2 mode=scaled max_position=1.11034433e-09 max_velocity=1.03397577e-24 max_quaternion=5.45020299e-07 max_angular=5.26835116e-08 max_force=0.000117962991 max_torque=4.71269279e-05 total_impulse_error=1.0009638e-06
+28/49 Test #148: OrdinaryJointNativeOperator_2_scaled ...........   Passed    0.02 sec
+test 150
+      Start 150: OrdinaryJointNativeOperator_2_preprocess_off
+
+150: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "preprocess_off" "same-input"
+150: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+150: Test timeout computed to be: 10000000
+150: native_parity type=2 mode=preprocess_off max_position=1.33300545e-09 max_velocity=0 max_quaternion=5.45020299e-07 max_angular=4.2146844e-06 max_force=0 max_torque=6.66133815e-15 total_impulse_error=0
+29/49 Test #150: OrdinaryJointNativeOperator_2_preprocess_off ...   Passed    0.02 sec
+test 152
+      Start 152: OrdinaryJointNativeOperator_2_free
+
+152: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "free" "same-input"
+152: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+152: Test timeout computed to be: 10000000
+152: native_parity type=2 mode=free max_position=1.33300545e-09 max_velocity=0 max_quaternion=3.48626951e-09 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+30/49 Test #152: OrdinaryJointNativeOperator_2_free .............   Passed    0.02 sec
+test 154
+      Start 154: OrdinaryJointNativeOperator_2_forces
+
+154: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "forces" "same-input"
+154: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+154: Test timeout computed to be: 10000000
+154: native_parity type=2 mode=forces max_position=1.33300545e-09 max_velocity=0 max_quaternion=8.81379985e-07 max_angular=4.16468174e-06 max_force=3.42529695e-05 max_torque=1.1709043e-05 total_impulse_error=3.04322751e-07
+31/49 Test #154: OrdinaryJointNativeOperator_2_forces ...........   Passed    0.03 sec
+test 156
+      Start 156: OrdinaryJointNativeOperator_2_damping
+
+156: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "damping" "same-input"
+156: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+156: Test timeout computed to be: 10000000
+156: native_parity type=2 mode=damping max_position=1.33300545e-09 max_velocity=0 max_quaternion=5.45020299e-07 max_angular=2.37076023e-07 max_force=4.77675657e-05 max_torque=2.88978858e-06 total_impulse_error=3.98063048e-07
+32/49 Test #156: OrdinaryJointNativeOperator_2_damping ..........   Passed    0.02 sec
+test 158
+      Start 158: OrdinaryJointNativeOperator_2_speed_cap
+
+158: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "speed_cap" "same-input"
+158: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+158: Test timeout computed to be: 10000000
+158: native_parity type=2 mode=speed_cap max_position=1.33300545e-09 max_velocity=0 max_quaternion=5.59474043e-07 max_angular=1.68587371e-06 max_force=0 max_torque=1.52587891e-05 total_impulse_error=0
+33/49 Test #158: OrdinaryJointNativeOperator_2_speed_cap ........   Passed    0.02 sec
+test 160
+      Start 160: OrdinaryJointNativeOperator_3_hard
+
+160: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "hard" "same-input"
+160: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+160: Test timeout computed to be: 10000000
+160: native_parity type=3 mode=hard max_position=3.44706146e-08 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+34/49 Test #160: OrdinaryJointNativeOperator_3_hard .............   Passed    0.02 sec
+test 162
+      Start 162: OrdinaryJointNativeOperator_3_soft
+
+162: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "soft" "same-input"
+162: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+162: Test timeout computed to be: 10000000
+162: native_parity type=3 mode=soft max_position=5.81700851e-08 max_velocity=4.98473358e-08 max_quaternion=0 max_angular=0 max_force=6.99359619e-07 max_torque=2.59158537e-08 total_impulse_error=2.35371925e-08
+35/49 Test #162: OrdinaryJointNativeOperator_3_soft .............   Passed    0.02 sec
+test 164
+      Start 164: OrdinaryJointNativeOperator_3_bounce
+
+164: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "bounce" "same-input"
+164: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+164: Test timeout computed to be: 10000000
+164: native_parity type=3 mode=bounce max_position=1.11299084e-07 max_velocity=6.75997371e-07 max_quaternion=0 max_angular=0 max_force=0.000163193043 max_torque=2.3620592e-06 total_impulse_error=1.22016364e-06
+36/49 Test #164: OrdinaryJointNativeOperator_3_bounce ...........   Passed    0.02 sec
+test 166
+      Start 166: OrdinaryJointNativeOperator_3_pair
+
+166: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "pair" "same-input"
+166: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+166: Test timeout computed to be: 10000000
+166: native_parity type=3 mode=pair max_position=5.3172773e-08 max_velocity=5.72973323e-07 max_quaternion=1.38148708e-07 max_angular=3.89123633e-06 max_force=0.000127682039 max_torque=4.92377414e-05 total_impulse_error=2.69816967e-05
+37/49 Test #166: OrdinaryJointNativeOperator_3_pair .............   Passed    0.02 sec
+test 168
+      Start 168: OrdinaryJointNativeOperator_3_offset
+
+168: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "offset" "same-input"
+168: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+168: Test timeout computed to be: 10000000
+168: native_parity type=3 mode=offset max_position=2.74604673e-08 max_velocity=1.1890042e-08 max_quaternion=9.41955395e-08 max_angular=2.18340417e-08 max_force=0.000413880113 max_torque=0.000280148938 total_impulse_error=3.41591312e-06
+38/49 Test #168: OrdinaryJointNativeOperator_3_offset ...........   Passed    0.02 sec
+test 170
+      Start 170: OrdinaryJointNativeOperator_3_scaled
+
+170: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "scaled" "same-input"
+170: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+170: Test timeout computed to be: 10000000
+170: native_parity type=3 mode=scaled max_position=3.44311352e-08 max_velocity=1.31130219e-06 max_quaternion=0 max_angular=0 max_force=6.39744144e-05 max_torque=3.8384651e-05 total_impulse_error=5.49877618e-07
+39/49 Test #170: OrdinaryJointNativeOperator_3_scaled ...........   Passed    0.02 sec
+test 172
+      Start 172: OrdinaryJointNativeOperator_3_preprocess_off
+
+172: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "preprocess_off" "same-input"
+172: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+172: Test timeout computed to be: 10000000
+172: native_parity type=3 mode=preprocess_off max_position=3.44706146e-08 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+40/49 Test #172: OrdinaryJointNativeOperator_3_preprocess_off ...   Passed    0.02 sec
+test 174
+      Start 174: OrdinaryJointNativeOperator_3_free
+
+174: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "free" "same-input"
+174: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+174: Test timeout computed to be: 10000000
+174: native_parity type=3 mode=free max_position=2.87274393e-09 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+41/49 Test #174: OrdinaryJointNativeOperator_3_free .............   Passed    0.02 sec
+test 176
+      Start 176: OrdinaryJointNativeOperator_3_forces
+
+176: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "forces" "same-input"
+176: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+176: Test timeout computed to be: 10000000
+176: native_parity type=3 mode=forces max_position=3.44706146e-08 max_velocity=0 max_quaternion=4.36210379e-13 max_angular=1.21191502e-10 max_force=0.000246233687 max_torque=1.28535364e-05 total_impulse_error=1.946076e-06
+42/49 Test #176: OrdinaryJointNativeOperator_3_forces ...........   Passed    0.03 sec
+test 178
+      Start 178: OrdinaryJointNativeOperator_3_damping
+
+178: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "damping" "same-input"
+178: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+178: Test timeout computed to be: 10000000
+178: native_parity type=3 mode=damping max_position=3.44706146e-08 max_velocity=0 max_quaternion=1.0195722e-10 max_angular=2.44697274e-08 max_force=0.000109396047 max_torque=2.36052113e-05 total_impulse_error=9.11633728e-07
+43/49 Test #178: OrdinaryJointNativeOperator_3_damping ..........   Passed    0.02 sec
+test 180
+      Start 180: OrdinaryJointNativeOperator_3_speed_cap
+
+180: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "speed_cap" "same-input"
+180: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+180: Test timeout computed to be: 10000000
+180: native_parity type=3 mode=speed_cap max_position=3.44706146e-08 max_velocity=0 max_quaternion=2.94618641e-09 max_angular=5.1774332e-06 max_force=0 max_torque=1.52587891e-05 total_impulse_error=0
+44/49 Test #180: OrdinaryJointNativeOperator_3_speed_cap ........   Passed    0.02 sec
+test 182
+      Start 182: OrdinaryJointNativeOperator_2_locked
+
+182: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "locked" "same-input"
+182: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+182: Test timeout computed to be: 10000000
+182: native_parity type=2 mode=locked max_position=1.33300545e-09 max_velocity=0 max_quaternion=6.8244109e-09 max_angular=2.00971808e-13 max_force=0 max_torque=2.48526194e-05 total_impulse_error=0
+45/49 Test #182: OrdinaryJointNativeOperator_2_locked ...........   Passed    0.02 sec
+test 184
+      Start 184: OrdinaryJointNativeOperator_3_locked
+
+184: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "3" "locked" "same-input"
+184: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+184: Test timeout computed to be: 10000000
+184: native_parity type=3 mode=locked max_position=1.35040033e-08 max_velocity=0 max_quaternion=0 max_angular=0 max_force=0 max_torque=0 total_impulse_error=0
+46/49 Test #184: OrdinaryJointNativeOperator_3_locked ...........   Passed    0.02 sec
+test 186
+      Start 186: OrdinaryJointNativeOperator_2_drive
+
+186: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "drive" "same-input"
+186: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+186: Test timeout computed to be: 10000000
+186: native_parity type=2 mode=drive max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.19456863e-07 max_angular=2.24510829e-06 max_force=0 max_torque=0 total_impulse_error=0
+47/49 Test #186: OrdinaryJointNativeOperator_2_drive ............   Passed    0.02 sec
+test 188
+      Start 188: OrdinaryJointNativeOperator_2_freespin
+
+188: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "freespin" "same-input"
+188: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+188: Test timeout computed to be: 10000000
+188: native_parity type=2 mode=freespin max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.03081654e-07 max_angular=6.19888306e-06 max_force=0 max_torque=0 total_impulse_error=0
+48/49 Test #188: OrdinaryJointNativeOperator_2_freespin .........   Passed    0.02 sec
+test 190
+      Start 190: OrdinaryJointNativeOperator_2_impulse
+
+190: Test command: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint/Test_OrdinaryJointNative "2" "impulse" "same-input"
+190: Working Directory: /home/ai/wangky/physics/bullet_p/build/ordinary-tgs-20261118-v1/double/test/PhysXPrismaticConstraint
+190: Test timeout computed to be: 10000000
+190: native_parity type=2 mode=impulse max_position=1.33300545e-09 max_velocity=0 max_quaternion=1.26643304e-07 max_angular=2.38418579e-07 max_force=0 max_torque=0 total_impulse_error=0
+49/49 Test #190: OrdinaryJointNativeOperator_2_impulse ..........   Passed    0.02 sec
+
+The following tests passed:
+	OrdinaryJointNativeOperator_0_hard
+	OrdinaryJointNativeOperator_0_soft
+	OrdinaryJointNativeOperator_0_bounce
+	OrdinaryJointNativeOperator_0_pair
+	OrdinaryJointNativeOperator_0_offset
+	OrdinaryJointNativeOperator_0_scaled
+	OrdinaryJointNativeOperator_0_preprocess_off
+	OrdinaryJointNativeOperator_0_free
+	OrdinaryJointNativeOperator_0_forces
+	OrdinaryJointNativeOperator_0_damping
+	OrdinaryJointNativeOperator_0_speed_cap
+	OrdinaryJointNativeOperator_1_hard
+	OrdinaryJointNativeOperator_1_soft
+	OrdinaryJointNativeOperator_1_bounce
+	OrdinaryJointNativeOperator_1_pair
+	OrdinaryJointNativeOperator_1_offset
+	OrdinaryJointNativeOperator_1_scaled
+	OrdinaryJointNativeOperator_1_preprocess_off
+	OrdinaryJointNativeOperator_1_free
+	OrdinaryJointNativeOperator_1_forces
+	OrdinaryJointNativeOperator_1_damping
+	OrdinaryJointNativeOperator_1_speed_cap
+	OrdinaryJointNativeOperator_2_hard
+	OrdinaryJointNativeOperator_2_soft
+	OrdinaryJointNativeOperator_2_bounce
+	OrdinaryJointNativeOperator_2_pair
+	OrdinaryJointNativeOperator_2_offset
+	OrdinaryJointNativeOperator_2_scaled
+	OrdinaryJointNativeOperator_2_preprocess_off
+	OrdinaryJointNativeOperator_2_free
+	OrdinaryJointNativeOperator_2_forces
+	OrdinaryJointNativeOperator_2_damping
+	OrdinaryJointNativeOperator_2_speed_cap
+	OrdinaryJointNativeOperator_3_hard
+	OrdinaryJointNativeOperator_3_soft
+	OrdinaryJointNativeOperator_3_bounce
+	OrdinaryJointNativeOperator_3_pair
+	OrdinaryJointNativeOperator_3_offset
+	OrdinaryJointNativeOperator_3_scaled
+	OrdinaryJointNativeOperator_3_preprocess_off
+	OrdinaryJointNativeOperator_3_free
+	OrdinaryJointNativeOperator_3_forces
+	OrdinaryJointNativeOperator_3_damping
+	OrdinaryJointNativeOperator_3_speed_cap
+	OrdinaryJointNativeOperator_2_locked
+	OrdinaryJointNativeOperator_3_locked
+	OrdinaryJointNativeOperator_2_drive
+	OrdinaryJointNativeOperator_2_freespin
+	OrdinaryJointNativeOperator_2_impulse
+
+100% tests passed out of 49
+
+Total Test time (real) =   1.08 sec

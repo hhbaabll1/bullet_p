@@ -1,0 +1,15 @@
+ mode change 100755 => 100644 physx/buildtools/packman/python.sh
+ mode change 100755 => 100644 physx/buildtools/steps/build_linux.sh
+ mode change 100755 => 100644 physx/generate_projects.sh
+ mode change 100755 => 100644 physx/tools/physxmetadatagenerator/generateMetaData.sh
+ mode change 100755 => 100644 physx/tools/physxmetadatagenerator/helper.sh
+0	0	physx/buildtools/packman/python.sh
+0	0	physx/buildtools/steps/build_linux.sh
+0	0	physx/generate_projects.sh
+0	0	physx/tools/physxmetadatagenerator/generateMetaData.sh
+0	0	physx/tools/physxmetadatagenerator/helper.sh
+ M physx/buildtools/packman/python.sh
+ M physx/buildtools/steps/build_linux.sh
+ M physx/generate_projects.sh
+ M physx/tools/physxmetadatagenerator/generateMetaData.sh
+ M physx/tools/physxmetadatagenerator/helper.sh

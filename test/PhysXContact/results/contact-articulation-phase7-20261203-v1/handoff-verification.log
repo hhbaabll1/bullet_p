@@ -1,0 +1,6 @@
+Usage and report file links verified
+Fixed-input and world link contact examples passed without SDK
+double: 100% tests passed out of 7
+float: 100% tests passed out of 7
+sanitizer: 100% tests passed out of 7
+native: 100% tests passed out of 2

@@ -1,0 +1,322 @@
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 30%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/btPhysXSceneGeometry.cpp.o
+[ 30%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/common/src/CmPtrTable.cpp.o
+[ 31%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/btPhysXGeometryPcm.cpp.o
+[ 31%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuCCTSweepTests.cpp.o
+[ 31%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuGeometryQuery.cpp.o
+[ 32%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/common/src/CmVisualization.cpp.o
+[ 32%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuMeshFactory.cpp.o
+[ 32%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuMTD.cpp.o
+[ 32%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuOverlapTests.cpp.o
+[ 32%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuRaycastTests.cpp.o
+[ 33%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuSweepMTD.cpp.o
+[ 33%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuSweepSharedTests.cpp.o
+[ 33%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuSweepTests.cpp.o
+[ 35%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuGjkQuery.cpp.o
+[ 35%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuWindingNumber.cpp.o
+[ 35%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuConvexGeometry.cpp.o
+[ 35%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/ccd/GuCCDSweepConvexMesh.cpp.o
+[ 36%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/ccd/GuCCDSweepPrimitives.cpp.o
+[ 36%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactBoxBox.cpp.o
+[ 37%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactCapsuleBox.cpp.o
+[ 37%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactCapsuleCapsule.cpp.o
+[ 37%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactCapsuleConvex.cpp.o
+[ 37%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactCapsuleMesh.cpp.o
+[ 37%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactConvexConvex.cpp.o
+[ 38%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactConvexMesh.cpp.o
+[ 38%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactConvexCoreMesh.cpp.o
+[ 38%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactConvexCoreConvex.cpp.o
+[ 38%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactPlaneConvexCore.cpp.o
+[ 40%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactPlaneBox.cpp.o
+[ 40%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactPlaneCapsule.cpp.o
+[ 40%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactPlaneConvex.cpp.o
+[ 40%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactPlaneMesh.cpp.o
+[ 40%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactPolygonPolygon.cpp.o
+[ 41%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactMeshMesh.cpp.o
+[ 41%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactSphereBox.cpp.o
+[ 41%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactSphereCapsule.cpp.o
+[ 41%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactSphereMesh.cpp.o
+[ 41%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactSpherePlane.cpp.o
+[ 42%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactSphereSphere.cpp.o
+[ 42%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/contact/GuContactCustomGeometry.cpp.o
+In file included from /usr/include/string.h:548,
+                 from /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/include/foundation/PxMathIntrinsics.h:32,
+                 from /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/include/foundation/PxMath.h:52,
+                 from /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/include/foundation/PxVec3.h:33,
+                 from /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/include/geomutils/PxContactPoint.h:32,
+                 from /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/include/geomutils/PxContactBuffer.h:33,
+                 from /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/contact/GuContactSphereMesh.cpp:29:
+In function 'void* memcpy(void*, const void*, size_t)',
+    inlined from 'void* btPhysXGeometrySource::intrinsics::memCopy(void*, const void*, size_t)' at /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/include/foundation/unix/PxUnixMathIntrinsics.h:163:15,
+    inlined from 'void btPhysXGeometrySource::PxStack<PxAllocator>::grow() [with PxAllocator = {anonymous}::NullAllocator]' at /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/include/foundation/PxSortInternals.h:150:22,
+    inlined from 'void btPhysXGeometrySource::PxStack<PxAllocator>::push(int32_t, int32_t) [with PxAllocator = {anonymous}::NullAllocator]' at /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/include/foundation/PxSortInternals.h:160:8,
+    inlined from 'void btPhysXGeometrySource::PxSort(T*, uint32_t, const Predicate&, const PxAllocator&, uint32_t) [with T = SortKey; Predicate = PxLess<SortKey>; PxAllocator = {anonymous}::NullAllocator]' at /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/include/foundation/PxSort.h:84:17:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:33: warning: argument 1 null where non-null expected [-Wnonnull]
+   29 |   return __builtin___memcpy_chk (__dest, __src, __len,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+   30 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:33: note: in a call to built-in function 'void* __builtin_memcpy(void*, const void*, long unsigned int)'
+In function 'void* memcpy(void*, const void*, size_t)',
+    inlined from 'void* btPhysXGeometrySource::intrinsics::memCopy(void*, const void*, size_t)' at /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/include/foundation/unix/PxUnixMathIntrinsics.h:163:15,
+    inlined from 'void btPhysXGeometrySource::PxStack<PxAllocator>::grow() [with PxAllocator = {anonymous}::NullAllocator]' at /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/include/foundation/PxSortInternals.h:150:22,
+    inlined from 'void btPhysXGeometrySource::PxStack<PxAllocator>::push(int32_t, int32_t) [with PxAllocator = {anonymous}::NullAllocator]' at /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/include/foundation/PxSortInternals.h:160:8,
+    inlined from 'void btPhysXGeometrySource::PxSort(T*, uint32_t, const Predicate&, const PxAllocator&, uint32_t) [with T = SortKey; Predicate = PxLess<SortKey>; PxAllocator = {anonymous}::NullAllocator]' at /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/include/foundation/PxSort.h:89:17:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:33: warning: argument 1 null where non-null expected [-Wnonnull]
+   29 |   return __builtin___memcpy_chk (__dest, __src, __len,
+      |          ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+   30 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:33: note: in a call to built-in function 'void* __builtin_memcpy(void*, const void*, long unsigned int)'
+[ 42%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/convex/GuBigConvexData.cpp.o
+[ 42%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/convex/GuConvexHelper.cpp.o
+[ 43%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/convex/GuConvexMesh.cpp.o
+[ 43%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/convex/GuConvexUtilsInternal.cpp.o
+[ 45%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/convex/GuShapeConvex.cpp.o
+[ 46%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/gjk/GuGJKTest.cpp.o
+[ 46%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/hf/GuHeightField.cpp.o
+[ 46%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/hf/GuHeightFieldUtil.cpp.o
+[ 46%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/hf/GuOverlapTestsHF.cpp.o
+[ 46%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/hf/GuSweepsHF.cpp.o
+[ 47%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuBV4_MeshMeshOverlap.cpp.o
+[ 48%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuMidphaseBV4.cpp.o
+[ 48%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuMeshQuery.cpp.o
+[ 48%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuMidphaseRTree.cpp.o
+[ 50%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuOverlapTestsMesh.cpp.o
+[ 50%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuRTree.cpp.o
+[ 50%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuRTreeQueries.cpp.o
+[ 50%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuSweepsMesh.cpp.o
+[ 50%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuTriangleMesh.cpp.o
+[ 51%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuTriangleMeshBV4.cpp.o
+[ 51%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuTriangleMeshRTree.cpp.o
+[ 51%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuBV32.cpp.o
+[ 52%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuTetrahedronMesh.cpp.o
+[ 52%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/mesh/GuTetrahedronMeshUtils.cpp.o
+[ 52%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactBoxBox.cpp.o
+[ 52%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactBoxConvex.cpp.o
+[ 52%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactCapsuleBox.cpp.o
+[ 53%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactCapsuleCapsule.cpp.o
+[ 53%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactCapsuleConvex.cpp.o
+[ 53%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactCapsuleHeightField.cpp.o
+[ 53%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactCapsuleMesh.cpp.o
+[ 53%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactConvexCommon.cpp.o
+[ 55%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactConvexConvex.cpp.o
+[ 55%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactConvexHeightField.cpp.o
+[ 55%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactConvexMesh.cpp.o
+[ 55%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactGenBoxConvex.cpp.o
+[ 55%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactGenSphereCapsule.cpp.o
+[ 56%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactPlaneBox.cpp.o
+[ 56%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactPlaneCapsule.cpp.o
+[ 56%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactPlaneConvex.cpp.o
+[ 56%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactSphereBox.cpp.o
+[ 57%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactSphereCapsule.cpp.o
+[ 57%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactSphereConvex.cpp.o
+[ 57%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactSphereHeightField.cpp.o
+[ 57%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactSphereMesh.cpp.o
+[ 57%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactSpherePlane.cpp.o
+[ 58%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactSphereSphere.cpp.o
+[ 58%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactCustomGeometry.cpp.o
+[ 58%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMShapeConvex.cpp.o
+[ 58%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMTriangleContactGen.cpp.o
+[ 58%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp.o
+[ 60%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/pcm/GuPCMContactGenUtil.cpp.o
+[ 60%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuBounds.cpp.o
+[ 60%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuSqInternal.cpp.o
+[ 60%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuIncrementalAABBTree.cpp.o
+[ 60%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuBVH.cpp.o
+[ 61%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuIncrementalAABBPrunerCore.cpp.o
+/home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp: In member function 'void btPhysXGeometrySource::Gu::PersistentContactManifold::setWarmStart(const btPhysXGeometrySource::PxU8*, const btPhysXGeometrySource::PxU8*, btPhysXGeometrySource::PxU8)':
+/home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp:545:29: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  545 |                 mAIndice[i] = aIndices[i];
+      |                 ~~~~~~~~~~~~^~~~~~~~~~~~~
+In file included from /home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp:34:
+/home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.h:343:14: note: at offset 4 into destination object 'btPhysXGeometrySource::Gu::PersistentContactManifold::mAIndice' of size 4
+  343 |         PxU8 mAIndice[4];
+      |              ^~~~~~~~
+/home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp:546:29: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  546 |                 mBIndice[i] = bIndices[i];
+      |                 ~~~~~~~~~~~~^~~~~~~~~~~~~
+/home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.h:344:14: note: at offset 4 into destination object 'btPhysXGeometrySource::Gu::PersistentContactManifold::mBIndice' of size 4
+  344 |         PxU8 mBIndice[4];
+      |              ^~~~~~~~
+/home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp:545:29: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  545 |                 mAIndice[i] = aIndices[i];
+      |                 ~~~~~~~~~~~~^~~~~~~~~~~~~
+/home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.h:343:14: note: at offset 5 into destination object 'btPhysXGeometrySource::Gu::PersistentContactManifold::mAIndice' of size 4
+  343 |         PxU8 mAIndice[4];
+      |              ^~~~~~~~
+/home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp:546:29: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  546 |                 mBIndice[i] = bIndices[i];
+      |                 ~~~~~~~~~~~~^~~~~~~~~~~~~
+/home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.h:344:14: note: at offset 5 into destination object 'btPhysXGeometrySource::Gu::PersistentContactManifold::mBIndice' of size 4
+  344 |         PxU8 mBIndice[4];
+      |              ^~~~~~~~
+/home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp:545:29: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  545 |                 mAIndice[i] = aIndices[i];
+      |                 ~~~~~~~~~~~~^~~~~~~~~~~~~
+/home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.h:343:14: note: at offset 6 into destination object 'btPhysXGeometrySource::Gu::PersistentContactManifold::mAIndice' of size 4
+  343 |         PxU8 mAIndice[4];
+      |              ^~~~~~~~
+/home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.cpp:546:29: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  546 |                 mBIndice[i] = bIndices[i];
+      |                 ~~~~~~~~~~~~^~~~~~~~~~~~~
+/home/ai/wangky/physics/bullet_p/src/BulletDynamics/PhysXGeometry/upstream/physx/source/geomutils/src/pcm/GuPersistentContactManifold.h:344:14: note: at offset 6 into destination object 'btPhysXGeometrySource::Gu::PersistentContactManifold::mBIndice' of size 4
+  344 |         PxU8 mBIndice[4];
+      |              ^~~~~~~~
+[ 61%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuIncrementalAABBPruner.cpp.o
+[ 61%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuBucketPruner.cpp.o
+[ 61%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuSecondaryPruner.cpp.o
+[ 61%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuAABBPruner.cpp.o
+[ 61%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/GuQuerySystem.cpp.o
+[ 61%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuRTreeCooking.cpp.o
+[ 61%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingBVH.cpp.o
+[ 61%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingHF.cpp.o
+[ 62%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingConvexMesh.cpp.o
+[ 62%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingTriangleMesh.cpp.o
+[ 62%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingTetrahedronMesh.cpp.o
+[ 62%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingVolumeIntegration.cpp.o
+[ 62%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingQuickHullConvexHullLib.cpp.o
+[ 63%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingConvexPolygonsBuilder.cpp.o
+[ 63%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingConvexMeshBuilder.cpp.o
+[ 63%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingConvexHullUtils.cpp.o
+[ 63%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingConvexHullLib.cpp.o
+[ 63%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingConvexHullBuilder.cpp.o
+[ 65%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingBigConvexDataBuilder.cpp.o
+[ 65%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/geomutils/src/cooking/GuCookingSDF.cpp.o
+[ 65%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/physxcooking/src/Cooking.cpp.o
+[ 65%] Building CXX object src/BulletDynamics/PhysXGeometry/CMakeFiles/BulletPhysXSceneGeometry.dir/upstream/physx/source/lowlevel/common/src/pipeline/PxcContactMethodImpl.cpp.o
+[ 82%] Built target BulletPhysXSceneGeometry
+[ 82%] Building CXX object src/BulletDynamics/CMakeFiles/BulletDynamics.dir/Dynamics/btPhysXContactScene.cpp.o
+[ 82%] Linking CXX static library libBulletDynamics.a
+[100%] Built target BulletDynamics
+[100%] Building CXX object test/PhysXContact/CMakeFiles/Test_PhysXContactScene.dir/test_physx_contact_scene.cpp.o
+[100%] Linking CXX executable Test_PhysXContactScene
+[100%] Built target Test_PhysXContactScene
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Linking CXX executable Test_PhysXContactHybrid
+[100%] Built target Test_PhysXContactHybrid
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[ 98%] Linking CXX executable Test_PhysXExtendedContactTgs
+[100%] Built target Test_PhysXExtendedContactTgs
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Linking CXX executable Test_PhysXPatchContactTgs
+[100%] Built target Test_PhysXPatchContactTgs
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Linking CXX executable Test_PhysXHardContactTgs
+[100%] Built target Test_PhysXHardContactTgs
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[ 98%] Linking CXX executable Test_PhysXContactInput
+[100%] Built target Test_PhysXContactInput
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Linking CXX executable Test_PhysXArticulationState
+[100%] Built target Test_PhysXArticulationState
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Linking CXX executable Test_PhysXArticulationTgs
+[100%] Built target Test_PhysXArticulationTgs
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Linking CXX executable Test_PhysXArticulationHybrid
+[100%] Built target Test_PhysXArticulationHybrid
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Linking CXX executable Test_PhysXArticulationRotation
+[100%] Built target Test_PhysXArticulationRotation
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[ 98%] Linking CXX executable Test_PhysXArticulationInternal
+[100%] Built target Test_PhysXArticulationInternal
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Linking CXX executable Test_PhysXArticulationCouplings
+[100%] Built target Test_PhysXArticulationCouplings
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Linking CXX executable Test_PhysXArticulationAcceptance
+[100%] Built target Test_PhysXArticulationAcceptance
+[  1%] Built target gtest
+[  4%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Linking CXX executable Test_BulletDynamics
+[100%] Built target Test_BulletDynamics
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Linking CXX executable Test_ConstraintInterface
+[100%] Built target Test_ConstraintInterface
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[ 98%] Linking CXX executable Test_DistanceConstraint
+[100%] Built target Test_DistanceConstraint
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Linking CXX executable Test_PhysXFixedConstraint
+[100%] Built target Test_PhysXFixedConstraint
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[ 98%] Linking CXX executable Test_PhysXRevoluteConstraint
+[100%] Built target Test_PhysXRevoluteConstraint
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Linking CXX executable Test_PhysXTgsWorld
+[100%] Built target Test_PhysXTgsWorld
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Linking CXX executable Test_HybridArmPush
+[100%] Built target Test_HybridArmPush
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Linking CXX executable Test_PhysXPrismaticConstraint
+[100%] Built target Test_PhysXPrismaticConstraint
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Linking CXX executable Test_OrdinaryJointTgs
+[100%] Built target Test_OrdinaryJointTgs

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="2"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="0"
+	timestamp="2026-12-09T15:17:13"
+	>
+	<testcase name="OrdinaryJointNativeMatchedRack_negative_ratio" classname="OrdinaryJointNativeMatchedRack_negative_ratio" time="0.0225994" status="run">
+		<properties/>
+		<system-out>native_parity type=7 mode=negative_ratio max_position=7.4505806e-09 max_velocity=2.98023224e-08 max_quaternion=9.91879944e-08 max_angular=1.78813934e-07 max_force=0 max_torque=1.05085269e-06 total_impulse_error=0
+rack phase synchronized for each input
+</system-out>
+	</testcase>
+	<testcase name="OrdinaryJointNativeMatchedRack_offcenter" classname="OrdinaryJointNativeMatchedRack_offcenter" time="0.0228728" status="run">
+		<properties/>
+		<system-out>native_parity type=7 mode=offcenter max_position=1.66600047e-08 max_velocity=3.21959182e-08 max_quaternion=9.78534809e-08 max_angular=2.38418579e-07 max_force=0 max_torque=9.00788308e-07 total_impulse_error=0
+rack phase synchronized for each input
+</system-out>
+	</testcase>
+</testsuite>

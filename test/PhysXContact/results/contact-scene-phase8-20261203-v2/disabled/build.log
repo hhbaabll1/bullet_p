@@ -1,0 +1,13 @@
+[  8%] Built target LinearMath
+[ 10%] Building CXX object src/BulletDynamics/CMakeFiles/BulletDynamics.dir/Dynamics/btPhysXContactScene.cpp.o
+[ 63%] Built target BulletCollision
+[ 64%] Linking CXX static library libBulletDynamics.a
+[ 98%] Built target BulletDynamics
+[100%] Linking CXX executable Test_PhysXContactHybrid
+[100%] Built target Test_PhysXContactHybrid
+[  1%] Built target gtest
+[ 10%] Built target LinearMath
+[ 63%] Built target BulletCollision
+[100%] Built target BulletDynamics
+[100%] Linking CXX executable Test_BulletDynamics
+[100%] Built target Test_BulletDynamics

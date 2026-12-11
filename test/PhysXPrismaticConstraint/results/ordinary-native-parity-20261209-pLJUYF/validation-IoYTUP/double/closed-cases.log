@@ -1,0 +1,12 @@
+native_parity type=0 mode=offset max_position=0 max_velocity=0 max_quaternion=1.53387024e-07 max_angular=0 max_force=0.00163925715 max_torque=0.000322327806 total_impulse_error=9.38048304e-06
+native_parity type=0 mode=damping max_position=0 max_velocity=0 max_quaternion=1.22556849e-07 max_angular=0 max_force=1.80482189e-05 max_torque=2.69519085e-06 total_impulse_error=1.87013635e-08
+native_parity type=6 mode=hard max_position=0 max_velocity=0 max_quaternion=1.22203712e-07 max_angular=3.57627869e-07 max_force=0 max_torque=1.39586382e-06 total_impulse_error=0
+gear_phase_error=0
+native_parity type=6 mode=negative max_position=0 max_velocity=0 max_quaternion=1.22203712e-07 max_angular=3.57627869e-07 max_force=0 max_torque=1.39586382e-06 total_impulse_error=0
+gear_phase_error=0
+native_parity type=6 mode=wrap max_position=0 max_velocity=0 max_quaternion=1.18674708e-07 max_angular=3.81469727e-06 max_force=0 max_torque=1.70226836e-05 total_impulse_error=0
+gear_phase_error=0
+native_parity type=6 mode=d6_reference max_position=0 max_velocity=0 max_quaternion=1.22203712e-07 max_angular=3.57627869e-07 max_force=0 max_torque=1.39586382e-06 total_impulse_error=0
+gear_phase_error=0
+native_parity type=7 mode=negative_ratio max_position=7.4505806e-09 max_velocity=2.98023224e-08 max_quaternion=9.91879944e-08 max_angular=1.78813934e-07 max_force=0 max_torque=1.05085269e-06 total_impulse_error=0
+native_parity type=7 mode=offcenter max_position=1.66600047e-08 max_velocity=3.21959182e-08 max_quaternion=9.78534809e-08 max_angular=2.38418579e-07 max_force=0 max_torque=9.00788308e-07 total_impulse_error=0

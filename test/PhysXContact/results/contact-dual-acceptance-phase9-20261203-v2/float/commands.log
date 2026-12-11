@@ -1,0 +1,34 @@
++ /home/ai/.local/lib/python3.13/site-packages/cmake/data/bin/cmake -S /home/ai/wangky/physics/bullet_p -B /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float -DCMAKE_BUILD_TYPE=Release -DUSE_DOUBLE_PRECISION=OFF -DBUILD_UNIT_TESTS=ON -DBUILD_BULLET3=OFF -DBUILD_EXTRAS=OFF -DBUILD_PYBULLET=OFF -DBUILD_BULLET2_DEMOS=OFF -DBUILD_OPENGL3_DEMOS=OFF -DBUILD_PHYSX_SCENE_GEOMETRY=ON -DBUILD_PHYSX_NATIVE_REVOLUTE_BRIDGE=OFF -DBUILD_PHYSX_ORDINARY_JOINT_ORACLE=OFF -DBUILD_PHYSX_ARTICULATION_STATE_ORACLE=OFF -DBUILD_PHYSX_CONTACT_ORACLE=OFF -DPHYSX_SOURCE_ROOT=
++ /home/ai/.local/lib/python3.13/site-packages/cmake/data/bin/cmake --build /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float --target Test_PhysXContactAcceptance Test_PhysXContactScene Test_PhysXContactHybrid Test_PhysXExtendedContactTgs Test_PhysXPatchContactTgs Test_PhysXHardContactTgs Test_PhysXContactInput Test_PhysXArticulationState Test_PhysXArticulationTgs Test_PhysXArticulationHybrid Test_PhysXArticulationRotation Test_PhysXArticulationInternal Test_PhysXArticulationCouplings Test_PhysXArticulationAcceptance -j5
++ local failed=0
++ /home/ai/.local/lib/python3.13/site-packages/cmake/data/bin/ctest --test-dir /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float -V -R '^(PhysXContactAcceptance_|PhysXContactScene_|PhysXContactHybrid_|PhysXExtendedContactTgs_|PhysXPatchContactTgs_|PhysXHardContactTgs_|PhysXContactInput_|PhysXArticulation(State|Tgs|Hybrid|Rotation|Internal|Couplings|Acceptance)_)' --no-tests=error --output-junit /home/ai/wangky/physics/bullet_p/test/PhysXContact/results/contact-dual-acceptance-phase9-20261203-v2/float/ctest.xml
++ '[' float = double ']'
++ '[' float = float ']'
++ mkdir /home/ai/wangky/physics/bullet_p/test/PhysXContact/results/contact-dual-acceptance-phase9-20261203-v2/float/traces
++ local runner=/home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float/test/PhysXContact/Test_PhysXContactAcceptance
++ for scene in stack materials platform articulation lifecycle
++ for path in mixed full
++ /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float/test/PhysXContact/Test_PhysXContactAcceptance stack mixed /home/ai/wangky/physics/bullet_p/test/PhysXContact/results/contact-dual-acceptance-phase9-20261203-v2/float/traces/stack-mixed.csv
++ for path in mixed full
++ /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float/test/PhysXContact/Test_PhysXContactAcceptance stack full /home/ai/wangky/physics/bullet_p/test/PhysXContact/results/contact-dual-acceptance-phase9-20261203-v2/float/traces/stack-full.csv
++ for scene in stack materials platform articulation lifecycle
++ for path in mixed full
++ /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float/test/PhysXContact/Test_PhysXContactAcceptance materials mixed /home/ai/wangky/physics/bullet_p/test/PhysXContact/results/contact-dual-acceptance-phase9-20261203-v2/float/traces/materials-mixed.csv
++ for path in mixed full
++ /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float/test/PhysXContact/Test_PhysXContactAcceptance materials full /home/ai/wangky/physics/bullet_p/test/PhysXContact/results/contact-dual-acceptance-phase9-20261203-v2/float/traces/materials-full.csv
++ for scene in stack materials platform articulation lifecycle
++ for path in mixed full
++ /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float/test/PhysXContact/Test_PhysXContactAcceptance platform mixed /home/ai/wangky/physics/bullet_p/test/PhysXContact/results/contact-dual-acceptance-phase9-20261203-v2/float/traces/platform-mixed.csv
++ for path in mixed full
++ /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float/test/PhysXContact/Test_PhysXContactAcceptance platform full /home/ai/wangky/physics/bullet_p/test/PhysXContact/results/contact-dual-acceptance-phase9-20261203-v2/float/traces/platform-full.csv
++ for scene in stack materials platform articulation lifecycle
++ for path in mixed full
++ /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float/test/PhysXContact/Test_PhysXContactAcceptance articulation mixed /home/ai/wangky/physics/bullet_p/test/PhysXContact/results/contact-dual-acceptance-phase9-20261203-v2/float/traces/articulation-mixed.csv
++ for path in mixed full
++ /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float/test/PhysXContact/Test_PhysXContactAcceptance articulation full /home/ai/wangky/physics/bullet_p/test/PhysXContact/results/contact-dual-acceptance-phase9-20261203-v2/float/traces/articulation-full.csv
++ for scene in stack materials platform articulation lifecycle
++ for path in mixed full
++ /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float/test/PhysXContact/Test_PhysXContactAcceptance lifecycle mixed /home/ai/wangky/physics/bullet_p/test/PhysXContact/results/contact-dual-acceptance-phase9-20261203-v2/float/traces/lifecycle-mixed.csv
++ for path in mixed full
++ /home/ai/wangky/physics/bullet_p/build/contact-dual-acceptance-phase9-20261203-v1/float/test/PhysXContact/Test_PhysXContactAcceptance lifecycle full /home/ai/wangky/physics/bullet_p/test/PhysXContact/results/contact-dual-acceptance-phase9-20261203-v2/float/traces/lifecycle-full.csv
++ set +x

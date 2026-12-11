@@ -1,0 +1,70 @@
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Built target Test_PhysXContactAcceptance
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Built target Test_PhysXContactScene
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Built target Test_PhysXContactHybrid
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Built target Test_PhysXExtendedContactTgs
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Built target Test_PhysXPatchContactTgs
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Built target Test_PhysXHardContactTgs
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Built target Test_PhysXContactInput
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Built target Test_PhysXArticulationState
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Built target Test_PhysXArticulationTgs
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Built target Test_PhysXArticulationHybrid
+[  3%] Built target LinearMath
+[ 29%] Built target BulletCollision
+[ 81%] Built target BulletPhysXSceneGeometry
+[ 98%] Built target BulletDynamics
+[100%] Built target Test_PhysXArticulationRotation
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Built target Test_PhysXArticulationInternal
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Built target Test_PhysXArticulationCouplings
+[  3%] Built target LinearMath
+[ 30%] Built target BulletCollision
+[ 82%] Built target BulletPhysXSceneGeometry
+[100%] Built target BulletDynamics
+[100%] Built target Test_PhysXArticulationAcceptance

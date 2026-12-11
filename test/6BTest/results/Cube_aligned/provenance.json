@@ -1,0 +1,99 @@
+{
+  "code_sha256": {
+    "test_kinova.cpp": "136a6c5cc9d5e4b2245c9ffeafe57d2221380cea7beabcd7df01e43dd2a8bd3b",
+    "aligned_initialization.h": "46a3c85a437066373da65f1b15e1499a7639d04fcdce345b699cb5b1dc76d7ca",
+    "prepare_alignment.py": "f512294b877d435e08d2c822473afa5374bb83ab3aa53d7bc240dda7d34e6afd",
+    "evaluate_alignment.py": "a1e94b4e01cfb77b93e2046319528ae634efe0a988467c35e8606e82f8c7eabd",
+    "run_aligned.sh": "b6db4356838c34ac03ceb1cd2ad4656e4e162d86a57fdf99121be23e8708386a",
+    "build.sh": "f953a833cafb8f884d6963dbffb177af3548980af5716b01a36a0e42666aede5"
+  },
+  "settings": {
+    "protocol": "estimated_initialization_v1",
+    "measurement_link_api_index": 6,
+    "measurement_link_name": "m1n6s300_link_5",
+    "tracking_point": "fixed tracker transform from link COM, applied to every sample",
+    "world_from_mocap": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "frame_source": "leave-one-repeat-out stationary-prefix [0,.25] s calibration with nominal zero-joint prior; not measured hardware extrinsics",
+    "calibration_confounding": "constant joint-zero offsets and tracker mounting transform are not separately identifiable from a stationary prefix",
+    "hardware_extrinsics_verified": false,
+    "measured_joint_log_available": false,
+    "measured_control_timestamps_available": false,
+    "initial_joint_velocity_policy": "zero, stationary-before-motion assumption; not measured joint velocities",
+    "joint6_policy": "zero nominal prior; link5 tracking cannot observe joint6",
+    "ik_prior_sigma_rad": 0.1,
+    "ik_orientation_sigma_rad": 0.02,
+    "ik_position_sigma_m": 0.0001,
+    "onset_policy": {
+      "baseline_window_s": [
+        0,
+        0.25
+      ],
+      "median_filter_samples": 11,
+      "displacement_threshold_m": 0.008,
+      "persistent_samples": 10,
+      "search_end_s": 3
+    },
+    "control_policy": "hold zero joint velocity until inferred first motion onset; then original targets at delay+[0,8,14] s",
+    "fit_data_policy": "other-repeat stationary prefixes for mount; own first pose for IK; own first <=3 s for first-motion detection; no later trajectory fitting",
+    "urdf_sha256": "b0a501c35390e1c3b53a681057d38e8cfc5b7d478bf325c69a58f11814b70480",
+    "neutral_fk_position_m": [
+      6.7732149663072705e-15,
+      0.06712883092520197,
+      0.8718829399399401
+    ],
+    "neutral_fk_quaternion_xyzw": [
+      8.955703242319668e-14,
+      0.866025403783588,
+      -0.5000000000014733,
+      -5.170577677814448e-14
+    ],
+    "strict_physical_alignment_verified": false
+  },
+  "reference_trial_sha256": {
+    "1": "14fffb2e5189ab462208c120fe2dd77e135e7b40afaf0ed5615465dc7ceaf693",
+    "2": "252783dc63613265e8dd04fd92c6e6387bccad952e971bfe2f1d300c2db68196",
+    "3": "57b0265a2eae87b2f35ec8b529433d81dd6f9913b5106c6ca2338d6f7aefbb2f",
+    "4": "b6029a82efadfc68d057b7e5872abbdc2634342b288b28a5b60bbf01e07a612e",
+    "5": "2581d422ab27638310ea9d16bd1555e37134a7faf3cadf54d5f4aca3b17cd490",
+    "6": "98d2ec0b5cc77daf1ebf532cb565a2783dd4c63ab14394c8b692e5eb9bf285f9",
+    "7": "f070948e9dfd00fa590050a9625938f058e1bf9b9d34f9e2ffe488ed0f4748d2",
+    "8": "be91ca8f30f330f4c4f4752b5afc264e09e778f826658127c9b8f3fe181fcd22",
+    "9": "6a1359847478092f6086a36df8257093c33364bc057b62355ee31664d31c5d2f",
+    "10": "e674bf49d38b34c29f328d1a22c06576b5452ae4e4181d64e477217b79aa4dbf",
+    "11": "f63959bde2eee3e5968ff574b9d34e3f00186e09621a8804cce66c76a6245322",
+    "12": "46bc1e4a4b6e6f741e0dc7113eae899762712cc06e75a8140f51a1b975160acb",
+    "13": "8b3d4afad6dbbe3dbb00db5bd2ea58d83a455df69f75d5ec86adac0fba868d94",
+    "14": "74a9e92840dc2721a1f34b94d86119aa83d34e9931a097489254d23c783a0f85",
+    "15": "9441670a36f6f9e17b57f69ef95b480840966318bed4383cef708a022b11d2a8",
+    "16": "90aa6e7a7b2b5b7e97e4acefd9e5c16aef549c883dba27060a0b6e150316a703",
+    "17": "f95b3e7843877f2bd9992e70bc4ee1ea21cacc28cdf0eaa56d4ef1b2441c1d67",
+    "18": "6760dec0496b0ac4b2c703adea762fef37979fd1fdeb1173e5f93f28f3dd0263",
+    "19": "ecf5e4ac1d9b523521d900a6ec9b7e157f092cf27f4dc9949b8bd66e98af35a0",
+    "20": "b4552dc20bbe1cbb5b5a0b4b9414d4fd6542cdbc4796e4ca2ade4423ed6f130d"
+  }
+}

@@ -1,0 +1,107 @@
+Test project /home/ai/wangky/physics/bullet_p/build/ordinary-native-parity-20261209-pLJUYF/after-double
+      Start 342: PhysXArticulationStateNative_root
+      Start 343: PhysXArticulationStateNative_fixed_links
+      Start 344: PhysXArticulationStateNative_fixed
+      Start 345: PhysXArticulationStateNative_floating
+      Start 346: PhysXArticulationStateNative_fixed_state_write
+      Start 347: PhysXArticulationTgsNative_response_fixed
+ 1/51 Test #342: PhysXArticulationStateNative_root ...........................   Passed    0.01 sec
+ 2/51 Test #343: PhysXArticulationStateNative_fixed_links ....................   Passed    0.01 sec
+ 3/51 Test #344: PhysXArticulationStateNative_fixed ..........................   Passed    0.01 sec
+ 4/51 Test #345: PhysXArticulationStateNative_floating .......................   Passed    0.00 sec
+      Start 348: PhysXArticulationTgsNative_response_floating
+      Start 349: PhysXArticulationTgsNative_tgs_fixed
+      Start 350: PhysXArticulationTgsNative_tgs_floating
+      Start 351: PhysXArticulationTgsNative_tgs_substeps
+ 5/51 Test #346: PhysXArticulationStateNative_fixed_state_write ..............   Passed    0.01 sec
+ 6/51 Test #347: PhysXArticulationTgsNative_response_fixed ...................   Passed    0.01 sec
+      Start 352: PhysXArticulationTgsNative_tgs_rigid_tree
+      Start 353: PhysXArticulationRotationNative_angular_state_fixed
+ 7/51 Test #348: PhysXArticulationTgsNative_response_floating ................   Passed    0.01 sec
+      Start 354: PhysXArticulationRotationNative_angular_state_floating
+ 8/51 Test #353: PhysXArticulationRotationNative_angular_state_fixed .........   Passed    0.00 sec
+      Start 355: PhysXArticulationRotationNative_angular_response_fixed
+ 9/51 Test #354: PhysXArticulationRotationNative_angular_state_floating ......   Passed    0.00 sec
+      Start 356: PhysXArticulationRotationNative_angular_response_floating
+10/51 Test #355: PhysXArticulationRotationNative_angular_response_fixed ......   Passed    0.00 sec
+      Start 357: PhysXArticulationRotationNative_angular_tgs_fixed
+11/51 Test #356: PhysXArticulationRotationNative_angular_response_floating ...   Passed    0.00 sec
+      Start 358: PhysXArticulationRotationNative_angular_tgs_floating
+12/51 Test #352: PhysXArticulationTgsNative_tgs_rigid_tree ...................   Passed    0.02 sec
+      Start 359: PhysXArticulationRotationNative_angular_tgs_substeps
+13/51 Test #349: PhysXArticulationTgsNative_tgs_fixed ........................   Passed    0.02 sec
+      Start 360: PhysXArticulationInternalNative_limits
+14/51 Test #350: PhysXArticulationTgsNative_tgs_floating .....................   Passed    0.03 sec
+      Start 361: PhysXArticulationInternalNative_drives
+15/51 Test #351: PhysXArticulationTgsNative_tgs_substeps .....................   Passed    0.03 sec
+      Start 362: PhysXArticulationInternalNative_envelope_substeps
+16/51 Test #360: PhysXArticulationInternalNative_limits ......................   Passed    0.01 sec
+      Start 363: PhysXArticulationInternalNative_friction_full
+17/51 Test #361: PhysXArticulationInternalNative_drives ......................   Passed    0.02 sec
+      Start 364: PhysXArticulationInternalNative_friction_substeps
+18/51 Test #357: PhysXArticulationRotationNative_angular_tgs_fixed ...........   Passed    0.04 sec
+19/51 Test #362: PhysXArticulationInternalNative_envelope_substeps ...........   Passed    0.02 sec
+      Start 365: PhysXArticulationInternalNative_native_defaults
+      Start 366: PhysXArticulationCouplingsNative_mimic_hard
+20/51 Test #358: PhysXArticulationRotationNative_angular_tgs_floating ........   Passed    0.04 sec
+      Start 367: PhysXArticulationCouplingsNative_mimic_soft
+21/51 Test #363: PhysXArticulationInternalNative_friction_full ...............   Passed    0.02 sec
+      Start 368: PhysXArticulationCouplingsNative_mimic_same_joint
+22/51 Test #365: PhysXArticulationInternalNative_native_defaults .............   Passed    0.01 sec
+      Start 369: PhysXArticulationCouplingsNative_fixed_tendon
+23/51 Test #364: PhysXArticulationInternalNative_friction_substeps ...........   Passed    0.02 sec
+      Start 370: PhysXArticulationCouplingsNative_spatial_tendon
+24/51 Test #366: PhysXArticulationCouplingsNative_mimic_hard .................   Passed    0.02 sec
+      Start 371: PhysXArticulationCouplingsNative_combined
+25/51 Test #368: PhysXArticulationCouplingsNative_mimic_same_joint ...........   Passed    0.02 sec
+      Start 435: PhysXContactNative_endpoints
+26/51 Test #359: PhysXArticulationRotationNative_angular_tgs_substeps ........   Passed    0.06 sec
+      Start 436: PhysXContactNative_hard_limits
+27/51 Test #369: PhysXArticulationCouplingsNative_fixed_tendon ...............   Passed    0.03 sec
+28/51 Test #435: PhysXContactNative_endpoints ................................   Passed    0.00 sec
+      Start 437: PhysXContactNative_restitution_prediction
+      Start 438: PhysXContactNative_patch
+29/51 Test #436: PhysXContactNative_hard_limits ..............................   Passed    0.00 sec
+30/51 Test #437: PhysXContactNative_restitution_prediction ...................   Passed    0.00 sec
+      Start 439: PhysXContactNative_spin
+      Start 440: PhysXContactNative_compliance
+31/51 Test #438: PhysXContactNative_patch ....................................   Passed    0.00 sec
+32/51 Test #439: PhysXContactNative_spin .....................................   Passed    0.00 sec
+      Start 441: PhysXContactNative_patch_history
+      Start 442: PhysXContactNative_hard_normal_match
+33/51 Test #367: PhysXArticulationCouplingsNative_mimic_soft .................   Passed    0.04 sec
+34/51 Test #440: PhysXContactNative_compliance ...............................   Passed    0.01 sec
+35/51 Test #441: PhysXContactNative_patch_history ............................   Passed    0.00 sec
+      Start 443: PhysXContactNative_patch_match
+      Start 444: PhysXContactNative_patch_history_match
+      Start 445: PhysXContactNative_patch_rollout
+36/51 Test #370: PhysXArticulationCouplingsNative_spatial_tendon .............   Passed    0.03 sec
+37/51 Test #442: PhysXContactNative_hard_normal_match ........................   Passed    0.01 sec
+38/51 Test #443: PhysXContactNative_patch_match ..............................   Passed    0.00 sec
+39/51 Test #444: PhysXContactNative_patch_history_match ......................   Passed    0.00 sec
+      Start 446: PhysXContactNative_torsional_match
+      Start 447: PhysXContactNative_torsional_history_match
+      Start 448: PhysXContactNative_compliant_match
+      Start 449: PhysXContactNative_compliant_patch_match
+40/51 Test #445: PhysXContactNative_patch_rollout ............................   Passed    0.01 sec
+41/51 Test #446: PhysXContactNative_torsional_match ..........................   Passed    0.01 sec
+42/51 Test #447: PhysXContactNative_torsional_history_match ..................   Passed    0.00 sec
+      Start 450: PhysXContactNative_extended_endpoint_match
+      Start 451: PhysXContactNative_extended_patch_match
+      Start 452: PhysXContactSceneNative_sdk_pcm
+43/51 Test #448: PhysXContactNative_compliant_match ..........................   Passed    0.01 sec
+44/51 Test #371: PhysXArticulationCouplingsNative_combined ...................   Passed    0.03 sec
+45/51 Test #449: PhysXContactNative_compliant_patch_match ....................   Passed    0.01 sec
+46/51 Test #450: PhysXContactNative_extended_endpoint_match ..................   Passed    0.00 sec
+      Start 453: PhysXContactAcceptanceNative_rest_offset
+      Start 454: PhysXContactAcceptanceNative_stack
+      Start 455: PhysXContactAcceptanceNative_materials
+47/51 Test #451: PhysXContactNative_extended_patch_match .....................   Passed    0.01 sec
+48/51 Test #452: PhysXContactSceneNative_sdk_pcm .............................   Passed    0.01 sec
+49/51 Test #453: PhysXContactAcceptanceNative_rest_offset ....................   Passed    0.02 sec
+50/51 Test #455: PhysXContactAcceptanceNative_materials ......................   Passed    0.05 sec
+51/51 Test #454: PhysXContactAcceptanceNative_stack ..........................   Passed    0.06 sec
+
+100% tests passed out of 51
+
+Total Test time (real) =   0.19 sec
