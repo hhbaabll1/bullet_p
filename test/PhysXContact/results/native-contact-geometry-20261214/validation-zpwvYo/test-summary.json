@@ -1,0 +1,22 @@
+{
+  "double": {
+    "total": 826,
+    "geometry": 78,
+    "geometryNative": 25
+  },
+  "float": {
+    "total": 630,
+    "geometry": 78,
+    "geometryNative": 0
+  },
+  "sanitize": {
+    "total": 378,
+    "geometry": 78,
+    "geometryNative": 0
+  },
+  "disabled": {
+    "total": 59,
+    "geometry": 1,
+    "geometryNative": 0
+  }
+}

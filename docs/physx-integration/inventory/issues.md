@@ -12,5 +12,5 @@
 8. FEM surface公开USE_ANISOTROPIC_MODEL flag存在，但固定commit全仓库git grep仅命中声明，未发现消费实现；单列为“仅声明”，不从粒子anisotropy.cu借用表面重建算法充数。ENABLE_FLATTENING有真实消费，单独登记。额外实现各向异性材料需独立数学合同。
 9. 当前PxFrictionType只有PATCH；PxMaterialFlag没有旧eIMPROVED_PATCH_FRICTION。不能把历史1/2-direction friction开关说成该版本现存类别。
 10. 同名Bullet类只表示复用起点；D6 Euler与swing/twist、齿轮速度比与相位约束、rolling friction与torsional patch、soft-body弹簧与FEM能量均不能直接判定等价。
-11. 本清单纳入所有物理类别及必要参数支撑，不移植PhysX求解循环、GPU调度、PCM窄相、渲染、profiling、debugger协议。CCD/过滤/车辆整套模型只在与约束输入合同有关的部分纳入；其完整产品功能不因本清单完成而自动具备。
+11. 清单冻结时根据约束输入合同记录了 CCD、过滤和车辆。接触实施顺序 8 扩到源版 CPU PCM、面材料、投机距离和场景回调。宽相、岛及 sweep CCD 保持 Bullet。渲染、profiling、debugger、GPU 调度及完整 PhysX 场景协议留在独立范围。 [接触场景入口](../contact-scene-phase8.md)
 12. 新附件SURFACE_TRI_GLOBAL_POSE与VOLUME_TET_GLOBAL_POSE创建有效，但源码updatePose和removeAttachment分支漏列；Bullet必须处理释放，更新pose若补齐须记录显式扩展。该缺口不能笼统写为“所有rigid/world附件均完整支持动态更新”。

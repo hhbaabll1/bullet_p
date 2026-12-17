@@ -72,6 +72,7 @@ protected:
 	virtual void predictUnconstraintMotion(btScalar timeStep);
 
 	void integrateTransformsInternal(btRigidBody * *bodies, int numBodies, btScalar timeStep);  // can be called in parallel
+	void integrateRigidBodyTransforms(btAlignedObjectArray<btRigidBody*>& bodies, btScalar timeStep);
 	virtual void integrateTransforms(btScalar timeStep);
 
 	virtual void calculateSimulationIslands();

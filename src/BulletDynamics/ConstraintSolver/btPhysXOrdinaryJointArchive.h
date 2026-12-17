@@ -68,6 +68,9 @@ public:
     ~btPhysXOrdinaryJointFactory();
     btConstraintStatus registerCodec(const btPhysXOrdinaryJointCodec& codec);
     btConstraintStatus create(const btPhysXOrdinaryJointRecord& record);
+    btConstraintStatus setActors(uint64_t id, const btConstraintObjectRef& a, const btConstraintObjectRef& b,
+        const btTransform& actorToComA = btTransform::getIdentity(),
+        const btTransform& actorToComB = btTransform::getIdentity());
     btConstraintStatus update(const btPhysXOrdinaryJointRecord& record);
     void remove(uint64_t id);
     void removeObject(const btConstraintObjectRef& reference);

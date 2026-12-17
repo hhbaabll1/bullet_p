@@ -209,7 +209,7 @@ bool btPhysXFixedConstraint::getPhysXTgsJointRows(btPhysXTgsJointRows& out)
 	out.m_anchorA=m_endpoints[0].frameWorld(m_frames[0]).getOrigin();
 	out.m_anchorB=m_endpoints[1].frameWorld(m_frames[1]).getOrigin();
 	out.m_breakForce=m_common.m_breakForce;out.m_breakTorque=m_common.m_breakTorque;
-    out.m_body0WorldOffset=out.m_anchorB-m_rbA.getCenterOfMassPosition();
+    out.m_body0WorldOffset=out.m_anchorB-getRigidBodyA().getCenterOfMassPosition();
     out.m_linearMassScaleA=m_common.m_inverseMassScale[0];
 	out.m_linearMassScaleB=m_common.m_inverseMassScale[1];
 	out.m_angularMassScaleA=m_common.m_inverseInertiaScale[0];
@@ -238,20 +238,24 @@ void btPhysXFixedConstraint::getInfo2(btConstraintInfo2* info)
 bool btPhysXFixedConstraint::finalizeExtensionRow(btSolverConstraint& r,int index,const btContactSolverInfo& info,const btSolverBody& a,const btSolverBody& b)
 {
 	r.m_linearResponseOffsetA=m_common.m_inverseMassScale[0]-1;r.m_linearResponseOffsetB=m_common.m_inverseMassScale[1]-1;
-	r.m_angularComponentA=m_rbA.getInvInertiaTensorWorld()*r.m_relpos1CrossNormal*m_rbA.getAngularFactor()*m_common.m_inverseInertiaScale[0];
-	r.m_angularComponentB=m_rbB.getInvInertiaTensorWorld()*r.m_relpos2CrossNormal*m_rbB.getAngularFactor()*m_common.m_inverseInertiaScale[1];
-	const btScalar w=r.m_contactNormal1.dot(r.m_contactNormal1*a.internalGetInvMass()*m_common.m_inverseMassScale[0]*m_rbA.getLinearFactor())+
-		r.m_contactNormal2.dot(r.m_contactNormal2*b.internalGetInvMass()*m_common.m_inverseMassScale[1]*m_rbB.getLinearFactor())+
-		r.m_relpos1CrossNormal.dot(r.m_angularComponentA*m_rbA.getAngularFactor())+r.m_relpos2CrossNormal.dot(r.m_angularComponentB*m_rbB.getAngularFactor());
-	const btScalar v=r.m_contactNormal1.dot(m_rbA.getLinearVelocity()+a.m_externalForceImpulse)+r.m_contactNormal2.dot(m_rbB.getLinearVelocity()+b.m_externalForceImpulse)+
-		r.m_relpos1CrossNormal.dot(m_rbA.getAngularVelocity()+a.m_externalTorqueImpulse)+r.m_relpos2CrossNormal.dot(m_rbB.getAngularVelocity()+b.m_externalTorqueImpulse);
+	r.m_angularComponentA=getRigidBodyA().getInvInertiaTensorWorld()*r.m_relpos1CrossNormal*getRigidBodyA().getAngularFactor()*m_common.m_inverseInertiaScale[0];
+	r.m_angularComponentB=getRigidBodyB().getInvInertiaTensorWorld()*r.m_relpos2CrossNormal*getRigidBodyB().getAngularFactor()*m_common.m_inverseInertiaScale[1];
+	const btScalar w=r.m_contactNormal1.dot(r.m_contactNormal1*a.internalGetInvMass()*m_common.m_inverseMassScale[0]*getRigidBodyA().getLinearFactor())+
+		r.m_contactNormal2.dot(r.m_contactNormal2*b.internalGetInvMass()*m_common.m_inverseMassScale[1]*getRigidBodyB().getLinearFactor())+
+		r.m_relpos1CrossNormal.dot(r.m_angularComponentA*getRigidBodyA().getAngularFactor())+r.m_relpos2CrossNormal.dot(r.m_angularComponentB*getRigidBodyB().getAngularFactor());
+	const btScalar v=r.m_contactNormal1.dot(getRigidBodyA().getLinearVelocity()+a.m_externalForceImpulse)+r.m_contactNormal2.dot(getRigidBodyB().getLinearVelocity()+b.m_externalForceImpulse)+
+		r.m_relpos1CrossNormal.dot(getRigidBodyA().getAngularVelocity()+a.m_externalTorqueImpulse)+r.m_relpos2CrossNormal.dot(getRigidBodyB().getAngularVelocity()+b.m_externalTorqueImpulse);
 	const btScalar target=r.m_rhs;r.m_frictionIndex=index;r.m_cfm=0;
 	if(!btConstraintScalarFinite(w)||!btConstraintScalarFinite(v)||w<=SIMD_EPSILON)
 	{r.m_lowerLimit=r.m_upperLimit=r.m_rhs=r.m_jacDiagABInv=0;return true;}
 	r.m_jacDiagABInv=1/w;r.m_rhs=(target-info.m_damping*v)/w;return true;
 }
 void btPhysXFixedConstraint::onExtensionRowSolved(int index,btScalar impulse,btScalar dt)
-{finishFixedRow(index,impulse,dt);}
+{
+	finishFixedRow(index,impulse,dt);
+	if (index==m_rowCount-1)
+		publishPhysXRowFeedback(m_feedback,m_linearImpulse,m_angularImpulse-m_jointOffset.cross(m_linearImpulse),m_broken);
+}
 void btPhysXFixedConstraint::setParam(int,btScalar,int)
 {m_status=btConstraintStatus(BT_CONSTRAINT_UNSUPPORTED,"use Fixed frames and common parameters");}
 btScalar btPhysXFixedConstraint::getParam(int,int) const
@@ -376,4 +380,24 @@ btConstraintStatus btPhysXFixedState::setActorToCom(int endpoint,const btTransfo
     m_endpoints[endpoint].m_actorToCom=transform;
     if(m_common.m_autoWake)m_endpoints[endpoint].wake();
     return m_status=btConstraintStatus();
+}
+
+void btPhysXFixedConstraint::onPhysXActorsChanged(btRigidBody* a, btRigidBody* b, const btTransform* frames)
+{
+    m_endpoints[0].m_rigidBody = a;
+    m_endpoints[1].m_rigidBody = b;
+    for (int i = 0; i < 2; ++i) m_endpoints[i].m_actorToCom = frames[i];
+    m_rowCount = 0;
+    for (int i = 0; i < 2; ++i)
+        if ((i ? b : a) && m_frames[i].m_space == BT_CONSTRAINT_WORLD_FRAME)
+            m_frames[i].m_space = BT_CONSTRAINT_ACTOR_FRAME;
+    m_status = btConstraintStatus();
+}
+
+void btPhysXFixedConstraint::onPhysXOriginShift(const btVector3& shift)
+{
+    for (int i = 0; i < 2; ++i)
+        if (m_frames[i].m_space == BT_CONSTRAINT_WORLD_FRAME ||
+            &(i ? getRigidBodyB() : getRigidBodyA()) == &getFixedBody())
+            m_frames[i].m_transform.getOrigin() -= shift;
 }

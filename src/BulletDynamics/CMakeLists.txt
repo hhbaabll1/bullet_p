@@ -8,17 +8,32 @@ SET(BulletDynamics_SRCS
 	ConstraintSolver/btPhysXRevoluteConstraint.cpp
         ConstraintSolver/btPhysXPrismaticConstraint.cpp
         ConstraintSolver/btPhysXOrdinaryRigidJoint.cpp
+	ConstraintSolver/btPhysXCustomConstraint.cpp
         ConstraintSolver/btPhysXSphericalConstraint.cpp
         ConstraintSolver/btPhysXD6Constraint.cpp
         ConstraintSolver/btPhysXCouplingConstraint.cpp
 	Dynamics/btPhysXTgsDynamicsWorld.cpp
+	Dynamics/btPhysXConstraintLifecycle.cpp
+	Dynamics/btPhysXRuntimeState.cpp
+	Dynamics/btPhysXSceneRuntime.cpp
+	Dynamics/btPhysXCpuScene.cpp
+	Dynamics/btPhysXTgsBody.cpp
+	Dynamics/btPhysXContactRouting.cpp
+	Dynamics/btPhysXContactScene.cpp
 	ConstraintSolver/btConstraintExtension.cpp
+	ConstraintSolver/btPhysXContactInput.cpp
+	ConstraintSolver/btPhysXHardContactTgs.cpp
+	ConstraintSolver/btPhysXExtendedJointTgs.cpp
 	ConstraintSolver/btPhysXOrdinaryJointArchive.cpp
 	ConstraintSolver/btRowDescriptorConstraint.cpp
 	Featherstone/btMultiBodyDistanceConstraint.cpp
 	Featherstone/btPhysXMultiBodyFixedConstraint.cpp
 	Featherstone/btPhysXMultiBodyRevoluteConstraint.cpp
 	Featherstone/btPhysXArticulation.cpp
+	Featherstone/btPhysXArticulationCache.cpp
+	Featherstone/btPhysXArticulationDynamics.cpp
+	Featherstone/btPhysXArticulationCouplings.cpp
+	Featherstone/btPhysXArticulationInternal.cpp
 	Featherstone/btPhysXArticulationTgs.cpp
 	Featherstone/btPhysXArticulationDynamicsWorld.cpp
 	Featherstone/btMultiBodyRowDescriptorConstraint.cpp
@@ -77,6 +92,7 @@ SET(ConstraintSolver_HDRS
 	ConstraintSolver/btPhysXRevoluteConstraint.h
         ConstraintSolver/btPhysXPrismaticConstraint.h
         ConstraintSolver/btPhysXOrdinaryRigidJoint.h
+	ConstraintSolver/btPhysXCustomConstraint.h
         ConstraintSolver/btPhysXSphericalConstraint.h
         ConstraintSolver/btPhysXD6Constraint.h
         ConstraintSolver/btPhysXCouplingConstraint.h
@@ -84,6 +100,10 @@ SET(ConstraintSolver_HDRS
         ConstraintSolver/btPhysXJointPayload.h
 	ConstraintSolver/btPhysXTgsJointRows.h
 	ConstraintSolver/btConstraintExtension.h
+	ConstraintSolver/btPhysXContactInput.h
+	ConstraintSolver/btPhysXHardContactTgs.h
+	ConstraintSolver/btPhysXJointTgsCommon.h
+	ConstraintSolver/btPhysXExtendedJointTgs.h
 	ConstraintSolver/btConstraintBinary.h
 	ConstraintSolver/btPhysXOrdinaryJointArchive.h
 	ConstraintSolver/btRowDescriptorConstraint.h
@@ -114,7 +134,15 @@ SET(Dynamics_HDRS
 	Dynamics/btActionInterface.h
 	Dynamics/btDiscreteDynamicsWorld.h
 	Dynamics/btPhysXTgsDynamicsWorld.h
+	Dynamics/btPhysXConstraintLifecycle.h
+	Dynamics/btPhysXRuntimeState.h
+	Dynamics/btPhysXContactRouting.h
+	Dynamics/btPhysXCpuScene.h
+	Dynamics/btPhysXContactScene.h
+	Dynamics/btPhysXSceneGeometry.h
 	Dynamics/btPhysXTgsStep.h
+	Dynamics/btPhysXTgsBody.h
+	Dynamics/btPhysXTgsRigidJointBlock.h
 	Dynamics/btDiscreteDynamicsWorldMt.h
 	Dynamics/btSimulationIslandManagerMt.h
 	Dynamics/btDynamicsWorld.h
@@ -132,6 +160,10 @@ SET(Featherstone_HDRS
 	Featherstone/btPhysXMultiBodyFixedConstraint.h
 	Featherstone/btPhysXMultiBodyRevoluteConstraint.h
 	Featherstone/btPhysXArticulation.h
+	Featherstone/btPhysXArticulationCache.h
+	Featherstone/btPhysXArticulationDynamics.h
+	Featherstone/btPhysXArticulationMath.h
+	Featherstone/btPhysXArticulationCouplings.h
 	Featherstone/btPhysXArticulationTgs.h
 	Featherstone/btPhysXArticulationDynamicsWorld.h
 	Featherstone/btMultiBodyRowDescriptorConstraint.h
@@ -183,10 +215,31 @@ SET(BulletDynamics_HDRS
 )
 
 
+SET(PHYSX_SCENE_GEOMETRY_DEFAULT OFF)
+IF(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+	SET(PHYSX_SCENE_GEOMETRY_DEFAULT ON)
+ENDIF()
+OPTION(BUILD_PHYSX_SCENE_GEOMETRY "Build the pinned PhysX CPU scene narrowphase" ${PHYSX_SCENE_GEOMETRY_DEFAULT})
+IF(BUILD_PHYSX_SCENE_GEOMETRY)
+	ADD_SUBDIRECTORY(PhysXGeometry)
+	LIST(APPEND BulletDynamics_SRCS $<TARGET_OBJECTS:BulletPhysXSceneGeometry>)
+ELSE()
+	LIST(APPEND BulletDynamics_SRCS PhysXGeometry/btPhysXSceneGeometryDisabled.cpp)
+ENDIF()
+
 ADD_LIBRARY(BulletDynamics ${BulletDynamics_SRCS} ${BulletDynamics_HDRS})
+TARGET_INCLUDE_DIRECTORIES(BulletDynamics PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/PhysXGeometry/upstream/physx/include")
 SET_TARGET_PROPERTIES(BulletDynamics PROPERTIES CXX_STANDARD 11 CXX_STANDARD_REQUIRED YES)
 SET_TARGET_PROPERTIES(BulletDynamics PROPERTIES VERSION ${BULLET_VERSION})
 SET_TARGET_PROPERTIES(BulletDynamics PROPERTIES SOVERSION ${BULLET_VERSION})
+IF(BUILD_PHYSX_SCENE_GEOMETRY)
+	IF(WIN32)
+		TARGET_LINK_LIBRARIES(BulletDynamics ws2_32)
+	ELSE()
+		FIND_PACKAGE(Threads REQUIRED)
+		TARGET_LINK_LIBRARIES(BulletDynamics ${CMAKE_THREAD_LIBS_INIT})
+	ENDIF()
+ENDIF()
 
 # An opt-in adapter uses the actual PhysX 5.6 CPU joint and PGS/TGS solver.
 # Keep the ordinary Bullet build independent of the external PhysX checkout.
@@ -230,7 +283,7 @@ IF (INSTALL_LIBS)
 								ARCHIVE DESTINATION lib${LIB_SUFFIX})
 				INSTALL(DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
 DESTINATION ${INCLUDE_INSTALL_DIR} FILES_MATCHING PATTERN "*.h"  PATTERN
-".svn" EXCLUDE PATTERN "CMakeFiles" EXCLUDE)
+".svn" EXCLUDE PATTERN "CMakeFiles" EXCLUDE PATTERN "PhysXGeometry" EXCLUDE)
 				INSTALL(FILES ../btBulletDynamicsCommon.h
 DESTINATION ${INCLUDE_INSTALL_DIR}/BulletDynamics)
 			ENDIF (APPLE AND BUILD_SHARED_LIBS AND FRAMEWORK)
@@ -249,3 +302,6 @@ DESTINATION ${INCLUDE_INSTALL_DIR}/BulletDynamics)
 		ENDIF (APPLE AND BUILD_SHARED_LIBS AND FRAMEWORK)
 	ENDIF (NOT INTERNAL_CREATE_DISTRIBUTABLE_MSVC_PROJECTFILES)
 ENDIF (INSTALL_LIBS)
+IF(INSTALL_LIBS AND BUILD_PHYSX_SCENE_GEOMETRY)
+	INSTALL(FILES PhysXGeometry/upstream/LICENSE.md DESTINATION share/licenses/BulletDynamics RENAME PhysX-LICENSE.md)
+ENDIF()

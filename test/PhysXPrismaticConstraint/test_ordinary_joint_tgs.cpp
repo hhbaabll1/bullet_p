@@ -397,9 +397,10 @@ static bool d6Rows()
     return true;
 }
 
-static bool eightJointWorld()
+static bool eightJointWorld(bool nativeFloatArithmetic = false)
 {
     Scene scene;
+    scene.world.setTgsNativeFloatArithmetic(nativeFloatArithmetic);
     btRigidBody* base=scene.add();
     btRigidBody* pinion=scene.add(1);
     btRigidBody* rack=scene.add(2);
@@ -616,6 +617,7 @@ int main(int argc,char** argv){if(argc!=2)return 2;
     if (!std::strcmp(argv[1], "rack_phase_and_references")) return rackPhaseAndReferences()?0:1;
     if (!std::strcmp(argv[1], "d6_rows")) return d6Rows()?0:1;
     if (!std::strcmp(argv[1], "eight_joint_world")) return eightJointWorld()?0:1;
+    if (!std::strcmp(argv[1], "eight_joint_world_native_float")) return eightJointWorld(true)?0:1;
     if (!std::strcmp(argv[1], "coupling_archive")) return couplingArchive()?0:1;
     if (!std::strcmp(argv[1], "spherical_rows")) return sphericalRows() ? 0 : 1;
     if (!std::strcmp(argv[1], "five_joint_world")) return fiveJointWorld() ? 0 : 1;

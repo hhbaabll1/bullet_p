@@ -18,6 +18,8 @@ subject to the following restrictions:
 
 #include "LinearMath/btAlignedObjectArray.h"
 #include "LinearMath/btTransform.h"
+#include "btPhysXTgsStep.h"
+#include "btPhysXRuntimeState.h"
 #include "BulletCollision/BroadphaseCollision/btBroadphaseProxy.h"
 #include "BulletCollision/CollisionDispatch/btCollisionObject.h"
 
@@ -91,6 +93,27 @@ class btRigidBody : public btCollisionObject
 	int m_rigidbodyFlags;
 
 	int m_debugBodyId;
+	btQuaternion m_authoredRotation;
+	bool m_hasAuthoredRotation;
+	btPhysXTgsRigidBodySettings m_physXTgsSettings;
+	btPhysXRuntimeState m_physXRuntime;
+	btPhysXForceState m_physXForces;
+	bool m_physXRuntimeManaged = false;
+	bool m_physXSimulationDisabled = false;
+	bool m_physXHadNoResponse = false;
+	unsigned m_physXNotifyFlags = 0, m_physXLastTransition = 0;
+	bool m_physXEventKnown = false, m_physXLastSleeping = false;
+	// As in NpRigidDynamic, explicit in-scene velocity writes reset the
+	// acceleration baseline; writes made by the solver do not.
+	btVector3 m_physXPreviousLinear{0,0,0}, m_physXPreviousAngular{0,0,0};
+	// Allocated only for application-driven kinematics. A target is consumed
+	// on a real substep, followed by two source settling phases.
+	btAlignedObjectArray<btTransform> m_physXKinematicTarget;
+	int m_physXKinematicPhase = 0;
+	void preparePhysXKinematic(btScalar dt);
+	void finishPhysXKinematic();
+	friend class btPhysXConstraintLifecycle;
+	friend class btPhysXCpuScene;
 
 protected:
 	ATTRIBUTE_ALIGNED16(btVector3 m_deltaLinearVelocity);
@@ -270,9 +293,38 @@ public:
 	void integrateVelocities(btScalar step);
 
 	void setCenterOfMassTransform(const btTransform& xform);
+	// Preserve the input quaternion for solvers that sample its components.
+	void setCenterOfMassPose(const btVector3& position, const btQuaternion& rotation);
+	btQuaternion getCenterOfMassRotation() const;
+	// Set between steps. These settings are read by the opt-in TGS paths.
+	// Unlike Bullet setMassProps, zero mass here retains a dynamic body
+	// with rotational response. Set before adding a static body to a world.
+	bool isPhysXSimulationDisabled() const { return m_physXSimulationDisabled; }
+	bool checkCollideWithOverride(const btCollisionObject* other) const override
+	{
+		return !m_physXSimulationDisabled && btCollisionObject::checkCollideWithOverride(other);
+	}
+
+	// Optional runtime for dynamic rigid bodies in the two PhysX integration worlds.
+	bool setPhysXKinematicTarget(const btTransform& targetCom);
+	bool getPhysXKinematicTarget(btTransform& targetCom) const;
+	bool setPhysXRuntimeSettings(const btPhysXRuntimeSettings& settings);
+	bool setPhysXMotionSettings(const btPhysXMotionSettings& settings);
+	const btPhysXRuntimeState& getPhysXRuntime() const { return m_physXRuntime; }
+	bool setPhysXWakeCounter(btScalar seconds);
+	bool wakeUpPhysX();
+	bool putToSleepPhysX();
+	bool setPhysXVelocities(const btVector3& linear, const btVector3& angular, bool autowake = true);
+	bool addPhysXForce(const btVector3& force, const btVector3& torque, bool autowake = true);
+	bool capturePhysXRuntime(btPhysXRigidRuntimeSnapshot& snapshot) const;
+	bool restorePhysXRuntime(const btPhysXRigidRuntimeSnapshot& snapshot);
+	bool setPhysXTgsDynamicMassProperties(btScalar mass, const btVector3& inertia);
+	bool setPhysXTgsRigidBodySettings(const btPhysXTgsRigidBodySettings& settings);
+	const btPhysXTgsRigidBodySettings& getPhysXTgsRigidBodySettings() const { return m_physXTgsSettings; }
 
 	void applyCentralForce(const btVector3& force)
 	{
+		if (m_physXSimulationDisabled) return;
 		m_totalForce += force * m_linearFactor;
 	}
 
@@ -304,6 +356,7 @@ public:
 
 	void applyTorque(const btVector3& torque)
 	{
+		if (m_physXSimulationDisabled) return;
 		m_totalTorque += torque * m_angularFactor;
 		#if defined(BT_CLAMP_VELOCITY_TO) && BT_CLAMP_VELOCITY_TO > 0
 		clampVelocity(m_totalTorque);
@@ -318,6 +371,7 @@ public:
 
 	void applyCentralImpulse(const btVector3& impulse)
 	{
+		if (m_physXSimulationDisabled) return;
 		m_linearVelocity += impulse * m_linearFactor * m_inverseMass;
 		#if defined(BT_CLAMP_VELOCITY_TO) && BT_CLAMP_VELOCITY_TO > 0
 		clampVelocity(m_linearVelocity);
@@ -326,6 +380,7 @@ public:
 
 	void applyTorqueImpulse(const btVector3& torque)
 	{
+		if (m_physXSimulationDisabled) return;
 		m_angularVelocity += m_invInertiaTensorWorld * torque * m_angularFactor;
 		#if defined(BT_CLAMP_VELOCITY_TO) && BT_CLAMP_VELOCITY_TO > 0
 		clampVelocity(m_angularVelocity);
@@ -368,6 +423,7 @@ public:
     
     void setPushVelocity(const btVector3& v)
     {
+        if (m_physXSimulationDisabled) return;
         m_pushVelocity = v;
     }
 
@@ -390,6 +446,7 @@ public:
 
     void setTurnVelocity(const btVector3& v)
     {
+        if (m_physXSimulationDisabled) return;
         m_turnVelocity = v;
         #if defined(BT_CLAMP_VELOCITY_TO) && BT_CLAMP_VELOCITY_TO > 0
         clampVelocity(m_turnVelocity);
@@ -398,6 +455,7 @@ public:
     
     void applyCentralPushImpulse(const btVector3& impulse)
     {
+        if (m_physXSimulationDisabled) return;
         m_pushVelocity += impulse * m_linearFactor * m_inverseMass;
         #if defined(BT_CLAMP_VELOCITY_TO) && BT_CLAMP_VELOCITY_TO > 0
         clampVelocity(m_pushVelocity);
@@ -406,6 +464,7 @@ public:
     
     void applyTorqueTurnImpulse(const btVector3& torque)
     {
+        if (m_physXSimulationDisabled) return;
         m_turnVelocity += m_invInertiaTensorWorld * torque * m_angularFactor;
         #if defined(BT_CLAMP_VELOCITY_TO) && BT_CLAMP_VELOCITY_TO > 0
         clampVelocity(m_turnVelocity);
@@ -441,20 +500,24 @@ public:
 
 	inline void setLinearVelocity(const btVector3& lin_vel)
 	{
+		if (m_physXSimulationDisabled) return;
 		m_updateRevision++;
 		m_linearVelocity = lin_vel;
 		#if defined(BT_CLAMP_VELOCITY_TO) && BT_CLAMP_VELOCITY_TO > 0
 		clampVelocity(m_linearVelocity);
 		#endif
+		if (!m_physXRuntimeManaged && getWorldArrayIndex()>=0) m_physXPreviousLinear=m_linearVelocity;
 	}
 
 	inline void setAngularVelocity(const btVector3& ang_vel)
 	{
+		if (m_physXSimulationDisabled) return;
 		m_updateRevision++;
 		m_angularVelocity = ang_vel;
 		#if defined(BT_CLAMP_VELOCITY_TO) && BT_CLAMP_VELOCITY_TO > 0
 		clampVelocity(m_angularVelocity);
 		#endif
+		if (!m_physXRuntimeManaged && getWorldArrayIndex()>=0) m_physXPreviousAngular=m_angularVelocity;
 	}
 
 	btVector3 getVelocityInLocalPoint(const btVector3& rel_pos) const

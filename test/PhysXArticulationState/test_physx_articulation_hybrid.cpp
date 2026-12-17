@@ -1,12 +1,10 @@
+#include "articulation_hybrid_fixture.h"
 #include "articulation_state_fixture.h"
-#include "BulletCollision/BroadphaseCollision/btDbvtBroadphase.h"
-#include "BulletCollision/CollisionDispatch/btDefaultCollisionConfiguration.h"
 #include "BulletCollision/CollisionShapes/btSphereShape.h"
 #include "BulletDynamics/ConstraintSolver/btPoint2PointConstraint.h"
 #include "BulletDynamics/Dynamics/btRigidBody.h"
 #include "BulletDynamics/Featherstone/btMultiBodyLinkCollider.h"
 #include "BulletDynamics/Featherstone/btMultiBodyPoint2Point.h"
-#include "BulletDynamics/Featherstone/btPhysXArticulationDynamicsWorld.h"
 #include "LinearMath/btDefaultMotionState.h"
 #include "LinearMath/btSerializer.h"
 #include <cstring>
@@ -17,57 +15,11 @@
 
 namespace
 {
-const btScalar kDt = btScalar(1.) / 60;
+using namespace ArticulationHybridFixture;
+using ArticulationStateFixture::slider;
 const btScalar kTolerance = btScalar(2e-5);
-const btVector3 kZero(0, 0, 0);
 bool near(btScalar a, btScalar b) { return btFabs(a - b) < kTolerance; }
 bool near(const btVector3& a, const btVector3& b) { return (a - b).length() < kTolerance; }
-
-struct Scene
-{
-	btDefaultCollisionConfiguration m_config;
-	btCollisionDispatcher m_dispatcher;
-	btDbvtBroadphase m_broadphase;
-	btPhysXArticulationConstraintSolver m_solver;
-	btPhysXArticulationDynamicsWorld m_world;
-
-	Scene() : m_dispatcher(&m_config), m_world(&m_dispatcher, &m_broadphase, m_solver, &m_config)
-	{
-		m_world.setGravity(kZero);
-		m_world.getSolverInfo().m_erp = 0;
-		m_world.getSolverInfo().m_erp2 = 0;
-		m_world.getSolverInfo().m_numIterations = 1;
-		// Force the stock island callback to batch even constraints in
-		// distinct islands, while preserving the user's setting.
-		m_world.getSolverInfo().m_minimumSolverBatchSize = 0;
-	}
-
-	bool step(int substeps = 1)
-	{
-		const int count = m_world.stepSimulation(kDt * substeps, substeps, kDt);
-		const btConstraintStatus& status = m_world.getArticulationStatus();
-		if (!status.isOk()) std::cerr << status.m_code << " " << status.m_index << " " << status.m_message << '\n';
-		return status.isOk() && count == substeps && m_world.getSolverInfo().m_minimumSolverBatchSize == 0;
-	}
-};
-
-btAlignedObjectArray<btPhysXArticulationLinkDesc> slider(btScalar mass)
-{
-	btAlignedObjectArray<btPhysXArticulationLinkDesc> links;
-	links.resize(2);
-	links[1].m_parentIndex = 0;
-	links[1].m_jointType = BT_CONSTRAINT_ART_PRISMATIC;
-	links[1].m_motion[BT_CONSTRAINT_X] = BT_CONSTRAINT_FREE;
-	links[1].m_mass = mass;
-	return links;
-}
-
-void setRigidPose(btRigidBody& body, const btVector3& position)
-{
-	btTransform transform = btTransform::getIdentity();
-	transform.setOrigin(position);
-	body.setCenterOfMassTransform(transform);
-}
 
 bool rigidJointWarmStart()
 {
@@ -415,6 +367,137 @@ bool nativeCoexistence()
 	return true;
 }
 
+bool internalRows()
+{
+	btSphereShape shape(btScalar(0.1));
+	btRigidBody body(2, 0, &shape, btVector3(1, 1, 1));
+	body.setLinearVelocity(btVector3(3, 0, 0));
+	btPhysXArticulation tree;
+	btAlignedObjectArray<btPhysXArticulationLinkDesc> links = slider(4);
+	links[1].m_motion[BT_CONSTRAINT_X] = BT_CONSTRAINT_LIMITED;
+	CHECK(tree.initialize(3, true, links).isOk());
+	btPhysXArticulationJointParameters p;
+	p.m_frictionCoefficient = 0;
+	btPhysXArticulationJointAxisParameters& x = p.m_axes[BT_CONSTRAINT_X];
+	x.m_lower = btScalar(-0.5);
+	x.m_upper = 0;
+	CHECK(tree.setJointParameters(1, p).isOk());
+	btPhysXArticulationTgsInput input;
+	input.m_positionIterations = 2;
+	input.m_velocityIterations = 1;
+	input.m_linkCfmScales.resize(2, btScalar(0));
+	Scene scene;
+	scene.m_world.getSolverInfo().m_numIterations = 12;
+	CHECK(scene.m_world.addArticulation(tree, input).isOk());
+	scene.m_world.addRigidBody(&body);
+	btMultiBody* view = scene.m_world.getArticulationView(tree);
+	btMultiBodyPoint2Point joint(view, 0, &body, kZero, kZero);
+	scene.m_world.addMultiBodyConstraint(&joint);
+	CHECK(scene.step());
+	const btScalar stopped = body.getLinearVelocity().x();
+	CHECK(stopped > 0 && stopped < btScalar(1e-5));
+	CHECK(near(tree.getState().m_jointPosition[0], 0) && near(tree.getState().m_jointVelocity[0], 0));
+	CHECK(near(view->getJointVel(0), 0));
+
+	// Edit the target and friction between steps while the same Bullet row stays bound.
+	x.m_upper = btScalar(0.5);
+	x.m_driveType = BT_PHYSX_ART_DRIVE_FORCE;
+	x.m_stiffness = 60;
+	x.m_targetPosition = btScalar(0.1);
+	x.m_maxForce = 100;
+	x.m_staticFrictionEffort = btScalar(0.08);
+	x.m_dynamicFrictionEffort = btScalar(0.04);
+	x.m_viscousFrictionCoefficient = btScalar(0.1);
+	CHECK(tree.setJointParameters(1, p).isOk());
+	btPhysXArticulation isolated(tree);
+	btPhysXArticulationTgs tgs;
+	CHECK(tgs.step(isolated, kDt, input).isOk());
+	CHECK(scene.step());
+	const btScalar driven = tree.getState().m_jointVelocity[0];
+	CHECK(driven > 0 && driven < isolated.getState().m_jointVelocity[0]);
+	CHECK(near(body.getLinearVelocity().x(), driven) && near(view->getJointVel(0), driven));
+	CHECK(tree.getState().m_jointPosition[0] > 0);
+	CHECK(scene.m_world.removeArticulation(tree).isOk());
+	std::cout << "late_bullet_sweeps=9 stopped_bullet_velocity=" << stopped << " coupled_driven_velocity=" << driven << '\n';
+	return true;
+}
+
+bool coupledRows()
+{
+	btSphereShape shape(btScalar(0.1));
+	btRigidBody body(5, 0, &shape, btVector3(1, 1, 1));
+	btPhysXArticulation tree;
+	btAlignedObjectArray<btPhysXArticulationLinkDesc> links = slider(2);
+	links.resize(3);
+	links[2] = links[1];
+	links[2].m_mass = 3;
+	CHECK(tree.initialize(4, true, links).isOk());
+	btPhysXArticulationState initial = tree.getState();
+	initial.m_jointPosition[0] = initial.m_jointPosition[1] = btScalar(0.2);
+	CHECK(tree.setState(initial).isOk());
+	btPhysXArticulationCouplings couplings;
+	btPhysXArticulationMimicJoint& mimic = couplings.m_mimicJoints.expand();
+	mimic.m_a = btPhysXArticulationAxisRef(1, BT_CONSTRAINT_X);
+	mimic.m_b = btPhysXArticulationAxisRef(2, BT_CONSTRAINT_X);
+	mimic.m_ratio = -1;
+	CHECK(tree.setCouplings(couplings).isOk());
+
+	Scene scene;
+	scene.m_world.getSolverInfo().m_numIterations = 32;
+	btPhysXArticulationTgsInput input;
+	input.m_positionIterations = 4;
+	input.m_velocityIterations = 3;
+	CHECK(scene.m_world.addArticulation(tree, input).isOk());
+	scene.m_world.addRigidBody(&body);
+	btMultiBody* view = scene.m_world.getArticulationView(tree);
+	btMultiBodyPoint2Point joint(view, 0, &body, kZero, kZero);
+	scene.m_world.addMultiBodyConstraint(&joint);
+	btScalar bodySpeed[3];
+	for (int mode = 0; mode < 3; ++mode)
+	{
+		if (mode == 1)
+		{
+			couplings.m_fixedTendons.emplace_back();
+			btPhysXArticulationFixedTendon& tendon = couplings.m_fixedTendons.back();
+			tendon.m_spring.m_stiffness = 8;
+			tendon.m_spring.m_damping = btScalar(0.1);
+			tendon.m_length.m_restLength = btScalar(0.2);
+			tendon.m_joints.resize(3);
+			for (int i = 1; i < 3; ++i)
+			{
+				tendon.m_joints[i].m_joint = btPhysXArticulationAxisRef(i, BT_CONSTRAINT_X);
+				tendon.m_joints[i].m_parent = 0;
+			}
+		}
+		if (mode == 2)
+		{
+			couplings.m_spatialTendons.emplace_back();
+			btPhysXArticulationSpatialTendon& tendon = couplings.m_spatialTendons.back();
+			tendon.m_spring.m_stiffness = 9;
+			tendon.m_spring.m_damping = btScalar(0.15);
+			tendon.m_attachments.resize(2);
+			tendon.m_attachments[1].m_parent = 0;
+			tendon.m_attachments[1].m_link = 2;
+			tendon.m_attachments[1].m_length.m_restLength = btScalar(0.08);
+		}
+		CHECK(tree.setState(initial).isOk() && tree.setCouplings(couplings).isOk());
+		setRigidPose(body, btVector3(initial.m_jointPosition[0], 0, 0));
+		body.setLinearVelocity(btVector3(2, 0, 0));
+		CHECK(scene.step());
+		bodySpeed[mode] = body.getLinearVelocity().x();
+		const btPhysXArticulationState& state = tree.getState();
+		CHECK(near(state.m_jointVelocity[0], state.m_jointVelocity[1]));
+		CHECK(near(state.m_jointPosition[0], state.m_jointPosition[1]));
+		CHECK(near(view->getJointVel(1), state.m_jointVelocity[1]));
+	}
+	CHECK(near(bodySpeed[0], 1));
+	CHECK(bodySpeed[2] > 0 && bodySpeed[2] < bodySpeed[1] && bodySpeed[1] < bodySpeed[0]);
+	CHECK(scene.m_world.removeArticulation(tree).isOk());
+	std::cout << "mixed_body_speed_mimic=" << bodySpeed[0] << " plus_fixed_tendon=" << bodySpeed[1]
+		<< " plus_spatial_tendon=" << bodySpeed[2] << " bullet_sweeps=32 tgs_scheduled_sweeps=7\n";
+	return true;
+}
+
 bool stateAndLifecycle()
 {
 	btPhysXArticulation tree, reference, limited;
@@ -434,7 +517,8 @@ bool stateAndLifecycle()
 	scene.m_world.setGravity(input.m_gravity);
 	CHECK(scene.m_world.addArticulation(tree, input).isOk());
 	CHECK(scene.m_world.addArticulation(reference).m_code == BT_CONSTRAINT_DUPLICATE_ID);
-	CHECK(scene.m_world.addArticulation(limited).m_code == BT_CONSTRAINT_UNSUPPORTED);
+	CHECK(scene.m_world.addArticulation(limited).isOk());
+	CHECK(scene.m_world.removeArticulation(limited).isOk());
 	btPhysXArticulationTgsInput invalidInput = input;
 	invalidInput.m_armature[0] = -1;
 	CHECK(scene.m_world.setArticulationInput(tree, invalidInput).m_code == BT_CONSTRAINT_INVALID_PARAMETER);
@@ -522,7 +606,8 @@ int main(int argc, char** argv)
 		{"different_tree_schedules", differentTreeSchedules}, {"same_tree_row", sameTreeRow},
 		{"normal_and_friction_contact", normalAndFrictionContact}, {"same_tree_contact", sameTreeContact},
 		{"native_coexistence", nativeCoexistence},
-		{"state_and_lifecycle", stateAndLifecycle}, {"contact_filtering", contactFilteringAndStateUpdate}
+		{"state_and_lifecycle", stateAndLifecycle}, {"contact_filtering", contactFilteringAndStateUpdate},
+		{"internal_rows", internalRows}, {"coupled_rows", coupledRows}
 	};
 	if (argc == 2)
 		for (unsigned i = 0; i < sizeof(cases) / sizeof(cases[0]); ++i)

@@ -1,0 +1,194 @@
+{
+  "scenes": 33,
+  "frames_per_route": 3200,
+  "uniform_total_misses": [],
+  "trace_sha256": {
+    "fixed": "873aa71c23afcdb9d7ed061b948c23318c8bcfa06c4c78febc0fb0c1f6ed6f04",
+    "distance": "7d2c76b803c0c14fbb817fb26b108d1fa1ba4fe830044d9fc66c452d0bae027e",
+    "revolute": "aa1d9d0ec94f5d41da84eeac69322ce7c78da50dadb85bf2871c4c91e79ab8ca",
+    "prismatic": "519563945a92b8bb1a0c76e990f0e713e3990c94f8ac45f6800054133a900084",
+    "spherical": "09c0f0a11916179ddaf172c113bae78944c35b8f35f6aab31adfa7dbe72cd620",
+    "d6": "097542c6a9ea61b7377a3b2e2873840d653544e2e9e676f77396fc321a6dd8ae",
+    "gear": "8935cc3de43cbc82651e25e1a1b985612f47bc6b0eddd518e4d19147dd0a1cef",
+    "rack": "9781a999eb4e508b544525b8286607c15feec4c1a3ae62b4a7bc83b3c499dc68",
+    "rigid_fixed": "286a74d2d96e4b34dbab5320fbe0956c7545e775a6906b9807923e33717264d4",
+    "rigid_distance": "ab527b97772751484dd80fb109f09f50ea9f23208e023e56622de97b99c92f36",
+    "rigid_revolute": "432799c38351054c762b28628b5cfabe6bd5e49d258421749e48d061266f3129",
+    "rigid_prismatic": "cb549c8f0c62c476fc9dbfb0a734bab61c55aca31cf018bb02e1738805d1ab2a",
+    "rigid_spherical": "7ebdc1c558fbcd62bf03a5cab047e6c2daf3373228cbeca3db1a6479e825935e",
+    "rigid_d6": "db398ad2e298229fc8dd3f27a644250141ea8509198aadba24561f7f2d1df594",
+    "floating": "9e6d3e5323cc358fea937a0cfad42fbb65f97a98c5629afb83cdee543f4555fb",
+    "impact": "82f4e0115937f8f71746650ad165acb423105eef5afc835ef42e616c6b605e8c",
+    "patch": "47c1d097e259163e98d852cf01d37b2fb89df204ec8ad93bf0028e5368f1bfa9",
+    "twist": "36a5a56f682b15de491f653cae110ce8348f28ff6dd83b6b3a88d0db192f2c63",
+    "soft_force": "38c228bb11d4c614a8532e8e64718f21b0d262fd67add967c30f7486c5cbc6ab",
+    "soft_accel": "70be2b5142a84fb7c0dd45c9bd8dd6e3326b8c3e1255fef312e8b547e11c5d60",
+    "legacy": "01a9e623add356ca719830a5690f7ccb42df4f3742741b25baf9d6d0e4dcdaa2",
+    "substeps": "7f77f8c728a9aa60977051bce2ca83dd529d956ad73d8273be16cd5bb9398c36",
+    "mimic": "817ed0d91253c899dba1fd7416a79283561a4c8a7b94f2a7cef411ee233e05fd",
+    "fixed_tendon": "8367ee664b5088e795cf980c5884b2477966c1dddfaaa42943a36f6beae8c481",
+    "spatial_tendon": "8c421189395d2d0fbd1c385e51ad1c39b8a87f3c2b5b9dd754ef94d9d364cfb0",
+    "pair": "13a8eb43c187e70289a2fd874c7ada77df479510febedfd3e8c857282d45082d",
+    "pair_last": "8a0ac0c458adab83d675fa19b3fc41f7e5acfe9cfc3f4926bdebc958edab1db8",
+    "switch": "fdbbdf7486b19cbc48e29586cc6002d8eaa24c0b32123dc8a027b2028cf5f137",
+    "tree_fixed": "183cf23cd3b574d666592e4a2be871041aa3596e6e5cd9efd427467e164cbebf",
+    "tree_ball": "6749866e216e77a3b19ae004cd496da0672fef42ace2bdadc4d12e6f07a10cdf",
+    "limit": "4cbb7aa885a4a570870540a1cc626f302825d97f62a9cc58524fdc5d77d0d678",
+    "friction": "3e0782244cdb9f5f21f66a3d9e86a169fabfdb1f3a600b78f95674fd09670520",
+    "acceleration": "0f22ffaac97298e014d14ba4ff979bc9bdf6ab9c080b5513cbd16764a82611eb"
+  },
+  "repeated": 33,
+  "standalone": 33,
+  "worst": {
+    "mixed_full": {
+      "pos": [
+        "rack",
+        0.00345061
+      ],
+      "rot": [
+        "patch",
+        0.000774265
+      ],
+      "speed": [
+        "pair",
+        0.423595
+      ],
+      "vrms": [
+        "pair",
+        0.0461884
+      ],
+      "spin": [
+        "patch",
+        0.0496412
+      ],
+      "normal": [
+        "pair",
+        2.30548
+      ],
+      "nrms": [
+        "pair_last",
+        0.310817
+      ],
+      "joint": [
+        "pair",
+        1.44336
+      ],
+      "total": [
+        "friction",
+        0.0457215
+      ],
+      "hit": [
+        "pair",
+        2.0
+      ],
+      "accel": [
+        "pair",
+        60.2408
+      ],
+      "residual": [
+        "limit",
+        0.0193908
+      ]
+    },
+    "full_sdk": {
+      "pos": [
+        "gear",
+        2.77162e-06
+      ],
+      "rot": [
+        "twist",
+        3.69196e-05
+      ],
+      "speed": [
+        "pair",
+        7.59946e-05
+      ],
+      "vrms": [
+        "pair",
+        7.98867e-06
+      ],
+      "spin": [
+        "twist",
+        0.000185928
+      ],
+      "normal": [
+        "pair",
+        0.000216527
+      ],
+      "nrms": [
+        "pair",
+        3.13777e-05
+      ],
+      "joint": [
+        "tree_fixed",
+        8.45907e-05
+      ],
+      "total": [
+        "friction",
+        6.0014e-05
+      ],
+      "hit": [
+        "fixed",
+        0.0
+      ],
+      "accel": [
+        "pair",
+        0.00274883
+      ],
+      "residual": [
+        "friction",
+        6.25896e-07
+      ]
+    },
+    "mixed_sdk": {
+      "pos": [
+        "rack",
+        0.00345065
+      ],
+      "rot": [
+        "patch",
+        0.000748574
+      ],
+      "speed": [
+        "pair",
+        0.4236
+      ],
+      "vrms": [
+        "pair",
+        0.0461881
+      ],
+      "spin": [
+        "patch",
+        0.0496098
+      ],
+      "normal": [
+        "pair",
+        2.30549
+      ],
+      "nrms": [
+        "pair_last",
+        0.310816
+      ],
+      "joint": [
+        "pair",
+        1.44337
+      ],
+      "total": [
+        "friction",
+        0.0456587
+      ],
+      "hit": [
+        "pair",
+        2.0
+      ],
+      "accel": [
+        "pair",
+        60.2412
+      ],
+      "residual": [
+        "limit",
+        0.0193909
+      ]
+    }
+  }
+}

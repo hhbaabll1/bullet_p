@@ -168,6 +168,7 @@ bool archiveAndFrames()
 {
 	using namespace ArticulationStateFixture;
 	btPhysXArticulation tree, restored;
+	tree.setUseNativeJointDefaults(false);
 	const btAlignedObjectArray<btPhysXArticulationLinkDesc> links = rotationalBranch();
 	const btPhysXArticulationState state = rotationalState(true, 2);
 	CHECK(tree.initialize(41, false, links, &state).isOk());
@@ -181,6 +182,7 @@ bool archiveAndFrames()
 	CHECK(tgs.step(tree, btScalar(1. / 60), input).isOk());
 	CHECK(tree.writeBinary(bytes).isOk() && std::memcmp(&bytes[0], "BTPXART2", 8) == 0);
 	CHECK(restored.readBinary(&bytes[0], bytes.size()).isOk());
+	CHECK(!restored.usesNativeJointDefaults());
 	CHECK(restored.readBinary(&bytes[0], bytes.size() - 1).m_code == BT_CONSTRAINT_INVALID_FORMAT);
 	btPhysXArticulationState invalidState = tree.getState();
 	invalidState.m_sphericalPositionResidual[5][0] = btScalar(.3);
@@ -228,7 +230,18 @@ bool archiveAndFrames()
 		const btVector3 pointVelocity = link.m_linearVelocity + link.m_angularVelocity.cross(worldAnchor - link.m_comWorld.getOrigin());
 		CHECK(near(measured, normal.dot(pointVelocity + link.m_angularVelocity)));
 	}
-	std::cout << "archive_versions=2 links=8 packed_dofs=9\n";
+	tree.setUseNativeJointDefaults(true);
+	const btAlignedObjectArray<btVector3>& residual = tree.getState().m_sphericalPositionResidual;
+	CHECK(residual.size() == tree.getLinkCount() && residual[5].length2() > 0);
+	CHECK(tree.writeBinary(bytes).isOk() && std::memcmp(&bytes[0], "BTPXART5", 8) == 0);
+	CHECK(restored.readBinary(&bytes[0], bytes.size()).isOk() && restored.usesNativeJointDefaults());
+	for (int i = 0; i < residual.size(); ++i)
+		CHECK(near(restored.getState().m_sphericalPositionResidual[i], residual[i]));
+	CHECK(tgs.step(tree, dt, input).isOk() && tgs.step(restored, dt, input).isOk());
+	btAlignedObjectArray<unsigned char> again;
+	CHECK(tree.writeBinary(bytes).isOk() && restored.writeBinary(again).isOk() && bytes.size() == again.size());
+	CHECK(std::memcmp(&bytes[0], &again[0], bytes.size()) == 0);
+	std::cout << "archive_v1_v2_v5=ok links=8 packed_dofs=9 partial_spherical_continuation=ok\n";
 	return true;
 }
 
@@ -238,6 +251,7 @@ bool hybridRows()
 	btRigidBody body(1, 0, &shape, btVector3(1, 1, 1));
 	body.setCenterOfMassTransform(btTransform(btQuaternion::getIdentity(), btVector3(0, 1, 0)));
 	btPhysXArticulation tree;
+	tree.setUseNativeJointDefaults(false);  // Frictionless impulse projection.
 	CHECK(tree.initialize(1, true, angularLink(BT_CONSTRAINT_ART_SPHERICAL, 5)).isOk());
 	btPhysXArticulationState state = tree.getState();
 	state.m_jointVelocity[0] = btScalar(1.5);
@@ -258,9 +272,10 @@ bool hybridRows()
 	btAlignedObjectArray<btPhysXArticulationLinkDesc> links = angularLink(BT_CONSTRAINT_ART_SPHERICAL, 5);
 	links[1].m_motion[BT_CONSTRAINT_TWIST] = BT_CONSTRAINT_LIMITED;
 	CHECK(limited.initialize(50, true, links).isOk());
-	CHECK(scene.m_world.addArticulation(limited).m_code == BT_CONSTRAINT_UNSUPPORTED);
+	CHECK(scene.m_world.addArticulation(limited).isOk());
+	CHECK(scene.m_world.removeArticulation(limited).isOk());
 	btPhysXArticulationTgs tgs;
-	CHECK(tgs.step(limited, btScalar(1. / 60), btPhysXArticulationTgsInput()).m_code == BT_CONSTRAINT_UNSUPPORTED);
+	CHECK(tgs.step(limited, btScalar(1. / 60), btPhysXArticulationTgsInput()).isOk());
 	btMultiBodyPoint2Point joint(view, 0, &body, btVector3(0, 1, 0), kZero);
 	scene.m_world.addMultiBodyConstraint(&joint);
 	const bool stepped = scene.step(btScalar(1. / 60));
@@ -283,6 +298,7 @@ bool hybridContact()
 		body.setCenterOfMassTransform(btTransform(btQuaternion::getIdentity(), btVector3(-.999, .5, 0)));
 		body.setFriction(0);
 		btPhysXArticulation tree;
+		tree.setUseNativeJointDefaults(false);  // Frictionless inbound joint.
 		btAlignedObjectArray<btPhysXArticulationLinkDesc> links = angularLink(types[i], i == 2 ? 7 : 4);
 		links[1].m_childPose.getOrigin().setY(btScalar(-.5));
 		links[1].m_inertia.setZ(3);

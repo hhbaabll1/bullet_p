@@ -16,7 +16,7 @@
         "OrdinaryJointNativeRollout_"
       ],
       "execution": "per-instance Bullet or migrated TGS; shared-body mixed route",
-      "validation": "operator cases passed; strict autonomous rollout parity not established for Distance offset/damping"
+      "validation": "strict operator and independent rollout passed on the shared native float arithmetic path, including offset and damping"
     },
     "J-FIX": {
       "scope": "RB/world, RB/RB; static and kinematic endpoints; no articulation TGS",
@@ -29,7 +29,7 @@
         "OrdinaryJointNativeRollout_"
       ],
       "execution": "per-instance Bullet or migrated TGS; shared-body mixed route",
-      "validation": "operator cases passed; strict autonomous rollout parity not established for Distance offset/damping"
+      "validation": "strict operator and independent rollout passed on the shared native float arithmetic path"
     },
     "J-REV": {
       "scope": "RB/world, RB/RB; static and kinematic endpoints; no articulation TGS",
@@ -42,7 +42,7 @@
         "OrdinaryJointNativeRollout_"
       ],
       "execution": "per-instance Bullet or migrated TGS; shared-body mixed route",
-      "validation": "operator cases passed; strict autonomous rollout parity not established for Distance offset/damping"
+      "validation": "strict operator and independent rollout passed on the shared native float arithmetic path"
     },
     "J-PRISM": {
       "scope": "RB/world, RB/RB; static and kinematic endpoints; no articulation TGS",
@@ -55,7 +55,7 @@
         "OrdinaryJointNativeRollout_"
       ],
       "execution": "per-instance Bullet or migrated TGS; shared-body mixed route",
-      "validation": "operator cases passed; strict autonomous rollout parity not established for Distance offset/damping"
+      "validation": "strict operator and independent rollout passed on the shared native float arithmetic path"
     },
     "J-REV-LIMIT": {
       "scope": "current four ordinary rigid categories",
@@ -335,14 +335,14 @@
     "J-GEAR": {
       "scope": "ordinary rigid bodies",
       "construction": "src/BulletDynamics/ConstraintSolver/btPhysXCouplingConstraint.cpp",
-      "validation": "4/4 rollout, four strict operator quaternion tolerance misses",
+      "validation": "4/4 strict operator and 4/4 independent rollout with retained source quaternion input",
       "tests": "OrdinaryJointNativeOperator_6_ / OrdinaryJointNativeRollout_6_",
       "lifecycle": "OrdinaryJointTgs_coupling_archive"
     },
     "J-RACK": {
       "scope": "ordinary rigid bodies",
       "construction": "src/BulletDynamics/ConstraintSolver/btPhysXCouplingConstraint.cpp",
-      "validation": "11/11 independent rollouts, 9/11 same rigid input, 2/2 matched phase and necessary ordering",
+      "validation": "11/11 strict operator and 11/11 independent rollout with retained source quaternion input and dynamic-pair ordering",
       "tests": "OrdinaryJointNativeOperator_7_ / OrdinaryJointNativeRollout_7_",
       "lifecycle": "OrdinaryJointTgs_rack_phase_and_references",
       "archive": "writes category payload v3, reads v2 and v3",
@@ -368,5 +368,14 @@
   "latest_spherical_results": "../../../test/PhysXPrismaticConstraint/results/spherical-tgs-20261118-v1",
   "latest_scope": "All 8 ordinary rigid joints. Articulation references separately scoped.",
   "latest_ordinary_results": "../../../test/PhysXPrismaticConstraint/results/ordinary-eight-tgs-20261118-v1",
-  "latest_rack_results": "../../../test/PhysXPrismaticConstraint/results/rack-and-pinion-tgs-20261119-v1"
+  "latest_rack_results": "../../../test/PhysXPrismaticConstraint/results/rack-and-pinion-tgs-20261119-v1",
+  "native_float_acceptance": {
+    "date": "2026-12-09",
+    "manual": "../native-cpu-tgs-validation.md",
+    "baseline": "../../../test/PhysXPrismaticConstraint/results/ordinary-native-parity-20261209-pLJUYF/baseline",
+    "results": "../../../test/PhysXPrismaticConstraint/results/ordinary-native-parity-20261209-pLJUYF/validation-IoYTUP",
+    "operator": "96/96 in both builds",
+    "independent_rollout": "96/96 in both builds",
+    "execution": "btPhysXTgsDynamicsWorld::setTgsNativeFloatArithmetic(true) with either Bullet mixed or all ordinary joints routed to TGS"
+  }
 }

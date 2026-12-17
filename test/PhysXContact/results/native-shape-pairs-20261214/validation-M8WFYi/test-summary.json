@@ -1,0 +1,22 @@
+{
+  "double": {
+    "total": 723,
+    "shapePairs": 53,
+    "shapePairsNative": 14
+  },
+  "float": {
+    "total": 552,
+    "shapePairs": 53,
+    "shapePairsNative": 0
+  },
+  "sanitize": {
+    "total": 300,
+    "shapePairs": 53,
+    "shapePairsNative": 0
+  },
+  "disabled": {
+    "total": 58,
+    "shapePairs": 0,
+    "shapePairsNative": 0
+  }
+}

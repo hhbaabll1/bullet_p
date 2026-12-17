@@ -1,0 +1,244 @@
+build	test	max_error	steps
+double	PhysXRuntimeNative_loads_rigid	7.07866e-08	7
+double	PhysXRuntimeNative_loads_rigid_direct	1.3411e-07	7
+double	PhysXRuntimeNative_loads_rigid_impulse	1.21266e-06	7
+double	PhysXRuntimeNative_loads_rigid_direct_impulse	5.72395e-06	7
+double	PhysXRuntimeNative_loads_rigid_impulse_distributed	1.57017e-06	7
+double	PhysXRuntimeNative_loads_rigid_direct_impulse_distributed	5.24629e-06	7
+double	PhysXRuntimeNative_loads_link	0.0	7
+double	PhysXRuntimeNative_loads_link_direct	0.0	7
+double	PhysXRuntimeNative_loads_link_turn	2.98023e-08	7
+double	PhysXRuntimeNative_loads_link_turn_direct	1.49012e-08	7
+double	PhysXRuntimeNative_loads_link_cache	0.0	7
+double	PhysXRuntimeNative_loads_link_distributed	0.0	7
+double	PhysXRuntimeNative_loads_link_turn_distributed	2.98023e-08	7
+double	PhysXRuntimeNative_loads_link_direct_distributed	0.0	7
+double	PhysXRuntimeNative_loads_link_turn_direct_distributed	4.47035e-08	7
+double	PhysXRuntimeNative_disabled_body	0.0	5
+double	PhysXRuntimeNative_disabled_kinematic	0.0	5
+double	PhysXRuntimeNative_disabled_joint	0.0	5
+double	PhysXRuntimeNative_disabled_static	0.0	5
+double	PhysXLifecycle_disabled_rigid_si		
+double	PhysXLifecycle_disabled_rigid_tgs		
+double	PhysXLifecycle_disabled_hybrid_si		
+double	PhysXLifecycle_disabled_hybrid_tgs		
+double	PhysXRuntime_forces_rigid_plain		
+double	PhysXRuntime_forces_rigid_managed		
+double	PhysXRuntime_forces_rigid_cpu		
+double	PhysXRuntime_forces_rigid_per_iteration		
+double	PhysXRuntime_forces_rigid_distributed		
+double	PhysXRuntime_forces_rigid_snapshot		
+double	PhysXRuntime_forces_rigid_shared		
+double	PhysXRuntime_forces_rigid_tgs		
+double	PhysXRuntime_forces_rigid_invalid		
+double	PhysXRuntime_forces_world_plain		
+double	PhysXRuntime_forces_world_managed		
+double	PhysXRuntime_forces_world_cpu		
+double	PhysXRuntime_forces_world_per_iteration		
+double	PhysXRuntime_forces_world_distributed		
+double	PhysXRuntime_forces_world_snapshot		
+double	PhysXRuntime_forces_world_shared		
+double	PhysXRuntime_forces_world_tgs		
+double	PhysXRuntime_forces_world_invalid		
+double	PhysXRuntime_forces_tree_archive		
+double	PhysXRuntime_forces_tree_change		
+double	PhysXRuntime_forces_tree_mixed		
+double	PhysXRuntime_forces_tree_full		
+double	PhysXRuntime_forces_tree_sleep		
+double	PhysXRuntime_disabled_rigid_manifold		
+double	PhysXRuntime_disabled_rigid_contact		
+double	PhysXRuntime_disabled_rigid_trigger		
+double	PhysXRuntime_disabled_rigid_ccd		
+double	PhysXRuntime_disabled_rigid_body		
+double	PhysXRuntime_disabled_rigid_kinematic		
+double	PhysXRuntime_disabled_rigid_bullet		
+double	PhysXRuntime_disabled_rigid_tgs		
+double	PhysXRuntime_disabled_rigid_both		
+double	PhysXRuntime_disabled_world_manifold		
+double	PhysXRuntime_disabled_world_contact		
+double	PhysXRuntime_disabled_world_trigger		
+double	PhysXRuntime_disabled_world_ccd		
+double	PhysXRuntime_disabled_world_body		
+double	PhysXRuntime_disabled_world_kinematic		
+double	PhysXRuntime_disabled_world_bullet		
+double	PhysXRuntime_disabled_world_tgs		
+double	PhysXRuntime_disabled_world_both		
+double	PhysXRuntime_disabled_tree_callback		
+double	PhysXRuntime_disabled_tree_bullet		
+double	PhysXRuntime_disabled_tree_tgs		
+double	PhysXRuntime_disabled_tree_slider		
+float	PhysXLifecycle_disabled_rigid_si		
+float	PhysXLifecycle_disabled_rigid_tgs		
+float	PhysXLifecycle_disabled_hybrid_si		
+float	PhysXLifecycle_disabled_hybrid_tgs		
+float	PhysXRuntime_forces_rigid_plain		
+float	PhysXRuntime_forces_rigid_managed		
+float	PhysXRuntime_forces_rigid_cpu		
+float	PhysXRuntime_forces_rigid_per_iteration		
+float	PhysXRuntime_forces_rigid_distributed		
+float	PhysXRuntime_forces_rigid_snapshot		
+float	PhysXRuntime_forces_rigid_shared		
+float	PhysXRuntime_forces_rigid_tgs		
+float	PhysXRuntime_forces_rigid_invalid		
+float	PhysXRuntime_forces_world_plain		
+float	PhysXRuntime_forces_world_managed		
+float	PhysXRuntime_forces_world_cpu		
+float	PhysXRuntime_forces_world_per_iteration		
+float	PhysXRuntime_forces_world_distributed		
+float	PhysXRuntime_forces_world_snapshot		
+float	PhysXRuntime_forces_world_shared		
+float	PhysXRuntime_forces_world_tgs		
+float	PhysXRuntime_forces_world_invalid		
+float	PhysXRuntime_forces_tree_archive		
+float	PhysXRuntime_forces_tree_change		
+float	PhysXRuntime_forces_tree_mixed		
+float	PhysXRuntime_forces_tree_full		
+float	PhysXRuntime_forces_tree_sleep		
+float	PhysXRuntime_disabled_rigid_manifold		
+float	PhysXRuntime_disabled_rigid_contact		
+float	PhysXRuntime_disabled_rigid_trigger		
+float	PhysXRuntime_disabled_rigid_ccd		
+float	PhysXRuntime_disabled_rigid_body		
+float	PhysXRuntime_disabled_rigid_kinematic		
+float	PhysXRuntime_disabled_rigid_bullet		
+float	PhysXRuntime_disabled_rigid_tgs		
+float	PhysXRuntime_disabled_rigid_both		
+float	PhysXRuntime_disabled_world_manifold		
+float	PhysXRuntime_disabled_world_contact		
+float	PhysXRuntime_disabled_world_trigger		
+float	PhysXRuntime_disabled_world_ccd		
+float	PhysXRuntime_disabled_world_body		
+float	PhysXRuntime_disabled_world_kinematic		
+float	PhysXRuntime_disabled_world_bullet		
+float	PhysXRuntime_disabled_world_tgs		
+float	PhysXRuntime_disabled_world_both		
+float	PhysXRuntime_disabled_tree_callback		
+float	PhysXRuntime_disabled_tree_bullet		
+float	PhysXRuntime_disabled_tree_tgs		
+float	PhysXRuntime_disabled_tree_slider		
+float	PhysXRuntimeNative_loads_rigid	7.07866e-08	7
+float	PhysXRuntimeNative_loads_rigid_direct	1.71363e-07	7
+float	PhysXRuntimeNative_loads_rigid_impulse	1.01409e-06	7
+float	PhysXRuntimeNative_loads_rigid_direct_impulse	7.39241e-06	7
+float	PhysXRuntimeNative_loads_rigid_impulse_distributed	1.43114e-06	7
+float	PhysXRuntimeNative_loads_rigid_direct_impulse_distributed	8.82382e-06	7
+float	PhysXRuntimeNative_loads_link	0.0	7
+float	PhysXRuntimeNative_loads_link_direct	0.0	7
+float	PhysXRuntimeNative_loads_link_turn	2.98023e-08	7
+float	PhysXRuntimeNative_loads_link_turn_direct	1.49012e-08	7
+float	PhysXRuntimeNative_loads_link_cache	0.0	7
+float	PhysXRuntimeNative_loads_link_distributed	0.0	7
+float	PhysXRuntimeNative_loads_link_turn_distributed	2.98023e-08	7
+float	PhysXRuntimeNative_loads_link_direct_distributed	0.0	7
+float	PhysXRuntimeNative_loads_link_turn_direct_distributed	4.47035e-08	7
+float	PhysXRuntimeNative_disabled_body	0.0	5
+float	PhysXRuntimeNative_disabled_kinematic	0.0	5
+float	PhysXRuntimeNative_disabled_joint	0.0	5
+float	PhysXRuntimeNative_disabled_static	0.0	5
+sanitize	PhysXRuntimeNative_loads_rigid	7.07866e-08	7
+sanitize	PhysXRuntimeNative_loads_rigid_direct	1.3411e-07	7
+sanitize	PhysXRuntimeNative_loads_rigid_impulse	1.21266e-06	7
+sanitize	PhysXRuntimeNative_loads_rigid_direct_impulse	5.72395e-06	7
+sanitize	PhysXRuntimeNative_loads_rigid_impulse_distributed	1.57017e-06	7
+sanitize	PhysXRuntimeNative_loads_rigid_direct_impulse_distributed	5.24629e-06	7
+sanitize	PhysXRuntimeNative_loads_link	0.0	7
+sanitize	PhysXRuntimeNative_loads_link_direct	0.0	7
+sanitize	PhysXRuntimeNative_loads_link_turn	2.98023e-08	7
+sanitize	PhysXRuntimeNative_loads_link_turn_direct	1.49012e-08	7
+sanitize	PhysXRuntimeNative_loads_link_cache	0.0	7
+sanitize	PhysXRuntimeNative_loads_link_distributed	0.0	7
+sanitize	PhysXRuntimeNative_loads_link_turn_distributed	2.98023e-08	7
+sanitize	PhysXRuntimeNative_loads_link_direct_distributed	0.0	7
+sanitize	PhysXRuntimeNative_loads_link_turn_direct_distributed	4.47035e-08	7
+sanitize	PhysXRuntimeNative_disabled_body	0.0	5
+sanitize	PhysXRuntimeNative_disabled_kinematic	0.0	5
+sanitize	PhysXRuntimeNative_disabled_joint	0.0	5
+sanitize	PhysXRuntimeNative_disabled_static	0.0	5
+sanitize	PhysXLifecycle_disabled_rigid_si		
+sanitize	PhysXLifecycle_disabled_rigid_tgs		
+sanitize	PhysXLifecycle_disabled_hybrid_si		
+sanitize	PhysXLifecycle_disabled_hybrid_tgs		
+sanitize	PhysXRuntime_forces_rigid_plain		
+sanitize	PhysXRuntime_forces_rigid_managed		
+sanitize	PhysXRuntime_forces_rigid_cpu		
+sanitize	PhysXRuntime_forces_rigid_per_iteration		
+sanitize	PhysXRuntime_forces_rigid_distributed		
+sanitize	PhysXRuntime_forces_rigid_snapshot		
+sanitize	PhysXRuntime_forces_rigid_shared		
+sanitize	PhysXRuntime_forces_rigid_tgs		
+sanitize	PhysXRuntime_forces_rigid_invalid		
+sanitize	PhysXRuntime_forces_world_plain		
+sanitize	PhysXRuntime_forces_world_managed		
+sanitize	PhysXRuntime_forces_world_cpu		
+sanitize	PhysXRuntime_forces_world_per_iteration		
+sanitize	PhysXRuntime_forces_world_distributed		
+sanitize	PhysXRuntime_forces_world_snapshot		
+sanitize	PhysXRuntime_forces_world_shared		
+sanitize	PhysXRuntime_forces_world_tgs		
+sanitize	PhysXRuntime_forces_world_invalid		
+sanitize	PhysXRuntime_forces_tree_archive		
+sanitize	PhysXRuntime_forces_tree_change		
+sanitize	PhysXRuntime_forces_tree_mixed		
+sanitize	PhysXRuntime_forces_tree_full		
+sanitize	PhysXRuntime_forces_tree_sleep		
+sanitize	PhysXRuntime_disabled_rigid_manifold		
+sanitize	PhysXRuntime_disabled_rigid_contact		
+sanitize	PhysXRuntime_disabled_rigid_trigger		
+sanitize	PhysXRuntime_disabled_rigid_ccd		
+sanitize	PhysXRuntime_disabled_rigid_body		
+sanitize	PhysXRuntime_disabled_rigid_kinematic		
+sanitize	PhysXRuntime_disabled_rigid_bullet		
+sanitize	PhysXRuntime_disabled_rigid_tgs		
+sanitize	PhysXRuntime_disabled_rigid_both		
+sanitize	PhysXRuntime_disabled_world_manifold		
+sanitize	PhysXRuntime_disabled_world_contact		
+sanitize	PhysXRuntime_disabled_world_trigger		
+sanitize	PhysXRuntime_disabled_world_ccd		
+sanitize	PhysXRuntime_disabled_world_body		
+sanitize	PhysXRuntime_disabled_world_kinematic		
+sanitize	PhysXRuntime_disabled_world_bullet		
+sanitize	PhysXRuntime_disabled_world_tgs		
+sanitize	PhysXRuntime_disabled_world_both		
+sanitize	PhysXRuntime_disabled_tree_callback		
+sanitize	PhysXRuntime_disabled_tree_bullet		
+sanitize	PhysXRuntime_disabled_tree_tgs		
+sanitize	PhysXRuntime_disabled_tree_slider		
+disabled	PhysXRuntime_forces_rigid_plain		
+disabled	PhysXRuntime_forces_rigid_managed		
+disabled	PhysXRuntime_forces_rigid_cpu		
+disabled	PhysXRuntime_forces_rigid_per_iteration		
+disabled	PhysXRuntime_forces_rigid_distributed		
+disabled	PhysXRuntime_forces_rigid_snapshot		
+disabled	PhysXRuntime_forces_rigid_shared		
+disabled	PhysXRuntime_forces_rigid_tgs		
+disabled	PhysXRuntime_forces_rigid_invalid		
+disabled	PhysXRuntime_forces_world_plain		
+disabled	PhysXRuntime_forces_world_managed		
+disabled	PhysXRuntime_forces_world_cpu		
+disabled	PhysXRuntime_forces_world_per_iteration		
+disabled	PhysXRuntime_forces_world_distributed		
+disabled	PhysXRuntime_forces_world_snapshot		
+disabled	PhysXRuntime_forces_world_shared		
+disabled	PhysXRuntime_forces_world_tgs		
+disabled	PhysXRuntime_forces_world_invalid		
+disabled	PhysXRuntime_forces_tree_archive		
+disabled	PhysXRuntime_forces_tree_change		
+disabled	PhysXRuntime_forces_tree_mixed		
+disabled	PhysXRuntime_forces_tree_full		
+disabled	PhysXRuntime_forces_tree_sleep		
+disabled	PhysXRuntime_disabled_rigid_manifold		
+disabled	PhysXRuntime_disabled_rigid_body		
+disabled	PhysXRuntime_disabled_rigid_kinematic		
+disabled	PhysXRuntime_disabled_rigid_bullet		
+disabled	PhysXRuntime_disabled_rigid_tgs		
+disabled	PhysXRuntime_disabled_rigid_both		
+disabled	PhysXRuntime_disabled_world_manifold		
+disabled	PhysXRuntime_disabled_world_body		
+disabled	PhysXRuntime_disabled_world_kinematic		
+disabled	PhysXRuntime_disabled_world_bullet		
+disabled	PhysXRuntime_disabled_world_tgs		
+disabled	PhysXRuntime_disabled_world_both		
+disabled	PhysXRuntime_disabled_tree_callback		
+disabled	PhysXRuntime_disabled_tree_bullet		
+disabled	PhysXRuntime_disabled_tree_tgs		
+disabled	PhysXRuntime_disabled_tree_slider		

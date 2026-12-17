@@ -125,7 +125,8 @@ struct CollisionDispatcherUpdater : public btIParallelForBody
 		for (int i = iBegin; i < iEnd; ++i)
 		{
 			btBroadphasePair* pair = &mPairArray[i];
-			mCallback(*pair, *mDispatcher, *mInfo);
+			if (!mInfo->skipsPair(*pair))
+				mCallback(*pair, *mDispatcher, *mInfo);
 		}
 	}
 };

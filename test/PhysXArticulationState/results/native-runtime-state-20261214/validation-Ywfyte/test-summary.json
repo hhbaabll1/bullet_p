@@ -1,0 +1,17 @@
+{
+  "double": {
+    "total": 656,
+    "runtime": 35,
+    "runtimeNative": 16
+  },
+  "float": {
+    "total": 484,
+    "runtime": 35,
+    "runtimeNative": 0
+  },
+  "sanitize": {
+    "total": 232,
+    "runtime": 35,
+    "runtimeNative": 0
+  }
+}

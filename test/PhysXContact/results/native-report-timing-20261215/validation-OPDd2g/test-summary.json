@@ -1,0 +1,22 @@
+{
+  "double": {
+    "total": 1234,
+    "reports": 101,
+    "reportsNative": 25
+  },
+  "float": {
+    "total": 949,
+    "reports": 101,
+    "reportsNative": 0
+  },
+  "sanitize": {
+    "total": 786,
+    "reports": 101,
+    "reportsNative": 25
+  },
+  "disabled": {
+    "total": 59,
+    "reports": 0,
+    "reportsNative": 0
+  }
+}

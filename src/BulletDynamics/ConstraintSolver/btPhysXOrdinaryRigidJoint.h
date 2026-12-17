@@ -10,11 +10,12 @@
 // own coefficients from the same unconverted row data.
 class btPhysXOrdinaryRigidJoint : public btTypedConstraint
 {
+    friend class btPhysXConstraintLifecycle;
+protected:
     btPhysXTgsJointRows m_prepared;
     btVector3 m_linearImpulse, m_angularImpulse;
-    void prepareRows();
-
-protected:
+    virtual void prepareRows();
+    void resetPreparedRows();
     btConstraintLocalFrame m_frames[2];
     btTransform m_actorToCom[2];
     btConstraintCommonParameters m_common;
@@ -30,7 +31,7 @@ protected:
     static btConstraintStatus validateCommon(const btConstraintCommonParameters& common);
     static btConstraintStatus validateRigidDescription(const btConstraintDescription& description, bool allowReferences = false);
     virtual void buildRows(const btTransform& a, const btTransform& b,
-        btPhysXTgsJointRows& rows) const = 0;
+        btPhysXTgsJointRows&) const {}
 
 public:
     BT_DECLARE_ALIGNED_ALLOCATOR();
@@ -46,6 +47,18 @@ public:
 
     void getInfo1(btConstraintInfo1* info) override;
     void getInfo2(btConstraintInfo2* info) override;
+    bool isPhysXBroken() const override { return m_broken; }
+    bool supportsPhysXRebinding() const override { return true; }
+protected:
+    const btConstraintLocalFrame* physXLocalFrames() const override { return m_frames; }
+    bool replacePhysXLocalFrames(const btConstraintLocalFrame& a, const btConstraintLocalFrame& b) override
+    { return setFrames(a, b).isOk(); }
+    btTransform physXActorFrame(int slot) const override { return getActorToCom(slot); }
+    void onPhysXActorsChanged(btRigidBody*, btRigidBody*, const btTransform*) override;
+    void onPhysXOriginShift(const btVector3&) override;
+public:
+    bool bindPhysXTgsLinkFrame(int index, const btTransform& frame) override
+    { return setActorToCom(index, frame).isOk(); }
     bool getPhysXTgsJointRows(btPhysXTgsJointRows& rows) override;
     void onPhysXTgsFeedback(const btPhysXTgsFeedback& value) override;
     bool finalizeExtensionRow(btSolverConstraint& row, int index,

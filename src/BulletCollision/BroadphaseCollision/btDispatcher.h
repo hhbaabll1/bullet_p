@@ -19,6 +19,7 @@ subject to the following restrictions:
 
 class btCollisionAlgorithm;
 struct btBroadphaseProxy;
+struct btBroadphasePair;
 class btRigidBody;
 class btCollisionObject;
 class btOverlappingPairCache;
@@ -47,7 +48,9 @@ struct btDispatcherInfo
 		  m_allowedCcdPenetration(btScalar(0.04)),
 		  m_useConvexConservativeDistanceUtil(false),
 		  m_convexConservativeDistanceThreshold(0.0f),
-		  m_deterministicOverlappingPairs(false)
+		  m_deterministicOverlappingPairs(false),
+		  m_skipDiscretePair(0),
+		  m_skipDiscretePairContext(0)
 	{
 	}
 	btScalar m_timeStep;
@@ -63,6 +66,13 @@ struct btDispatcherInfo
 	bool m_useConvexConservativeDistanceUtil;
 	btScalar m_convexConservativeDistanceThreshold;
 	bool m_deterministicOverlappingPairs;
+	// Scoped to one dispatch call. Continuous queries still belong to Bullet.
+	bool (*m_skipDiscretePair)(const btBroadphasePair&, const void*);
+	const void* m_skipDiscretePairContext;
+	bool skipsPair(const btBroadphasePair& pair) const
+	{
+		return m_dispatchFunc == DISPATCH_DISCRETE && m_skipDiscretePair && m_skipDiscretePair(pair, m_skipDiscretePairContext);
+	}
 };
 
 enum ebtDispatcherQueryType
@@ -91,6 +101,7 @@ public:
 	virtual bool needsResponse(const btCollisionObject* body0, const btCollisionObject* body1) = 0;
 
 	virtual void dispatchAllCollisionPairs(btOverlappingPairCache* pairCache, const btDispatcherInfo& dispatchInfo, btDispatcher* dispatcher) = 0;
+	virtual bool supportsDiscretePairSkipping() const { return false; }
 
 	virtual int getNumManifolds() const = 0;
 

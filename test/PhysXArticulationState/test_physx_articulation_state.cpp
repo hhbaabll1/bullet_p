@@ -199,13 +199,14 @@ bool archive()
 	const btAlignedObjectArray<btPhysXArticulationLinkDesc> links = ArticulationStateFixture::branch();
 	const btPhysXArticulationState state = ArticulationStateFixture::state(3, true, 4);
 	btPhysXArticulation tree;
+	tree.setUseNativeJointDefaults(false);
 	CHECK(tree.initialize(kTreeId, false, links, &state).isOk());
 	btAlignedObjectArray<unsigned char> bytes;
 	CHECK(tree.writeBinary(bytes).isOk());
 	CHECK(std::memcmp(&bytes[0], "BTPXART1", 8) == 0);
 	btPhysXArticulation restored;
 	CHECK(restored.readBinary(&bytes[0], bytes.size()).isOk());
-	CHECK(restored.getId() == kTreeId && !restored.hasFixedBase());
+	CHECK(restored.getId() == kTreeId && !restored.hasFixedBase() && !restored.usesNativeJointDefaults());
 	btAlignedObjectArray<unsigned char> again;
 	CHECK(restored.writeBinary(again).isOk());
 	CHECK(again.size() == bytes.size() && std::memcmp(&again[0], &bytes[0], bytes.size()) == 0);

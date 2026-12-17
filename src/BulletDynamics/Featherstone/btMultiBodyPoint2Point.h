@@ -32,6 +32,7 @@ protected:
 	btVector3 m_pivotInB;
 
 public:
+	btRigidBody* getRuntimeRigidEndpoint(int slot) const override { return slot ? m_rigidBodyB : m_rigidBodyA; }
 	BT_DECLARE_ALIGNED_ALLOCATOR();
 
 	btMultiBodyPoint2Point(btMultiBody * body, int link, btRigidBody* bodyB, const btVector3& pivotInA, const btVector3& pivotInB);

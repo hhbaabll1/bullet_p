@@ -1,0 +1,22 @@
+{
+  "double": {
+    "total": 1015,
+    "legacy": 155,
+    "legacyNative": 34
+  },
+  "float": {
+    "total": 785,
+    "legacy": 155,
+    "legacyNative": 0
+  },
+  "sanitize": {
+    "total": 567,
+    "legacy": 155,
+    "legacyNative": 34
+  },
+  "disabled": {
+    "total": 59,
+    "legacy": 0,
+    "legacyNative": 0
+  }
+}

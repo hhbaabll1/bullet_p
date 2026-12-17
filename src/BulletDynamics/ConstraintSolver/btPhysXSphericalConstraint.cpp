@@ -150,6 +150,37 @@ btScalar btPhysXJointGeometry::nativeTwistAngle(const btQuaternion& relative)
 
 namespace
 {
+// ExtJoint.h samples its float relative quaternion before separating twist.
+btQuaternion nativeQuaternionProduct(const btQuaternion& a, const btQuaternion& b)
+{
+    const float ax = float(a.x()), ay = float(a.y()), az = float(a.z()), aw = float(a.w());
+    const float bx = float(b.x()), by = float(b.y()), bz = float(b.z()), bw = float(b.w());
+    return btQuaternion(
+        aw * bx + bw * ax + ay * bz - by * az,
+        aw * by + bw * ay + az * bx - bz * ax,
+        aw * bz + bw * az + ax * by - bx * ay,
+        aw * bw - ax * bx - ay * by - az * bz);
+}
+}
+
+btQuaternion btPhysXJointGeometry::nativeFrameRotation(const btQuaternion& comRotation,
+    const btTransform& actorToCom, const btConstraintLocalFrame& frame)
+{
+    const btQuaternion local = frame.m_transform.getRotation();
+    if (frame.m_space == BT_CONSTRAINT_WORLD_FRAME)
+        return local;
+    const btQuaternion parent = frame.m_space == BT_CONSTRAINT_ACTOR_FRAME ?
+        nativeQuaternionProduct(comRotation, actorToCom.getRotation()) : comRotation;
+    return nativeQuaternionProduct(parent, local);
+}
+
+btScalar btPhysXJointGeometry::nativeRelativeTwist(const btQuaternion& a, const btQuaternion& b)
+{
+    return nativeTwistAngle(nativeQuaternionProduct(btQuaternion(-a.x(), -a.y(), -a.z(), a.w()), b));
+}
+
+namespace
+{
 void decodeParameters(const btConstraintDescription& d, btPhysXSphericalParameters& p)
 {
     p.m_limitEnabled = d.m_payload[1] != 0;
@@ -263,8 +294,8 @@ void btPhysXSphericalConstraint::buildRows(const btTransform& a, const btTransfo
 
     // ExtConstraintHelper's linear lock mask is XYZ. The two ball anchors
     // remain distinct when their current positions are separated.
-    const btVector3 ra = rows.m_anchorA - m_rbA.getCenterOfMassPosition();
-    const btVector3 rb = rows.m_anchorB - m_rbB.getCenterOfMassPosition();
+    const btVector3 ra = rows.m_anchorA - getRigidBodyA().getCenterOfMassPosition();
+    const btVector3 rb = rows.m_anchorB - getRigidBodyB().getCenterOfMassPosition();
     const btVector3 separation = rows.m_anchorA - rows.m_anchorB;
     for (int i = 0; i < 3; ++i)
     {

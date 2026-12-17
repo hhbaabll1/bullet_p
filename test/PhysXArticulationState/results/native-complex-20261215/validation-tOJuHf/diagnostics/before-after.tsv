@@ -1,0 +1,7 @@
+case	route	observable	before	after	reference
+cx_ccd_links	mixed	impact frames per probe	([1], [])	([1], [1])	([1], [1])
+cx_ccd_links	full	impact frames per probe	([1], [])	([1], [1])	([1], [1])
+cx_ccd_stagger	mixed	impact frames per probe	([1], [2])	([1], [1])	([1], [1])
+cx_ccd_stagger	full	impact frames per probe	([1], [2])	([1], [1])	([1], [1])
+cx_restore	mixed	anchors, friction_rows at 192 vs uninterrupted	('1', '2')	('2', '4')	('2', '4')
+cx_restore	full	anchors, friction_rows at 192 vs uninterrupted	('1', '2')	('2', '4')	('2', '4')

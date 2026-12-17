@@ -2,19 +2,22 @@
 #ifndef BT_PHYSX_TGS_DYNAMICS_WORLD_H
 #define BT_PHYSX_TGS_DYNAMICS_WORLD_H
 
+#include "BulletDynamics/Dynamics/btPhysXConstraintLifecycle.h"
 #include "btDiscreteDynamicsWorld.h"
-#include "BulletDynamics/ConstraintSolver/btConstraintExtension.h"
-
-// A world-wide default can be overridden for each constraint. Contacts always
-// use Bullet's contact solver; TGS applies only to joints with a row adapter.
-enum btConstraintSolverBackend
-{
-    BT_CONSTRAINT_BACKEND_BULLET = 0,
-    BT_CONSTRAINT_BACKEND_PHYSX_TGS = 1
-};
+#include "btPhysXContactRouting.h"
 
 class btPhysXTgsDynamicsWorld : public btDiscreteDynamicsWorld
 {
+    friend class btPhysXConstraintLifecycle;
+    btPhysXConstraintLifecycle m_lifecycle;
+public:
+    btPhysXConstraintLifecycle& getConstraintLifecycle() { return m_lifecycle; }
+    const btPhysXConstraintLifecycle& getConstraintLifecycle() const { return m_lifecycle; }
+private:
+    void solveSingleStep(btScalar dt);
+public:
+    ~btPhysXTgsDynamicsWorld() override { m_lifecycle.shutdown(); }
+private:
     struct BackendChoice
     {
         btTypedConstraint* constraint;
@@ -24,11 +27,13 @@ class btPhysXTgsDynamicsWorld : public btDiscreteDynamicsWorld
     };
     btAlignedObjectArray<BackendChoice> m_backendChoices;
     btConstraintSolverBackend m_defaultBackend;
+    btPhysXContactRouting m_contactRouting;
     int m_positionIterations, m_velocityIterations, m_preparedRowCount;
     int m_bulletJointRowCount, m_bulletContactRowCount, m_interleavedIterationCount;
     btScalar m_lengthScale, m_biasCoefficient;
     btScalar m_maxLinearVelocity, m_maxAngularVelocity;
     bool m_customBiasCoefficient;
+    bool m_nativeFloatArithmetic;
     btConstraintStatus m_tgsStatus;
 protected:
     virtual void internalSingleStepSimulation(btScalar timeStep);
@@ -38,11 +43,19 @@ public:
     btConstraintStatus setConstraintBackend(btTypedConstraint* constraint,
         btConstraintSolverBackend backend);
     btConstraintSolverBackend getConstraintBackend(const btTypedConstraint* constraint) const;
+    void addConstraint(btTypedConstraint* constraint, bool disableCollision = false) override;
     virtual void removeConstraint(btTypedConstraint* constraint);
+    void removeCollisionObject(btCollisionObject* object) override;
+    void removeRigidBody(btRigidBody* body) override;
+    void performDiscreteCollisionDetection() override;
+    btPhysXContactRouting& getContactRouting() { return m_contactRouting; }
+    const btPhysXContactRouting& getContactRouting() const { return m_contactRouting; }
     void setTgsIterations(int positionIterations, int velocityIterations);
     void setTgsLengthScale(btScalar lengthScale);
     btConstraintStatus setTgsVelocityLimits(btScalar linear,btScalar angular);
     void setTgsBiasCoefficient(btScalar coefficient);
+    // Use the pinned CPU 1D solver's float operation order, even in a double build.
+    void setTgsNativeFloatArithmetic(bool enabled) { m_nativeFloatArithmetic = enabled; }
     int getTgsPreparedRowCount() const { return m_preparedRowCount; }
     int getBulletPreparedJointRowCount() const { return m_bulletJointRowCount; }
     int getBulletPreparedContactRowCount() const { return m_bulletContactRowCount; }

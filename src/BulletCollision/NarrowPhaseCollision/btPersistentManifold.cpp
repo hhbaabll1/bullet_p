@@ -37,6 +37,7 @@ btPersistentManifold::btPersistentManifold()
 	  m_body0(0),
 	  m_body1(0),
 	  m_cachedPoints(0),
+	  m_contactSolverCacheId(0),
 	  m_companionIdA(0),
 	  m_companionIdB(0),
 	  m_index1a(0)
@@ -359,6 +360,7 @@ const char* btPersistentManifold::serialize(const class btPersistentManifold* ma
 
 void btPersistentManifold::deSerialize(const struct btPersistentManifoldDoubleData* manifoldDataPtr)
 {
+	m_contactSolverCacheId = 0;
 	m_contactBreakingThreshold = manifoldDataPtr->m_contactBreakingThreshold;
 	m_contactProcessingThreshold = manifoldDataPtr->m_contactProcessingThreshold;
 	m_cachedPoints = manifoldDataPtr->m_numCachedPoints;
@@ -405,6 +407,7 @@ void btPersistentManifold::deSerialize(const struct btPersistentManifoldDoubleDa
 
 void btPersistentManifold::deSerialize(const struct btPersistentManifoldFloatData* manifoldDataPtr)
 {
+	m_contactSolverCacheId = 0;
 	m_contactBreakingThreshold = manifoldDataPtr->m_contactBreakingThreshold;
 	m_contactProcessingThreshold = manifoldDataPtr->m_contactProcessingThreshold;
 	m_cachedPoints = manifoldDataPtr->m_numCachedPoints;

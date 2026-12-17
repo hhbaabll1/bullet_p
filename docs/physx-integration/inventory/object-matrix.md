@@ -56,7 +56,7 @@ Bullet接口：MultiBody外部约束行；闭环响应与所选求解器一致�
 
 PhysX边界：刚性形状接触，至少一端动态响应；静态/运动学pair的检测与报告受filter控制。
 
-待验收组合：RB-RB；RB-static；RB-kinematic；RB-link；link-static；link-kinematic；link-link:same-tree；link-link:cross-tree
+固定输入已验收 RB-RB、RB-static、RB-kinematic、RB-link、link-static、link-kinematic、同树 link-link、跨树 link-link。运行世界可路由这些合格对象对，同树遵守 Bullet 自碰撞和父子过滤关系。开启场景构建后，合格形状对使用源版 CPU PCM，普通流形适配仍可单独使用。 [刚体与扩展接触用法](../contact-articulation-phase7.md) · [场景入口](../contact-scene-phase8.md)
 
 拒绝：world无shape直接生成接触；零response对仍强制求解
 

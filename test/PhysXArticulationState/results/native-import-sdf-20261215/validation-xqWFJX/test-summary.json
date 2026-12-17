@@ -1,0 +1,149 @@
+{
+  "double": {
+    "passed": 1968,
+    "new": 85,
+    "sdk": 20,
+    "positions": 60,
+    "points": 1150,
+    "point_error": 0.0,
+    "rollouts": 15,
+    "frames": 60,
+    "peak_position_linear_angular": [
+      1.99728e-07,
+      6.27868e-07,
+      5.66335e-07
+    ],
+    "invalid_inputs": 157,
+    "shifted_separation": {
+      "PhysXGeometry_import_coarse_data": [
+        -0.014375,
+        -0.045625
+      ],
+      "PhysXGeometry_import_dense_data": [
+        -0.0443749,
+        -0.075625
+      ],
+      "PhysXGeometry_import_sparse16_data": [
+        -0.0443762,
+        -0.0756182
+      ],
+      "PhysXGeometry_import_sparse32_data": [
+        -0.0443749,
+        -0.075625
+      ],
+      "PhysXGeometry_import_sparse8_data": [
+        -0.0447058,
+        -0.0738822
+      ]
+    },
+    "friction": {
+      "full": 11.633502735205226,
+      "mixed": 12.211125370149992,
+      "sdk": 11.634260967373848,
+      "scaled": 6.0013970787804714e-05
+    },
+    "changed_scenes": [],
+    "changed_sha256": [],
+    "scenes": 33,
+    "frames_per_route": 3200,
+    "max_full_sdk": [
+      "friction",
+      6.0014e-05
+    ]
+  },
+  "float": {
+    "passed": 1722,
+    "new": 85,
+    "sdk": 20,
+    "positions": 60,
+    "points": 1150,
+    "point_error": 0.0,
+    "rollouts": 15,
+    "frames": 60,
+    "peak_position_linear_angular": [
+      1.78814e-07,
+      1.6392e-07,
+      5.22232e-07
+    ],
+    "invalid_inputs": 157,
+    "shifted_separation": {
+      "PhysXGeometry_import_coarse_data": [
+        -0.014375,
+        -0.045625
+      ],
+      "PhysXGeometry_import_dense_data": [
+        -0.0443749,
+        -0.075625
+      ],
+      "PhysXGeometry_import_sparse16_data": [
+        -0.0443762,
+        -0.0756182
+      ],
+      "PhysXGeometry_import_sparse32_data": [
+        -0.0443749,
+        -0.075625
+      ],
+      "PhysXGeometry_import_sparse8_data": [
+        -0.0447058,
+        -0.0738822
+      ]
+    },
+    "friction": {
+      "full": 11.633817307651043,
+      "mixed": 12.2111189737916,
+      "sdk": 11.634260967373848,
+      "scaled": 3.5115605412197064e-05
+    },
+    "changed_scenes": [],
+    "changed_sha256": [],
+    "scenes": 33,
+    "frames_per_route": 3200,
+    "max_full_sdk": [
+      "friction",
+      3.51156e-05
+    ]
+  },
+  "sanitize": {
+    "passed": 1563,
+    "new": 85,
+    "sdk": 20,
+    "positions": 60,
+    "points": 1150,
+    "point_error": 0.0,
+    "rollouts": 15,
+    "frames": 60,
+    "peak_position_linear_angular": [
+      1.99728e-07,
+      6.27868e-07,
+      5.66335e-07
+    ],
+    "invalid_inputs": 157,
+    "shifted_separation": {
+      "PhysXGeometry_import_coarse_data": [
+        -0.014375,
+        -0.045625
+      ],
+      "PhysXGeometry_import_dense_data": [
+        -0.0443749,
+        -0.075625
+      ],
+      "PhysXGeometry_import_sparse16_data": [
+        -0.0443762,
+        -0.0756182
+      ],
+      "PhysXGeometry_import_sparse32_data": [
+        -0.0443749,
+        -0.075625
+      ],
+      "PhysXGeometry_import_sparse8_data": [
+        -0.0447058,
+        -0.0738822
+      ]
+    }
+  },
+  "disabled": {
+    "passed": 169,
+    "new": 5,
+    "sdk": 0
+  }
+}

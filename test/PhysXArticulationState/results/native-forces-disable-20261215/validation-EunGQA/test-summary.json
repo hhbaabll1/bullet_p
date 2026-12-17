@@ -1,0 +1,74 @@
+{
+  "double": {
+    "passed": 1741,
+    "new": 68,
+    "sdk": 19,
+    "native_steps": 125,
+    "max_error": 5.72395e-06,
+    "group_max_error": {
+      "loads": 5.72395e-06,
+      "disabled": 0.0
+    },
+    "friction": {
+      "full": 11.633502735205226,
+      "mixed": 12.211125370149992,
+      "sdk": 11.634260967373848,
+      "scaled": 6.0013970787804714e-05
+    },
+    "changed_scenes": [],
+    "changed_sha256": [],
+    "scenes": 33,
+    "frames_per_route": 3200,
+    "max_full_sdk": [
+      "friction",
+      6.0014e-05
+    ]
+  },
+  "float": {
+    "passed": 1470,
+    "new": 68,
+    "sdk": 19,
+    "native_steps": 125,
+    "max_error": 8.82382e-06,
+    "group_max_error": {
+      "loads": 8.82382e-06,
+      "disabled": 0.0
+    },
+    "friction": {
+      "full": 11.633817307651043,
+      "mixed": 12.2111189737916,
+      "sdk": 11.634260967373848,
+      "scaled": 3.5115605412197064e-05
+    },
+    "changed_scenes": [],
+    "changed_sha256": [],
+    "scenes": 33,
+    "frames_per_route": 3200,
+    "max_full_sdk": [
+      "friction",
+      3.51156e-05
+    ]
+  },
+  "sanitize": {
+    "passed": 1336,
+    "new": 68,
+    "sdk": 19,
+    "native_steps": 125,
+    "max_error": 5.72395e-06,
+    "group_max_error": {
+      "loads": 5.72395e-06,
+      "disabled": 0.0
+    }
+  },
+  "disabled": {
+    "passed": 140,
+    "new": 39,
+    "sdk": 0,
+    "native_steps": 0,
+    "max_error": 0,
+    "group_max_error": {
+      "loads": 0.0,
+      "disabled": 0.0
+    }
+  }
+}

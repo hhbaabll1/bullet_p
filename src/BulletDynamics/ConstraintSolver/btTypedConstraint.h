@@ -32,6 +32,8 @@ subject to the following restrictions:
 class btSerializer;
 struct btContactSolverInfo;
 struct btPhysXTgsJointRows;
+struct btConstraintLocalFrame;
+struct btPhysXJointKinematics;
 
 //Don't change any of the existing enum values, so add enum types at the end for serialization compatibility
 enum btTypedConstraintType
@@ -55,6 +57,7 @@ enum btTypedConstraintType
 	PHYSX_D6_CONSTRAINT_TYPE,
 	PHYSX_GEAR_CONSTRAINT_TYPE,
 	PHYSX_RACK_AND_PINION_CONSTRAINT_TYPE,
+	PHYSX_CUSTOM_CONSTRAINT_TYPE,
 	MAX_CONSTRAINT_TYPE
 };
 
@@ -99,6 +102,13 @@ btTypedConstraint : public btTypedObject
 	int m_overrideNumSolverIterations;
 	btPhysXTgsSettings m_physXTgsSettings;
 	btPhysXTgsFeedback m_physXTgsFeedback;
+	// Migrated joints can change actors between steps. Native Bullet classes
+	// keep their original reference members and their existing access pattern.
+	btRigidBody* m_reboundActors[2] = {0, 0};
+	friend class btPhysXConstraintLifecycle;
+	friend class btPhysXOrdinaryJointFactory;
+	class btPhysXOrdinaryJointFactory* m_physXFactory = 0;
+	unsigned long long m_physXFactoryId = 0;
 
 	btTypedConstraint& operator=(btTypedConstraint& other)
 	{
@@ -108,6 +118,22 @@ btTypedConstraint : public btTypedObject
 	}
 
 protected:
+	// Sequential-impulse adapters publish the same step-boundary feedback
+	// as the TGS adapters, including when the constraint breaks.
+	void publishPhysXRowFeedback(const btJointFeedback& forces, const btVector3& linear,
+		const btVector3& torqueAtJoint, bool broken)
+	{
+		btPhysXTgsFeedback result;
+		result.m_linearImpulse = linear;
+		result.m_angularImpulse = torqueAtJoint;
+		result.m_broken = broken;
+		result.m_forceA = forces.m_appliedForceBodyA;
+		result.m_forceB = forces.m_appliedForceBodyB;
+		result.m_torqueA = forces.m_appliedTorqueBodyA;
+		result.m_torqueB = forces.m_appliedTorqueBodyB;
+		btTypedConstraint::onPhysXTgsFeedback(result);
+	}
+
 	btRigidBody& m_rbA;
 	btRigidBody& m_rbB;
 	btScalar m_appliedImpulse;
@@ -194,9 +220,21 @@ public:
 	///internal method used by the constraint solver, don't use them directly
 	// Optional Bullet-native row finalization for extension constraints.
 	virtual bool finalizeExtensionRow(btSolverConstraint&, int, const btContactSolverInfo&, const btSolverBody&, const btSolverBody&) { return false; }
+	virtual void onExtensionRowResidual(int, btScalar) {}
 	virtual void onExtensionRowSolved(int, btScalar, btScalar) {}
 	// Optional generic PhysX TGS 1D joint construction. Unlike getInfo2(),
 	// this returns unconverted row semantics before backend preparation.
+	virtual bool isPhysXBroken() const { return false; }
+	virtual bool supportsPhysXRebinding() const { return false; }
+protected:
+	friend struct btPhysXJointKinematics;
+	virtual const btConstraintLocalFrame* physXLocalFrames() const { return 0; }
+	virtual bool replacePhysXLocalFrames(const btConstraintLocalFrame&, const btConstraintLocalFrame&) { return false; }
+	virtual btTransform physXActorFrame(int) const { return btTransform::getIdentity(); }
+	virtual void onPhysXActorsChanged(btRigidBody*, btRigidBody*, const btTransform*) {}
+	virtual void onPhysXOriginShift(const btVector3&) {}
+public:
+	virtual bool bindPhysXTgsLinkFrame(int, const btTransform&) { return false; }
 	virtual bool getPhysXTgsJointRows(btPhysXTgsJointRows&) { return false; }
 	virtual void onPhysXTgsStepComplete() {}
     const btPhysXTgsSettings& getPhysXTgsSettings() const { return m_physXTgsSettings; }
@@ -243,20 +281,20 @@ public:
 
 	const btRigidBody& getRigidBodyA() const
 	{
-		return m_rbA;
+		return m_reboundActors[0] ? *m_reboundActors[0] : m_rbA;
 	}
 	const btRigidBody& getRigidBodyB() const
 	{
-		return m_rbB;
+		return m_reboundActors[1] ? *m_reboundActors[1] : m_rbB;
 	}
 
 	btRigidBody& getRigidBodyA()
 	{
-		return m_rbA;
+		return m_reboundActors[0] ? *m_reboundActors[0] : m_rbA;
 	}
 	btRigidBody& getRigidBodyB()
 	{
-		return m_rbB;
+		return m_reboundActors[1] ? *m_reboundActors[1] : m_rbB;
 	}
 
 	int getUserConstraintType() const

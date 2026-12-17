@@ -14,6 +14,7 @@ subject to the following restrictions:
 */
 
 #include "btRigidBody.h"
+#include "BulletDynamics/ConstraintSolver/btConstraintExtension.h"
 #include "BulletCollision/CollisionShapes/btConvexShape.h"
 #include "LinearMath/btMinMax.h"
 #include "LinearMath/btTransformUtil.h"
@@ -84,6 +85,8 @@ void btRigidBody::setupRigidBody(const btRigidBody::btRigidBodyConstructionInfo&
 
 	setCollisionShape(constructionInfo.m_collisionShape);
 	m_debugBodyId = uniqueId++;
+	m_authoredRotation = btQuaternion::getIdentity();
+	m_hasAuthoredRotation = false;
 
 	setMassProps(constructionInfo.m_mass, constructionInfo.m_localInertia);
 	updateInertiaTensor();
@@ -104,6 +107,7 @@ void btRigidBody::predictIntegratedTransform(btScalar timeStep, btTransform& pre
 
 void btRigidBody::saveKinematicState(btScalar timeStep)
 {
+	if (m_physXRuntimeManaged || m_physXSimulationDisabled) return;
 	//todo: clamp to some (user definable) safe minimum timestep, to limit maximum angular/linear velocities
 	if (timeStep != btScalar(0.))
 	{
@@ -148,6 +152,7 @@ void btRigidBody::setDamping(btScalar lin_damping, btScalar ang_damping)
 ///applyDamping damps the velocity, using the given m_linearDamping and m_angularDamping
 void btRigidBody::applyDamping(btScalar timeStep)
 {
+	if (m_physXRuntimeManaged || m_physXSimulationDisabled) return;
 	//On new damping: see discussion/issue report here: http://code.google.com/p/bullet/issues/detail?id=74
 	//todo: do some performance comparisons (but other parts of the engine are probably bottleneck anyway
 
@@ -204,6 +209,7 @@ void btRigidBody::applyDamping(btScalar timeStep)
 
 void btRigidBody::applyGravity()
 {
+	if (m_physXRuntimeManaged || m_physXSimulationDisabled) return;
 	if (isStaticOrKinematicObject())
 		return;
 
@@ -212,6 +218,7 @@ void btRigidBody::applyGravity()
 
 void btRigidBody::clearGravity()
 {
+	if (m_physXRuntimeManaged || m_physXSimulationDisabled) return;
     if (isStaticOrKinematicObject())
         return;
     
@@ -398,6 +405,7 @@ btQuaternion btRigidBody::getOrientation() const
 
 void btRigidBody::setCenterOfMassTransform(const btTransform& xform)
 {
+	m_hasAuthoredRotation = false;
 	if (isKinematicObject())
 	{
 		m_interpolationWorldTransform = m_worldTransform;
@@ -410,6 +418,43 @@ void btRigidBody::setCenterOfMassTransform(const btTransform& xform)
 	m_interpolationAngularVelocity = getAngularVelocity();
 	m_worldTransform = xform;
 	updateInertiaTensor();
+}
+
+void btRigidBody::setCenterOfMassPose(const btVector3& position, const btQuaternion& rotation)
+{
+	setCenterOfMassTransform(btTransform(rotation, position));
+	m_authoredRotation = rotation;
+	m_hasAuthoredRotation = true;
+}
+
+btQuaternion btRigidBody::getCenterOfMassRotation() const
+{
+	// A caller may replace the inherited collision object's world transform.
+	if (m_hasAuthoredRotation && m_worldTransform.getBasis() == btMatrix3x3(m_authoredRotation))
+		return m_authoredRotation;
+	return getOrientation();
+}
+
+bool btRigidBody::setPhysXTgsDynamicMassProperties(btScalar mass, const btVector3& inertia)
+{
+	if (isKinematicObject() || (isInWorld() && isStaticObject())) return false;
+	for (int i = 0; i < 4; ++i)
+	{
+		const btScalar x = i == 3 ? mass : inertia[i];
+		if (x < 0 || !btConstraintScalarFinite(x) || (x > 0 && !btConstraintScalarFinite(btScalar(1)/x))) return false;
+	}
+	setMassProps(mass, inertia);
+	m_collisionFlags &= ~btCollisionObject::CF_STATIC_OBJECT;
+	updateInertiaTensor();
+	activate(true);
+	return true;
+}
+
+bool btRigidBody::setPhysXTgsRigidBodySettings(const btPhysXTgsRigidBodySettings& settings)
+{
+	if (!settings.valid()) return false;
+	m_physXTgsSettings = settings;
+	return true;
 }
 
 void btRigidBody::addConstraintRef(btTypedConstraint* c)
@@ -452,6 +497,7 @@ void btRigidBody::removeConstraintRef(btTypedConstraint* c)
 		{
 			colObjB->setIgnoreCollisionCheck(colObjA, false);
 		}
+		if (m_physXSimulationDisabled) m_checkCollideWith = 1;
 	}
 }
 

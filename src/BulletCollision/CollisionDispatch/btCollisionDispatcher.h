@@ -122,6 +122,7 @@ public:
 	virtual bool needsResponse(const btCollisionObject* body0, const btCollisionObject* body1);
 
 	virtual void dispatchAllCollisionPairs(btOverlappingPairCache* pairCache, const btDispatcherInfo& dispatchInfo, btDispatcher* dispatcher);
+	bool supportsDiscretePairSkipping() const override { return true; }
 
 	void setNearCallback(btNearCallback nearCallback)
 	{

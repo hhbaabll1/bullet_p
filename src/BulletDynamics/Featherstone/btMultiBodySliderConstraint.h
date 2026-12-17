@@ -36,6 +36,7 @@ public:
 	btMultiBodySliderConstraint(btMultiBody* bodyA, int linkA, btMultiBody* bodyB, int linkB, const btVector3& pivotInA, const btVector3& pivotInB, const btMatrix3x3& frameInA, const btMatrix3x3& frameInB, const btVector3& jointAxis);
 
 	virtual ~btMultiBodySliderConstraint();
+	btRigidBody* getRuntimeRigidEndpoint(int slot) const override { return slot ? m_rigidBodyB : m_rigidBodyA; }
 
 	virtual void finalizeMultiDof();
 

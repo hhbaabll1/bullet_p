@@ -10,5 +10,6 @@ SUBDIRS(NativeCartDoublePendulum)
 
 SUBDIRS(PhysXPrismaticConstraint)
 SUBDIRS(PhysXArticulationState)
+SUBDIRS(PhysXContact)
 
 SUBDIRS(PhysXTgsCartDoublePendulum)

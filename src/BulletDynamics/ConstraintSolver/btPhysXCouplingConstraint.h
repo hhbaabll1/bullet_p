@@ -5,6 +5,18 @@
 #include "btPhysXOrdinaryRigidJoint.h"
 
 class btPhysXOrdinaryJointFactory;
+class btPhysXArticulation;
+class btPhysXArticulationDynamicsWorld;
+
+// The child index uses tree numbering. IDs are stable across world rebuilds.
+struct btPhysXCouplingCoordinate
+{
+    uint64_t m_id;
+    int m_child;
+    btTypedConstraint* m_joint;
+    btPhysXCouplingCoordinate(uint64_t treeId, int child) : m_id(treeId), m_child(child), m_joint(0) {}
+    btPhysXCouplingCoordinate(btTypedConstraint& joint, uint64_t id) : m_id(id), m_child(-1), m_joint(&joint) {}
+};
 
 // Referenced constraints are borrowed. Remove the coupling before releasing
 // either joint, or use the ordinary factory for dependency-managed removal.
@@ -12,6 +24,13 @@ class btPhysXCouplingConstraint : public btPhysXOrdinaryRigidJoint
 {
     btTypedConstraint* m_references[2];
     uint64_t m_referenceIds[2];
+    const btPhysXArticulation* m_trees[2];
+    int m_children[2], m_treeSigns[2];
+    uint64_t m_treeVersions[2];
+    friend class btPhysXArticulationDynamicsWorld;
+    friend class btPhysXConstraintLifecycle;
+    btScalar readCoordinate(int slot, bool angular) const;
+    void writePhaseHeader(btAlignedObjectArray<unsigned char>& bytes) const;
     btScalar m_ratio;
     mutable btScalar m_previous[2], m_travel[2];
     // PhysX retains these signed solver inputs when a coordinate reference
@@ -32,6 +51,10 @@ protected:
         uint64_t firstId, uint64_t secondId);
 public:
     BT_DECLARE_ALIGNED_ALLOCATOR();
+    // Restore after resolving both stable coordinates in the destination world.
+    btConstraintStatus saveCouplingPhase(btAlignedObjectArray<unsigned char>& bytes) const;
+    btConstraintStatus restoreCouplingPhase(const btAlignedObjectArray<unsigned char>& bytes);
+    bool getPhysXTgsJointRows(btPhysXTgsJointRows& rows) override;
     btConstraintStatus setRatio(btScalar ratio);
     btScalar getRatio() const { return m_ratio; }
     btTypedConstraint* getReference(int slot) const { return slot >= 0 && slot < 2 ? m_references[slot] : nullptr; }

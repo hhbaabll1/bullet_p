@@ -1,5 +1,7 @@
 # PhysX Articulation 关节树与公共状态
 
+> 2026-12-15 更新。参见[顺序 16 · Articulation 缓存与动力学查询](native-articulation-cache.md)。`btPhysXArticulation` 已接入固定根和浮动根的选择性缓存、六轴转换、树响应查询和步后回读。缓存可跨步复用，重建树或切换根后重新分配。归档兼容旧版，有缓存载荷时写 `BTPXART7`。
+
 本阶段完成《约束分类》第 16–17 行的 `eFIX`、`ePRISMATIC` 关节树构建和状态读写。参照 4090 上的 PhysX 5.6.1 提交 `7845321d31fa3619917ebe127ab5e08e73de0bdb`。生产入口是 [btPhysXArticulation.h](/home/ai/wangky/physics/bullet_p/src/BulletDynamics/Featherstone/btPhysXArticulation.h)。
 
 | 层 | 本阶段交付 |

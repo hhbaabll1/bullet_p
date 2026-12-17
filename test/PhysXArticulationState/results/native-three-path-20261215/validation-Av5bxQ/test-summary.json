@@ -1,0 +1,37 @@
+{
+  "double": {
+    "total": 1539,
+    "project": 34,
+    "oracle": 33,
+    "scenes": 33,
+    "frames": 3200,
+    "uniform_passed": 32,
+    "uniform_misses": [
+      {
+        "scene": "friction",
+        "project": 11.615188466903367,
+        "sdk": 11.634260967373848,
+        "error": 0.001509585762058625
+      }
+    ]
+  },
+  "float": {
+    "total": 1153,
+    "project": 34,
+    "oracle": 33,
+    "scenes": 33,
+    "frames": 3200,
+    "uniform_passed": 33,
+    "uniform_misses": []
+  },
+  "sanitize": {
+    "total": 1091,
+    "project": 34,
+    "oracle": 33
+  },
+  "disabled": {
+    "total": 89,
+    "project": 0,
+    "oracle": 0
+  }
+}

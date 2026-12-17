@@ -61,6 +61,7 @@ public:
     const btPhysXD6Parameters& getParameters() const { return m_parameters; }
     btTransform getRelativeTransform() const { return worldFrame(0).inverseTimes(worldFrame(1)); }
     btScalar getTwistAngle() const;
+    btScalar getCouplingAngle() const;
     btScalar getSwingYAngle() const;
     btScalar getSwingZAngle() const;
     const btJointFeedback& getD6Feedback() const { return m_feedback; }

@@ -158,6 +158,7 @@ void btPhysXOrdinaryJointFactory::refreshCollision(btRigidBody* a,btRigidBody* b
 }
 btConstraintStatus btPhysXOrdinaryJointFactory::create(const btPhysXOrdinaryJointRecord& record)
 {
+    if(m_world.getConstraintLifecycle().busy()) return bad("factory mutation during simulation");
     if(find(record.m_description.m_id))return btConstraintStatus(BT_CONSTRAINT_DUPLICATE_ID,"ordinary joint ID exists");btRigidBody* b[2];btConstraintStatus status=validate(record,b);if(!status.isOk())return status;
     btConstraintValueArray<btPhysXOrdinaryJointRecord> graph;status=capture(graph);if(!status.isOk())return status;graph.push_back(record);btAlignedObjectArray<unsigned char> graphBytes;status=btPhysXOrdinaryJointArchive::writeBinary(graph,graphBytes);if(!status.isOk())return status;
     const btPhysXOrdinaryJointCodec* extension=(usesBuiltinPayload(record.m_description)?nullptr:codec(record.m_description.m_category));
@@ -182,10 +183,13 @@ btConstraintStatus btPhysXOrdinaryJointFactory::create(const btPhysXOrdinaryJoin
     }
     status=extension?extension->read(*c,record.m_description):readJoint(c,record.m_description);if(!status.isOk()){delete c;return status;}
     for(int i=0;i<2;++i){status=extension?extension->setActorToCom(*c,i,record.m_actorToCom[i]):actorFrame(c,record.m_description.m_category,i,record.m_actorToCom[i]);if(!status.isOk()){delete c;return status;}}c->setEnabled(record.m_enabled);c->setPhysXTgsSettings(record.m_settings);
+    c->m_physXFactory=this;
+    c->m_physXFactoryId=record.m_description.m_id;
     m_world.addConstraint(c);m_world.setConstraintBackend(c,record.m_backend);Entry entry;entry.joint=c;entry.record=record;m_entries.push_back(entry);refreshCollision(b[0],b[1]);return btConstraintStatus();
 }
 void btPhysXOrdinaryJointFactory::remove(uint64_t id)
 {
+    if(m_world.getConstraintLifecycle().busy()) return;
     for(int i=m_entries.size()-1;i>=0;--i) {
         const btConstraintDescription& d=m_entries[i].record.m_description;
         for(int j=0;j<d.m_constraintReferences.size();++j)if(d.m_constraintReferences[j]==id){remove(d.m_id);break;}
@@ -193,9 +197,12 @@ void btPhysXOrdinaryJointFactory::remove(uint64_t id)
     for(int i=0;i<m_entries.size();++i)if(m_entries[i].record.m_description.m_id==id){btTypedConstraint* c=m_entries[i].joint;btRigidBody* a=&c->getRigidBodyA();btRigidBody* b=&c->getRigidBodyB();m_world.removeConstraint(c);m_entries.removeAtIndex(i);refreshCollision(a,b);delete c;return;}
 }
 void btPhysXOrdinaryJointFactory::removeObject(const btConstraintObjectRef& ref)
-{for(int i=m_entries.size()-1;i>=0;--i)for(int j=0;j<2;++j)if(m_entries[i].record.m_description.m_objects[j]==ref){remove(m_entries[i].record.m_description.m_id);break;}}
+{
+    if(m_world.getConstraintLifecycle().busy()) return;
+    for(int i=m_entries.size()-1;i>=0;--i)for(int j=0;j<2;++j)if(m_entries[i].record.m_description.m_objects[j]==ref){remove(m_entries[i].record.m_description.m_id);break;}}
 btConstraintStatus btPhysXOrdinaryJointFactory::update(const btPhysXOrdinaryJointRecord& record)
 {
+    if(m_world.getConstraintLifecycle().busy()) return bad("factory mutation during simulation");
     for(int i=0;i<m_entries.size();++i)if(m_entries[i].record.m_description.m_id==record.m_description.m_id){Entry& e=m_entries[i];
         if(e.record.m_description.m_category!=record.m_description.m_category||record.m_description.m_objects.size()!=2||!(e.record.m_description.m_objects[0]==record.m_description.m_objects[0])||!(e.record.m_description.m_objects[1]==record.m_description.m_objects[1]))return bad("update cannot change type/endpoints");
         if(e.record.m_description.m_constraintReferences.size()!=record.m_description.m_constraintReferences.size())return bad("update cannot change joint references");for(int k=0;k<record.m_description.m_constraintReferences.size();++k)if(e.record.m_description.m_constraintReferences[k]!=record.m_description.m_constraintReferences[k])return bad("update cannot change joint references");
@@ -224,6 +231,7 @@ btConstraintStatus btPhysXOrdinaryJointFactory::capture(btConstraintValueArray<b
 }
 btConstraintStatus btPhysXOrdinaryJointFactory::restore(const btConstraintValueArray<btPhysXOrdinaryJointRecord>& records)
 {
+    if(m_world.getConstraintLifecycle().busy()) return bad("factory mutation during simulation");
     for(int i=0;i<records.size();++i){if(find(records[i].m_description.m_id))return btConstraintStatus(BT_CONSTRAINT_DUPLICATE_ID,"restore ID already exists");for(int j=0;j<i;++j)if(records[j].m_description.m_id==records[i].m_description.m_id)return btConstraintStatus(BT_CONSTRAINT_DUPLICATE_ID,"duplicate restore ID");btRigidBody* b[2];btConstraintStatus status=validate(records[i],b);if(!status.isOk())return status;}
     btConstraintValueArray<btPhysXOrdinaryJointRecord> complete;btConstraintStatus status=capture(complete);if(!status.isOk())return status;
     for(int i=0;i<records.size();++i)complete.push_back(records[i]);btAlignedObjectArray<unsigned char> check;status=btPhysXOrdinaryJointArchive::writeBinary(complete,check);if(!status.isOk())return status;
@@ -243,4 +251,40 @@ btConstraintStatus btPhysXOrdinaryJointFactory::registerCodec(const btPhysXOrdin
     const btConstraintCategoryId category=value.category();
     if(category!=BT_CONSTRAINT_CATEGORY_D6&&category!=BT_CONSTRAINT_CATEGORY_GEAR&&category!=BT_CONSTRAINT_CATEGORY_RACK_AND_PINION)return bad("built-in or non-ordinary category");
     if(codec(category))return btConstraintStatus(BT_CONSTRAINT_DUPLICATE_ID,"codec already registered");m_codecs.push_back(&value);return btConstraintStatus();
+}
+
+btConstraintStatus btPhysXOrdinaryJointFactory::setActors(uint64_t id, const btConstraintObjectRef& a,
+    const btConstraintObjectRef& b, const btTransform& frameA, const btTransform& frameB)
+{
+    btTypedConstraint* joint = find(id);
+    if (!joint) return btConstraintStatus(BT_CONSTRAINT_MISSING_REFERENCE, "joint not found");
+    if (m_world.getConstraintLifecycle().busy()) return bad("factory mutation during simulation");
+    btConstraintValueArray<btPhysXOrdinaryJointRecord> records;
+    btConstraintStatus status = capture(records);
+    if (!status.isOk()) return status;
+    for (int i = 0; i < records.size(); ++i)
+    {
+        btPhysXOrdinaryJointRecord& record = records[i];
+        if (record.m_description.m_id != id) continue;
+        record.m_description.m_objects[0] = a;
+        record.m_description.m_objects[1] = b;
+        record.m_actorToCom[0] = frameA;
+        record.m_actorToCom[1] = frameB;
+        btRigidBody* bodies[2];
+        status = validate(record,bodies);
+        if (!status.isOk()) return status;
+        btAlignedObjectArray<unsigned char> check;
+        status = btPhysXOrdinaryJointArchive::writeBinary(records,check);
+        if (!status.isOk()) return status;
+        btRigidBody* oldA = &joint->getRigidBodyA();
+        btRigidBody* oldB = &joint->getRigidBodyB();
+        status = m_world.getConstraintLifecycle().rebind(*joint,bodies[0],bodies[1],record.m_actorToCom,this);
+        if (!status.isOk()) return status;
+        for (int k = 0; k < m_entries.size(); ++k)
+            if (m_entries[k].joint == joint) m_entries[k].record = record;
+        refreshCollision(oldA,oldB);
+        refreshCollision(bodies[0],bodies[1]);
+        return status;
+    }
+    return bad("missing joint record");
 }

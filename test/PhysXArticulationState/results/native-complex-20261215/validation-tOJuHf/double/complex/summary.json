@@ -1,0 +1,94 @@
+{
+  "scenes": 12,
+  "frames_per_route": 8800,
+  "repeat": 12,
+  "standalone": 12,
+  "restart": {
+    "cx_patch": {
+      "samples": 512,
+      "sha256": "00c533d4b83a57096549826ec6c85f7cd3f66bac3e7593edf47470b2b8be664b"
+    },
+    "cx_restore": {
+      "samples": 576,
+      "sha256": "a6c98b45ee21161738934671b5ee80457a9e0d33b5c9b5c9639e054bf46d15dd"
+    }
+  },
+  "trace_sha256": {
+    "cx_loop_same": "d36d1e0acf428bde195e3260bf234de7cc345ca653c960cf416aba06c1dd1d88",
+    "cx_loop_cross": "4758f01acdb95cc6ed2ce2c4e7d6eef72a8fece850cec28d85e006f48f5c2cea",
+    "cx_loop_long": "055e24a768093a1fab8224272da64406e8452895753874424694e2880ba129a3",
+    "cx_cycle": "55b40427e61d8c826c52b37658ea04cfe4f535acadcb0056ac9ffa21dca1d10a",
+    "cx_handoff": "b982a98ce06c63dafe78374836934aee91f392c8f8ef830a22093403a9f31fc4",
+    "cx_patch": "fa781020ca24194430a575429f623d63663766cc863b4ad6b7ffab0c87c449f8",
+    "cx_twist": "86ec50e282001b3c67f21f1564249e3ed774efe8177664e27d6ba821ff34b5d0",
+    "cx_limit_hit": "2f1491946d3c742a010c1ea57000a271d5c3989541fedda38e5ba097fbd1e72f",
+    "cx_restore": "9f2ac0f4338e20ebd147f514a1cdab320f1aaace0e723d7b54bbddbec20b3cd6",
+    "cx_ccd_repeat": "6ee6704ac8a5a947b49ed3db3cd8b1dab39d53053492f0bfd67e8addf6f27271",
+    "cx_ccd_links": "bb024a8f8313a2095b70b0245c29e625b8b3b1a4e87e36db0c406883a4b864d8",
+    "cx_ccd_stagger": "47c7c7d7769db5dd2cb394228779b303de088a32975d32f7a1ecd06bca83c2f6"
+  },
+  "gates": {
+    "strict": {
+      "pos": 0.0001,
+      "rot": 0.0001,
+      "speed": 0.002,
+      "spin": 0.002,
+      "normal": 0.005,
+      "joint": 0.005,
+      "total": 0.001,
+      "hit": 0,
+      "accel": 0.25,
+      "residual": 0.002
+    },
+    "mixed": {
+      "pos": 0.01,
+      "rot": 0.02,
+      "vrms": 0.1,
+      "spin": 0.25,
+      "total": 0.05,
+      "hit": 3
+    }
+  },
+  "strict_misses": [
+    {
+      "scene": "cx_twist",
+      "misses": [
+        {
+          "pair": "full_sdk",
+          "metrics": "rot"
+        }
+      ]
+    },
+    {
+      "scene": "cx_ccd_links",
+      "misses": [
+        {
+          "pair": "full_sdk",
+          "metrics": "pos,speed"
+        },
+        {
+          "pair": "mixed_sdk",
+          "metrics": "pos,vrms"
+        }
+      ]
+    },
+    {
+      "scene": "cx_ccd_stagger",
+      "misses": [
+        {
+          "pair": "full_sdk",
+          "metrics": "pos,speed"
+        },
+        {
+          "pair": "mixed_sdk",
+          "metrics": "pos,vrms"
+        }
+      ]
+    }
+  ],
+  "passed": {
+    "mixed_full": 12,
+    "full_sdk": 9,
+    "mixed_sdk": 10
+  }
+}

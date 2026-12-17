@@ -19,6 +19,7 @@ subject to the following restrictions:
 #include "LinearMath/btVector3.h"
 #include "LinearMath/btTransform.h"
 #include "btManifoldPoint.h"
+#include <stdint.h>
 class btCollisionObject;
 #include "LinearMath/btAlignedAllocator.h"
 
@@ -73,6 +74,7 @@ btPersistentManifold : public btTypedObject
 
 	btScalar m_contactBreakingThreshold;
 	btScalar m_contactProcessingThreshold;
+	uint64_t m_contactSolverCacheId;
 
 	/// sort cached points so most isolated points come first
 	int sortCachedPoints(const btManifoldPoint& pt);
@@ -96,6 +98,7 @@ public:
 		  m_cachedPoints(0),
 		  m_contactBreakingThreshold(contactBreakingThreshold),
 		  m_contactProcessingThreshold(contactProcessingThreshold),
+		  m_contactSolverCacheId(0),
 		  m_companionIdA(0),
 		  m_companionIdB(0),
 		  m_index1a(0)
@@ -107,9 +110,14 @@ public:
 
 	void setBodies(const btCollisionObject* body0, const btCollisionObject* body1)
 	{
+		if (m_body0 != body0 || m_body1 != body1) m_contactSolverCacheId = 0;
 		m_body0 = body0;
 		m_body1 = body1;
 	}
+
+	// Transient solver identity, separate from collision callbacks and .bullet data.
+	uint64_t getContactSolverCacheId() const { return m_contactSolverCacheId; }
+	void setContactSolverCacheId(uint64_t id) { m_contactSolverCacheId = id; }
 
 	void clearUserCache(btManifoldPoint & pt);
 

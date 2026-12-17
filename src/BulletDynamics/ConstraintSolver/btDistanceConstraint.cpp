@@ -29,6 +29,7 @@
 // Altered implementation: PhysX Distance geometry adapted to Bullet types and
 // Bullet SI row preparation. No PhysX solver loop is included.
 #include "btDistanceConstraint.h"
+#include "BulletDynamics/Dynamics/btPhysXTgsNativeMath.h"
 #include "btPhysXTgsJointRows.h"
 #include "btContactSolverInfo.h"
 #include "BulletDynamics/Featherstone/btMultiBody.h"
@@ -102,21 +103,43 @@ btConstraintStatus btDistanceConstraintParameters::validate() const
 	// Do not silently change that API contract. Singular runtime coefficients fail safely.
 	return btConstraintStatus();
 }
-int btBuildDistanceConstraintRows(const btDistanceConstraintParameters& p, btScalar distance, btDistanceConstraintRow r[2])
+namespace
 {
-	if(!p.validate().isOk() || !btConstraintScalarFinite(distance) || distance<0) return 0;
+template <typename Scalar>
+int buildDistanceRows(const btDistanceConstraintParameters& p, Scalar distance, btDistanceConstraintRow r[2])
+{
+	const Scalar lower = Scalar(p.m_minDistance), upper = Scalar(p.m_maxDistance), tolerance = Scalar(p.m_tolerance);
 	const bool min=(p.m_flags&BT_DISTANCE_MIN_ENABLED)!=0, max=(p.m_flags&BT_DISTANCE_MAX_ENABLED)!=0;
-	if(!min&&!max) return 0;
-	if(min&&max&&p.m_minDistance==p.m_maxDistance)
+	if(min&&max&&lower==upper)
 	{
-		const btScalar e=distance-p.m_maxDistance;
-		r[0].m_error=e>p.m_tolerance?e-p.m_tolerance:e< -p.m_tolerance?e+p.m_tolerance:0;
+		const Scalar e=distance-upper;
+		r[0].m_error=e>tolerance?e-tolerance:e< -tolerance?e+tolerance:0;
 		r[0].m_lower=-SIMD_INFINITY; r[0].m_upper=SIMD_INFINITY; r[0].m_keepBias=false; return 1;
 	}
 	int n=0;
-	if(min) { r[n].m_error=distance-p.m_minDistance+p.m_tolerance; r[n].m_lower=0; r[n].m_upper=SIMD_INFINITY; r[n].m_keepBias=distance>=p.m_minDistance; ++n; }
-	if(max) { r[n].m_error=distance-p.m_maxDistance-p.m_tolerance; r[n].m_lower=-SIMD_INFINITY; r[n].m_upper=0; r[n].m_keepBias=distance<=p.m_maxDistance; ++n; }
+	if(min) { r[n].m_error=distance-lower+tolerance; r[n].m_lower=0; r[n].m_upper=SIMD_INFINITY; r[n].m_keepBias=distance>=lower; ++n; }
+	if(max) { r[n].m_error=distance-upper-tolerance; r[n].m_lower=-SIMD_INFINITY; r[n].m_upper=0; r[n].m_keepBias=distance<=upper; ++n; }
 	return n;
+}
+
+physx::PxVec3 nativeFramePoint(const btDistanceConstraintEndpoint& endpoint, const btConstraintLocalFrame& frame)
+{
+	using namespace btPhysXTgsNativeMath;
+	physx::PxVec3 point = vector(frame.m_transform.getOrigin());
+	if (frame.m_space == BT_CONSTRAINT_WORLD_FRAME)
+		return point;
+	if (frame.m_space == BT_CONSTRAINT_ACTOR_FRAME)
+		point = rotation(endpoint.m_actorToCom.getRotation()).rotate(point) + vector(endpoint.m_actorToCom.getOrigin());
+	const btTransform com = endpoint.comWorld();
+	const btQuaternion q = endpoint.m_rigidBody ? endpoint.m_rigidBody->getCenterOfMassRotation() : com.getRotation();
+	return rotation(q).rotate(point) + vector(com.getOrigin());
+}
+}
+
+int btBuildDistanceConstraintRows(const btDistanceConstraintParameters& p, btScalar distance, btDistanceConstraintRow r[2])
+{
+	if(!p.validate().isOk() || !btConstraintScalarFinite(distance) || distance<0) return 0;
+	return buildDistanceRows(p, distance, r);
 }
 btConstraintStatus btCompleteDistanceConstraintRow(const btDistanceConstraintParameters& p, const btDistanceConstraintRow& r,
 	btScalar w, btScalar v, btScalar dt, btScalar erp, btScalar& diagonal, btScalar& rhs, btScalar& cfm)
@@ -174,11 +197,25 @@ btConstraintStatus btDistanceConstraintState::setFrames(const btConstraintLocalF
 btScalar btDistanceConstraintState::getDistance() const
 { return (m_endpoints[0].frameWorld(m_frames[0]).getOrigin()-m_endpoints[1].frameWorld(m_frames[1]).getOrigin()).length(); }
 void btDistanceConstraintState::repair() { m_broken=false; if(m_common.m_autoWake) for(int i=0;i<2;++i) m_endpoints[i].wake(); }
-int btDistanceConstraintState::prepareDistance()
+int btDistanceConstraintState::prepareDistance(bool nativeFloatArithmetic)
 {
 	m_rowCount=0; m_sumImpulse=0; zeroFeedback(m_feedback);
 	if(!m_endpoints[0].valid()||!m_endpoints[1].valid()||m_endpoints[0].sameObject(m_endpoints[1])||(!endpointDynamic(m_endpoints[0])&&!endpointDynamic(m_endpoints[1]))) { m_status=invalid("invalid Distance endpoint pair"); return 0; }
 	m_status=m_parameters.validate(); if(!m_status.isOk()||!m_common.m_enabled||m_broken) return 0;
+	if (nativeFloatArithmetic)
+	{
+		using namespace btPhysXTgsNativeMath;
+		const physx::PxVec3 a = nativeFramePoint(m_endpoints[0], m_frames[0]);
+		const physx::PxVec3 b = nativeFramePoint(m_endpoints[1], m_frames[1]);
+		physx::PxVec3 direction = a - b;
+		const float distance = direction.normalize();
+		if (!btConstraintScalarFinite(distance)) {m_status=invalid("invalid Distance geometry");return 0;}
+		m_points[0] = vector(a);
+		m_points[1] = vector(b);
+		m_normal = distance < FLT_EPSILON ? btVector3(1,0,0) : vector(direction);
+		m_distance = distance;
+		return m_rowCount = buildDistanceRows(m_parameters, distance, m_rows);
+	}
 	for(int i=0;i<2;++i) m_points[i]=m_endpoints[i].frameWorld(m_frames[i]).getOrigin();
 	m_normal=m_points[0]-m_points[1];m_distance=m_normal.length();
 	if(!btConstraintScalarFinite(m_distance)) {m_status=invalid("invalid Distance geometry");return 0;}
@@ -237,11 +274,11 @@ bool btDistanceConstraint::getPhysXTgsJointRows(btPhysXTgsJointRows& out)
 {
 	out.m_owner=this;
 	out.m_rows.clear();
-	const int count=prepareDistance();
+	const int count=prepareDistance(out.m_nativeFloatArithmetic);
 	if(!m_status.isOk())return false;
 	out.m_anchorA=m_points[1];out.m_anchorB=m_points[1];
 	out.m_breakForce=m_common.m_breakForce;out.m_breakTorque=m_common.m_breakTorque;
-    out.m_body0WorldOffset=out.m_anchorB-m_rbA.getCenterOfMassPosition();
+    out.m_body0WorldOffset=out.m_anchorB-getRigidBodyA().getCenterOfMassPosition();
     out.m_linearMassScaleA=m_common.m_inverseMassScale[0];
 	out.m_linearMassScaleB=m_common.m_inverseMassScale[1];
 	out.m_angularMassScaleA=m_common.m_inverseInertiaScale[0];
@@ -250,8 +287,8 @@ bool btDistanceConstraint::getPhysXTgsJointRows(btPhysXTgsJointRows& out)
 	{
 		btPhysXTgs1DRow r;
 		r.m_linearA=m_normal;r.m_linearB=-m_normal;
-		r.m_angularA=(m_points[1]-m_rbA.getCenterOfMassPosition()).cross(m_normal);
-		r.m_angularB=(m_points[1]-m_rbB.getCenterOfMassPosition()).cross(-m_normal);
+		r.m_angularA=(m_points[1]-getRigidBodyA().getCenterOfMassPosition()).cross(m_normal);
+		r.m_angularB=(m_points[1]-getRigidBodyB().getCenterOfMassPosition()).cross(-m_normal);
 		r.m_geometricError=m_rows[i].m_error;
 		r.m_minImpulse=m_rows[i].m_lower;r.m_maxImpulse=m_rows[i].m_upper;
 		r.m_outputForce=true;r.m_spring=(m_parameters.m_flags&BT_DISTANCE_SPRING_ENABLED)!=0;
@@ -266,7 +303,7 @@ void btDistanceConstraint::getInfo2(btConstraintInfo2* info)
 {
 	for(int i=0;i<m_rowCount;++i)
 	{
-		const int o=i*info->rowskip; const btVector3 ra=m_points[0]-m_rbA.getCenterOfMassPosition(),rb=m_points[1]-m_rbB.getCenterOfMassPosition();
+		const int o=i*info->rowskip; const btVector3 ra=m_points[0]-getRigidBodyA().getCenterOfMassPosition(),rb=m_points[1]-getRigidBodyB().getCenterOfMassPosition();
 		for(int j=0;j<3;++j){info->m_J1linearAxis[o+j]=m_normal[j];info->m_J2linearAxis[o+j]=-m_normal[j];info->m_J1angularAxis[o+j]=ra.cross(m_normal)[j];info->m_J2angularAxis[o+j]=rb.cross(-m_normal)[j];}
 		info->m_constraintError[o]=-info->erp*m_rows[i].m_error*info->fps;info->m_lowerLimit[o]=m_rows[i].m_lower;info->m_upperLimit[o]=m_rows[i].m_upper;
 	}
@@ -274,10 +311,10 @@ void btDistanceConstraint::getInfo2(btConstraintInfo2* info)
 bool btDistanceConstraint::finalizeExtensionRow(btSolverConstraint& r,int index,const btContactSolverInfo& info,const btSolverBody& a,const btSolverBody& b)
 {
 	r.m_linearResponseOffsetA=m_common.m_inverseMassScale[0]-1;r.m_linearResponseOffsetB=m_common.m_inverseMassScale[1]-1;
-	r.m_angularComponentA=m_rbA.getInvInertiaTensorWorld()*r.m_relpos1CrossNormal*m_rbA.getAngularFactor()*m_common.m_inverseInertiaScale[0];
-	r.m_angularComponentB=m_rbB.getInvInertiaTensorWorld()*r.m_relpos2CrossNormal*m_rbB.getAngularFactor()*m_common.m_inverseInertiaScale[1];
-	const btScalar w=r.m_contactNormal1.dot(r.m_contactNormal1*a.internalGetInvMass()*m_common.m_inverseMassScale[0]*m_rbA.getLinearFactor())+r.m_contactNormal2.dot(r.m_contactNormal2*b.internalGetInvMass()*m_common.m_inverseMassScale[1]*m_rbB.getLinearFactor())+r.m_relpos1CrossNormal.dot(r.m_angularComponentA*m_rbA.getAngularFactor())+r.m_relpos2CrossNormal.dot(r.m_angularComponentB*m_rbB.getAngularFactor());
-	const btScalar v=r.m_contactNormal1.dot(m_rbA.getLinearVelocity()+a.m_externalForceImpulse)+r.m_contactNormal2.dot(m_rbB.getLinearVelocity()+b.m_externalForceImpulse)+r.m_relpos1CrossNormal.dot(m_rbA.getAngularVelocity()+a.m_externalTorqueImpulse)+r.m_relpos2CrossNormal.dot(m_rbB.getAngularVelocity()+b.m_externalTorqueImpulse);
+	r.m_angularComponentA=getRigidBodyA().getInvInertiaTensorWorld()*r.m_relpos1CrossNormal*getRigidBodyA().getAngularFactor()*m_common.m_inverseInertiaScale[0];
+	r.m_angularComponentB=getRigidBodyB().getInvInertiaTensorWorld()*r.m_relpos2CrossNormal*getRigidBodyB().getAngularFactor()*m_common.m_inverseInertiaScale[1];
+	const btScalar w=r.m_contactNormal1.dot(r.m_contactNormal1*a.internalGetInvMass()*m_common.m_inverseMassScale[0]*getRigidBodyA().getLinearFactor())+r.m_contactNormal2.dot(r.m_contactNormal2*b.internalGetInvMass()*m_common.m_inverseMassScale[1]*getRigidBodyB().getLinearFactor())+r.m_relpos1CrossNormal.dot(r.m_angularComponentA*getRigidBodyA().getAngularFactor())+r.m_relpos2CrossNormal.dot(r.m_angularComponentB*getRigidBodyB().getAngularFactor());
+	const btScalar v=r.m_contactNormal1.dot(getRigidBodyA().getLinearVelocity()+a.m_externalForceImpulse)+r.m_contactNormal2.dot(getRigidBodyB().getLinearVelocity()+b.m_externalForceImpulse)+r.m_relpos1CrossNormal.dot(getRigidBodyA().getAngularVelocity()+a.m_externalTorqueImpulse)+r.m_relpos2CrossNormal.dot(getRigidBodyB().getAngularVelocity()+b.m_externalTorqueImpulse);
 	m_status=btCompleteDistanceConstraintRow(m_parameters,m_rows[index],w,v,info.m_timeStep,info.m_erp,r.m_jacDiagABInv,r.m_rhs,r.m_cfm);
 	r.m_frictionIndex=index;
 	if(!m_status.isOk()||w<=SIMD_EPSILON){r.m_lowerLimit=r.m_upperLimit=0;r.m_rhs=0;r.m_jacDiagABInv=0;r.m_cfm=0;}
@@ -286,7 +323,11 @@ bool btDistanceConstraint::finalizeExtensionRow(btSolverConstraint& r,int index,
 void btDistanceConstraint::onExtensionRowSolved(int index,btScalar impulse,btScalar dt)
 {
 	finishDistanceRow(impulse,dt);
-	if(index==m_rowCount-1 && btFabs(m_sumImpulse)/dt>m_common.m_breakForce)m_broken=true;
+	if (index==m_rowCount-1)
+	{
+		if (btFabs(m_sumImpulse)/dt>m_common.m_breakForce) m_broken=true;
+		publishPhysXRowFeedback(m_feedback,m_normal*m_sumImpulse,btVector3(0,0,0),m_broken);
+	}
 }
 void btDistanceConstraint::setParam(int,btScalar,int) {m_status=btConstraintStatus(BT_CONSTRAINT_UNSUPPORTED,"use Distance parameters; ERP comes from solver info");}
 btScalar btDistanceConstraint::getParam(int,int) const {return std::numeric_limits<btScalar>::quiet_NaN();}
@@ -421,4 +462,24 @@ btConstraintStatus btDistanceConstraintState::setActorToCom(int endpoint,const b
     m_endpoints[endpoint].m_actorToCom=transform;
     if(m_common.m_autoWake)m_endpoints[endpoint].wake();
     return m_status=btConstraintStatus();
+}
+
+void btDistanceConstraint::onPhysXActorsChanged(btRigidBody* a, btRigidBody* b, const btTransform* frames)
+{
+    m_endpoints[0].m_rigidBody = a;
+    m_endpoints[1].m_rigidBody = b;
+    for (int i = 0; i < 2; ++i) m_endpoints[i].m_actorToCom = frames[i];
+    m_rowCount = 0;
+    for (int i = 0; i < 2; ++i)
+        if ((i ? b : a) && m_frames[i].m_space == BT_CONSTRAINT_WORLD_FRAME)
+            m_frames[i].m_space = BT_CONSTRAINT_ACTOR_FRAME;
+    m_status = btConstraintStatus();
+}
+
+void btDistanceConstraint::onPhysXOriginShift(const btVector3& shift)
+{
+    for (int i = 0; i < 2; ++i)
+        if (m_frames[i].m_space == BT_CONSTRAINT_WORLD_FRAME ||
+            &(i ? getRigidBodyB() : getRigidBodyA()) == &getFixedBody())
+            m_frames[i].m_transform.getOrigin() -= shift;
 }

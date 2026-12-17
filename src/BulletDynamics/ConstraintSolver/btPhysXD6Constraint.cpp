@@ -418,6 +418,15 @@ btScalar btPhysXD6Constraint::getTwistAngle() const
     if (flip) q = -q;
     return btPhysXJointGeometry::nativeTwistAngle(q);
 }
+
+btScalar btPhysXD6Constraint::getCouplingAngle() const
+{
+    const btQuaternion a = btPhysXJointGeometry::nativeFrameRotation(getRigidBodyA().getCenterOfMassRotation(),
+        m_actorToCom[0], m_frames[0]);
+    const btQuaternion b = btPhysXJointGeometry::nativeFrameRotation(getRigidBodyB().getCenterOfMassRotation(),
+        m_actorToCom[1], m_frames[1]);
+    return btPhysXJointGeometry::nativeRelativeTwist(a, b);
+}
 btScalar btPhysXD6Constraint::getSwingYAngle() const
 {
     btQuaternion swing,twist;
@@ -443,8 +452,8 @@ void btPhysXD6Constraint::buildRows(const btTransform& a,const btTransform& b,bt
     if (p.m_extendedLimits) {m_relativeCover=relative; m_coverInitialized=true;}
 
     const btVector3 position=a.invXform(b.getOrigin());
-    const btVector3 ra=b.getOrigin()-m_rbA.getCenterOfMassPosition();
-    const btVector3 rb=b.getOrigin()-m_rbB.getCenterOfMassPosition();
+    const btVector3 ra=b.getOrigin()-getRigidBodyA().getCenterOfMassPosition();
+    const btVector3 rb=b.getOrigin()-getRigidBodyB().getCenterOfMassPosition();
     D6Rows rows={output,ra,rb};
     drives(rows,p,qa,qb,relative,position);
     limits(rows,p,a,b.getBasis(),relative,position);

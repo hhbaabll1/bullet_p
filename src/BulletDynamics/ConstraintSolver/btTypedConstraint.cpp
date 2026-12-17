@@ -105,8 +105,11 @@ const char* btTypedConstraint::serialize(void* dataBuffer, btSerializer* seriali
 {
 	btTypedConstraintData2* tcd = (btTypedConstraintData2*)dataBuffer;
 
-	tcd->m_rbA = (btRigidBodyData*)serializer->getUniquePointer(&m_rbA);
-	tcd->m_rbB = (btRigidBodyData*)serializer->getUniquePointer(&m_rbB);
+	// Serializer and Bullet collision-reference accessors take mutable pointers.
+	btRigidBody& bodyA = const_cast<btRigidBody&>(getRigidBodyA());
+	btRigidBody& bodyB = const_cast<btRigidBody&>(getRigidBodyB());
+	tcd->m_rbA = (btRigidBodyData*)serializer->getUniquePointer(&bodyA);
+	tcd->m_rbB = (btRigidBodyData*)serializer->getUniquePointer(&bodyB);
 	char* name = (char*)serializer->findNameForPointer(this);
 	tcd->m_name = (char*)serializer->getUniquePointer(name);
 	if (tcd->m_name)
@@ -129,11 +132,11 @@ const char* btTypedConstraint::serialize(void* dataBuffer, btSerializer* seriali
 	tcd->m_disableCollisionsBetweenLinkedBodies = false;
 
 	int i;
-	for (i = 0; i < m_rbA.getNumConstraintRefs(); i++)
-		if (m_rbA.getConstraintRef(i) == this)
+	for (i = 0; i < bodyA.getNumConstraintRefs(); i++)
+		if (bodyA.getConstraintRef(i) == this)
 			tcd->m_disableCollisionsBetweenLinkedBodies = true;
-	for (i = 0; i < m_rbB.getNumConstraintRefs(); i++)
-		if (m_rbB.getConstraintRef(i) == this)
+	for (i = 0; i < bodyB.getNumConstraintRefs(); i++)
+		if (bodyB.getConstraintRef(i) == this)
 			tcd->m_disableCollisionsBetweenLinkedBodies = true;
 
 	return btTypedConstraintDataName;

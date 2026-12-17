@@ -33,7 +33,8 @@
 class btTypedConstraint;
 
 // Values follow PxConstraintSolveHint, not a guess from impulse bounds.
-enum btPhysXTgsSolveHint { BT_TGS_HINT_NONE=0, BT_TGS_HINT_SLERP_SPRING=258, BT_TGS_HINT_EQUALITY=2048,
+enum btPhysXTgsSolveHint { BT_TGS_HINT_NONE=0, BT_TGS_HINT_ACCELERATION1=256, BT_TGS_HINT_SLERP_SPRING=258,
+    BT_TGS_HINT_ACCELERATION2=512, BT_TGS_HINT_ACCELERATION3=768, BT_TGS_HINT_EQUALITY=2048,
     BT_TGS_HINT_INEQUALITY=2049 };
 struct btPhysXTgsSettings
 {
@@ -41,8 +42,21 @@ struct btPhysXTgsSettings
     bool m_disablePreprocessing;
     btPhysXTgsSettings() : m_minResponseThreshold(0), m_disablePreprocessing(false) {}
 };
+// Sum of squared, velocity-normalized impulse changes in the last
+// position and velocity sweeps, including rows without OUTPUT_FORCE.
+struct btPhysXConstraintResidual
+{
+    btScalar positionIterationResidual, velocityIterationResidual;
+    btPhysXConstraintResidual() : positionIterationResidual(0), velocityIterationResidual(0) {}
+    void add(const btPhysXConstraintResidual& row)
+    {
+        positionIterationResidual += row.positionIterationResidual;
+        velocityIterationResidual += row.velocityIterationResidual;
+    }
+};
 struct btPhysXTgsFeedback
 {
+    btPhysXConstraintResidual m_residual;
     btVector3 m_linearImpulse, m_angularImpulse;
     btVector3 m_forceA, m_forceB, m_torqueA, m_torqueB;
     bool m_broken;
@@ -90,12 +104,15 @@ struct btPhysXTgsJointRows
     btScalar m_breakForce, m_breakTorque;
     btScalar m_linearMassScaleA, m_linearMassScaleB;
     btScalar m_angularMassScaleA, m_angularMassScaleB;
+    // Input from the TGS world. Geometry can retain the source float rounding.
+    bool m_reportResiduals = false;
+    bool m_nativeFloatArithmetic;
     btAlignedObjectArray<btPhysXTgs1DRow> m_rows;
     btPhysXTgsJointRows()
         : m_owner(0), m_anchorA(0, 0, 0), m_anchorB(0, 0, 0),
           m_body0WorldOffset(0,0,0), m_breakForce(SIMD_INFINITY), m_breakTorque(SIMD_INFINITY),
           m_linearMassScaleA(1), m_linearMassScaleB(1),
-          m_angularMassScaleA(1), m_angularMassScaleB(1) {}
+          m_angularMassScaleA(1), m_angularMassScaleB(1), m_nativeFloatArithmetic(false) {}
 };
 
 #endif

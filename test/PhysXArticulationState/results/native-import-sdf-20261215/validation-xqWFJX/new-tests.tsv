@@ -1,0 +1,261 @@
+build	test	observations
+double	PhysXGeometryNative_import_coarse	import_coarse cases=12 points=150 empty=2 max_error=0 callbacks=0/0
+double	PhysXGeometryNative_import_coarse_scene	scene_import_coarse frames=4 position=1.48661e-07 linear=1.42113e-07 angular=5.66335e-07
+double	PhysXGeometryNative_import_coarse_scene_legacy	scene_import_coarse frames=4 position=1.48661e-07 linear=1.42113e-07 angular=5.66335e-07
+double	PhysXGeometryNative_import_coarse_scene_uncached	scene_import_coarse frames=4 position=1.48661e-07 linear=1.42113e-07 angular=5.66335e-07
+double	PhysXGeometryNative_import_dense	import_dense cases=12 points=250 empty=2 max_error=0 callbacks=0/0
+double	PhysXGeometryNative_import_dense_scene	scene_import_dense frames=4 position=1.62746e-07 linear=3.43735e-07 angular=3.4934e-07
+double	PhysXGeometryNative_import_dense_scene_legacy	scene_import_dense frames=4 position=1.62746e-07 linear=3.43735e-07 angular=3.4934e-07
+double	PhysXGeometryNative_import_dense_scene_uncached	scene_import_dense frames=4 position=1.62746e-07 linear=3.43735e-07 angular=3.4934e-07
+double	PhysXGeometryNative_import_sparse16	import_sparse16 cases=12 points=250 empty=2 max_error=0 callbacks=0/0
+double	PhysXGeometryNative_import_sparse16_scene	scene_import_sparse16 frames=4 position=1.90877e-07 linear=6.27868e-07 angular=4.79227e-07
+double	PhysXGeometryNative_import_sparse16_scene_legacy	scene_import_sparse16 frames=4 position=1.90877e-07 linear=6.27868e-07 angular=4.79227e-07
+double	PhysXGeometryNative_import_sparse16_scene_uncached	scene_import_sparse16 frames=4 position=1.90877e-07 linear=6.27868e-07 angular=4.79227e-07
+double	PhysXGeometryNative_import_sparse32	import_sparse32 cases=12 points=250 empty=2 max_error=0 callbacks=0/0
+double	PhysXGeometryNative_import_sparse32_scene	scene_import_sparse32 frames=4 position=1.99728e-07 linear=1.95088e-07 angular=3.46736e-07
+double	PhysXGeometryNative_import_sparse32_scene_legacy	scene_import_sparse32 frames=4 position=1.99728e-07 linear=1.95088e-07 angular=3.46736e-07
+double	PhysXGeometryNative_import_sparse32_scene_uncached	scene_import_sparse32 frames=4 position=1.99728e-07 linear=1.95088e-07 angular=3.46736e-07
+double	PhysXGeometryNative_import_sparse8	import_sparse8 cases=12 points=250 empty=2 max_error=0 callbacks=0/0
+double	PhysXGeometryNative_import_sparse8_scene	scene_import_sparse8 frames=4 position=1.53593e-07 linear=1.47265e-07 angular=4.22294e-07
+double	PhysXGeometryNative_import_sparse8_scene_legacy	scene_import_sparse8 frames=4 position=1.53593e-07 linear=1.47265e-07 angular=4.22294e-07
+double	PhysXGeometryNative_import_sparse8_scene_uncached	scene_import_sparse8 frames=4 position=1.53593e-07 linear=1.47265e-07 angular=4.22294e-07
+double	PhysXGeometry_import_coarse_data	import_coarse separation=-0.014375 shifted=-0.045625
+double	PhysXGeometry_import_coarse_hybrid_full	import_coarse mixed=0 rows=16 speed=-0.0942878
+double	PhysXGeometry_import_coarse_hybrid_mixed	import_coarse mixed=1 rows=15 speed=-0.0942878
+double	PhysXGeometry_import_coarse_invalid	import_coarse rejected=29
+double	PhysXGeometry_import_coarse_link_full	
+double	PhysXGeometry_import_coarse_link_mixed	
+double	PhysXGeometry_import_coarse_rigid_full	import_coarse mixed=0 rows=16 speed=-0.0942878
+double	PhysXGeometry_import_coarse_rigid_mixed	import_coarse mixed=1 rows=15 speed=-0.0942878
+double	PhysXGeometry_import_dense_data	import_dense separation=-0.0443749 shifted=-0.075625
+double	PhysXGeometry_import_dense_hybrid_full	import_dense mixed=0 rows=26 speed=0.0346469
+double	PhysXGeometry_import_dense_hybrid_mixed	import_dense mixed=1 rows=25 speed=0.0346469
+double	PhysXGeometry_import_dense_invalid	import_dense rejected=19
+double	PhysXGeometry_import_dense_link_full	
+double	PhysXGeometry_import_dense_link_mixed	
+double	PhysXGeometry_import_dense_rigid_full	import_dense mixed=0 rows=26 speed=0.0346469
+double	PhysXGeometry_import_dense_rigid_mixed	import_dense mixed=1 rows=25 speed=0.0346469
+double	PhysXGeometry_import_face_bottom_hybrid_full	face_bottom face=11 vx=0.5 mu=0.25 face_bottom mixed=0 rows=2 speed=0.5
+double	PhysXGeometry_import_face_bottom_hybrid_mixed	face_bottom face=11 vx=0.5 mu=0.25 face_bottom mixed=1 rows=1 speed=0.5
+double	PhysXGeometry_import_face_bottom_rigid_full	face_bottom face=11 vx=0.5 mu=0.25 face_bottom mixed=0 rows=2 speed=0.5
+double	PhysXGeometry_import_face_bottom_rigid_mixed	face_bottom face=11 vx=0.5 mu=0.25 face_bottom mixed=1 rows=1 speed=0.5
+double	PhysXGeometry_import_face_top_hybrid_full	face_top face=10 vx=1.5 mu=1 face_top mixed=0 rows=2 speed=1.5
+double	PhysXGeometry_import_face_top_hybrid_mixed	face_top face=10 vx=1.5 mu=1 face_top mixed=1 rows=1 speed=1.5
+double	PhysXGeometry_import_face_top_rigid_full	face_top face=10 vx=1.5 mu=1 face_top mixed=0 rows=2 speed=1.5
+double	PhysXGeometry_import_face_top_rigid_mixed	face_top face=10 vx=1.5 mu=1 face_top mixed=1 rows=1 speed=1.5
+double	PhysXGeometry_import_rebind	
+double	PhysXGeometry_import_shared_sdf_hybrid_full	
+double	PhysXGeometry_import_shared_sdf_hybrid_mixed	
+double	PhysXGeometry_import_shared_sdf_rigid_full	
+double	PhysXGeometry_import_shared_sdf_rigid_mixed	
+double	PhysXGeometry_import_sparse16_data	import_sparse16 separation=-0.0443762 shifted=-0.0756182
+double	PhysXGeometry_import_sparse16_hybrid_full	import_sparse16 mixed=0 rows=26 speed=0.0204543
+double	PhysXGeometry_import_sparse16_hybrid_mixed	import_sparse16 mixed=1 rows=25 speed=0.0204543
+double	PhysXGeometry_import_sparse16_invalid	import_sparse16 rejected=36
+double	PhysXGeometry_import_sparse16_link_full	
+double	PhysXGeometry_import_sparse16_link_mixed	
+double	PhysXGeometry_import_sparse16_rigid_full	import_sparse16 mixed=0 rows=26 speed=0.0204543
+double	PhysXGeometry_import_sparse16_rigid_mixed	import_sparse16 mixed=1 rows=25 speed=0.0204543
+double	PhysXGeometry_import_sparse32_data	import_sparse32 separation=-0.0443749 shifted=-0.075625
+double	PhysXGeometry_import_sparse32_hybrid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+double	PhysXGeometry_import_sparse32_hybrid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+double	PhysXGeometry_import_sparse32_invalid	import_sparse32 rejected=37
+double	PhysXGeometry_import_sparse32_legacy_hybrid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+double	PhysXGeometry_import_sparse32_legacy_hybrid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+double	PhysXGeometry_import_sparse32_legacy_link_full	
+double	PhysXGeometry_import_sparse32_legacy_link_mixed	
+double	PhysXGeometry_import_sparse32_legacy_rigid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+double	PhysXGeometry_import_sparse32_legacy_rigid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+double	PhysXGeometry_import_sparse32_link_full	
+double	PhysXGeometry_import_sparse32_link_mixed	
+double	PhysXGeometry_import_sparse32_rigid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+double	PhysXGeometry_import_sparse32_rigid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+double	PhysXGeometry_import_sparse32_uncached_hybrid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+double	PhysXGeometry_import_sparse32_uncached_hybrid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+double	PhysXGeometry_import_sparse32_uncached_link_full	
+double	PhysXGeometry_import_sparse32_uncached_link_mixed	
+double	PhysXGeometry_import_sparse32_uncached_rigid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+double	PhysXGeometry_import_sparse32_uncached_rigid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+double	PhysXGeometry_import_sparse8_data	import_sparse8 separation=-0.0447058 shifted=-0.0738822
+double	PhysXGeometry_import_sparse8_hybrid_full	import_sparse8 mixed=0 rows=26 speed=0.0205168
+double	PhysXGeometry_import_sparse8_hybrid_mixed	import_sparse8 mixed=1 rows=25 speed=0.0205168
+double	PhysXGeometry_import_sparse8_invalid	import_sparse8 rejected=36
+double	PhysXGeometry_import_sparse8_link_full	
+double	PhysXGeometry_import_sparse8_link_mixed	
+double	PhysXGeometry_import_sparse8_rigid_full	import_sparse8 mixed=0 rows=26 speed=0.0205168
+double	PhysXGeometry_import_sparse8_rigid_mixed	import_sparse8 mixed=1 rows=25 speed=0.0205168
+float	PhysXGeometryNative_import_coarse	import_coarse cases=12 points=150 empty=2 max_error=0 callbacks=0/0
+float	PhysXGeometryNative_import_coarse_scene	scene_import_coarse frames=4 position=5.96138e-08 linear=1.04308e-07 angular=4.76837e-07
+float	PhysXGeometryNative_import_coarse_scene_legacy	scene_import_coarse frames=4 position=5.96138e-08 linear=1.04308e-07 angular=4.76837e-07
+float	PhysXGeometryNative_import_coarse_scene_uncached	scene_import_coarse frames=4 position=5.96138e-08 linear=1.04308e-07 angular=4.76837e-07
+float	PhysXGeometryNative_import_dense	import_dense cases=12 points=250 empty=2 max_error=0 callbacks=0/0
+float	PhysXGeometryNative_import_dense_scene	scene_import_dense frames=4 position=5.96046e-08 linear=4.09782e-08 angular=1.34317e-07
+float	PhysXGeometryNative_import_dense_scene_legacy	scene_import_dense frames=4 position=5.96046e-08 linear=4.09782e-08 angular=1.34317e-07
+float	PhysXGeometryNative_import_dense_scene_uncached	scene_import_dense frames=4 position=5.96046e-08 linear=4.09782e-08 angular=1.34317e-07
+float	PhysXGeometryNative_import_sparse16	import_sparse16 cases=12 points=250 empty=2 max_error=0 callbacks=0/0
+float	PhysXGeometryNative_import_sparse16_scene	scene_import_sparse16 frames=4 position=1.78814e-07 linear=3.35277e-08 angular=2.30397e-07
+float	PhysXGeometryNative_import_sparse16_scene_legacy	scene_import_sparse16 frames=4 position=1.78814e-07 linear=3.35277e-08 angular=2.30397e-07
+float	PhysXGeometryNative_import_sparse16_scene_uncached	scene_import_sparse16 frames=4 position=1.78814e-07 linear=3.35277e-08 angular=2.30397e-07
+float	PhysXGeometryNative_import_sparse32	import_sparse32 cases=12 points=250 empty=2 max_error=0 callbacks=0/0
+float	PhysXGeometryNative_import_sparse32_scene	scene_import_sparse32 frames=4 position=1.19209e-07 linear=1.6392e-07 angular=5.22232e-07
+float	PhysXGeometryNative_import_sparse32_scene_legacy	scene_import_sparse32 frames=4 position=1.19209e-07 linear=1.6392e-07 angular=5.22232e-07
+float	PhysXGeometryNative_import_sparse32_scene_uncached	scene_import_sparse32 frames=4 position=1.19209e-07 linear=1.6392e-07 angular=5.22232e-07
+float	PhysXGeometryNative_import_sparse8	import_sparse8 cases=12 points=250 empty=2 max_error=0 callbacks=0/0
+float	PhysXGeometryNative_import_sparse8_scene	scene_import_sparse8 frames=4 position=1.19209e-07 linear=1.19209e-07 angular=2.79397e-07
+float	PhysXGeometryNative_import_sparse8_scene_legacy	scene_import_sparse8 frames=4 position=1.19209e-07 linear=1.19209e-07 angular=2.79397e-07
+float	PhysXGeometryNative_import_sparse8_scene_uncached	scene_import_sparse8 frames=4 position=1.19209e-07 linear=1.19209e-07 angular=2.79397e-07
+float	PhysXGeometry_import_coarse_data	import_coarse separation=-0.014375 shifted=-0.045625
+float	PhysXGeometry_import_coarse_hybrid_full	import_coarse mixed=0 rows=16 speed=-0.0942879
+float	PhysXGeometry_import_coarse_hybrid_mixed	import_coarse mixed=1 rows=15 speed=-0.0942879
+float	PhysXGeometry_import_coarse_invalid	import_coarse rejected=29
+float	PhysXGeometry_import_coarse_link_full	
+float	PhysXGeometry_import_coarse_link_mixed	
+float	PhysXGeometry_import_coarse_rigid_full	import_coarse mixed=0 rows=16 speed=-0.0942879
+float	PhysXGeometry_import_coarse_rigid_mixed	import_coarse mixed=1 rows=15 speed=-0.0942879
+float	PhysXGeometry_import_dense_data	import_dense separation=-0.0443749 shifted=-0.075625
+float	PhysXGeometry_import_dense_hybrid_full	import_dense mixed=0 rows=26 speed=0.0346472
+float	PhysXGeometry_import_dense_hybrid_mixed	import_dense mixed=1 rows=25 speed=0.0346472
+float	PhysXGeometry_import_dense_invalid	import_dense rejected=19
+float	PhysXGeometry_import_dense_link_full	
+float	PhysXGeometry_import_dense_link_mixed	
+float	PhysXGeometry_import_dense_rigid_full	import_dense mixed=0 rows=26 speed=0.0346472
+float	PhysXGeometry_import_dense_rigid_mixed	import_dense mixed=1 rows=25 speed=0.0346472
+float	PhysXGeometry_import_face_bottom_hybrid_full	face_bottom face=11 vx=0.5 mu=0.25 face_bottom mixed=0 rows=2 speed=0.5
+float	PhysXGeometry_import_face_bottom_hybrid_mixed	face_bottom face=11 vx=0.5 mu=0.25 face_bottom mixed=1 rows=1 speed=0.5
+float	PhysXGeometry_import_face_bottom_rigid_full	face_bottom face=11 vx=0.5 mu=0.25 face_bottom mixed=0 rows=2 speed=0.5
+float	PhysXGeometry_import_face_bottom_rigid_mixed	face_bottom face=11 vx=0.5 mu=0.25 face_bottom mixed=1 rows=1 speed=0.5
+float	PhysXGeometry_import_face_top_hybrid_full	face_top face=10 vx=1.5 mu=1 face_top mixed=0 rows=2 speed=1.5
+float	PhysXGeometry_import_face_top_hybrid_mixed	face_top face=10 vx=1.5 mu=1 face_top mixed=1 rows=1 speed=1.5
+float	PhysXGeometry_import_face_top_rigid_full	face_top face=10 vx=1.5 mu=1 face_top mixed=0 rows=2 speed=1.5
+float	PhysXGeometry_import_face_top_rigid_mixed	face_top face=10 vx=1.5 mu=1 face_top mixed=1 rows=1 speed=1.5
+float	PhysXGeometry_import_rebind	
+float	PhysXGeometry_import_shared_sdf_hybrid_full	
+float	PhysXGeometry_import_shared_sdf_hybrid_mixed	
+float	PhysXGeometry_import_shared_sdf_rigid_full	
+float	PhysXGeometry_import_shared_sdf_rigid_mixed	
+float	PhysXGeometry_import_sparse16_data	import_sparse16 separation=-0.0443762 shifted=-0.0756182
+float	PhysXGeometry_import_sparse16_hybrid_full	import_sparse16 mixed=0 rows=26 speed=0.0204537
+float	PhysXGeometry_import_sparse16_hybrid_mixed	import_sparse16 mixed=1 rows=25 speed=0.0204537
+float	PhysXGeometry_import_sparse16_invalid	import_sparse16 rejected=36
+float	PhysXGeometry_import_sparse16_link_full	
+float	PhysXGeometry_import_sparse16_link_mixed	
+float	PhysXGeometry_import_sparse16_rigid_full	import_sparse16 mixed=0 rows=26 speed=0.0204537
+float	PhysXGeometry_import_sparse16_rigid_mixed	import_sparse16 mixed=1 rows=25 speed=0.0204537
+float	PhysXGeometry_import_sparse32_data	import_sparse32 separation=-0.0443749 shifted=-0.075625
+float	PhysXGeometry_import_sparse32_hybrid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+float	PhysXGeometry_import_sparse32_hybrid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+float	PhysXGeometry_import_sparse32_invalid	import_sparse32 rejected=37
+float	PhysXGeometry_import_sparse32_legacy_hybrid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+float	PhysXGeometry_import_sparse32_legacy_hybrid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+float	PhysXGeometry_import_sparse32_legacy_link_full	
+float	PhysXGeometry_import_sparse32_legacy_link_mixed	
+float	PhysXGeometry_import_sparse32_legacy_rigid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+float	PhysXGeometry_import_sparse32_legacy_rigid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+float	PhysXGeometry_import_sparse32_link_full	
+float	PhysXGeometry_import_sparse32_link_mixed	
+float	PhysXGeometry_import_sparse32_rigid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+float	PhysXGeometry_import_sparse32_rigid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+float	PhysXGeometry_import_sparse32_uncached_hybrid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+float	PhysXGeometry_import_sparse32_uncached_hybrid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+float	PhysXGeometry_import_sparse32_uncached_link_full	
+float	PhysXGeometry_import_sparse32_uncached_link_mixed	
+float	PhysXGeometry_import_sparse32_uncached_rigid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+float	PhysXGeometry_import_sparse32_uncached_rigid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+float	PhysXGeometry_import_sparse8_data	import_sparse8 separation=-0.0447058 shifted=-0.0738822
+float	PhysXGeometry_import_sparse8_hybrid_full	import_sparse8 mixed=0 rows=26 speed=0.0205169
+float	PhysXGeometry_import_sparse8_hybrid_mixed	import_sparse8 mixed=1 rows=25 speed=0.0205169
+float	PhysXGeometry_import_sparse8_invalid	import_sparse8 rejected=36
+float	PhysXGeometry_import_sparse8_link_full	
+float	PhysXGeometry_import_sparse8_link_mixed	
+float	PhysXGeometry_import_sparse8_rigid_full	import_sparse8 mixed=0 rows=26 speed=0.0205169
+float	PhysXGeometry_import_sparse8_rigid_mixed	import_sparse8 mixed=1 rows=25 speed=0.0205169
+sanitize	PhysXGeometryNative_import_coarse	import_coarse cases=12 points=150 empty=2 max_error=0 callbacks=0/0
+sanitize	PhysXGeometryNative_import_coarse_scene	scene_import_coarse frames=4 position=1.48661e-07 linear=1.42113e-07 angular=5.66335e-07
+sanitize	PhysXGeometryNative_import_coarse_scene_legacy	scene_import_coarse frames=4 position=1.48661e-07 linear=1.42113e-07 angular=5.66335e-07
+sanitize	PhysXGeometryNative_import_coarse_scene_uncached	scene_import_coarse frames=4 position=1.48661e-07 linear=1.42113e-07 angular=5.66335e-07
+sanitize	PhysXGeometryNative_import_dense	import_dense cases=12 points=250 empty=2 max_error=0 callbacks=0/0
+sanitize	PhysXGeometryNative_import_dense_scene	scene_import_dense frames=4 position=1.62746e-07 linear=3.43735e-07 angular=3.4934e-07
+sanitize	PhysXGeometryNative_import_dense_scene_legacy	scene_import_dense frames=4 position=1.62746e-07 linear=3.43735e-07 angular=3.4934e-07
+sanitize	PhysXGeometryNative_import_dense_scene_uncached	scene_import_dense frames=4 position=1.62746e-07 linear=3.43735e-07 angular=3.4934e-07
+sanitize	PhysXGeometryNative_import_sparse16	import_sparse16 cases=12 points=250 empty=2 max_error=0 callbacks=0/0
+sanitize	PhysXGeometryNative_import_sparse16_scene	scene_import_sparse16 frames=4 position=1.90877e-07 linear=6.27868e-07 angular=4.79227e-07
+sanitize	PhysXGeometryNative_import_sparse16_scene_legacy	scene_import_sparse16 frames=4 position=1.90877e-07 linear=6.27868e-07 angular=4.79227e-07
+sanitize	PhysXGeometryNative_import_sparse16_scene_uncached	scene_import_sparse16 frames=4 position=1.90877e-07 linear=6.27868e-07 angular=4.79227e-07
+sanitize	PhysXGeometryNative_import_sparse32	import_sparse32 cases=12 points=250 empty=2 max_error=0 callbacks=0/0
+sanitize	PhysXGeometryNative_import_sparse32_scene	scene_import_sparse32 frames=4 position=1.99728e-07 linear=1.95088e-07 angular=3.46736e-07
+sanitize	PhysXGeometryNative_import_sparse32_scene_legacy	scene_import_sparse32 frames=4 position=1.99728e-07 linear=1.95088e-07 angular=3.46736e-07
+sanitize	PhysXGeometryNative_import_sparse32_scene_uncached	scene_import_sparse32 frames=4 position=1.99728e-07 linear=1.95088e-07 angular=3.46736e-07
+sanitize	PhysXGeometryNative_import_sparse8	import_sparse8 cases=12 points=250 empty=2 max_error=0 callbacks=0/0
+sanitize	PhysXGeometryNative_import_sparse8_scene	scene_import_sparse8 frames=4 position=1.53593e-07 linear=1.47265e-07 angular=4.22294e-07
+sanitize	PhysXGeometryNative_import_sparse8_scene_legacy	scene_import_sparse8 frames=4 position=1.53593e-07 linear=1.47265e-07 angular=4.22294e-07
+sanitize	PhysXGeometryNative_import_sparse8_scene_uncached	scene_import_sparse8 frames=4 position=1.53593e-07 linear=1.47265e-07 angular=4.22294e-07
+sanitize	PhysXGeometry_import_coarse_data	import_coarse separation=-0.014375 shifted=-0.045625
+sanitize	PhysXGeometry_import_coarse_hybrid_full	import_coarse mixed=0 rows=16 speed=-0.0942878
+sanitize	PhysXGeometry_import_coarse_hybrid_mixed	import_coarse mixed=1 rows=15 speed=-0.0942878
+sanitize	PhysXGeometry_import_coarse_invalid	import_coarse rejected=29
+sanitize	PhysXGeometry_import_coarse_link_full	
+sanitize	PhysXGeometry_import_coarse_link_mixed	
+sanitize	PhysXGeometry_import_coarse_rigid_full	import_coarse mixed=0 rows=16 speed=-0.0942878
+sanitize	PhysXGeometry_import_coarse_rigid_mixed	import_coarse mixed=1 rows=15 speed=-0.0942878
+sanitize	PhysXGeometry_import_dense_data	import_dense separation=-0.0443749 shifted=-0.075625
+sanitize	PhysXGeometry_import_dense_hybrid_full	import_dense mixed=0 rows=26 speed=0.0346469
+sanitize	PhysXGeometry_import_dense_hybrid_mixed	import_dense mixed=1 rows=25 speed=0.0346469
+sanitize	PhysXGeometry_import_dense_invalid	import_dense rejected=19
+sanitize	PhysXGeometry_import_dense_link_full	
+sanitize	PhysXGeometry_import_dense_link_mixed	
+sanitize	PhysXGeometry_import_dense_rigid_full	import_dense mixed=0 rows=26 speed=0.0346469
+sanitize	PhysXGeometry_import_dense_rigid_mixed	import_dense mixed=1 rows=25 speed=0.0346469
+sanitize	PhysXGeometry_import_face_bottom_hybrid_full	face_bottom face=11 vx=0.5 mu=0.25 face_bottom mixed=0 rows=2 speed=0.5
+sanitize	PhysXGeometry_import_face_bottom_hybrid_mixed	face_bottom face=11 vx=0.5 mu=0.25 face_bottom mixed=1 rows=1 speed=0.5
+sanitize	PhysXGeometry_import_face_bottom_rigid_full	face_bottom face=11 vx=0.5 mu=0.25 face_bottom mixed=0 rows=2 speed=0.5
+sanitize	PhysXGeometry_import_face_bottom_rigid_mixed	face_bottom face=11 vx=0.5 mu=0.25 face_bottom mixed=1 rows=1 speed=0.5
+sanitize	PhysXGeometry_import_face_top_hybrid_full	face_top face=10 vx=1.5 mu=1 face_top mixed=0 rows=2 speed=1.5
+sanitize	PhysXGeometry_import_face_top_hybrid_mixed	face_top face=10 vx=1.5 mu=1 face_top mixed=1 rows=1 speed=1.5
+sanitize	PhysXGeometry_import_face_top_rigid_full	face_top face=10 vx=1.5 mu=1 face_top mixed=0 rows=2 speed=1.5
+sanitize	PhysXGeometry_import_face_top_rigid_mixed	face_top face=10 vx=1.5 mu=1 face_top mixed=1 rows=1 speed=1.5
+sanitize	PhysXGeometry_import_rebind	
+sanitize	PhysXGeometry_import_shared_sdf_hybrid_full	
+sanitize	PhysXGeometry_import_shared_sdf_hybrid_mixed	
+sanitize	PhysXGeometry_import_shared_sdf_rigid_full	
+sanitize	PhysXGeometry_import_shared_sdf_rigid_mixed	
+sanitize	PhysXGeometry_import_sparse16_data	import_sparse16 separation=-0.0443762 shifted=-0.0756182
+sanitize	PhysXGeometry_import_sparse16_hybrid_full	import_sparse16 mixed=0 rows=26 speed=0.0204543
+sanitize	PhysXGeometry_import_sparse16_hybrid_mixed	import_sparse16 mixed=1 rows=25 speed=0.0204543
+sanitize	PhysXGeometry_import_sparse16_invalid	import_sparse16 rejected=36
+sanitize	PhysXGeometry_import_sparse16_link_full	
+sanitize	PhysXGeometry_import_sparse16_link_mixed	
+sanitize	PhysXGeometry_import_sparse16_rigid_full	import_sparse16 mixed=0 rows=26 speed=0.0204543
+sanitize	PhysXGeometry_import_sparse16_rigid_mixed	import_sparse16 mixed=1 rows=25 speed=0.0204543
+sanitize	PhysXGeometry_import_sparse32_data	import_sparse32 separation=-0.0443749 shifted=-0.075625
+sanitize	PhysXGeometry_import_sparse32_hybrid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+sanitize	PhysXGeometry_import_sparse32_hybrid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+sanitize	PhysXGeometry_import_sparse32_invalid	import_sparse32 rejected=37
+sanitize	PhysXGeometry_import_sparse32_legacy_hybrid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+sanitize	PhysXGeometry_import_sparse32_legacy_hybrid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+sanitize	PhysXGeometry_import_sparse32_legacy_link_full	
+sanitize	PhysXGeometry_import_sparse32_legacy_link_mixed	
+sanitize	PhysXGeometry_import_sparse32_legacy_rigid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+sanitize	PhysXGeometry_import_sparse32_legacy_rigid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+sanitize	PhysXGeometry_import_sparse32_link_full	
+sanitize	PhysXGeometry_import_sparse32_link_mixed	
+sanitize	PhysXGeometry_import_sparse32_rigid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+sanitize	PhysXGeometry_import_sparse32_rigid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+sanitize	PhysXGeometry_import_sparse32_uncached_hybrid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+sanitize	PhysXGeometry_import_sparse32_uncached_hybrid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+sanitize	PhysXGeometry_import_sparse32_uncached_link_full	
+sanitize	PhysXGeometry_import_sparse32_uncached_link_mixed	
+sanitize	PhysXGeometry_import_sparse32_uncached_rigid_full	import_sparse32 mixed=0 rows=26 speed=-0.148507
+sanitize	PhysXGeometry_import_sparse32_uncached_rigid_mixed	import_sparse32 mixed=1 rows=25 speed=-0.148507
+sanitize	PhysXGeometry_import_sparse8_data	import_sparse8 separation=-0.0447058 shifted=-0.0738822
+sanitize	PhysXGeometry_import_sparse8_hybrid_full	import_sparse8 mixed=0 rows=26 speed=0.0205168
+sanitize	PhysXGeometry_import_sparse8_hybrid_mixed	import_sparse8 mixed=1 rows=25 speed=0.0205168
+sanitize	PhysXGeometry_import_sparse8_invalid	import_sparse8 rejected=36
+sanitize	PhysXGeometry_import_sparse8_link_full	
+sanitize	PhysXGeometry_import_sparse8_link_mixed	
+sanitize	PhysXGeometry_import_sparse8_rigid_full	import_sparse8 mixed=0 rows=26 speed=0.0205168
+sanitize	PhysXGeometry_import_sparse8_rigid_mixed	import_sparse8 mixed=1 rows=25 speed=0.0205168
+disabled	PhysXGeometry_import_coarse_disabled	
+disabled	PhysXGeometry_import_dense_disabled	
+disabled	PhysXGeometry_import_sparse16_disabled	
+disabled	PhysXGeometry_import_sparse32_disabled	
+disabled	PhysXGeometry_import_sparse8_disabled	

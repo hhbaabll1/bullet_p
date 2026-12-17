@@ -5,6 +5,29 @@
 #include "LinearMath/btTransform.h"
 #include <climits>
 
+// An unset limit or iteration count inherits the active TGS world's setting.
+struct btPhysXTgsRigidBodySettings
+{
+	btScalar m_maxLinearVelocity, m_maxAngularVelocity;
+	int m_positionIterations, m_velocityIterations;
+	btPhysXTgsRigidBodySettings() : m_maxLinearVelocity(-1), m_maxAngularVelocity(-1),
+		m_positionIterations(0), m_velocityIterations(0) {}
+	bool valid() const;
+	void includeIterations(int& positions, int& velocities) const
+	{
+		if (m_positionIterations)
+		{
+			positions = btMax(positions, m_positionIterations);
+			velocities = btMax(velocities, m_velocityIterations);
+		}
+	}
+};
+
+inline btVector3 btPhysXTgsAxisMask(const btVector3& factor)
+{
+	return btVector3(factor.x() != 0, factor.y() != 0, factor.z() != 0);
+}
+
 inline bool btPhysXTgsValidIterationCounts(int positions, int velocities)
 {
 	return positions > 0 && velocities >= 0 && velocities <= INT_MAX - positions;

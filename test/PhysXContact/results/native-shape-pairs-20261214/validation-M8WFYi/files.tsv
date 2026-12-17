@@ -1,0 +1,16 @@
+path	added	removed
+docs/physx-integration/HANDOFF.md	6	1
+docs/physx-integration/contact-scene-phase8.md	2	0
+docs/physx-integration/public-interfaces.md	4	0
+docs/physx-integration/shape-pair-lifecycle.md	103	0
+src/BulletDynamics/Dynamics/btPhysXContactRouting.cpp	1	1
+src/BulletDynamics/Dynamics/btPhysXContactRouting.h	9	0
+src/BulletDynamics/Dynamics/btPhysXContactScene.cpp	545	101
+src/BulletDynamics/Dynamics/btPhysXContactScene.h	68	1
+src/BulletDynamics/Dynamics/btPhysXTgsDynamicsWorld.cpp	2	0
+src/BulletDynamics/Featherstone/btPhysXArticulationDynamicsWorld.cpp	5	1
+test/PhysXContact/CMakeLists.txt	21	0
+test/PhysXContact/contact_scene_fixture.h	80	0
+test/PhysXContact/test_physx_contact_scene.cpp	1	73
+test/PhysXContact/test_physx_shape_pairs.cpp	439	0
+test/PhysXContact/test_physx_shape_pairs_native.cpp	282	0

@@ -87,7 +87,19 @@ public:
 		const btTransform& frameA, const btTransform& worldFrame);
 	virtual void getInfo1(btConstraintInfo1* info);
 	virtual void getInfo2(btConstraintInfo2* info);
-	virtual bool getPhysXTgsJointRows(btPhysXTgsJointRows& rows);
+	bool isPhysXBroken() const override { return m_broken; }
+    bool supportsPhysXRebinding() const override { return true; }
+protected:
+    const btConstraintLocalFrame* physXLocalFrames() const override { return m_frames; }
+	bool replacePhysXLocalFrames(const btConstraintLocalFrame& a, const btConstraintLocalFrame& b) override
+	{ return setFrames(a, b).isOk(); }
+	btTransform physXActorFrame(int slot) const override { return getActorToCom(slot); }
+    void onPhysXActorsChanged(btRigidBody*, btRigidBody*, const btTransform*) override;
+    void onPhysXOriginShift(const btVector3&) override;
+public:
+    bool bindPhysXTgsLinkFrame(int index, const btTransform& frame) override
+    { return setActorToCom(index, frame).isOk(); }
+    virtual bool getPhysXTgsJointRows(btPhysXTgsJointRows& rows);
     virtual void onPhysXTgsFeedback(const btPhysXTgsFeedback& value)
     {
         btTypedConstraint::onPhysXTgsFeedback(value);

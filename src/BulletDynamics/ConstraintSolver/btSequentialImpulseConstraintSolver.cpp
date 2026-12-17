@@ -802,7 +802,7 @@ int btSequentialImpulseConstraintSolver::getOrInitSolverBody(btCollisionObject& 
 	{
 		btRigidBody* rb = btRigidBody::upcast(&body);
 		//convert both active and kinematic objects (for their velocity)
-		if (rb && (rb->getInvMass() || rb->isKinematicObject()))
+		if (rb && (rb->getInvMass() || !rb->isStaticObject() || rb->isKinematicObject()))
 		{
 			solverBodyIdA = m_tmpSolverBodyPool.size();
 			btSolverBody& solverBody = m_tmpSolverBodyPool.expand();
@@ -1608,6 +1608,9 @@ btScalar btSequentialImpulseConstraintSolver::solveSingleIteration(int iteration
 		if (iteration < constraint.m_overrideNumSolverIterations)
 		{
 			btScalar residual = resolveSingleConstraintRowGeneric(m_tmpSolverBodyPool[constraint.m_solverBodyIdA], m_tmpSolverBodyPool[constraint.m_solverBodyIdB], constraint);
+			btTypedConstraint* owner = static_cast<btTypedConstraint*>(constraint.m_originalContactPoint);
+			if (owner && owner->getConstraintType() == PHYSX_CUSTOM_CONSTRAINT_TYPE)
+				owner->onExtensionRowResidual(iteration, constraint.m_jacDiagABInv != 0 ? residual : btScalar(0));
 			leastSquaresResidual = btMax(leastSquaresResidual, residual * residual);
 		}
 	}

@@ -1,5 +1,7 @@
 # 第3步：公共描述与Bullet接入接口
 
+> 2026-12-15 更新。参见[顺序 16 · Articulation 缓存与动力学查询](native-articulation-cache.md)。使用 `btPhysXArticulationCache` 管理步边界数据，`btPhysXArticulationDynamics::commonInit` 准备动力学查询。注册树用世界的 `applyArticulationCache` 和 `commonInit`。精度、字段、载荷寿命与矩阵尺寸见专项说明。
+
 完成日期：2026-10-14。生产代码仅依赖 Bullet，不包含 PhysX actor、scene、SDK 类型或库。
 
 本步完成可编译的公共描述、参数、坐标读取协议、帧快照、数学辅助函数、描述图保存/加载、RB/MB硬行适配，以及非刚体独立算子接口。具体八类关节、mimic/tendon、接触策略、PBD/FEM算子的完整移植仍按后续步骤实施；分类描述可保存不表示其运行后端已经实现。
@@ -73,8 +75,78 @@ spring/restitution/bias、angular/outputForce、owner/row ID、累计冲量/帧�
 
 ## Articulation 关节树与公共状态
 
-`btPhysXArticulation` 提供固定／浮动关节树构建、五种树关节的活动轴和状态、父子 COM 帧、link 位姿及速度和步间归档。`getDofIndex` 按 link 和轴定位状态。`read` 实现共享的 `btConstraintCoordinateProvider`，用 `linkIndex - 1` 作为 MultiBody 引用索引。`getJointMotion` 提供在子 link COM 处表达的单位广义速度运动列。球形关节的部分锁轴姿态可保存在 `BTPXART2`。`BTPXART1` 可继续读取。 [关节树与公共状态](articulation-tree-state.md) · [转动和球形状态合同](articulation-rotation-phase4.md)
+`btPhysXArticulation` 提供固定／浮动关节树构建、五种树关节的活动轴和状态、父子 COM 帧、link 位姿及速度和步间归档。`getDofIndex` 按 link 和轴定位状态。`read` 实现共享的 `btConstraintCoordinateProvider`，用 `linkIndex - 1` 作为 MultiBody 引用索引。`getJointMotion` 提供在子 link COM 处表达的单位广义速度运动列。步间归档保留球形关节的部分锁轴姿态。 [关节树与公共状态](articulation-tree-state.md) · [转动和球形状态合同](articulation-rotation-phase4.md)
 
 `btPhysXArticulationResponse` 为当前树帧准备质量响应，并支持整树批量冲量查询。`btPhysXArticulationTgs` 可一次步进，也可分为 `begin`、`startIteration`／`endIteration` 和 `finish`，迭代间可施加冲量。`evaluateState` 与正式状态写回复用运动学，用于读取暂存几何。步骤 2 的受支持关节和配置、单位及本地构建见 [Articulation 最小 CPU TGS](articulation-tgs-phase2.md)。
 
-`btPhysXArticulationDynamicsWorld` 与 `btPhysXArticulationConstraintSolver` 接入同世界混合。用 `addArticulation` 注册活动轴为 `FREE` 的树，`getArticulationView` 取 Bullet MultiBody 约束端点，`setLinkCollisionShape` 开启 link 碰撞，`getArticulationStatus` 查询结果。两种模式共用整树响应、TGS 位置／速度迭代、归档与回写。 [用法与边界](articulation-hybrid-phase3.md)
+`setJointParameters` 配置 `FREE` 或 `LIMITED` 轴的驱动、摩擦、速度上界和位置限位。`getJointParameters` 读取有效参数。新树自动启用 PhysX 默认摩擦和速度上界，可用 `setUseNativeJointDefaults` 在步间调整。模式由归档版本保存。`setCouplings` 配置同一棵树的 Mimic 和两种腱。 [参数和归档使用](articulation-native-acceptance.md)
+
+`btPhysXArticulationDynamicsWorld` 与 `btPhysXArticulationConstraintSolver` 接入同世界混合。用 `addArticulation` 注册树，`getArticulationView` 取 Bullet MultiBody 约束端点，`setLinkCollisionShape` 开启 link 碰撞，`getArticulationStatus` 查询结果。两种模式共用整树响应、TGS 位置／速度迭代、归档与回写。 [用法与边界](articulation-hybrid-phase3.md)
+
+## 刚体与 Articulation 接触
+
+`btBuildPhysXContactFrame` 将有序端点、固定步标识、距离参数、世界空间点流和有效材料整理为自包含输入。对象和步间状态沿用 `btConstraintObjectRef` 与 `btConstraintFrameSnapshot`。逐点冲量上限替换物体级默认值，零上限清除该点，`m_sourceIndices` 保留写回映射。可用 `btCombinePhysXContactMaterials` 处理形状／面材料，也可直接提交已解析的材料。
+
+`btPhysXContactPatchCache` 提供步间存取和失效。准备阶段使用 `previousPatches` 取得相邻步的候选锚点，成功写回后使用 `commit` 发布可复用记录。持久锚点由独立 PATCH 算子和两个运行世界共用。 [接触公共合同与对照](contact-input-phase1.md)
+
+`btStepPhysXHardContact` 接收公共接触帧和两个刚体的 COM 状态，执行单对标量 CPU TGS 硬法向步进。多对共享刚体可用 `btPhysXTgsRigidBody` 和 `btPhysXHardContactTgs` 的准备／逐轮接口，在每轮位置迭代后统一推进刚体。稀疏法向冲量保留源点索引和本帧分组。 [刚体硬法向 API 与调用顺序](contact-hard-normal-phase2.md)
+
+场景接触使用 `getContactRouting().saveScenePatchCache(manifold, cache)` 复制已提交的 PATCH 历史。重建匹配的有序接触对后，在首次步进前调用 `restoreScenePatchCache(manifold, cache)`。缓存由应用单独持有。每个锚点的 `m_reusedAnchor` 表明实际复用。见[重建合同和逐帧验收](native-complex.md)。
+
+两个运行世界通过 `getContactRouting` 共享接触路由。用 `setPairBackend` 配置逐对象对的后端和参数，用 `setDefaultBackend` 设置合格接触对的默认后端。流形适配入口从 Bullet 流形构建接触帧，TGS 冲量写回原流形索引。 [接触对配置和同世界调度](contact-hybrid-phase3.md)
+
+`btStepPhysXPatchContact` 和分阶段 `preparePatch` 使用同一刚体法向块并添加 PATCH 约束。世界通过 `m_enablePatchFriction` 或 `setDefaultBackend(BT_CONSTRAINT_BACKEND_PHYSX_TGS, true)` 启用 PATCH，按流形查询逐锚点切向冲量。 [PATCH 用法、缓存和边界](contact-patch-phase4.md)
+
+给端点配置 `m_torsionalPatchRadius` 或 `m_minTorsionalPatchRadius` 后，同一个 PATCH 入口会给合格的单锚点 patch 添加扭转行。`btPhysXPatchContactResult::m_torsionalImpulses`、`btPhysXHardContactTgs::getTorsionalImpulses()` 和世界路由器的 `getTorsionalImpulses(manifold)` 返回逐 patch 角冲量与有效半径。世界的 `getPreparedFrictionRowCount()` 统计切向和扭转总数，`getPreparedTorsionalRowCount()` 统计扭转子集。 [扭转摩擦参数、反馈与用法](contact-torsional-phase5.md)
+
+`btStepPhysXNormalContact` 与 `prepareNormal` 接受同一帧的硬／柔法向点。力式使用负 `m_restitution` 和阻尼，加速度式另设 `BT_PHYSX_CONTACT_ACCELERATION_SPRING`。`btStepPhysXPatchContact` 和 `preparePatch` 同样接受这两种柔顺模式。运行世界通过 `m_overrideMaterial` 配置逐对的有效 PhysX 材料。 [刚体柔顺法向用法和源版系数](contact-compliant-phase6.md)
+
+扩展接触固定输入用 `btPhysXTgsContactBody` 引用工作刚体或已开始的 `btPhysXArticulationTgs` 与树索引，传给 `prepareNormal` 或 `preparePatch`。逐轮 `solveIteration` 的 link 位置传空指针。同树 link 共享同一个树步骤。世界用 `getLinkCollider` 取端点，再走原有 `getContactRouting`。`setArticulationSelfCollision` 在步间启用同树流形并刷新相关碰撞算法。 [Articulation 扩展接触合同与示例](contact-articulation-phase7.md)
+
+用 `setSceneContactGeneration(true)` 开启源版 CPU PCM。用 `setSceneShapeSettings` 配置单对象形状偏移、材料、触发器和投机 CCD。 `btPhysXContactSceneCallbacks` 支持按叶子过滤、面材料采样与逐点修改。 `getSceneEvents` 返回当前批的触发和接触事件，`getSceneContactFrame` 返回标记对应的完整帧，`getNormalImpulses` 返回原始点序冲量。 `getSceneFallbackPairCount` 报告选中但由 Bullet 处理的候选对。 [场景用法、参数优先级与差异](contact-scene-phase8.md)
+
+要验证全 TGS 接触，可在启用场景构建后设置缺省 TGS 和 PATCH，逐步核对状态、实际 Bullet 行、原生反馈和回退计数。双路径测试覆盖同场景的混合配置、全 TGS 配置和步间后端切换。 [完整验收与复跑](contact-dual-acceptance-phase9.md)
+
+## 2026-12-14 统一端点与扩展关节
+
+`btPhysXTgsEndpoint` 统一世界、刚体和树端点。原有接触类型名作为别名保留。树根索引 0 对应 `btConstraintObjectRef` 的 link −1。帧读取核对树版本、迭代和姿态数组。刚体工作状态由每步序号与初始化版本识别。树使用应用提供的 ID，刚体场景接触仍使用碰撞代理身份，不要跨场景持久化代理编号。
+
+`btPhysXExtendedJointTgs` 消费已有带符号的 1D 行。用 `btPhysXArticulationDynamicsWorld::getArticulationJointEndpoint` 取得关节几何视图，`addTgsConstraint` 显式选择 TGS，`addConstraint` 和 `addMultiBodyConstraint` 保留原生 Bullet 行。`bindCoupling` 支持树内及普通引用。步间先恢复应用对象及树，再重建绑定并恢复相位。 [完整用法、测试与限制](unified-tgs-3-7.md)
+
+## 2026-12-14 通用约束接口与生命周期
+
+两个世界通过 `getConstraintLifecycle()` 提供 `createConstraint`、`setActors`、COM／原点变化通知、断裂监听和残差开关。回调的第二端 Jacobian 沿用 PhysX 减号约定，公共层转成已有的带符号行。每次实际子步最多 20 行。自定义对象由场景拥有，应用负责 connector 与 listener 的寿命。普通工厂对象使用工厂的 `setActors`，继续保留原 ID 和存档能力。含 link 的行需选择 TGS。[使用方法与限制](constraint-lifecycle.md)
+
+## 2026-12-14 刚体与 Articulation 运行状态
+
+在两个集成世界用 `btRigidBody::setPhysXRuntimeSettings`、`setPhysXMotionSettings` 显式启用动态刚体运动、休眠和稳定化。运动学对象用 `setPhysXKinematicTarget` 提交世界 COM 目标。树用 `btPhysXArticulation::setRuntimeSettings`、`setLinkMotionSettings`，已注册树优先用世界的 `putArticulationToSleep`、`wakeUpArticulation`、`setArticulationFixedBase`。动态刚体可在步间捕获和恢复快照，启用运行策略的树写 `BTPXART6`。刚体布局及多体约束虚表已变化，使用方需重新构建。[参数优先级、混合与全 TGS 用法、复现和边界](runtime-state.md)
+
+## 2026-12-14 逐形状设置与接触对生命周期
+
+两个集成世界通过 `getContactRouting()` 使用 `getSceneShapeSettings(object,leaf,out)`、`setSceneShapeSettings(object,leaf,settings)` 和 `clearSceneShapeSettings(object,leaf)`。叶索引从零开始，按复合形状深度优先展开。开启场景几何后为目标对象对选择 TGS。注册 `setSceneFilter` 后由有状态过滤器决定检测、响应和报告，原 `setSceneCallbacks` 保留材料取样、修改和新增的 `onSceneEvents`。可按叶或整对象 `resetSceneFiltering`。接触对 ID 只在本场景有效。删除事件先检查移除掩码，读取速度及姿态前检查 `m_extraData`。库和调用方需重编。[代码示例、验收与限制](shape-pair-lifecycle.md)
+
+## 2026-12-14 原生离散接触几何
+
+`BulletDynamics/Dynamics/btPhysXSceneGeometry.h` 提供 `btPhysXSceneGeometry`。通过 `buildHeightField`、`buildConvexCore`、`buildCustom`、`buildTriangleMesh` 或 `buildSdf` 构建资源，赋给 `btPhysXContactSceneShapeSettings::m_geometry`，相对叶姿态由 `m_geometryPose` 指定。用 `setSceneShapeSettings` 绑定。用 `supportsPair` 判断响应组合，`supportsOverlap` 判断重叠查询组合。事件中 `m_geometryType` 表示实际原生类型，`m_shape` 保留 Bullet 代理。设置为空保留原转换方式。库和使用方需重编。[参数、混合和全 TGS 场景、源版差异与复现](native-contact-geometry.md)
+
+## 2026-12-15 非 PCM 离散狭相与缓存
+
+`btPhysXContactSceneParameters::m_narrowPhase` 的 `m_enablePcm` 默认 true，`m_disableContactCache` 默认 false。两位在启用场景时确定。传统狭相调用固定源版的 `g_ContactMethodTable`。禁用局部接触缓存只影响非 PCM 允许表，不影响 PCM 和 PATCH。用 `getSceneNarrowPhaseStatistics()` 查看最近一次检测，用 `resetSceneContactCache(object,leaf)` 清缓存并保留过滤决定与配对身份。直接几何查询可以传同一选项，缓存提供 `lastResult()`。库和调用方需重编。[四种配置、使用示例与验收](native-contact-legacy.md)
+
+## 2026-12-15 PhysX CPU sweep CCD
+
+`btPhysXContactSceneParameters::m_enableCcd` 默认关闭。场景、对象和接触对同时启用才会主动扫掠。在两个世界中通过 `getContactRouting().setSceneCcdBodySettings(object,settings)` 设置动态刚体或 link。默认过滤使用 `m_ccdPairFlags`，自定义过滤显式返回 `BT_PHYSX_SCENE_DETECT_CCD` 和需要的求解／通知位。逐对 Bullet 覆盖继续生效。
+
+`btPhysXSceneGeometry::sweepCcd` 提供独立几何查询。场景中用 `modifyCcdContact` 修改扫掠接触。用 `getSceneCcdContacts()` 和 `getSceneEvents()` 读取本子步的命中和事件，`m_ccdContact` 为关联索引。库与使用方需一起重编。[两种使用方式、参数、支持边界与 SDK 验收](native-sweep-ccd.md)。
+
+## 2026-12-15 接触与断裂报告
+
+通过 `getConstraintLifecycle().setBreakListener` 注册断裂监听器。每个实际子步写回后先完成过滤结算，再逐条调用 `onConstraintBreak`。每次传一条记录。`getBreakEvents()` 保留本次外层步进已经完成的断裂，事件含子步序号和反馈快照。未启用原生几何时也能收到断裂。Bullet 流形回退的诊断仍由路由返回，不丢弃已成功完成的子步。
+
+通过 `getContactRouting().setSceneCallbacks` 注册场景监听器，按需订阅 FOUND、PERSISTS、LOST、CCD、接触点和额外数据。触发批次走 `onTrigger`，随后每个 actor 对走一次 `onContact`。同步查询使用 `getSceneContactReports()`。`m_extraDataIndices` 给出各轮首次请求数据的形状对下标。`m_actorPose` 为世界 actor 帧，`m_eventPose` 为世界 COM 帧。`BT_PHYSX_SCENE_NOTIFY_CONTACT_POINTS` 打开点及法向冲量快照。`onSceneEvents` 最后收到原逐叶数据，同一事件只统计一次。库和调用方需重编。[可编译示例、时序和两种路径](native-report-timing.md)
+
+## 2026-12-15 · CPU 场景与求解策略
+
+`btPhysXTgsDynamicsWorld` 和 `btPhysXArticulationDynamicsWorld` 共用 `getContactRouting().setCpuSceneSettings(const btPhysXCpuSceneSettings&)`。默认关闭，场景步外设置 `m_enabled=true` 后启用。后端选择、原生接触生成、刚体运行状态仍分别指定。`getCpuScene()` 提供 `settings()`、`statistics()`、`getBodyInfo(object,info)` 和 `activeActors()`。只读记录对应最后实际子步，零步清空，删除对象后不可继续使用旧指针。
+
+`btPhysXTgsRigidBody::getIntegratedAngularMotion()` 输出世界角位移，`getIntegratedScaledAngularMotion()` 保留求解器惯量缩放。普通世界行与原生浮点行分别使用两者。`btRigidBody` 和路由等结构布局有变动，库和调用端需要同时重编。完整配置、按对混合、合格行全 TGS、诊断和源版差异见[顺序 15](native-cpu-policy.md)。

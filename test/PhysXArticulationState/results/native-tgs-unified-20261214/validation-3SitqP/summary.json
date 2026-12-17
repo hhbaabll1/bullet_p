@@ -1,0 +1,8 @@
+{
+  "source_base": "1840a19d01977375c0039163a05f7e90efe2c2f3",
+  "physx": "7845321d31fa3619917ebe127ab5e08e73de0bdb",
+  "double": 550,
+  "float": 407,
+  "sanitize": 155,
+  "max_sdk_impulse_error": 8.29768718e-07
+}

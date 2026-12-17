@@ -31,6 +31,7 @@ protected:
 	btMatrix3x3 m_frameInB;
 
 public:
+	btRigidBody* getRuntimeRigidEndpoint(int slot) const override { return slot ? m_rigidBodyB : m_rigidBodyA; }
 	btMultiBodyFixedConstraint(btMultiBody* body, int link, btRigidBody* bodyB, const btVector3& pivotInA, const btVector3& pivotInB, const btMatrix3x3& frameInA, const btMatrix3x3& frameInB);
 	btMultiBodyFixedConstraint(btMultiBody* bodyA, int linkA, btMultiBody* bodyB, int linkB, const btVector3& pivotInA, const btVector3& pivotInB, const btMatrix3x3& frameInA, const btMatrix3x3& frameInB);
 

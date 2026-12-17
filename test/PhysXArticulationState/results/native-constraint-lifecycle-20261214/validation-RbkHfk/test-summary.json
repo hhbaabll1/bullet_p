@@ -1,0 +1,17 @@
+{
+  "double": {
+    "total": 605,
+    "lifecycle": 42,
+    "lifecycleNative": 13
+  },
+  "float": {
+    "total": 449,
+    "lifecycle": 42,
+    "lifecycleNative": 0
+  },
+  "sanitize": {
+    "total": 197,
+    "lifecycle": 42,
+    "lifecycleNative": 0
+  }
+}

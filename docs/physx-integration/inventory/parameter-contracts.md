@@ -154,7 +154,9 @@
 
 **合法性/坐标/子模式：** normal 单边，切向 static/dynamic Coulomb；PATCH 为该版唯一 friction enum；restitution<0 代表 compliant stiffness；combine 优先级 MAX>MULTIPLY>MIN>AVERAGE；mixed rigid/compliant、force/acceleration compliant 有专门组合规则；target velocity/maxImpulse/接触法线等 callback 覆盖也须消费。
 
-**单位：** penetration/contactOffset/restOffset/torsionalRadius L；restitution/friction 无量纲；negative restitution 的 compliant 解释需映射 stiffness；maxImpulse ML/T。
+**单位。** 穿透量、接触／静止偏移和扭转半径为 L。非负 restitution 和摩擦系数无量纲。负 restitution 的绝对值编码刚度，力式刚度和阻尼分别为 M/T²、M/T，加速度式分别为 1/T²、1/T。`maxImpulse` 为 ML/T。 [刚体柔顺法向合同与用法](../contact-compliant-phase6.md)
+
+**场景合同。** 源版 CPU PCM 使用两端接触偏移之和与投机距离。求解使用两端静止偏移之和。每片叶形状拥有独立 PCM 与身份，面材料先解析原始三角形索引，再用公共材料规则合成有效值。逐点修改写入同一公共接触帧。 [场景接口与优先级](../contact-scene-phase8.md)
 
 **更新时机：** 步间修改参数并使缓存失效；拓扑变更先从 world/scene 移除。
 

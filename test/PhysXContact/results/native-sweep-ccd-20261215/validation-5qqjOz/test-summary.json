@@ -1,0 +1,22 @@
+{
+  "double": {
+    "total": 1108,
+    "ccd": 63,
+    "ccdNative": 30
+  },
+  "float": {
+    "total": 848,
+    "ccd": 63,
+    "ccdNative": 0
+  },
+  "sanitize": {
+    "total": 660,
+    "ccd": 63,
+    "ccdNative": 30
+  },
+  "disabled": {
+    "total": 59,
+    "ccd": 0,
+    "ccdNative": 0
+  }
+}

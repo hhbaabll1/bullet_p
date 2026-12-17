@@ -1,0 +1,62 @@
+{
+  "double": {
+    "passed": 1883,
+    "new": 142,
+    "sdk": 42,
+    "events": 33,
+    "capacity": 109,
+    "actor_preview_max_error": 0,
+    "friction": {
+      "full": 11.633502735205226,
+      "mixed": 12.211125370149992,
+      "sdk": 11.634260967373848,
+      "scaled": 6.0013970787804714e-05
+    },
+    "changed_scenes": [],
+    "changed_sha256": [],
+    "scenes": 33,
+    "frames_per_route": 3200,
+    "max_full_sdk": [
+      "friction",
+      6.0014e-05
+    ]
+  },
+  "float": {
+    "passed": 1637,
+    "new": 142,
+    "sdk": 42,
+    "events": 33,
+    "capacity": 109,
+    "actor_preview_max_error": 0,
+    "friction": {
+      "full": 11.633817307651043,
+      "mixed": 12.2111189737916,
+      "sdk": 11.634260967373848,
+      "scaled": 3.5115605412197064e-05
+    },
+    "changed_scenes": [],
+    "changed_sha256": [],
+    "scenes": 33,
+    "frames_per_route": 3200,
+    "max_full_sdk": [
+      "friction",
+      3.51156e-05
+    ]
+  },
+  "sanitize": {
+    "passed": 1478,
+    "new": 142,
+    "sdk": 42,
+    "events": 33,
+    "capacity": 109,
+    "actor_preview_max_error": 0
+  },
+  "disabled": {
+    "passed": 164,
+    "new": 24,
+    "sdk": 0,
+    "events": 24,
+    "capacity": 0,
+    "actor_preview_max_error": null
+  }
+}

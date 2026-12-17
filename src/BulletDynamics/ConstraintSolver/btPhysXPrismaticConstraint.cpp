@@ -179,18 +179,15 @@ btScalar btPhysXPrismaticConstraint::getPosition() const
 {return (worldFrame(0).inverse()*worldFrame(1).getOrigin()).x();}
 btScalar btPhysXPrismaticConstraint::getVelocity() const
 {
-    const btTransform a=worldFrame(0),b=worldFrame(1);
-    const btVector3 axis=a.getBasis().getColumn(0);
-    const btVector3 va=m_rbA.getLinearVelocity()+m_rbA.getAngularVelocity().cross(a.getOrigin()-m_rbA.getCenterOfMassPosition());
-    const btVector3 vb=m_rbB.getLinearVelocity()+m_rbB.getAngularVelocity().cross(b.getOrigin()-m_rbB.getCenterOfMassPosition());
-    return (vb-va).dot(axis);
+    btPhysXJointKinematics state;
+    return state.read(*this) ? state.m_relativeLinearVelocity.x() : btScalar(0);
 }
 void btPhysXPrismaticConstraint::buildRows(const btTransform& a, const btTransform& b,
     btPhysXTgsJointRows& out) const
 {
     btPhysXPrismaticRow rows[7];
-    const int count = btBuildPhysXPrismaticRows(a, b, m_rbA.getCenterOfMassPosition(),
-        m_rbB.getCenterOfMassPosition(), m_parameters, rows);
+    const int count = btBuildPhysXPrismaticRows(a, b, getRigidBodyA().getCenterOfMassPosition(),
+        getRigidBodyB().getCenterOfMassPosition(), m_parameters, rows);
     if (count) out.m_anchorA = rows[0].m_anchorA;
     for(int i=0;i<count;++i) {
         const btPhysXPrismaticRow& s=rows[i];btPhysXTgs1DRow r;

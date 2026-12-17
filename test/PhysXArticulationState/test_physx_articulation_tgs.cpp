@@ -76,6 +76,8 @@ bool forceTiming()
 	{
 		input.m_externalForcesEveryPositionIteration = perPosition != 0;
 		btPhysXArticulation tree;
+		// Compare the external-force integration in isolation.
+		tree.setUseNativeJointDefaults(false);
 		CHECK(tree.initialize(11, true, links, &initial).isOk());
 		btPhysXArticulationTgs tgs;
 		CHECK(tgs.step(tree, dt, input).isOk());
@@ -214,7 +216,8 @@ bool invalidInputs()
 	btAlignedObjectArray<btPhysXArticulationLinkDesc> limited = slider();
 	limited[1].m_motion[BT_CONSTRAINT_X] = BT_CONSTRAINT_LIMITED;
 	CHECK(tree.initialize(14, true, limited).isOk());
-	CHECK(tgs.begin(tree, 1, input).m_code == BT_CONSTRAINT_UNSUPPORTED);
+	CHECK(tgs.step(tree, 1, input).isOk());
+	CHECK(near(tree.getState().m_jointPosition[0], 0));
 	return true;
 }
 

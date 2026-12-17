@@ -1,0 +1,22 @@
+{
+  "double": {
+    "total": 1382,
+    "cpu": 119,
+    "cpuNative": 29
+  },
+  "float": {
+    "total": 1068,
+    "cpu": 119,
+    "cpuNative": 0
+  },
+  "sanitize": {
+    "total": 934,
+    "cpu": 119,
+    "cpuNative": 29
+  },
+  "disabled": {
+    "total": 71,
+    "cpu": 12,
+    "cpuNative": 0
+  }
+}

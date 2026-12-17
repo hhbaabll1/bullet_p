@@ -20,6 +20,17 @@
 #include <cmath>
 #include <limits>
 using namespace physx;
+
+static void synchronizeBodyState(btRigidBody& body, const PxRigidDynamic& oracle)
+{
+    const PxTransform pose = oracle.getGlobalPose();
+    const PxVec3 linear = oracle.getLinearVelocity(), angular = oracle.getAngularVelocity();
+    body.setCenterOfMassPose(btVector3(pose.p.x, pose.p.y, pose.p.z),
+        btQuaternion(pose.q.x, pose.q.y, pose.q.z, pose.q.w));
+    body.setLinearVelocity(btVector3(linear.x, linear.y, linear.z));
+    body.setAngularVelocity(btVector3(angular.x, angular.y, angular.z));
+}
+
 int main(int argc,char** argv)
 {
     if(argc<3||argc>5)return 2;
@@ -31,6 +42,7 @@ int main(int argc,char** argv)
     PxDefaultCpuDispatcher* cpu=PxDefaultCpuDispatcherCreate(1);PxSceneDesc desc(physics->getTolerancesScale());desc.gravity=PxVec3(0);desc.cpuDispatcher=cpu;desc.filterShader=PxDefaultSimulationFilterShader;desc.solverType=PxSolverType::eTGS;
     PxScene* scene=physics->createScene(desc);
     btDefaultCollisionConfiguration config;btCollisionDispatcher dispatcher(&config);btDbvtBroadphase broadphase;btPhysXTgsDynamicsWorld world(&dispatcher,&broadphase,&config);world.setGravity(btVector3(0,0,0));world.setTgsIterations(8,2);
+    world.setTgsNativeFloatArithmetic(true);
     btSphereShape shape(.1);btRigidBody::btRigidBodyConstructionInfo info(2,0,&shape,btVector3(.02,.03,.04));btRigidBody body(info);body.setDamping(0,0);body.setFlags(0);body.setActivationState(DISABLE_DEACTIVATION);
     btTransform initial=btTransform::getIdentity();initial.setOrigin(type==0?btVector3(.5,.1,0):type==3?btVector3(.3,.04,.02):btVector3(.02,.03,0));
     if(type==1||type==2)initial.setRotation(btQuaternion(btVector3(1,0,0),btScalar(.7)));
@@ -378,13 +390,30 @@ int main(int argc,char** argv)
         description.m_payload[0]|=2;
         btAlignedObjectArray<unsigned char> phase;
         btPhysXJointPayload::put(phase,
-            static_cast<btPhysXRevoluteConstraint*>(references[0].get())->getCurrentWrappedAngle());
+            static_cast<btPhysXRevoluteConstraint*>(references[0].get())->getCouplingAngle());
         btPhysXJointPayload::put(phase,nativeRackTravel);
         // Skip flags and ratio. Update only previousAngle0 and travel0.
         for (int i=0;i<phase.size();++i) description.m_payload[9+i]=phase[i];
         return rack.readDescription(description).isOk();
     };
-    for(int frame=0;frame<120;++frame){const btScalar dt=btScalar(1)/120;if(sameInput){PxTransform current=native->getGlobalPose();PxVec3 linear=native->getLinearVelocity(),angular=native->getAngularVelocity();body.setCenterOfMassTransform(btTransform(btQuaternion(current.q.x,current.q.y,current.q.z,current.q.w),btVector3(current.p.x,current.p.y,current.p.z)));body.setLinearVelocity(btVector3(linear.x,linear.y,linear.z));body.setAngularVelocity(btVector3(angular.x,angular.y,angular.z));if(pair){current=nativePartner->getGlobalPose();linear=nativePartner->getLinearVelocity();angular=nativePartner->getAngularVelocity();partner.setCenterOfMassTransform(btTransform(btQuaternion(current.q.x,current.q.y,current.q.z,current.q.w),btVector3(current.p.x,current.p.y,current.p.z)));partner.setLinearVelocity(btVector3(linear.x,linear.y,linear.z));partner.setAngularVelocity(btVector3(angular.x,angular.y,angular.z));}}if(forces){body.applyCentralForce(btVector3(1,2,-.5));body.applyTorque(btVector3(.02,-.01,.03));native->addForce(PxVec3(1,2,-.5));native->addTorque(PxVec3(.02f,-.01f,.03f));}if(type==6&&sameInput)checkGearPhase(frame);
+    for (int frame = 0; frame < 120; ++frame)
+    {
+        const btScalar dt = btScalar(1) / 120;
+        if (sameInput)
+        {
+            synchronizeBodyState(body, *native);
+            if (pair)
+                synchronizeBodyState(partner, *nativePartner);
+        }
+        if (forces)
+        {
+            body.applyCentralForce(btVector3(1,2,-.5));
+            body.applyTorque(btVector3(.02,-.01,.03));
+            native->addForce(PxVec3(1,2,-.5));
+            native->addTorque(PxVec3(.02f,-.01f,.03f));
+        }
+        if (type == 6 && sameInput)
+            checkGearPhase(frame);
         if (type==7 && mode("detach"))
         {
             if (frame==59)

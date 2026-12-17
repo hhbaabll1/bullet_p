@@ -1,0 +1,148 @@
+build	test	max_scaled	samples
+double	PhysXArticulationCache_precision_prismatic		
+double	PhysXArticulationCache_precision_revolute		
+double	PhysXArticulationCache_precision_world		
+double	PhysXArticulationCache_mass_atomic		
+double	PhysXArticulationCache_mass_cache		
+double	PhysXArticulationCache_mass_sleep		
+double	PhysXArticulationCache_mass_full		
+double	PhysXArticulationCache_mass_mixed		
+double	PhysXArticulationCache_mass_shapes		
+double	PhysXArticulationCache_mass_bullet_contact		
+double	PhysXArticulationCache_mass_angular		
+double	PhysXArticulationCache_mass_callback		
+double	PhysXArticulationCache_mass_native_contact		
+double	PhysXArticulationCacheNative_mass_fp_mass	2.54966897e-07	9
+double	PhysXArticulationCacheNative_mass_fp_jacobian	1.51413927e-07	90
+double	PhysXArticulationCacheNative_mass_fp_com	2.75689641e-07	6
+double	PhysXArticulationCacheNative_mass_fp_gravity	2.7096279e-07	3
+double	PhysXArticulationCacheNative_mass_fp_coriolis	0	3
+double	PhysXArticulationCacheNative_mass_fp_forward	1.9787124e-07	3
+double	PhysXArticulationCacheNative_mass_fp_accel	3.6151554e-06	51
+double	PhysXArticulationCacheNative_mass_fp_incoming	2.58126981e-06	42
+double	PhysXArticulationCacheNative_mass_vp_mass	6.85235315e-07	81
+double	PhysXArticulationCacheNative_mass_vp_jacobian	2.03881616e-07	324
+double	PhysXArticulationCacheNative_mass_vp_com	2.75689641e-07	6
+double	PhysXArticulationCacheNative_mass_vp_gravity	2.7096279e-07	9
+double	PhysXArticulationCacheNative_mass_vp_coriolis	8.8542358e-07	9
+double	PhysXArticulationCacheNative_mass_vp_forward	5.39819131e-07	3
+double	PhysXArticulationCacheNative_mass_vp_accel	9.79951776e-06	51
+double	PhysXArticulationCacheNative_mass_vp_incoming	4.58573626e-06	42
+double	PhysXArticulationCacheNative_mass_fr_mass	5.5277314e-06	81
+double	PhysXArticulationCacheNative_mass_fr_jacobian	9.98603458e-07	378
+double	PhysXArticulationCacheNative_mass_fr_com	3.76754071e-07	6
+double	PhysXArticulationCacheNative_mass_fr_gravity	1.23256294e-06	9
+double	PhysXArticulationCacheNative_mass_fr_coriolis	1.29400899e-06	9
+double	PhysXArticulationCacheNative_mass_fr_forward	3.51879219e-06	9
+double	PhysXArticulationCacheNative_mass_fr_accel	6.40369144e-06	81
+double	PhysXArticulationCacheNative_mass_fr_incoming	1.75229761e-05	66
+double	PhysXArticulationCacheNative_mass_vr_mass	6.71542286e-06	225
+double	PhysXArticulationCacheNative_mass_vr_jacobian	9.98603458e-07	720
+double	PhysXArticulationCacheNative_mass_vr_com	3.76754071e-07	6
+double	PhysXArticulationCacheNative_mass_vr_gravity	1.23256294e-06	15
+double	PhysXArticulationCacheNative_mass_vr_coriolis	2.04860902e-05	15
+double	PhysXArticulationCacheNative_mass_vr_forward	3.58262596e-06	9
+double	PhysXArticulationCacheNative_mass_vr_accel	1.00422134e-05	81
+double	PhysXArticulationCacheNative_mass_vr_incoming	8.14647441e-06	66
+float	PhysXArticulationCache_precision_prismatic		
+float	PhysXArticulationCache_precision_revolute		
+float	PhysXArticulationCache_precision_world		
+float	PhysXArticulationCache_mass_atomic		
+float	PhysXArticulationCache_mass_cache		
+float	PhysXArticulationCache_mass_sleep		
+float	PhysXArticulationCache_mass_full		
+float	PhysXArticulationCache_mass_mixed		
+float	PhysXArticulationCache_mass_shapes		
+float	PhysXArticulationCache_mass_bullet_contact		
+float	PhysXArticulationCache_mass_angular		
+float	PhysXArticulationCache_mass_callback		
+float	PhysXArticulationCache_mass_native_contact		
+float	PhysXArticulationCacheNative_mass_fp_mass	3.90976964e-07	9
+float	PhysXArticulationCacheNative_mass_fp_jacobian	1.87458389e-07	90
+float	PhysXArticulationCacheNative_mass_fp_com	3.37614038e-07	6
+float	PhysXArticulationCacheNative_mass_fp_gravity	5.32577941e-07	3
+float	PhysXArticulationCacheNative_mass_fp_coriolis	0	3
+float	PhysXArticulationCacheNative_mass_fp_forward	7.53727904e-07	3
+float	PhysXArticulationCacheNative_mass_fp_accel	9.68938751e-06	51
+float	PhysXArticulationCacheNative_mass_fp_incoming	3.43062648e-06	42
+float	PhysXArticulationCacheNative_mass_vp_mass	7.22453959e-07	81
+float	PhysXArticulationCacheNative_mass_vp_jacobian	4.7878706e-07	324
+float	PhysXArticulationCacheNative_mass_vp_com	3.37614038e-07	6
+float	PhysXArticulationCacheNative_mass_vp_gravity	5.32577941e-07	9
+float	PhysXArticulationCacheNative_mass_vp_coriolis	1.27130395e-06	9
+float	PhysXArticulationCacheNative_mass_vp_forward	2.59773614e-06	3
+float	PhysXArticulationCacheNative_mass_vp_accel	6.97218498e-05	51
+float	PhysXArticulationCacheNative_mass_vp_incoming	1.09955596e-05	42
+float	PhysXArticulationCacheNative_mass_fr_mass	5.62680536e-06	81
+float	PhysXArticulationCacheNative_mass_fr_jacobian	1.06535678e-06	378
+float	PhysXArticulationCacheNative_mass_fr_com	3.93352812e-07	6
+float	PhysXArticulationCacheNative_mass_fr_gravity	4.63044643e-06	9
+float	PhysXArticulationCacheNative_mass_fr_coriolis	4.09584301e-06	9
+float	PhysXArticulationCacheNative_mass_fr_forward	5.64460176e-06	9
+float	PhysXArticulationCacheNative_mass_fr_accel	2.73118479e-05	81
+float	PhysXArticulationCacheNative_mass_fr_incoming	8.63495719e-05	66
+float	PhysXArticulationCacheNative_mass_vr_mass	2.12413294e-05	225
+float	PhysXArticulationCacheNative_mass_vr_jacobian	1.35869624e-06	720
+float	PhysXArticulationCacheNative_mass_vr_com	3.93352812e-07	6
+float	PhysXArticulationCacheNative_mass_vr_gravity	7.69565339e-06	15
+float	PhysXArticulationCacheNative_mass_vr_coriolis	8.32761618e-05	15
+float	PhysXArticulationCacheNative_mass_vr_forward	3.55028647e-06	9
+float	PhysXArticulationCacheNative_mass_vr_accel	9.05554867e-05	81
+float	PhysXArticulationCacheNative_mass_vr_incoming	2.48548502e-05	66
+sanitize	PhysXArticulationCache_precision_prismatic		
+sanitize	PhysXArticulationCache_precision_revolute		
+sanitize	PhysXArticulationCache_precision_world		
+sanitize	PhysXArticulationCache_mass_atomic		
+sanitize	PhysXArticulationCache_mass_cache		
+sanitize	PhysXArticulationCache_mass_sleep		
+sanitize	PhysXArticulationCache_mass_full		
+sanitize	PhysXArticulationCache_mass_mixed		
+sanitize	PhysXArticulationCache_mass_shapes		
+sanitize	PhysXArticulationCache_mass_bullet_contact		
+sanitize	PhysXArticulationCache_mass_angular		
+sanitize	PhysXArticulationCache_mass_callback		
+sanitize	PhysXArticulationCache_mass_native_contact		
+sanitize	PhysXArticulationCacheNative_mass_fp_mass	2.54966897e-07	9
+sanitize	PhysXArticulationCacheNative_mass_fp_jacobian	1.51413927e-07	90
+sanitize	PhysXArticulationCacheNative_mass_fp_com	2.75689641e-07	6
+sanitize	PhysXArticulationCacheNative_mass_fp_gravity	2.7096279e-07	3
+sanitize	PhysXArticulationCacheNative_mass_fp_coriolis	0	3
+sanitize	PhysXArticulationCacheNative_mass_fp_forward	1.9787124e-07	3
+sanitize	PhysXArticulationCacheNative_mass_fp_accel	3.6151554e-06	51
+sanitize	PhysXArticulationCacheNative_mass_fp_incoming	2.58126981e-06	42
+sanitize	PhysXArticulationCacheNative_mass_vp_mass	6.85235315e-07	81
+sanitize	PhysXArticulationCacheNative_mass_vp_jacobian	2.03881616e-07	324
+sanitize	PhysXArticulationCacheNative_mass_vp_com	2.75689641e-07	6
+sanitize	PhysXArticulationCacheNative_mass_vp_gravity	2.7096279e-07	9
+sanitize	PhysXArticulationCacheNative_mass_vp_coriolis	8.8542358e-07	9
+sanitize	PhysXArticulationCacheNative_mass_vp_forward	5.39819131e-07	3
+sanitize	PhysXArticulationCacheNative_mass_vp_accel	9.79951776e-06	51
+sanitize	PhysXArticulationCacheNative_mass_vp_incoming	4.58573626e-06	42
+sanitize	PhysXArticulationCacheNative_mass_fr_mass	5.5277314e-06	81
+sanitize	PhysXArticulationCacheNative_mass_fr_jacobian	9.98603458e-07	378
+sanitize	PhysXArticulationCacheNative_mass_fr_com	3.76754071e-07	6
+sanitize	PhysXArticulationCacheNative_mass_fr_gravity	1.23256294e-06	9
+sanitize	PhysXArticulationCacheNative_mass_fr_coriolis	1.29400899e-06	9
+sanitize	PhysXArticulationCacheNative_mass_fr_forward	3.51879219e-06	9
+sanitize	PhysXArticulationCacheNative_mass_fr_accel	6.40369144e-06	81
+sanitize	PhysXArticulationCacheNative_mass_fr_incoming	1.75229761e-05	66
+sanitize	PhysXArticulationCacheNative_mass_vr_mass	6.71542286e-06	225
+sanitize	PhysXArticulationCacheNative_mass_vr_jacobian	9.98603458e-07	720
+sanitize	PhysXArticulationCacheNative_mass_vr_com	3.76754071e-07	6
+sanitize	PhysXArticulationCacheNative_mass_vr_gravity	1.23256294e-06	15
+sanitize	PhysXArticulationCacheNative_mass_vr_coriolis	2.04860902e-05	15
+sanitize	PhysXArticulationCacheNative_mass_vr_forward	3.58262596e-06	9
+sanitize	PhysXArticulationCacheNative_mass_vr_accel	1.00422134e-05	81
+sanitize	PhysXArticulationCacheNative_mass_vr_incoming	8.14647441e-06	66
+disabled	PhysXArticulationCache_precision_prismatic		
+disabled	PhysXArticulationCache_precision_revolute		
+disabled	PhysXArticulationCache_precision_world		
+disabled	PhysXArticulationCache_mass_atomic		
+disabled	PhysXArticulationCache_mass_cache		
+disabled	PhysXArticulationCache_mass_sleep		
+disabled	PhysXArticulationCache_mass_full		
+disabled	PhysXArticulationCache_mass_mixed		
+disabled	PhysXArticulationCache_mass_shapes		
+disabled	PhysXArticulationCache_mass_bullet_contact		
+disabled	PhysXArticulationCache_mass_angular		
+disabled	PhysXArticulationCache_mass_callback		

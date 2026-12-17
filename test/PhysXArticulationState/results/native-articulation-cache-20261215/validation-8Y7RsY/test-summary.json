@@ -1,0 +1,22 @@
+{
+  "double": {
+    "total": 1472,
+    "cache": 18,
+    "cacheNative": 72
+  },
+  "float": {
+    "total": 1086,
+    "cache": 18,
+    "cacheNative": 0
+  },
+  "sanitize": {
+    "total": 1024,
+    "cache": 18,
+    "cacheNative": 72
+  },
+  "disabled": {
+    "total": 89,
+    "cache": 18,
+    "cacheNative": 0
+  }
+}

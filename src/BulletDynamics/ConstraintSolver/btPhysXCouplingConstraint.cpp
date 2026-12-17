@@ -29,6 +29,7 @@
 // PhysX 5.6.1 ExtGearJoint.cpp and ExtRackAndPinionJoint.cpp.
 #include "btPhysXCouplingConstraint.h"
 #include "btPhysXD6Constraint.h"
+#include "BulletDynamics/Featherstone/btPhysXArticulation.h"
 #include "btPhysXJointPayload.h"
 #include "btPhysXOrdinaryJointArchive.h"
 #include "btPhysXPrismaticConstraint.h"
@@ -55,9 +56,9 @@ btScalar coordinate(const btTypedConstraint& reference,bool angular)
     if (reference.getConstraintType()==PHYSX_D6_CONSTRAINT_TYPE)
     {
         const auto& joint=static_cast<const btPhysXD6Constraint&>(reference);
-        return angular ? joint.getTwistAngle() : joint.getRelativeTransform().getOrigin().x();
+        return angular ? joint.getCouplingAngle() : joint.getRelativeTransform().getOrigin().x();
     }
-    if (angular) return static_cast<const btPhysXRevoluteConstraint&>(reference).getCurrentWrappedAngle();
+    if (angular) return static_cast<const btPhysXRevoluteConstraint&>(reference).getCouplingAngle();
     return static_cast<const btPhysXPrismaticConstraint&>(reference).getPosition();
 }
 
@@ -72,7 +73,7 @@ int signFor(const btTypedConstraint& reference,const btRigidBody& a,const btRigi
 btPhysXCouplingConstraint::btPhysXCouplingConstraint(btTypedConstraintType type,
     btRigidBody& a,btRigidBody& b,const btTransform& fa,const btTransform& fb,btScalar ratio)
     :btPhysXOrdinaryRigidJoint(type,a,b,fa,fb),m_references{nullptr,nullptr},
-     m_referenceIds{0,0},m_ratio(ratio),m_rackPosition(0),m_rackAngle(0),m_factoryBound(false)
+     m_referenceIds{0,0},m_trees{0,0},m_children{-1,-1},m_treeSigns{0,0},m_treeVersions{0,0},m_ratio(ratio),m_rackPosition(0),m_rackAngle(0),m_factoryBound(false)
 {
     resetPhase();
 }
@@ -108,11 +109,15 @@ btConstraintStatus btPhysXCouplingConstraint::setReferences(btTypedConstraint* f
         const btTypedConstraintType required=rack() && i==1 ?
             PHYSX_PRISMATIC_CONSTRAINT_TYPE : PHYSX_REVOLUTE_CONSTRAINT_TYPE;
         const int type=joints[i]->getConstraintType();
-        if ((type!=required && type!=PHYSX_D6_CONSTRAINT_TYPE) || !signFor(*joints[i],m_rbA,m_rbB))
+        if ((type!=required && type!=PHYSX_D6_CONSTRAINT_TYPE) || !signFor(*joints[i],getRigidBodyA(),getRigidBodyB()))
             return invalid("invalid coupling coordinate joint or disconnected endpoint");
     }
     for (int i=0;i<2;++i)
     {
+        m_trees[i]=0;
+        m_children[i]=-1;
+        m_treeSigns[i]=0;
+        m_treeVersions[i]=0;
         m_references[i]=joints[i];
         m_referenceIds[i]=ids[i];
     }
@@ -134,21 +139,21 @@ void btPhysXCouplingConstraint::buildRows(const btTransform& a,const btTransform
 {
     btScalar angle[2]={0,0};
     int sign[2]={0,0};
-    if (m_references[0] && m_references[1])
+    if ((m_references[0] || m_trees[0]) && (m_references[1] || m_trees[1]))
     {
-        angle[0]=coordinate(*m_references[0],true);
-        if (!rack()) angle[1]=-coordinate(*m_references[1],true);
+        angle[0]=readCoordinate(0,true);
+        if (!rack()) angle[1]=-readCoordinate(1,true);
         // Repeated prep at the same pose contributes zero travel. Coordinates
         // come from current geometry even when the referenced joint runs later.
         for (int i=0;i<2;++i)
         {
-            sign[i]=signFor(*m_references[i],m_rbA,m_rbB);
+            sign[i]=m_trees[i] ? m_treeSigns[i] : signFor(*m_references[i],getRigidBodyA(),getRigidBodyB());
             if (m_initialized) m_travel[i]=float(m_travel[i])+float(wrappedTravel(angle[i],m_previous[i]));
             m_previous[i]=angle[i];
         }
         if (rack())
         {
-            m_rackPosition=sign[1]*coordinate(*m_references[1],false);
+            m_rackPosition=sign[1]*readCoordinate(1,false);
             m_rackAngle=sign[0]*m_travel[0];
         }
         m_initialized=true;
@@ -225,6 +230,7 @@ btConstraintStatus btPhysXCouplingConstraint::bindReferences(const btConstraintD
 btConstraintStatus btPhysXCouplingConstraint::writeDescription(uint64_t id,const btConstraintObjectRef& a,
     const btConstraintObjectRef& b,btConstraintDescription& out) const
 {
+    if (m_trees[0] || m_trees[1]) return invalid("tree coordinates require the coupling phase archive");
     btConstraintDescription d;
     d.m_id=id; d.m_category=rack()?BT_CONSTRAINT_CATEGORY_RACK_AND_PINION:BT_CONSTRAINT_CATEGORY_GEAR;
     d.m_objects.push_back(a); d.m_objects.push_back(b);
@@ -255,6 +261,7 @@ btConstraintStatus btPhysXCouplingConstraint::readDescription(const btConstraint
 {
     const btConstraintStatus status=validateDescription(d);
     if (!status.isOk()) return status;
+    if (m_trees[0] || m_trees[1]) return invalid("tree coordinates require the coupling phase archive");
     if ((d.m_category==BT_CONSTRAINT_CATEGORY_RACK_AND_PINION)!=rack())
         return invalid("coupling description category mismatch");
     const int flags=d.m_payload[0];
@@ -273,6 +280,76 @@ btConstraintStatus btPhysXCouplingConstraint::readDescription(const btConstraint
     m_rackAngle=d.m_payloadVersion==3 ? reader.scalar() : btScalar(0);
     m_broken=(flags&1)!=0; m_initialized=(flags&2)!=0;
     m_frames[0]=d.m_frameA; m_frames[1]=d.m_frameB; m_common=d.m_common;
+    wakeEndpoints();
+    return m_status=btConstraintStatus();
+}
+
+btScalar btPhysXCouplingConstraint::readCoordinate(int slot, bool angular) const
+{
+    if (!m_trees[slot]) return coordinate(*m_references[slot], angular);
+    const btPhysXArticulation& tree = *m_trees[slot];
+    const int offset = tree.getInboundJoint(m_children[slot])->m_dofOffset;
+    return tree.getState().m_jointPosition[offset];
+}
+
+bool btPhysXCouplingConstraint::getPhysXTgsJointRows(btPhysXTgsJointRows& rows)
+{
+    for (int i=0; i<2; ++i)
+        if (m_trees[i] && m_treeVersions[i] != m_trees[i]->getDefinitionVersion())
+        {
+            m_status = btConstraintStatus(BT_CONSTRAINT_STALE_FRAME,"rebind changed tree coordinate",i);
+            return false;
+        }
+    return btPhysXOrdinaryRigidJoint::getPhysXTgsJointRows(rows);
+}
+
+void btPhysXCouplingConstraint::writePhaseHeader(btAlignedObjectArray<unsigned char>& bytes) const
+{
+    bytes.clear();
+    const char magic[] = "BTPXCP01";
+    for (int i=0;i<8;++i) bytes.push_back(magic[i]);
+    bytes.push_back(rack() ? 1 : 0);
+    for (int i=0;i<2;++i)
+    {
+        const uint64_t child = uint64_t(m_children[i])+1;
+        for (int j=0;j<8;++j) bytes.push_back(static_cast<unsigned char>(m_referenceIds[i] >> (8*j)));
+        for (int j=0;j<4;++j) bytes.push_back(static_cast<unsigned char>(child >> (8*j)));
+        const int sign = m_trees[i] ? m_treeSigns[i] : m_references[i] ? signFor(*m_references[i],getRigidBodyA(),getRigidBodyB()) : 0;
+        bytes.push_back(static_cast<unsigned char>(sign+1));
+    }
+}
+
+btConstraintStatus btPhysXCouplingConstraint::saveCouplingPhase(btAlignedObjectArray<unsigned char>& bytes) const
+{
+    if (!m_referenceIds[0] || !m_referenceIds[1]) return invalid("two stable coordinate IDs required");
+    writePhaseHeader(bytes);
+    bytes.push_back((m_initialized ? 1 : 0) | (m_broken ? 2 : 0));
+    using btPhysXJointPayload::put;
+    put(bytes,m_ratio);
+    for (int i=0;i<2;++i) { put(bytes,m_previous[i]); put(bytes,m_travel[i]); }
+    put(bytes,m_rackPosition);
+    put(bytes,m_rackAngle);
+    return btConstraintStatus();
+}
+
+btConstraintStatus btPhysXCouplingConstraint::restoreCouplingPhase(const btAlignedObjectArray<unsigned char>& bytes)
+{
+    if (!m_referenceIds[0] || !m_referenceIds[1]) return invalid("bind both coordinate IDs first");
+    btAlignedObjectArray<unsigned char> header;
+    writePhaseHeader(header);
+    btPhysXJointPayload::Reader reader(bytes);
+    for (int i=0;i<header.size();++i)
+        if (reader.byte()!=header[i]) return invalid("wrong coupling version, category, coordinate or sign");
+    const int flags=reader.byte();
+    btScalar values[7];
+    for (int i=0;i<7;++i) values[i]=reader.scalar();
+    if (flags>3 || !reader.finished()) return invalid("invalid coupling phase");
+    m_initialized=(flags&1)!=0;
+    m_broken=(flags&2)!=0;
+    m_ratio=values[0];
+    for (int i=0;i<2;++i) { m_previous[i]=values[1+2*i]; m_travel[i]=values[2+2*i]; }
+    m_rackPosition=values[5];
+    m_rackAngle=values[6];
     wakeEndpoints();
     return m_status=btConstraintStatus();
 }

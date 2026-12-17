@@ -39,7 +39,7 @@ world.removeRigidBody(&rigidBody);
 if (!status.isOk()) return;
 ```
 
-- 树接口和碰撞形状接口统一按树索引，根是 `0`。Bullet 约束用原生索引，根是 `-1`、树 link `i` 是 `i - 1`。传给 Bullet 约束的局部锚点和碰撞几何都在 COM 帧。需要碰撞偏置时可用 Bullet compound shape。未配置形状的 link 仍可挂关节。需要 Bullet 自碰撞时，在登记形状前设置 view 的 `setHasSelfCollision(true)`，适用 Bullet 的父子碰撞规则。
+- 树接口和碰撞形状接口统一按树索引，根是 `0`。Bullet 约束用原生索引，根是 `-1`、树 link `i` 是 `i - 1`。传给 Bullet 约束的局部锚点和碰撞几何都在 COM 帧。需要碰撞偏置时可用 Bullet compound shape。未配置形状的 link 仍可挂关节。需要同树碰撞时，用 `setArticulationSelfCollision(tree, true)` 更新状态并刷新碰撞缓存，适用 Bullet 的父子碰撞规则。 [扩展接触路由](contact-articulation-phase7.md)
 - 普通刚体约束使用 `addConstraint`，原生 Bullet MultiBody 继续使用 `addMultiBody`。迁入树使用 `addArticulation`。世界持有 Bullet 端点和 link collider，调用方持有树、形状和约束。撤下树会从世界移除引用其端点的 MultiBody 约束，调用方负责管理约束对象。
 - 每树可配置位置／速度次数、armature、持续 link 力／力矩、关节力和施力时序。默认使用世界重力，`addArticulation` 和 `setArticulationInput` 的最后一个参数可设为 `false`，启用输入中的指定重力。对 view 调用 `addBaseForce`、`addLinkForce`、对应 torque 或 `addJointTorque` 可增加本次 Bullet `stepSimulation` 的外力，按原生 Bullet 的外层 `clearForces` 清理。
 - 修改位姿和速度时使用树的 `setState`。树在步间用 `writeBinary`／`readBinary` 保存恢复。场景配置负责记录形状、碰撞过滤、外部约束及 `btPhysXArticulationTgsInput`。以恢复结果重建端点，或把恢复对象的状态用 `setState` 写入现有同拓扑树。已注册树整体替换定义后，先撤下并重新注册。`serialize` 在含迁入树时报告 `BT_CONSTRAINT_UNSUPPORTED`；可先记录树归档及场景绑定。
@@ -49,7 +49,7 @@ if (!status.isOk()) return;
 
 Bullet 刚体及原生 MultiBody 按原生世界更新。迁入树的 Bullet 端点用于几何、Jacobian 和约束反馈，整树受力、质量响应、TGS 子步、状态积分均由迁入实现负责。Bullet 行在帧头几何上准备，迭代期间以共同广义速度计算剩余误差。不同的 Bullet 和各树迭代次数可同时使用，较短的树仍会收到后续 Bullet 扫描的速度增量。当前活动行按单批执行。
 
-PhysX 5.6.1 的扩展 1D 和接触行在位置阶段消费子步运动、各自的行参数与冲量界。混合世界的外部关节、碰撞和摩擦使用 Bullet 构建和求解，接触参数、缓存、回弹、摩擦组合及 split impulse 使用 Bullet 规则。原生 PhysX 接触及摩擦、树内限位和驱动、睡眠、树端 CCD、完整混合场景归档，以及普通刚体 TGS 行与迁入树的同场调度属于后续范围。现有 `btPhysXTgsDynamicsWorld` 继续用于普通刚体 TGS。 [PhysX TGS 调度](/home/ai/wangky/physics/PhysX/physx/source/lowleveldynamics/src/DyTGSDynamics.cpp) · [PhysX 扩展接触和 1D 行](/home/ai/wangky/physics/PhysX/physx/source/lowleveldynamics/src/DyTGSContactPrep.cpp)
+多刚体顺序 3 的混合验收使用 Bullet 外部约束及接触行。当前树内限位和驱动已接入，选择 TGS 的树 link 接触使用源版扩展法向和 PATCH，仍由 Bullet 供给流形。睡眠、树端 CCD、完整混合场景归档，以及普通刚体 TGS 关节行与迁入树的同场调度属于后续范围。 [树内部约束](articulation-internal-phase5.md) · [Articulation 扩展接触](contact-articulation-phase7.md) · [PhysX 扩展接触和 1D 行](/home/ai/wangky/physics/PhysX/physx/source/lowleveldynamics/src/DyTGSContactPrep.cpp)
 
 ## 代码位置
 

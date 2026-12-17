@@ -1047,9 +1047,14 @@ void btDiscreteDynamicsWorld::integrateTransformsInternal(btRigidBody** bodies, 
 void btDiscreteDynamicsWorld::integrateTransforms(btScalar timeStep)
 {
 	BT_PROFILE("integrateTransforms");
-	if (m_nonStaticRigidBodies.size() > 0)
+	integrateRigidBodyTransforms(m_nonStaticRigidBodies, timeStep);
+}
+
+void btDiscreteDynamicsWorld::integrateRigidBodyTransforms(btAlignedObjectArray<btRigidBody*>& bodies, btScalar timeStep)
+{
+	if (bodies.size() > 0)
 	{
-		integrateTransformsInternal(&m_nonStaticRigidBodies[0], m_nonStaticRigidBodies.size(), timeStep);
+		integrateTransformsInternal(&bodies[0], bodies.size(), timeStep);
 	}
 
 	///this should probably be switched on by default, but it is not well tested yet

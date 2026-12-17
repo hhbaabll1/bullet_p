@@ -1,0 +1,19 @@
+{
+  "src/BulletDynamics/Dynamics/btPhysXCpuScene.h": "d31bbf26d0af00ddc90a624683ef79035852eacda0d9c401e966eede74c0bafe",
+  "src/BulletDynamics/Featherstone/btPhysXArticulationDynamicsWorld.cpp": "eca2ff07cb23e9083ae5264b2d4561b762677da90d09749206fe869852dce3ac",
+  "src/BulletDynamics/Featherstone/btPhysXArticulationTgs.cpp": "35cc946e53a529fcc3b5f5262117811c3ec9a1afa4fb6c55c4552d6ce3224565",
+  "src/BulletDynamics/Featherstone/btPhysXArticulationTgs.h": "08b81775c13815823262a25dbaa5bce9d4a35a09c04455ec6e62e49efef8957e",
+  "src/BulletDynamics/Featherstone/btPhysXArticulation.cpp": "61d7fc88ee508bef53f814d1b562fcb0cf0c376435a2fd84fbca62b0d48ecced",
+  "src/BulletDynamics/Featherstone/btPhysXArticulation.h": "00c4b981b76870639ad47f283ea5f4f0a3ae5163ec657b6f9fcea865db921793",
+  "src/BulletDynamics/Featherstone/btPhysXArticulationDynamicsWorld.h": "364556f3d0da564136c9f83dcfb3f3fe54f0a9c15d63b1af97a5323c31a90042",
+  "test/PhysXArticulationState/CMakeLists.txt": "720a7727597196701d101ff90db9c4167a47a8da731aef9d4b0961817147013e",
+  "test/PhysXArticulationState/articulation_cache_native.inl": "aaeacb1dfd5d0e792184af9713f4e8afe6b3f6b1856e2fb821c737813503a4ef",
+  "test/PhysXArticulationState/three_path_fixture.cpp": "3aba62b624805ac00dd1f5e804f025f450ace6a300e966f00f6d3cba4074c219",
+  "test/PhysXArticulationState/test_physx_articulation_cache.cpp": "9d2e8535e42538e7af1a6ec4dd427f80211d454df1d5e7806de31b311bcceca2",
+  "docs/physx-integration/HANDOFF.md": "7980673226a2fbcade15073077d465ffb2ab45a181fe2503ae020853d1c7b43b",
+  "docs/physx-integration/native-mass-friction.md": "757704229d45d339bd6216f4c2aea04d7ca48c43ef91f7347a090b85211cedcc",
+  "docs/physx-integration/native-articulation-cache.md": "ff4a19bf614d90692c54e9fea55d6dd8310c22548ea991c71abae4801a1ef9de",
+  "docs/physx-integration/native-cpu-tgs-validation.md": "e85c290c6498c62b62074466c37e0412d81dba79f852a4d4e6e3159c09a1bdee",
+  "docs/physx-integration/native-reaudit.md": "6dc8982788a23f9268f8850554402ad55cf651a5bef74977c7442a80aac9541a",
+  "docs/physx-integration/native-three-path.md": "09ea4c908830cb776e808d7a8f7662ad95d229cdb0accd62dd23ba94aa6f7098"
+}

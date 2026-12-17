@@ -117,6 +117,7 @@ public:
 
 	btMultiBodyConstraint(btMultiBody * bodyA, btMultiBody * bodyB, int linkA, int linkB, int numRows, bool isUnilateral, int type);
 	virtual ~btMultiBodyConstraint();
+	virtual class btRigidBody* getRuntimeRigidEndpoint(int) const { return 0; }
 
 	void updateJacobianSizes();
 	void allocateJacobiansMultiDof();

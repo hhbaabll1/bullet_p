@@ -1,0 +1,451 @@
+build	test	actor_preview_error	sdk_sequence
+double	PhysXRuntimeNative_events_coalesce	0.0	AW|AW|S|S|AW|A|
+double	PhysXRuntimeNative_events_toggle	0.0	A||S|A|A|A|
+double	PhysXRuntimeNative_events_kinematic	0.0	S|AW|A|AS||AW|
+double	PhysXRuntimeNative_events_disable	0.0	AW|||S|AW|A|
+double	PhysXRuntimeNative_events_remove	0.0	AW|||S|||
+double	PhysXRuntimeNative_events_counter	0.0	AW|A|S||||
+double	PhysXRuntimeNative_events_frame	0.0	AW|A|A|A|A|A|
+double	PhysXRuntimeNative_events_link	0.0	A|A|||A|A|
+double	PhysXRuntimeNative_events_root	0.0	A|A|||A|A|
+double	PhysXRuntime_events_rigid_plain		
+double	PhysXRuntime_events_rigid_coalesce		
+double	PhysXRuntime_events_rigid_substeps		
+double	PhysXRuntime_events_rigid_batch		
+double	PhysXRuntime_events_rigid_frame		
+double	PhysXRuntime_events_rigid_listener		
+double	PhysXRuntime_events_rigid_kinematic		
+double	PhysXRuntime_events_rigid_remove		
+double	PhysXRuntime_events_rigid_restore		
+double	PhysXRuntime_events_rigid_mixed		
+double	PhysXRuntime_events_rigid_full		
+double	PhysXRuntime_events_rigid_frozen		
+double	PhysXRuntime_events_world_plain		
+double	PhysXRuntime_events_world_coalesce		
+double	PhysXRuntime_events_world_substeps		
+double	PhysXRuntime_events_world_batch		
+double	PhysXRuntime_events_world_frame		
+double	PhysXRuntime_events_world_listener		
+double	PhysXRuntime_events_world_kinematic		
+double	PhysXRuntime_events_world_remove		
+double	PhysXRuntime_events_world_restore		
+double	PhysXRuntime_events_world_mixed		
+double	PhysXRuntime_events_world_full		
+double	PhysXRuntime_events_world_frozen		
+double	PhysXReports_rigid_capacity_base_fit		
+double	PhysXReports_rigid_capacity_base_short		
+double	PhysXReports_rigid_capacity_pre_fit		
+double	PhysXReports_rigid_capacity_pre_short		
+double	PhysXReports_rigid_capacity_post_fit		
+double	PhysXReports_rigid_capacity_pose_fit		
+double	PhysXReports_rigid_capacity_pose_short		
+double	PhysXReports_rigid_capacity_velocities		
+double	PhysXReports_rigid_capacity_fit		
+double	PhysXReports_rigid_capacity_short		
+double	PhysXReports_rigid_capacity_grow		
+double	PhysXReports_rigid_capacity_compound		
+double	PhysXReports_rigid_capacity_partial		
+double	PhysXReports_rigid_capacity_extend		
+double	PhysXReports_rigid_capacity_independent		
+double	PhysXReports_rigid_capacity_both		
+double	PhysXReports_rigid_capacity_persist		
+double	PhysXReports_rigid_capacity_removed		
+double	PhysXReports_rigid_capacity_lost		
+double	PhysXReports_rigid_capacity_handover		
+double	PhysXReports_rigid_capacity_ccd		
+double	PhysXReports_rigid_capacity_ccd_drop		
+double	PhysXReports_rigid_capacity_triple		
+double	PhysXReports_rigid_capacity_triple_grow		
+double	PhysXReports_rigid_capacity_triple_tight		
+double	PhysXReports_rigid_capacity_triple_fit		
+double	PhysXReports_rigid_capacity_recovery		
+double	PhysXReports_rigid_capacity_repeat		
+double	PhysXReports_rigid_capacity_order		
+double	PhysXReports_rigid_capacity_timing		
+double	PhysXReports_rigid_capacity_preview_ccd		
+double	PhysXReports_rigid_capacity_preview_frame		
+double	PhysXReports_rigid_capacity_preview_drop		
+double	PhysXReports_rigid_capacity_control		
+double	PhysXReports_rigid_capacity_max		
+double	PhysXReports_rigid_capacity_mass		
+double	PhysXReports_rigid_capacity_mass_grow		
+double	PhysXReports_rigid_capacity_mixed		
+double	PhysXReports_tree_capacity_base_fit		
+double	PhysXReports_tree_capacity_base_short		
+double	PhysXReports_tree_capacity_pre_fit		
+double	PhysXReports_tree_capacity_pre_short		
+double	PhysXReports_tree_capacity_post_fit		
+double	PhysXReports_tree_capacity_pose_fit		
+double	PhysXReports_tree_capacity_pose_short		
+double	PhysXReports_tree_capacity_velocities		
+double	PhysXReports_tree_capacity_fit		
+double	PhysXReports_tree_capacity_short		
+double	PhysXReports_tree_capacity_grow		
+double	PhysXReports_tree_capacity_compound		
+double	PhysXReports_tree_capacity_partial		
+double	PhysXReports_tree_capacity_extend		
+double	PhysXReports_tree_capacity_independent		
+double	PhysXReports_tree_capacity_both		
+double	PhysXReports_tree_capacity_persist		
+double	PhysXReports_tree_capacity_removed		
+double	PhysXReports_tree_capacity_lost		
+double	PhysXReports_tree_capacity_handover		
+double	PhysXReports_tree_capacity_ccd		
+double	PhysXReports_tree_capacity_ccd_drop		
+double	PhysXReports_tree_capacity_triple		
+double	PhysXReports_tree_capacity_triple_grow		
+double	PhysXReports_tree_capacity_triple_tight		
+double	PhysXReports_tree_capacity_triple_fit		
+double	PhysXReports_tree_capacity_recovery		
+double	PhysXReports_tree_capacity_repeat		
+double	PhysXReports_tree_capacity_order		
+double	PhysXReports_tree_capacity_timing		
+double	PhysXReports_tree_capacity_preview_ccd		
+double	PhysXReports_tree_capacity_preview_frame		
+double	PhysXReports_tree_capacity_preview_drop		
+double	PhysXReports_tree_capacity_control		
+double	PhysXReports_tree_capacity_max		
+double	PhysXReports_tree_capacity_mass		
+double	PhysXReports_tree_capacity_mass_grow		
+double	PhysXReports_tree_capacity_mixed		
+double	PhysXReportsNative_capacity_base_fit		C|
+double	PhysXReportsNative_capacity_base_short		|
+double	PhysXReportsNative_capacity_pre_fit		C|
+double	PhysXReportsNative_capacity_pre_short		|
+double	PhysXReportsNative_capacity_post_fit		C|
+double	PhysXReportsNative_capacity_pose_fit		C|
+double	PhysXReportsNative_capacity_pose_short		|
+double	PhysXReportsNative_capacity_velocities		C|
+double	PhysXReportsNative_capacity_fit		C|
+double	PhysXReportsNative_capacity_short		|
+double	PhysXReportsNative_capacity_grow		C|
+double	PhysXReportsNative_capacity_compound		C|
+double	PhysXReportsNative_capacity_partial		C|
+double	PhysXReportsNative_capacity_extend		C|
+double	PhysXReportsNative_capacity_independent		C|
+double	PhysXReportsNative_capacity_both		CC|
+double	PhysXReportsNative_capacity_persist		C|C|
+double	PhysXReportsNative_capacity_removed		C|C|
+double	PhysXReportsNative_capacity_lost		C|C|
+double	PhysXReportsNative_capacity_handover		C|C|
+double	PhysXReportsNative_capacity_ccd		C|
+double	PhysXReportsNative_capacity_ccd_drop		|
+double	PhysXReportsNative_capacity_triple		CC|
+double	PhysXReportsNative_capacity_triple_grow		CC|
+double	PhysXReportsNative_capacity_triple_tight		CC|
+double	PhysXReportsNative_capacity_triple_fit		CC|
+double	PhysXReportsNative_capacity_recovery		|C|
+double	PhysXReportsNative_capacity_repeat		||
+double	PhysXReportsNative_capacity_order		ABTW|
+double	PhysXReportsNative_capacity_timing		ABTCW|
+double	PhysXReportsNative_capacity_preview_ccd		ACW|
+double	PhysXReportsNative_capacity_preview_frame		ACW|
+double	PhysXReportsNative_capacity_preview_drop		AW|
+float	PhysXRuntime_events_rigid_plain		
+float	PhysXRuntime_events_rigid_coalesce		
+float	PhysXRuntime_events_rigid_substeps		
+float	PhysXRuntime_events_rigid_batch		
+float	PhysXRuntime_events_rigid_frame		
+float	PhysXRuntime_events_rigid_listener		
+float	PhysXRuntime_events_rigid_kinematic		
+float	PhysXRuntime_events_rigid_remove		
+float	PhysXRuntime_events_rigid_restore		
+float	PhysXRuntime_events_rigid_mixed		
+float	PhysXRuntime_events_rigid_full		
+float	PhysXRuntime_events_rigid_frozen		
+float	PhysXRuntime_events_world_plain		
+float	PhysXRuntime_events_world_coalesce		
+float	PhysXRuntime_events_world_substeps		
+float	PhysXRuntime_events_world_batch		
+float	PhysXRuntime_events_world_frame		
+float	PhysXRuntime_events_world_listener		
+float	PhysXRuntime_events_world_kinematic		
+float	PhysXRuntime_events_world_remove		
+float	PhysXRuntime_events_world_restore		
+float	PhysXRuntime_events_world_mixed		
+float	PhysXRuntime_events_world_full		
+float	PhysXRuntime_events_world_frozen		
+float	PhysXReports_rigid_capacity_base_fit		
+float	PhysXReports_rigid_capacity_base_short		
+float	PhysXReports_rigid_capacity_pre_fit		
+float	PhysXReports_rigid_capacity_pre_short		
+float	PhysXReports_rigid_capacity_post_fit		
+float	PhysXReports_rigid_capacity_pose_fit		
+float	PhysXReports_rigid_capacity_pose_short		
+float	PhysXReports_rigid_capacity_velocities		
+float	PhysXReports_rigid_capacity_fit		
+float	PhysXReports_rigid_capacity_short		
+float	PhysXReports_rigid_capacity_grow		
+float	PhysXReports_rigid_capacity_compound		
+float	PhysXReports_rigid_capacity_partial		
+float	PhysXReports_rigid_capacity_extend		
+float	PhysXReports_rigid_capacity_independent		
+float	PhysXReports_rigid_capacity_both		
+float	PhysXReports_rigid_capacity_persist		
+float	PhysXReports_rigid_capacity_removed		
+float	PhysXReports_rigid_capacity_lost		
+float	PhysXReports_rigid_capacity_handover		
+float	PhysXReports_rigid_capacity_ccd		
+float	PhysXReports_rigid_capacity_ccd_drop		
+float	PhysXReports_rigid_capacity_triple		
+float	PhysXReports_rigid_capacity_triple_grow		
+float	PhysXReports_rigid_capacity_triple_tight		
+float	PhysXReports_rigid_capacity_triple_fit		
+float	PhysXReports_rigid_capacity_recovery		
+float	PhysXReports_rigid_capacity_repeat		
+float	PhysXReports_rigid_capacity_order		
+float	PhysXReports_rigid_capacity_timing		
+float	PhysXReports_rigid_capacity_preview_ccd		
+float	PhysXReports_rigid_capacity_preview_frame		
+float	PhysXReports_rigid_capacity_preview_drop		
+float	PhysXReports_rigid_capacity_control		
+float	PhysXReports_rigid_capacity_max		
+float	PhysXReports_rigid_capacity_mass		
+float	PhysXReports_rigid_capacity_mass_grow		
+float	PhysXReports_rigid_capacity_mixed		
+float	PhysXReports_tree_capacity_base_fit		
+float	PhysXReports_tree_capacity_base_short		
+float	PhysXReports_tree_capacity_pre_fit		
+float	PhysXReports_tree_capacity_pre_short		
+float	PhysXReports_tree_capacity_post_fit		
+float	PhysXReports_tree_capacity_pose_fit		
+float	PhysXReports_tree_capacity_pose_short		
+float	PhysXReports_tree_capacity_velocities		
+float	PhysXReports_tree_capacity_fit		
+float	PhysXReports_tree_capacity_short		
+float	PhysXReports_tree_capacity_grow		
+float	PhysXReports_tree_capacity_compound		
+float	PhysXReports_tree_capacity_partial		
+float	PhysXReports_tree_capacity_extend		
+float	PhysXReports_tree_capacity_independent		
+float	PhysXReports_tree_capacity_both		
+float	PhysXReports_tree_capacity_persist		
+float	PhysXReports_tree_capacity_removed		
+float	PhysXReports_tree_capacity_lost		
+float	PhysXReports_tree_capacity_handover		
+float	PhysXReports_tree_capacity_ccd		
+float	PhysXReports_tree_capacity_ccd_drop		
+float	PhysXReports_tree_capacity_triple		
+float	PhysXReports_tree_capacity_triple_grow		
+float	PhysXReports_tree_capacity_triple_tight		
+float	PhysXReports_tree_capacity_triple_fit		
+float	PhysXReports_tree_capacity_recovery		
+float	PhysXReports_tree_capacity_repeat		
+float	PhysXReports_tree_capacity_order		
+float	PhysXReports_tree_capacity_timing		
+float	PhysXReports_tree_capacity_preview_ccd		
+float	PhysXReports_tree_capacity_preview_frame		
+float	PhysXReports_tree_capacity_preview_drop		
+float	PhysXReports_tree_capacity_control		
+float	PhysXReports_tree_capacity_max		
+float	PhysXReports_tree_capacity_mass		
+float	PhysXReports_tree_capacity_mass_grow		
+float	PhysXReports_tree_capacity_mixed		
+float	PhysXRuntimeNative_events_coalesce	0.0	AW|AW|S|S|AW|A|
+float	PhysXRuntimeNative_events_toggle	0.0	A||S|A|A|A|
+float	PhysXRuntimeNative_events_kinematic	0.0	S|AW|A|AS||AW|
+float	PhysXRuntimeNative_events_disable	0.0	AW|||S|AW|A|
+float	PhysXRuntimeNative_events_remove	0.0	AW|||S|||
+float	PhysXRuntimeNative_events_counter	0.0	AW|A|S||||
+float	PhysXRuntimeNative_events_frame	0.0	AW|A|A|A|A|A|
+float	PhysXRuntimeNative_events_link	0.0	A|A|||A|A|
+float	PhysXRuntimeNative_events_root	0.0	A|A|||A|A|
+float	PhysXReportsNative_capacity_base_fit		C|
+float	PhysXReportsNative_capacity_base_short		|
+float	PhysXReportsNative_capacity_pre_fit		C|
+float	PhysXReportsNative_capacity_pre_short		|
+float	PhysXReportsNative_capacity_post_fit		C|
+float	PhysXReportsNative_capacity_pose_fit		C|
+float	PhysXReportsNative_capacity_pose_short		|
+float	PhysXReportsNative_capacity_velocities		C|
+float	PhysXReportsNative_capacity_fit		C|
+float	PhysXReportsNative_capacity_short		|
+float	PhysXReportsNative_capacity_grow		C|
+float	PhysXReportsNative_capacity_compound		C|
+float	PhysXReportsNative_capacity_partial		C|
+float	PhysXReportsNative_capacity_extend		C|
+float	PhysXReportsNative_capacity_independent		C|
+float	PhysXReportsNative_capacity_both		CC|
+float	PhysXReportsNative_capacity_persist		C|C|
+float	PhysXReportsNative_capacity_removed		C|C|
+float	PhysXReportsNative_capacity_lost		C|C|
+float	PhysXReportsNative_capacity_handover		C|C|
+float	PhysXReportsNative_capacity_ccd		C|
+float	PhysXReportsNative_capacity_ccd_drop		|
+float	PhysXReportsNative_capacity_triple		CC|
+float	PhysXReportsNative_capacity_triple_grow		CC|
+float	PhysXReportsNative_capacity_triple_tight		CC|
+float	PhysXReportsNative_capacity_triple_fit		CC|
+float	PhysXReportsNative_capacity_recovery		|C|
+float	PhysXReportsNative_capacity_repeat		||
+float	PhysXReportsNative_capacity_order		ABTW|
+float	PhysXReportsNative_capacity_timing		ABTCW|
+float	PhysXReportsNative_capacity_preview_ccd		ACW|
+float	PhysXReportsNative_capacity_preview_frame		ACW|
+float	PhysXReportsNative_capacity_preview_drop		AW|
+sanitize	PhysXRuntimeNative_events_coalesce	0.0	AW|AW|S|S|AW|A|
+sanitize	PhysXRuntimeNative_events_toggle	0.0	A||S|A|A|A|
+sanitize	PhysXRuntimeNative_events_kinematic	0.0	S|AW|A|AS||AW|
+sanitize	PhysXRuntimeNative_events_disable	0.0	AW|||S|AW|A|
+sanitize	PhysXRuntimeNative_events_remove	0.0	AW|||S|||
+sanitize	PhysXRuntimeNative_events_counter	0.0	AW|A|S||||
+sanitize	PhysXRuntimeNative_events_frame	0.0	AW|A|A|A|A|A|
+sanitize	PhysXRuntimeNative_events_link	0.0	A|A|||A|A|
+sanitize	PhysXRuntimeNative_events_root	0.0	A|A|||A|A|
+sanitize	PhysXRuntime_events_rigid_plain		
+sanitize	PhysXRuntime_events_rigid_coalesce		
+sanitize	PhysXRuntime_events_rigid_substeps		
+sanitize	PhysXRuntime_events_rigid_batch		
+sanitize	PhysXRuntime_events_rigid_frame		
+sanitize	PhysXRuntime_events_rigid_listener		
+sanitize	PhysXRuntime_events_rigid_kinematic		
+sanitize	PhysXRuntime_events_rigid_remove		
+sanitize	PhysXRuntime_events_rigid_restore		
+sanitize	PhysXRuntime_events_rigid_mixed		
+sanitize	PhysXRuntime_events_rigid_full		
+sanitize	PhysXRuntime_events_rigid_frozen		
+sanitize	PhysXRuntime_events_world_plain		
+sanitize	PhysXRuntime_events_world_coalesce		
+sanitize	PhysXRuntime_events_world_substeps		
+sanitize	PhysXRuntime_events_world_batch		
+sanitize	PhysXRuntime_events_world_frame		
+sanitize	PhysXRuntime_events_world_listener		
+sanitize	PhysXRuntime_events_world_kinematic		
+sanitize	PhysXRuntime_events_world_remove		
+sanitize	PhysXRuntime_events_world_restore		
+sanitize	PhysXRuntime_events_world_mixed		
+sanitize	PhysXRuntime_events_world_full		
+sanitize	PhysXRuntime_events_world_frozen		
+sanitize	PhysXReports_rigid_capacity_base_fit		
+sanitize	PhysXReports_rigid_capacity_base_short		
+sanitize	PhysXReports_rigid_capacity_pre_fit		
+sanitize	PhysXReports_rigid_capacity_pre_short		
+sanitize	PhysXReports_rigid_capacity_post_fit		
+sanitize	PhysXReports_rigid_capacity_pose_fit		
+sanitize	PhysXReports_rigid_capacity_pose_short		
+sanitize	PhysXReports_rigid_capacity_velocities		
+sanitize	PhysXReports_rigid_capacity_fit		
+sanitize	PhysXReports_rigid_capacity_short		
+sanitize	PhysXReports_rigid_capacity_grow		
+sanitize	PhysXReports_rigid_capacity_compound		
+sanitize	PhysXReports_rigid_capacity_partial		
+sanitize	PhysXReports_rigid_capacity_extend		
+sanitize	PhysXReports_rigid_capacity_independent		
+sanitize	PhysXReports_rigid_capacity_both		
+sanitize	PhysXReports_rigid_capacity_persist		
+sanitize	PhysXReports_rigid_capacity_removed		
+sanitize	PhysXReports_rigid_capacity_lost		
+sanitize	PhysXReports_rigid_capacity_handover		
+sanitize	PhysXReports_rigid_capacity_ccd		
+sanitize	PhysXReports_rigid_capacity_ccd_drop		
+sanitize	PhysXReports_rigid_capacity_triple		
+sanitize	PhysXReports_rigid_capacity_triple_grow		
+sanitize	PhysXReports_rigid_capacity_triple_tight		
+sanitize	PhysXReports_rigid_capacity_triple_fit		
+sanitize	PhysXReports_rigid_capacity_recovery		
+sanitize	PhysXReports_rigid_capacity_repeat		
+sanitize	PhysXReports_rigid_capacity_order		
+sanitize	PhysXReports_rigid_capacity_timing		
+sanitize	PhysXReports_rigid_capacity_preview_ccd		
+sanitize	PhysXReports_rigid_capacity_preview_frame		
+sanitize	PhysXReports_rigid_capacity_preview_drop		
+sanitize	PhysXReports_rigid_capacity_control		
+sanitize	PhysXReports_rigid_capacity_max		
+sanitize	PhysXReports_rigid_capacity_mass		
+sanitize	PhysXReports_rigid_capacity_mass_grow		
+sanitize	PhysXReports_rigid_capacity_mixed		
+sanitize	PhysXReports_tree_capacity_base_fit		
+sanitize	PhysXReports_tree_capacity_base_short		
+sanitize	PhysXReports_tree_capacity_pre_fit		
+sanitize	PhysXReports_tree_capacity_pre_short		
+sanitize	PhysXReports_tree_capacity_post_fit		
+sanitize	PhysXReports_tree_capacity_pose_fit		
+sanitize	PhysXReports_tree_capacity_pose_short		
+sanitize	PhysXReports_tree_capacity_velocities		
+sanitize	PhysXReports_tree_capacity_fit		
+sanitize	PhysXReports_tree_capacity_short		
+sanitize	PhysXReports_tree_capacity_grow		
+sanitize	PhysXReports_tree_capacity_compound		
+sanitize	PhysXReports_tree_capacity_partial		
+sanitize	PhysXReports_tree_capacity_extend		
+sanitize	PhysXReports_tree_capacity_independent		
+sanitize	PhysXReports_tree_capacity_both		
+sanitize	PhysXReports_tree_capacity_persist		
+sanitize	PhysXReports_tree_capacity_removed		
+sanitize	PhysXReports_tree_capacity_lost		
+sanitize	PhysXReports_tree_capacity_handover		
+sanitize	PhysXReports_tree_capacity_ccd		
+sanitize	PhysXReports_tree_capacity_ccd_drop		
+sanitize	PhysXReports_tree_capacity_triple		
+sanitize	PhysXReports_tree_capacity_triple_grow		
+sanitize	PhysXReports_tree_capacity_triple_tight		
+sanitize	PhysXReports_tree_capacity_triple_fit		
+sanitize	PhysXReports_tree_capacity_recovery		
+sanitize	PhysXReports_tree_capacity_repeat		
+sanitize	PhysXReports_tree_capacity_order		
+sanitize	PhysXReports_tree_capacity_timing		
+sanitize	PhysXReports_tree_capacity_preview_ccd		
+sanitize	PhysXReports_tree_capacity_preview_frame		
+sanitize	PhysXReports_tree_capacity_preview_drop		
+sanitize	PhysXReports_tree_capacity_control		
+sanitize	PhysXReports_tree_capacity_max		
+sanitize	PhysXReports_tree_capacity_mass		
+sanitize	PhysXReports_tree_capacity_mass_grow		
+sanitize	PhysXReports_tree_capacity_mixed		
+sanitize	PhysXReportsNative_capacity_base_fit		C|
+sanitize	PhysXReportsNative_capacity_base_short		|
+sanitize	PhysXReportsNative_capacity_pre_fit		C|
+sanitize	PhysXReportsNative_capacity_pre_short		|
+sanitize	PhysXReportsNative_capacity_post_fit		C|
+sanitize	PhysXReportsNative_capacity_pose_fit		C|
+sanitize	PhysXReportsNative_capacity_pose_short		|
+sanitize	PhysXReportsNative_capacity_velocities		C|
+sanitize	PhysXReportsNative_capacity_fit		C|
+sanitize	PhysXReportsNative_capacity_short		|
+sanitize	PhysXReportsNative_capacity_grow		C|
+sanitize	PhysXReportsNative_capacity_compound		C|
+sanitize	PhysXReportsNative_capacity_partial		C|
+sanitize	PhysXReportsNative_capacity_extend		C|
+sanitize	PhysXReportsNative_capacity_independent		C|
+sanitize	PhysXReportsNative_capacity_both		CC|
+sanitize	PhysXReportsNative_capacity_persist		C|C|
+sanitize	PhysXReportsNative_capacity_removed		C|C|
+sanitize	PhysXReportsNative_capacity_lost		C|C|
+sanitize	PhysXReportsNative_capacity_handover		C|C|
+sanitize	PhysXReportsNative_capacity_ccd		C|
+sanitize	PhysXReportsNative_capacity_ccd_drop		|
+sanitize	PhysXReportsNative_capacity_triple		CC|
+sanitize	PhysXReportsNative_capacity_triple_grow		CC|
+sanitize	PhysXReportsNative_capacity_triple_tight		CC|
+sanitize	PhysXReportsNative_capacity_triple_fit		CC|
+sanitize	PhysXReportsNative_capacity_recovery		|C|
+sanitize	PhysXReportsNative_capacity_repeat		||
+sanitize	PhysXReportsNative_capacity_order		ABTW|
+sanitize	PhysXReportsNative_capacity_timing		ABTCW|
+sanitize	PhysXReportsNative_capacity_preview_ccd		ACW|
+sanitize	PhysXReportsNative_capacity_preview_frame		ACW|
+sanitize	PhysXReportsNative_capacity_preview_drop		AW|
+disabled	PhysXRuntime_events_rigid_plain		
+disabled	PhysXRuntime_events_rigid_coalesce		
+disabled	PhysXRuntime_events_rigid_substeps		
+disabled	PhysXRuntime_events_rigid_batch		
+disabled	PhysXRuntime_events_rigid_frame		
+disabled	PhysXRuntime_events_rigid_listener		
+disabled	PhysXRuntime_events_rigid_kinematic		
+disabled	PhysXRuntime_events_rigid_remove		
+disabled	PhysXRuntime_events_rigid_restore		
+disabled	PhysXRuntime_events_rigid_mixed		
+disabled	PhysXRuntime_events_rigid_full		
+disabled	PhysXRuntime_events_rigid_frozen		
+disabled	PhysXRuntime_events_world_plain		
+disabled	PhysXRuntime_events_world_coalesce		
+disabled	PhysXRuntime_events_world_substeps		
+disabled	PhysXRuntime_events_world_batch		
+disabled	PhysXRuntime_events_world_frame		
+disabled	PhysXRuntime_events_world_listener		
+disabled	PhysXRuntime_events_world_kinematic		
+disabled	PhysXRuntime_events_world_remove		
+disabled	PhysXRuntime_events_world_restore		
+disabled	PhysXRuntime_events_world_mixed		
+disabled	PhysXRuntime_events_world_full		
+disabled	PhysXRuntime_events_world_frozen		

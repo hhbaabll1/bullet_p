@@ -10,6 +10,17 @@ inline btTransform pose(const btVector3& axis, btScalar angle, const btVector3& 
 	return btTransform(btQuaternion(axis, angle), position);
 }
 
+inline btAlignedObjectArray<btPhysXArticulationLinkDesc> slider(btScalar mass)
+{
+	btAlignedObjectArray<btPhysXArticulationLinkDesc> links;
+	links.resize(2);
+	links[1].m_parentIndex = 0;
+	links[1].m_jointType = BT_CONSTRAINT_ART_PRISMATIC;
+	links[1].m_motion[BT_CONSTRAINT_X] = BT_CONSTRAINT_FREE;
+	links[1].m_mass = mass;
+	return links;
+}
+
 inline btAlignedObjectArray<btPhysXArticulationLinkDesc> branch()
 {
 	btAlignedObjectArray<btPhysXArticulationLinkDesc> links;
