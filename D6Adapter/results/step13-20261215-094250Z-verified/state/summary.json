@@ -1,0 +1,30 @@
+{
+  "float": {
+    "lifecycle": 20,
+    "break_events": 8,
+    "joint_files": 20,
+    "runtime_files": 4,
+    "gear": 4,
+    "rack": 4,
+    "replay_steps": 384,
+    "rollbacks": 8,
+    "mixed": 4,
+    "separate_process": true,
+    "malformed_rejected": 9,
+    "wrong_precision_rejected": true
+  },
+  "double": {
+    "lifecycle": 20,
+    "break_events": 8,
+    "joint_files": 20,
+    "runtime_files": 4,
+    "gear": 4,
+    "rack": 4,
+    "replay_steps": 384,
+    "rollbacks": 8,
+    "mixed": 4,
+    "separate_process": true,
+    "malformed_rejected": 9,
+    "wrong_precision_rejected": true
+  }
+}

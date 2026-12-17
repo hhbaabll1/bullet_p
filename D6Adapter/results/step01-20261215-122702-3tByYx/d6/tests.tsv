@@ -1,0 +1,192 @@
+name	command	labels	requirement	old_selection	current_selection	Linux_default	Linux_SSE	Linux_precise	Linux_GLAD	Linux_full	verified
+BulletChainDemo-headless	BulletChainDemo --headless --check --steps=1536	physx-pgs-complex-rendered	OpenGL build	standalone	standalone	not tested	not tested	not tested	run	run	pass
+BulletD6OriginalExample-drive	BulletD6OriginalExample --case=drive --check --quiet	physx-pgs-d6-route	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+BulletD6OriginalExample-lock	BulletD6OriginalExample --case=lock --check --quiet	physx-pgs-d6-route	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+BulletGroundMotorDemo-headless	BulletGroundMotorDemo --headless --check --steps=1536	physx-pgs-complex-rendered	OpenGL build	standalone	standalone	not tested	not tested	not tested	run	run	pass
+BulletMotorDemo-headless	BulletMotorDemo --headless --check --steps=1536	physx-pgs-complex-rendered	OpenGL build	standalone	standalone	not tested	not tested	not tested	run	run	pass
+MicroDuckFullModel-bullet	MicroDuckFullModelTest --backend bullet --model-dir ${MICRODUCK_STAGE2_DATA_DIR}	microduck-stage2	MicroDuck stage2 data	-	-	not tested	not tested	not tested	-	-	not executed
+MicroDuckFullModel-d6	MicroDuckFullModelTest --backend d6 --model-dir ${MICRODUCK_STAGE2_DATA_DIR}	microduck-stage2	MicroDuck stage2 data	-	-	not tested	not tested	not tested	-	-	not executed
+MicroDuckLeftHip-bullet	MicroDuckLeftHipTest --backend bullet	microduck-stage1	Linux standalone	-	standalone	run	run	run	-	run	pass
+MicroDuckLeftHip-d6	MicroDuckLeftHipTest --backend d6	microduck-stage1	Linux standalone	-	standalone	run	run	run	-	run	pass
+MicroDuckRuntime-bullet	MicroDuckRuntime --backend bullet --model-dir ${MICRODUCK_STAGE2_DATA_DIR}	microduck-runtime	MicroDuck stage2 data	-	-	not tested	not tested	not tested	-	-	not executed
+MicroDuckRuntime-d6	MicroDuckRuntime --backend d6 --model-dir ${MICRODUCK_STAGE2_DATA_DIR}	microduck-runtime	MicroDuck stage2 data	-	-	not tested	not tested	not tested	-	-	not executed
+MigratedChainDemo-headless	MigratedChainDemo --headless --check --steps=1536	physx-pgs-complex-rendered	OpenGL build	standalone	standalone	not tested	not tested	not tested	run	run	pass
+MigratedGroundMotorDemo-headless	MigratedGroundMotorDemo --headless --check --steps=1536	physx-pgs-complex-rendered	OpenGL build	standalone	standalone	not tested	not tested	not tested	run	run	pass
+MigratedMotorDemo-headless	MigratedMotorDemo --headless --check --steps=1536	physx-pgs-complex-rendered	OpenGL build	standalone	standalone	not tested	not tested	not tested	run	run	pass
+PhysXAngularDrive-lifecycle	TestPhysXAngularDriveBridge --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXAngularDrive-phases	TestPhysXAngularDriveBridge --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXAngularDrive-rows	TestPhysXAngularDriveBridge --rows		Windows checked SDK	shader	shader	not tested	not tested	not tested	-	-	not executed
+PhysXAngularDrive-trajectory	TestPhysXAngularDriveBridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXAngularLimit-lifecycle	TestPhysXAngularLimitBridge --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXAngularLimit-phases	TestPhysXAngularLimitBridge --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXAngularLimit-rows	TestPhysXAngularLimitBridge --rows		Windows checked SDK	shader	shader	not tested	not tested	not tested	-	-	not executed
+PhysXAngularLimit-trajectory	TestPhysXAngularLimitBridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXAngularLock-lifecycle	TestPhysXAngularLockBridge --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXAngularLock-phases	TestPhysXAngularLockBridge --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXAngularLock-rows	TestPhysXAngularLockBridge --rows		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXAngularLock-trajectory	TestPhysXAngularLockBridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXBridge-coupling	TestPhysXPrepBridge --coupling		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXBridge-first-step	TestPhysXPrepBridge --first-step		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXBridge-shader	TestPhysXPrepBridge --shader		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXBridge-trajectory	TestPhysXPrepBridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXBridgeD6Example-drive	PhysXBridgeD6Example --case=drive --check --quiet	physx-pgs-d6-route	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXBridgeD6Example-lock	PhysXBridgeD6Example --case=lock --check --quiet	physx-pgs-d6-route	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXBridgePgsBenchmark-check	PhysXBridgePgsBenchmark --check	physx-pgs-benchmark-check	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXBridgePgsExample-cold	PhysXBridgePgsExample --check --quiet --mode=cold	physx-pgs-example	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXBridgePgsExample-restart	PhysXBridgePgsExample --check --quiet --mode=restart	physx-pgs-example	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXBridgePgsExample-scaled	PhysXBridgePgsExample --check --quiet --mode=scaled	physx-pgs-example	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXBridgePgsExample-warm	PhysXBridgePgsExample --check --quiet --mode=warm	physx-pgs-example	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXCacheSourceLookup	TestPhysXCacheSourceLookup	physx-pgs-cache-source-lookup	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	notrun	run	run	-	run	pass
+PhysXCacheValidationReuse	TestPhysXCacheValidationReuse	physx-pgs-cache-validation	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	notrun	run	run	-	run	pass
+PhysXD6DefaultLimitModes	TestPhysXD6DefaultLimitModes	physx-pgs-default-limit-modes	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXD6SingularAudit-boundaries	TestPhysXD6SingularAudit --boundaries		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXD6SingularAudit-shader	TestPhysXD6SingularAudit --shader		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXD6SingularAudit-world	TestPhysXD6SingularAudit --world		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXDistance-lifecycle	TestPhysXDistanceBridge --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXDistance-phases	TestPhysXDistanceBridge --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXDistance-rows	TestPhysXDistanceBridge --rows		Windows checked SDK	shader	shader	not tested	not tested	not tested	-	-	not executed
+PhysXDistance-trajectory	TestPhysXDistanceBridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXDomains-lifecycle	TestPhysXDomainBridge --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXDomains-phases	TestPhysXDomainBridge --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXDomains-rows	TestPhysXDomainBridge --rows		Windows checked SDK	shader	shader	not tested	not tested	not tested	-	-	not executed
+PhysXDomains-trajectory	TestPhysXDomainBridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXExtended-lifecycle	TestPhysXExtendedBridge --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXExtended-phases	TestPhysXExtendedBridge --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXExtended-rows	TestPhysXExtendedBridge --rows		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXExtended-trajectory	TestPhysXExtendedBridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXHard-coupling	TestPhysXHardBridge --coupling		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXHard-lifecycle	TestPhysXHardBridge --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXHard-phases	TestPhysXHardBridge --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXHard-rows	TestPhysXHardBridge --rows		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXHard-trajectory	TestPhysXHardBridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXLimit-boundary	TestPhysXLimitBridge --boundary		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXLimit-coupling	TestPhysXLimitBridge --coupling		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXLimit-lifecycle	TestPhysXLimitBridge --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXLimit-phases	TestPhysXLimitBridge --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXLimit-rows	TestPhysXLimitBridge --rows		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXLimit-trajectory	TestPhysXLimitBridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXLinear3-lifecycle	TestPhysXLinear3Bridge --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXLinear3-phases	TestPhysXLinear3Bridge --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXLinear3-rows	TestPhysXLinear3Bridge --rows		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXLinear3-trajectory	TestPhysXLinear3Bridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXMassScale-coupling	TestPhysXMassScaleBridge --coupling		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXMassScale-lifecycle	TestPhysXMassScaleBridge --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXMassScale-phases	TestPhysXMassScaleBridge --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXMassScale-rows	TestPhysXMassScaleBridge --rows		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXMassScale-trajectory	TestPhysXMassScaleBridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXMixedWorkspace	TestPhysXMixedWorkspace	physx-pgs-mixed-workspace	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXOpposedLimits-semantics	TestPhysXOpposedLimits		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXOpposedReduction-coupling	TestPhysXOpposedReduction --coupling		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXOpposedReduction-faults	TestPhysXOpposedReduction --faults		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXOpposedReduction-lifecycle	TestPhysXOpposedReduction --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXOpposedReduction-phases	TestPhysXOpposedReduction --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXOpposedReduction-trajectory	TestPhysXOpposedReduction --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXPGSActualDtBounds	TestPhysXPGSActualDtBounds	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSAngularDriveBasis	TestPhysXPGSAngularDriveBasis	physx-pgs-angular-drive-basis	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSAngularMovingCache	TestPhysXPGSAngularMovingCache	physx-pgs-angular-moving-cache	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSAnisotropicContact	TestPhysXPGSAnisotropicContact	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSAnisotropicRolling	TestPhysXPGSAnisotropicRolling	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSAutoCache	TestPhysXPGSAutoCache	physx-pgs-auto-cache	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSBreakage	TestPhysXPGSBreakage	physx-pgs-breakage	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSContactAngularLoad	TestPhysXPGSContactAngularLoad	physx-pgs-contact-angular-load	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSContactBridge	TestPhysXPGSContactBridge	physx-pgs-contact-bridge	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	fail	run	-	run	pass
+PhysXPGSContactMotion	TestPhysXPGSContactMotion	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSContactNumerics	TestPhysXPGSContactNumerics	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSCoupledLimits-lifecycle	TestPhysXPGSCoupledLimits --lifecycle	physx-pgs-coupled-limits	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSCoupledLimits-phases	TestPhysXPGSCoupledLimits --phases	physx-pgs-coupled-limits	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSCoupledLimits-trajectory	TestPhysXPGSCoupledLimits --trajectory	physx-pgs-coupled-limits	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSFailedGroup	TestPhysXPGSFailedGroup	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSFeedbackSnapshot	TestPhysXPGSFeedbackSnapshot	physx-pgs-feedback-snapshot	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSFirstDivergence	TestPhysXPGSFirstDivergence	physx-pgs-first-divergence	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSForceFeedback	TestPhysXPGSForceFeedback	physx-pgs-force-feedback	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSFrameNormalization	TestPhysXPGSFrameNormalization	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	fail	run	-	run	pass
+PhysXPGSFreeResponse	TestPhysXPGSFreeResponse	physx-pgs-free-response	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSGyroscopic	TestPhysXPGSGyroscopic	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSGyroscopicContact	TestPhysXPGSGyroscopicContact	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSImmediateState-states	TestPhysXPGSImmediateState --states	physx-pgs-immediate-state	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSImmediateState-trajectory	TestPhysXPGSImmediateState --trajectory	physx-pgs-immediate-state	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSImpulseReuse	TestPhysXPGSImpulseReuse	physx-pgs-impulse-reuse	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSImpulseSnapshot	TestPhysXPGSImpulseSnapshot	physx-pgs-impulse-snapshot	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSIslandCoexistence	TestPhysXPGSIslandCoexistence	physx-pgs-island-coexistence	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSIslandPreflight	TestPhysXPGSIslandPreflight	physx-pgs-island-preflight	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSIterationTrace	TestPhysXPGSIterationTrace	physx-pgs-iteration-trace	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSKinematicAnchor	TestPhysXPGSKinematicAnchor	physx-pgs-kinematic-anchor	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSKinematicContact	TestPhysXPGSKinematicContact	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSLatePreparation	TestPhysXPGSLatePreparation	physx-pgs-late-preparation	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSMixedWarmStart	TestPhysXPGSMixedWarmStart	physx-pgs-mixed-warm-start	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSMovingMixedCache	TestPhysXPGSMovingMixedCache	physx-pgs-moving-mixed-cache	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSMovingWarmStart	TestPhysXPGSMovingWarmStart	physx-pgs-moving-warm-start	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSNearSceneReference	TestPhysXPGSNearSceneReference	physx-pgs-near-scene-reference	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSNearSingular	TestPhysXPGSNearSingular	physx-pgs-near-singular	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSP2PPhase	TestPhysXPGSP2PPhase	physx-pgs-p2p-phase	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSP2PResult	TestPhysXPGSP2PResult	physx-pgs-p2p-result	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSParameterNormalization	TestPhysXPGSParameterNormalization	physx-pgs-parameter-normalization	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSPoseOrigin	TestPhysXPGSPoseOrigin	physx-pgs-pose-origin	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSPreparedBasisChange	TestPhysXPGSPreparedBasisChange	physx-pgs-prepared-basis-change	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSPreparedWarmStart	TestPhysXPGSPreparedWarmStart	physx-pgs-prepared-warm-start	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSPublicStepGuard	TestPhysXPGSPublicStepGuard	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSRadialActivation	TestPhysXPGSRadialActivation	physx-pgs-radial-activation	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSRestartCoupling-budgets	TestPhysXPGSRestartCoupling --budgets	physx-pgs-restart-coupling	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSRestartCoupling-displaced	TestPhysXPGSRestartCoupling --displaced	physx-pgs-restart-coupling	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSRestartCoupling-phases	TestPhysXPGSRestartCoupling --phases	physx-pgs-restart-coupling	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSRestartCoupling-trajectory	TestPhysXPGSRestartCoupling --trajectory	physx-pgs-restart-coupling	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSScaledContact	TestPhysXPGSScaledContact	physx-pgs-scaled-contact	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSScaledWarmStart	TestPhysXPGSScaledWarmStart	physx-pgs-scaled-warm-start	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSSlidingNumerics	TestPhysXPGSSlidingNumerics	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSSmallScaledResponse	TestPhysXPGSSmallScaledResponse	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSSmallScaledResponseOracle	TestPhysXPGSSmallScaledResponseOracle	physx-pgs-small-scaled-response	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSSoftSwingActivation	TestPhysXPGSSoftSwingActivation	physx-pgs-soft-swing-activation	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSSolverPairing	TestPhysXPGSSolverPairing	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSStepRollback	TestPhysXPGSStepRollback	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	fail	run	-	run	pass
+PhysXPGSStoredImpulse	TestPhysXPGSStoredImpulse	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	notrun	run	run	-	run	pass
+PhysXPGSStoredImpulseOracle	TestPhysXPGSStoredImpulseOracle	physx-pgs-stored-impulse-oracle	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSStoredImpulseOracle-native	TestPhysXPGSStoredImpulseOracle --native	physx-pgs-stored-impulse-oracle	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSTimestepInput	TestPhysXPGSTimestepInput	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	fail	run	-	run	pass
+PhysXPGSTopologyGuard	TestPhysXPGSTopologyGuard	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	run	run	-	run	pass
+PhysXPGSTorsionalContact	TestPhysXPGSTorsionalContact	physx-pgs-step-integration	Linux standalone	standalone,sdk-pgs	standalone,sdk-pgs	run	fail	run	-	run	pass
+PhysXPGSVelocityOrigin-early	TestPhysXPGSVelocityOrigin --early	physx-pgs-velocity-origin	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSVelocityOrigin-trajectory	TestPhysXPGSVelocityOrigin --trajectory	physx-pgs-velocity-origin	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSVelocityRestart-lifecycle	TestPhysXPGSVelocityRestart --lifecycle	physx-pgs-restart	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSVelocityRestart-phases	TestPhysXPGSVelocityRestart --phases	physx-pgs-restart	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSVelocityRestart-policy	TestPhysXPGSVelocityRestart --policy	physx-pgs-restart	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSVelocityRestart-precision	TestPhysXPGSVelocityRestart --precision	physx-pgs-restart	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSVelocityRestart-trajectory	TestPhysXPGSVelocityRestart --trajectory	physx-pgs-restart	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPGSWarmStart	TestPhysXPGSWarmStart	physx-pgs-warm-start	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXPreprocess-lifecycle	TestPhysXPreprocessBridge --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXPreprocess-phases	TestPhysXPreprocessBridge --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXPreprocess-rows	TestPhysXPreprocessBridge --rows		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXPreprocess-trajectory	TestPhysXPreprocessBridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXPreprocessedPairs-certificate	TestPhysXPreprocessedPairs --certificate		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXPreprocessedPairs-coupling	TestPhysXPreprocessedPairs --coupling		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXPreprocessedPairs-faults	TestPhysXPreprocessedPairs --faults		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXPreprocessedPairs-lifecycle	TestPhysXPreprocessedPairs --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXPreprocessedPairs-phases	TestPhysXPreprocessedPairs --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXPreprocessedPairs-trajectory	TestPhysXPreprocessedPairs --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXPyramid-lifecycle	TestPhysXPyramidBridge --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXPyramid-phases	TestPhysXPyramidBridge --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXPyramid-rows	TestPhysXPyramidBridge --rows		Windows checked SDK	shader	shader	not tested	not tested	not tested	-	-	not executed
+PhysXPyramid-trajectory	TestPhysXPyramidBridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXRowResponse-adapter	TestPhysXRowResponse --adapter		Windows checked SDK	response	response	not tested	not tested	not tested	-	-	not executed
+PhysXRowResponse-classification	TestPhysXRowResponse --classification		Windows checked SDK	response	response	not tested	not tested	not tested	-	-	not executed
+PhysXRowResponse-preprocessing	TestPhysXRowResponse --preprocessing		Windows checked SDK	response	response	not tested	not tested	not tested	-	-	not executed
+PhysXSlerpPreprocess-lifecycle	TestPhysXSlerpPreprocessBridge --lifecycle		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXSlerpPreprocess-phases	TestPhysXSlerpPreprocessBridge --phases		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXSlerpPreprocess-rows	TestPhysXSlerpPreprocessBridge --rows		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXSlerpPreprocess-trajectory	TestPhysXSlerpPreprocessBridge --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpring-coefficients	TestPhysXSmallSpring --coefficients		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpring-trajectory	TestPhysXSmallSpring --trajectory		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpring-world	TestPhysXSmallSpring --world		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpringCouplingPGS-integration	TestPhysXSmallSpringCouplingPGS --integration	physx-pgs-coupling	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpringCouplingPGS-phases	TestPhysXSmallSpringCouplingPGS --phases	physx-pgs-coupling	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpringCouplingPGS-trajectory	TestPhysXSmallSpringCouplingPGS --trajectory	physx-pgs-coupling	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpringLimitPGS-lifecycle	TestPhysXSmallSpringLimitPGS --lifecycle	physx-pgs-limits	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpringLimitPGS-phases	TestPhysXSmallSpringLimitPGS --phases	physx-pgs-limits	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpringLimitPGS-precision	TestPhysXSmallSpringLimitPGS --precision	physx-pgs-limits	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpringLimitPGS-trajectory	TestPhysXSmallSpringLimitPGS --trajectory	physx-pgs-limits	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpringPGS-angular	TestPhysXSmallSpringPGS --angular	physx-pgs-only	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpringPGS-lifecycle	TestPhysXSmallSpringPGS --lifecycle	physx-pgs-only	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpringPGS-linear	TestPhysXSmallSpringPGS --linear	physx-pgs-only	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXSmallSpringPGS-soft	TestPhysXSmallSpringPGS --soft	physx-pgs-only	Windows checked SDK	sdk-pgs	sdk-pgs	not tested	not tested	not tested	-	-	not executed
+PhysXZeroRows-adapter	TestPhysXZeroRows --adapter		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXZeroRows-mapping	TestPhysXZeroRows --mapping		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed
+PhysXZeroRows-selection	TestPhysXZeroRows --selection		Windows checked SDK	-	-	not tested	not tested	not tested	-	-	not executed

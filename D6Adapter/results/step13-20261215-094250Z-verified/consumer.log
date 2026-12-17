@@ -1,0 +1,51 @@
+output=/home/ai/wangky/physics/D6Adapter/results/step13-20261215-094250Z-verified/consumer-2VA024
+bytes=4 backend=PGS revision=1 calls=256 x=0.49999917 target=0.500
+bytes=4 backend=TGS revision=2 calls=512 x=-0.24999914 target=-0.250
+native_pgs Point2Point vy=2 followerVy=2 d6Fy=256 nativeFy=128
+native_pgs Hinge vy=2 followerVy=2 d6Fy=256 nativeFy=128
+native_pgs Slider vy=2 followerVy=2 d6Fy=256 nativeFy=128
+native_pgs Fixed vy=2 followerVy=2 d6Fy=256 nativeFy=128
+native_pgs Generic6Dof vy=2 followerVy=2 d6Fy=256 nativeFy=128
+native_pgs ContactFriction vx=0.25 d6Fx=24 d6Fy=-16 normal=16 friction=8
+physx_tgs Distance rows=2 driveFy=16 followerFy=8 vy=0.0625
+physx_tgs Fixed rows=7 driveFy=16 followerFy=8 vy=0.0625
+physx_tgs Revolute rows=6 driveFy=16 followerFy=8 vy=0.0625
+physx_tgs Prismatic rows=6 driveFy=16 followerFy=8 vy=0.0625
+physx_tgs Spherical rows=4 driveFy=16 followerFy=8 vy=0.0625
+physx_tgs BuiltinD6 rows=2 driveFy=16 followerFy=8 vy=0.0625
+physx_tgs Gear rows=12 driveTorque=4 reactionTorque=-3.2 omega=-0.0125
+physx_tgs RackAndPinion rows=12 driveTorque=4 reactionTorque=-0.79999995 vx=0.012499999
+physx_tgs ContactFriction rows=2 normals=1 friction=2 Jn=0.125 Jt=0.062499996 vx=1.1931074
+three_way phase=1 d6=PGS substeps=4 calls=4 bulletRows=4 tgsRows=6 interleaved=10 d6Fy=16 p2pFy=4.9139919 fixedFy=8.0430031 vy=0.095027737
+three_way phase=2 d6=TGS substeps=4 calls=8 bulletRows=3 tgsRows=7 interleaved=10 d6Fy=16 p2pFy=5.1337013 fixedFy=7.9331551 vy=0.18723246
+three_way phase=3 d6=PGS substeps=4 calls=12 bulletRows=4 tgsRows=6 interleaved=10 d6Fy=16 p2pFy=4.8856316 fixedFy=8.0571842 vy=0.28209031
+checkpoint_write backend=PGS completed=4 history=4 vx=0.5
+checkpoint_read backend=TGS completed=8 history=8 coldFeedback=0 vx=1
+ADVANCED PASS steps=4 vx=0.500 seeded=1
+link scene normal=4.86082 D6_J=4.843144 link_v=-0.0176754 sum_rigid_v=-3.843145 sweeps=5
+LINK PASS P2P=3 extended=1 PCM=1 PATCH=2 fallback=0
+bytes=8 backend=PGS revision=1 calls=256 x=0.49999914 target=0.500
+bytes=8 backend=TGS revision=2 calls=512 x=-0.24999908 target=-0.250
+native_pgs Point2Point vy=2 followerVy=2 d6Fy=256 nativeFy=128
+native_pgs Hinge vy=2 followerVy=2 d6Fy=256 nativeFy=128
+native_pgs Slider vy=2 followerVy=2 d6Fy=256 nativeFy=128
+native_pgs Fixed vy=2 followerVy=2 d6Fy=256 nativeFy=128
+native_pgs Generic6Dof vy=2 followerVy=2 d6Fy=256 nativeFy=128
+native_pgs ContactFriction vx=0.25 d6Fx=24 d6Fy=-16 normal=16 friction=8
+physx_tgs Distance rows=2 driveFy=16 followerFy=8 vy=0.0625
+physx_tgs Fixed rows=7 driveFy=16 followerFy=8 vy=0.0625
+physx_tgs Revolute rows=6 driveFy=16 followerFy=8 vy=0.0625
+physx_tgs Prismatic rows=6 driveFy=16 followerFy=8 vy=0.0625
+physx_tgs Spherical rows=4 driveFy=16 followerFy=8 vy=0.0625
+physx_tgs BuiltinD6 rows=2 driveFy=16 followerFy=8 vy=0.0625
+physx_tgs Gear rows=12 driveTorque=4 reactionTorque=-3.2 omega=-0.0125
+physx_tgs RackAndPinion rows=12 driveTorque=4 reactionTorque=-0.8 vx=0.0125
+physx_tgs ContactFriction rows=2 normals=1 friction=2 Jn=0.125 Jt=0.0625 vx=1.1931074
+three_way phase=1 d6=PGS substeps=4 calls=4 bulletRows=4 tgsRows=6 interleaved=10 d6Fy=16 p2pFy=4.9139919 fixedFy=8.043004 vy=0.095027735
+three_way phase=2 d6=TGS substeps=4 calls=8 bulletRows=3 tgsRows=7 interleaved=10 d6Fy=16 p2pFy=5.1336975 fixedFy=7.9331513 vy=0.18723244
+three_way phase=3 d6=PGS substeps=4 calls=12 bulletRows=4 tgsRows=6 interleaved=10 d6Fy=16 p2pFy=4.8856314 fixedFy=8.0571843 vy=0.28209036
+checkpoint_write backend=PGS completed=4 history=4 vx=0.5
+checkpoint_read backend=TGS completed=8 history=8 coldFeedback=0 vx=1
+ADVANCED PASS steps=4 vx=0.500 seeded=1
+link scene normal=4.86082 D6_J=4.843145 link_v=-0.01767565 sum_rigid_v=-3.843145 sweeps=5
+LINK PASS P2P=3 extended=1 PCM=1 PATCH=2 fallback=0

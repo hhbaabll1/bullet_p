@@ -1,0 +1,76 @@
+{
+  "float": {
+    "routes": 36,
+    "observed": 4820,
+    "stock": 4820,
+    "totals": {
+      "actual1D": 28208,
+      "manifolds": 520,
+      "normals": 520,
+      "tangents": 1040,
+      "bulletJointRows": 0,
+      "bulletContactRows": 0,
+      "interleaved": 0,
+      "sceneFallbackPairs": 0,
+      "solveGroups": 0,
+      "siJointInputs": 0,
+      "siManifoldInputs": 0
+    },
+    "peakGeometricPhase": 0.0009611769347,
+    "peakAfterDisturbance": 0.0009720921516,
+    "peakCorrectedResidual": 4.337175051e-05,
+    "controls": [
+      "ordinary_si",
+      "bullet_joint",
+      "bullet_contact"
+    ],
+    "per_case_steps": {
+      "Distance": 135,
+      "Fixed": 135,
+      "Revolute": 135,
+      "Prismatic": 135,
+      "Spherical": 135,
+      "BuiltinD6": 135,
+      "Gear": 132,
+      "RackAndPinion": 132,
+      "ContactFriction": 131
+    }
+  },
+  "double": {
+    "routes": 36,
+    "observed": 4820,
+    "stock": 4820,
+    "totals": {
+      "actual1D": 28208,
+      "manifolds": 520,
+      "normals": 520,
+      "tangents": 1040,
+      "bulletJointRows": 0,
+      "bulletContactRows": 0,
+      "interleaved": 0,
+      "sceneFallbackPairs": 0,
+      "solveGroups": 0,
+      "siJointInputs": 0,
+      "siManifoldInputs": 0
+    },
+    "peakGeometricPhase": 0.000961177209,
+    "peakAfterDisturbance": 0.0009720914555,
+    "peakCorrectedResidual": 4.337167562e-05,
+    "controls": [
+      "ordinary_si",
+      "bullet_joint",
+      "bullet_contact"
+    ],
+    "per_case_steps": {
+      "Distance": 135,
+      "Fixed": 135,
+      "Revolute": 135,
+      "Prismatic": 135,
+      "Spherical": 135,
+      "BuiltinD6": 135,
+      "Gear": 132,
+      "RackAndPinion": 132,
+      "ContactFriction": 131
+    }
+  }
+}

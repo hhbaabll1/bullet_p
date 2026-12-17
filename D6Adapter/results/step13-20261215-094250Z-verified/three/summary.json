@@ -1,0 +1,78 @@
+{
+  "float": {
+    "routes": {
+      "A": {
+        "steps": 2208,
+        "siRows": 13248,
+        "tgsRows": 13248,
+        "overlap": 22064
+      },
+      "B": {
+        "steps": 2208,
+        "siRows": 9936,
+        "tgsRows": 16560,
+        "overlap": 22064
+      }
+    },
+    "observed": 4416,
+    "stock": 4416,
+    "siSweeps": 44192,
+    "switches": 192,
+    "comparedSubsteps": 2048,
+    "peaks": {
+      "driveError": 0,
+      "externalLoadError": 5.960500001900293e-08,
+      "privateFollowerLeak": 2.980300001231839e-08,
+      "poseError": 3.473190858814578e-08,
+      "momentumError": 3.9488106248763977e-07,
+      "siExchangeError": 1.5646184400863739e-07,
+      "tgsExchangeError": 3.7253043750663795e-07,
+      "positionGap": 0.000505804782729,
+      "angleGap": 7.615617349999992e-05,
+      "tailLeak": 0
+    },
+    "rejected": [
+      "owner",
+      "exchange",
+      "pose"
+    ]
+  },
+  "double": {
+    "routes": {
+      "A": {
+        "steps": 2208,
+        "siRows": 13248,
+        "tgsRows": 13248,
+        "overlap": 22064
+      },
+      "B": {
+        "steps": 2208,
+        "siRows": 9936,
+        "tgsRows": 16560,
+        "overlap": 22064
+      }
+    },
+    "observed": 4416,
+    "stock": 4416,
+    "siSweeps": 44192,
+    "switches": 192,
+    "comparedSubsteps": 2048,
+    "peaks": {
+      "driveError": 0,
+      "externalLoadError": 2.980300001231839e-08,
+      "privateFollowerLeak": 0,
+      "poseError": 3.076275851166422e-08,
+      "momentumError": 3.762542656327028e-07,
+      "siExchangeError": 5.093713645321074e-12,
+      "tgsExchangeError": 3.7625426560494724e-07,
+      "positionGap": 0.00050580472708,
+      "angleGap": 7.615639969999616e-05,
+      "tailLeak": 0
+    },
+    "rejected": [
+      "owner",
+      "exchange",
+      "pose"
+    ]
+  }
+}

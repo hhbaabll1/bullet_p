@@ -1,0 +1,50 @@
+{
+  "float": {
+    "cases": [
+      "Point2Point",
+      "Hinge",
+      "Slider",
+      "Fixed",
+      "Generic6Dof",
+      "ContactFriction"
+    ],
+    "per_registration_steps": 799,
+    "observed_steps": 1598,
+    "stock_steps": 1598,
+    "captured_first_steps": 38,
+    "captured_sweeps": 770,
+    "unloaded_point_steps": {
+      "connector": 55,
+      "referenced": 55
+    },
+    "negative_controls": [
+      "group_count",
+      "shared_body",
+      "impulse"
+    ]
+  },
+  "double": {
+    "cases": [
+      "Point2Point",
+      "Hinge",
+      "Slider",
+      "Fixed",
+      "Generic6Dof",
+      "ContactFriction"
+    ],
+    "per_registration_steps": 799,
+    "observed_steps": 1598,
+    "stock_steps": 1598,
+    "captured_first_steps": 38,
+    "captured_sweeps": 1216,
+    "unloaded_point_steps": {
+      "connector": 55,
+      "referenced": 55
+    },
+    "negative_controls": [
+      "group_count",
+      "shared_body",
+      "impulse"
+    ]
+  }
+}

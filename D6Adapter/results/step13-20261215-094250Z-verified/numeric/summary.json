@@ -1,0 +1,265 @@
+{
+  "poses": 238,
+  "raw_rows": 459,
+  "fields": 12512,
+  "cases": [
+    "free",
+    "lock_x",
+    "lock_x_pair",
+    "lock_twist",
+    "lock_twist_pair",
+    "drive_x",
+    "drive_x_pair",
+    "drive_twist",
+    "drive_twist_pair",
+    "upper",
+    "lower",
+    "limit_pair"
+  ],
+  "tolerances": {
+    "dx_m": 1e-05,
+    "dangle_rad": 1e-05,
+    "dv_m_s": 0.0001,
+    "domega_rad_s": 0.0001
+  },
+  "samples": 9216,
+  "comparisons": {
+    "fp32/source/sdk_pgs": {
+      "cases": 12,
+      "role": "source_sdk",
+      "outside": [],
+      "maxima": [
+        9.313225746154785e-10,
+        2.3146048810929187e-07,
+        0.0,
+        2.1457672119140625e-06
+      ]
+    },
+    "float/ext_pgs/builtin_pgs": {
+      "cases": 12,
+      "role": "same_backend",
+      "outside": [],
+      "maxima": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "float/ext_pgs/sdk_pgs": {
+      "cases": 12,
+      "role": "default_si",
+      "outside": [
+        "upper",
+        "lower",
+        "limit_pair"
+      ],
+      "maxima": [
+        0.012800000607967377,
+        2.3146048810929187e-07,
+        0.5904000103473663,
+        2.1457672119140625e-06
+      ]
+    },
+    "float/ext_pgs/source": {
+      "cases": 12,
+      "role": "default_si",
+      "outside": [
+        "upper",
+        "lower",
+        "limit_pair"
+      ],
+      "maxima": [
+        0.012800000607967377,
+        0.0,
+        0.5904000103473663,
+        0.0
+      ]
+    },
+    "float/ext_tgs/builtin_tgs": {
+      "cases": 12,
+      "role": "same_backend",
+      "outside": [],
+      "maxima": [
+        0.0,
+        8.844944587860226e-08,
+        0.0,
+        7.152557373046875e-07
+      ]
+    },
+    "float/ext_tgs/sdk_tgs": {
+      "cases": 12,
+      "role": "sdk_tgs",
+      "outside": [],
+      "maxima": [
+        7.450580596923828e-09,
+        2.8304084476182823e-06,
+        1.6689300537109375e-06,
+        3.62396240234375e-05
+      ]
+    },
+    "float/ext_tgs/source": {
+      "cases": 12,
+      "role": "cross_solver",
+      "outside": [
+        "drive_twist_pair",
+        "upper",
+        "lower",
+        "limit_pair"
+      ],
+      "maxima": [
+        0.0009765625,
+        0.00014769737091424595,
+        0.75,
+        0.016974449157714844
+      ]
+    },
+    "float/ext_erp1/builtin_erp1": {
+      "cases": 3,
+      "role": "same_backend",
+      "outside": [],
+      "maxima": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "float/ext_erp1/sdk_pgs": {
+      "cases": 3,
+      "role": "control",
+      "outside": [],
+      "maxima": [
+        3.725290298461914e-09,
+        0.0,
+        5.960464477539063e-08,
+        0.0
+      ]
+    },
+    "float/ext_erp1/source": {
+      "cases": 3,
+      "role": "control",
+      "outside": [],
+      "maxima": [
+        3.725290298461914e-09,
+        0.0,
+        5.960464477539063e-08,
+        0.0
+      ]
+    },
+    "double/ext_pgs/builtin_pgs": {
+      "cases": 12,
+      "role": "same_backend",
+      "outside": [],
+      "maxima": [
+        1.4949944476816412e-09,
+        5.258091739790416e-09,
+        1.0182516829715382e-07,
+        4.470348358154297e-08
+      ]
+    },
+    "double/ext_pgs/sdk_pgs": {
+      "cases": 12,
+      "role": "default_si",
+      "outside": [
+        "upper",
+        "lower",
+        "limit_pair"
+      ],
+      "maxima": [
+        0.01280000060796737,
+        3.0724233213152985e-07,
+        0.5904000282287598,
+        2.1904706954956055e-06
+      ]
+    },
+    "double/ext_pgs/source": {
+      "cases": 12,
+      "role": "default_si",
+      "outside": [
+        "upper",
+        "lower",
+        "limit_pair"
+      ],
+      "maxima": [
+        0.01280000060796737,
+        1.3160541378898216e-07,
+        0.5904000282287598,
+        6.953875208992599e-08
+      ]
+    },
+    "double/ext_tgs/builtin_tgs": {
+      "cases": 12,
+      "role": "same_backend",
+      "outside": [],
+      "maxima": [
+        2.1730860028101873e-09,
+        5.526134772004809e-09,
+        7.947285973752827e-08,
+        4.470348358154297e-08
+      ]
+    },
+    "double/ext_tgs/sdk_tgs": {
+      "cases": 12,
+      "role": "sdk_tgs",
+      "outside": [],
+      "maxima": [
+        1.8547871166729735e-07,
+        2.9043791475169556e-06,
+        6.556510925292969e-07,
+        3.650784492492676e-05
+      ]
+    },
+    "double/ext_tgs/source": {
+      "cases": 12,
+      "role": "cross_solver",
+      "outside": [
+        "drive_twist_pair",
+        "upper",
+        "lower",
+        "limit_pair"
+      ],
+      "maxima": [
+        0.0009765625,
+        0.00014776696935192568,
+        0.75,
+        0.01697538222795636
+      ]
+    },
+    "double/ext_erp1/builtin_erp1": {
+      "cases": 3,
+      "role": "same_backend",
+      "outside": [],
+      "maxima": [
+        3.0531133177191805e-16,
+        0.0,
+        1.1657341758564144e-15,
+        0.0
+      ]
+    },
+    "double/ext_erp1/sdk_pgs": {
+      "cases": 3,
+      "role": "control",
+      "outside": [],
+      "maxima": [
+        5.960464488641293e-08,
+        0.0,
+        1.9868214962137642e-08,
+        0.0
+      ]
+    },
+    "double/ext_erp1/source": {
+      "cases": 3,
+      "role": "control",
+      "outside": [],
+      "maxima": [
+        5.960464488641293e-08,
+        0.0,
+        1.9868214962137642e-08,
+        0.0
+      ]
+    }
+  },
+  "raw_differences": 0,
+  "slices": 174
+}

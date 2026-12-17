@@ -1,0 +1,19 @@
+{
+  "original_independent": 5,
+  "float": {
+    "complex_contacts": "CONTACTS PASS configurations=8 steps=832 interleaved_steps=416 normal=832 patch=1664 torsion=48 fallback=0",
+    "platform_ccd": "SURFACE PASS D6=PGS,TGS ccd_off_x=3,3 ccd_on_x=-0.25,-0.25 toi=0.1875,0.1875 normal_J=256,256 SI_tangent_J_X_Z_iso=0.125,0.375,0.5/0.125,0.375,0.5",
+    "rolling": "ROLLING PASS cases=80 D6=PGS,TGS contact=BulletSI capped_J_X_Z_iso=0.125,0.375,0.5",
+    "articulation": "ARTICULATION PASS coexist=4 link_pairs=6 twist=1 lifecycle=1 link_pgs=rejected",
+    "articulation_example": "LINK PASS P2P=3 extended=1 PCM=1 PATCH=2 fallback=0",
+    "endurance": "ENDURANCE PASS groups=3 repeats=2 steps_per_run=10240 physical_steps=61440 dt=1/256 history=17 closed_loop=AB_AC_BC"
+  },
+  "double": {
+    "complex_contacts": "CONTACTS PASS configurations=8 steps=832 interleaved_steps=416 normal=832 patch=1664 torsion=48 fallback=0",
+    "platform_ccd": "SURFACE PASS D6=PGS,TGS ccd_off_x=3,3 ccd_on_x=-0.25,-0.25 toi=0.1875,0.1875 normal_J=256,256 SI_tangent_J_X_Z_iso=0.125,0.375,0.5/0.125,0.375,0.5",
+    "rolling": "ROLLING PASS cases=80 D6=PGS,TGS contact=BulletSI capped_J_X_Z_iso=0.125,0.375,0.5",
+    "articulation": "ARTICULATION PASS coexist=4 link_pairs=6 twist=1 lifecycle=1 link_pgs=rejected",
+    "articulation_example": "LINK PASS P2P=3 extended=1 PCM=1 PATCH=2 fallback=0",
+    "endurance": "ENDURANCE PASS groups=3 repeats=2 steps_per_run=10240 physical_steps=61440 dt=1/256 history=17 closed_loop=AB_AC_BC"
+  }
+}
