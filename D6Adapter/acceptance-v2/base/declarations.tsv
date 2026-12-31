@@ -1,0 +1,192 @@
+name	group	cmake_line	command_template	target_site	target_sources	label	label_site	selected	planned_runs	reason	SDK_build_list	historical_default	historical_sse	historical_precise	historical_glad	historical_linux_all	windows_sdk
+BulletChainDemo-headless	rendered	examples/rendered/CMakeLists.txt:21	BulletChainDemo --headless --check --steps=1536	examples/rendered/CMakeLists.txt:16	BulletChainDemo.cpp	physx-pgs-complex-rendered	examples/rendered/CMakeLists.txt:22	standalone	1	选中	0	-	-	-	run	run	未选
+BulletD6OriginalExample-drive	basic	CMakeLists.txt:135	BulletD6OriginalExample --case=drive --check --quiet	CMakeLists.txt:125	examples/BulletD6OriginalExample.cpp	physx-pgs-d6-route	CMakeLists.txt:136	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+BulletD6OriginalExample-lock	basic	CMakeLists.txt:135	BulletD6OriginalExample --case=lock --check --quiet	CMakeLists.txt:125	examples/BulletD6OriginalExample.cpp	physx-pgs-d6-route	CMakeLists.txt:136	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+BulletGroundMotorDemo-headless	rendered	examples/rendered/CMakeLists.txt:21	BulletGroundMotorDemo --headless --check --steps=1536	examples/rendered/CMakeLists.txt:16	BulletGroundMotorDemo.cpp	physx-pgs-complex-rendered	examples/rendered/CMakeLists.txt:22	standalone	1	选中	0	-	-	-	run	run	未选
+BulletMotorDemo-headless	rendered	examples/rendered/CMakeLists.txt:21	BulletMotorDemo --headless --check --steps=1536	examples/rendered/CMakeLists.txt:16	BulletMotorDemo.cpp	physx-pgs-complex-rendered	examples/rendered/CMakeLists.txt:22	standalone	1	选中	0	-	-	-	run	run	未选
+MicroDuckFullModel-bullet	stage2	CMakeLists.txt:83	MicroDuckFullModelTest --backend bullet --model-dir ${MICRODUCK_STAGE2_DATA_DIR}	CMakeLists.txt:66	examples/microduck/FullModelTest.cpp	microduck-stage2	CMakeLists.txt:85	-	0	Stage2 数据未设置	0	-	-	-	-	-	未选
+MicroDuckFullModel-d6	stage2	CMakeLists.txt:83	MicroDuckFullModelTest --backend d6 --model-dir ${MICRODUCK_STAGE2_DATA_DIR}	CMakeLists.txt:66	examples/microduck/FullModelTest.cpp	microduck-stage2	CMakeLists.txt:85	-	0	Stage2 数据未设置	0	-	-	-	-	-	未选
+MicroDuckLeftHip-bullet	basic	CMakeLists.txt:122	MicroDuckLeftHipTest --backend bullet	CMakeLists.txt:63	examples/microduck/LeftHipTest.cpp	microduck-stage1	CMakeLists.txt:123	standalone	1	选中	0	run	run	run	-	run	未选
+MicroDuckLeftHip-d6	basic	CMakeLists.txt:122	MicroDuckLeftHipTest --backend d6	CMakeLists.txt:63	examples/microduck/LeftHipTest.cpp	microduck-stage1	CMakeLists.txt:123	standalone	1	选中	0	run	run	run	-	run	未选
+MicroDuckRuntime-bullet	stage2	CMakeLists.txt:86	MicroDuckRuntime --backend bullet --model-dir ${MICRODUCK_STAGE2_DATA_DIR}	CMakeLists.txt:67	examples/microduck/HeadlessRuntime.cpp	microduck-runtime	CMakeLists.txt:88	-	0	Stage2 数据未设置	0	-	-	-	-	-	未选
+MicroDuckRuntime-d6	stage2	CMakeLists.txt:86	MicroDuckRuntime --backend d6 --model-dir ${MICRODUCK_STAGE2_DATA_DIR}	CMakeLists.txt:67	examples/microduck/HeadlessRuntime.cpp	microduck-runtime	CMakeLists.txt:88	-	0	Stage2 数据未设置	0	-	-	-	-	-	未选
+MigratedChainDemo-headless	rendered	examples/rendered/CMakeLists.txt:21	MigratedChainDemo --headless --check --steps=1536	examples/rendered/CMakeLists.txt:16	MigratedChainDemo.cpp	physx-pgs-complex-rendered	examples/rendered/CMakeLists.txt:22	standalone	1	选中	0	-	-	-	run	run	未选
+MigratedGroundMotorDemo-headless	rendered	examples/rendered/CMakeLists.txt:21	MigratedGroundMotorDemo --headless --check --steps=1536	examples/rendered/CMakeLists.txt:16	MigratedGroundMotorDemo.cpp	physx-pgs-complex-rendered	examples/rendered/CMakeLists.txt:22	standalone	1	选中	0	-	-	-	run	run	未选
+MigratedMotorDemo-headless	rendered	examples/rendered/CMakeLists.txt:21	MigratedMotorDemo --headless --check --steps=1536	examples/rendered/CMakeLists.txt:16	MigratedMotorDemo.cpp	physx-pgs-complex-rendered	examples/rendered/CMakeLists.txt:22	standalone	1	选中	0	-	-	-	run	run	未选
+PhysXAngularDrive-lifecycle	sdk	CMakeLists.txt:393	TestPhysXAngularDriveBridge --lifecycle	CMakeLists.txt:352	AngularDriveBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXAngularDrive-phases	sdk	CMakeLists.txt:393	TestPhysXAngularDriveBridge --phases	CMakeLists.txt:352	AngularDriveBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXAngularDrive-rows	sdk	CMakeLists.txt:393	TestPhysXAngularDriveBridge --rows	CMakeLists.txt:352	AngularDriveBridgeTest.cpp			shader	1	选中	1	-	-	-	-	-	未执行
+PhysXAngularDrive-trajectory	sdk	CMakeLists.txt:393	TestPhysXAngularDriveBridge --trajectory	CMakeLists.txt:352	AngularDriveBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXAngularLimit-lifecycle	sdk	CMakeLists.txt:387	TestPhysXAngularLimitBridge --lifecycle	CMakeLists.txt:350	AngularLimitBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXAngularLimit-phases	sdk	CMakeLists.txt:387	TestPhysXAngularLimitBridge --phases	CMakeLists.txt:350	AngularLimitBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXAngularLimit-rows	sdk	CMakeLists.txt:387	TestPhysXAngularLimitBridge --rows	CMakeLists.txt:350	AngularLimitBridgeTest.cpp			shader	1	选中	1	-	-	-	-	-	未执行
+PhysXAngularLimit-trajectory	sdk	CMakeLists.txt:387	TestPhysXAngularLimitBridge --trajectory	CMakeLists.txt:350	AngularLimitBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXAngularLock-lifecycle	sdk	CMakeLists.txt:404	TestPhysXAngularLockBridge --lifecycle	CMakeLists.txt:349	AngularLockBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXAngularLock-phases	sdk	CMakeLists.txt:404	TestPhysXAngularLockBridge --phases	CMakeLists.txt:349	AngularLockBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXAngularLock-rows	sdk	CMakeLists.txt:404	TestPhysXAngularLockBridge --rows	CMakeLists.txt:349	AngularLockBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXAngularLock-trajectory	sdk	CMakeLists.txt:404	TestPhysXAngularLockBridge --trajectory	CMakeLists.txt:349	AngularLockBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXBridge-coupling	sdk	CMakeLists.txt:380	TestPhysXPrepBridge --coupling	CMakeLists.txt:210	BridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXBridge-first-step	sdk	CMakeLists.txt:380	TestPhysXPrepBridge --first-step	CMakeLists.txt:210	BridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXBridge-shader	sdk	CMakeLists.txt:380	TestPhysXPrepBridge --shader	CMakeLists.txt:210	BridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXBridge-trajectory	sdk	CMakeLists.txt:380	TestPhysXPrepBridge --trajectory	CMakeLists.txt:210	BridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXBridgeD6Example-drive	basic	CMakeLists.txt:135	PhysXBridgeD6Example --case=drive --check --quiet	CMakeLists.txt:128	examples/PhysXBridgeD6Example.cpp	physx-pgs-d6-route	CMakeLists.txt:136	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXBridgeD6Example-lock	basic	CMakeLists.txt:135	PhysXBridgeD6Example --case=lock --check --quiet	CMakeLists.txt:128	examples/PhysXBridgeD6Example.cpp	physx-pgs-d6-route	CMakeLists.txt:136	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXBridgePgsBenchmark-check	basic	CMakeLists.txt:143	PhysXBridgePgsBenchmark --check	CMakeLists.txt:141	examples/PgsBenchmark.cpp	physx-pgs-benchmark-check	CMakeLists.txt:144	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXBridgePgsExample-cold	basic	CMakeLists.txt:146	PhysXBridgePgsExample --check --quiet --mode=cold	CMakeLists.txt:139	examples/D6PgsExample.cpp	physx-pgs-example	CMakeLists.txt:147	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXBridgePgsExample-restart	basic	CMakeLists.txt:146	PhysXBridgePgsExample --check --quiet --mode=restart	CMakeLists.txt:139	examples/D6PgsExample.cpp	physx-pgs-example	CMakeLists.txt:147	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXBridgePgsExample-scaled	basic	CMakeLists.txt:146	PhysXBridgePgsExample --check --quiet --mode=scaled	CMakeLists.txt:139	examples/D6PgsExample.cpp	physx-pgs-example	CMakeLists.txt:147	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXBridgePgsExample-warm	basic	CMakeLists.txt:146	PhysXBridgePgsExample --check --quiet --mode=warm	CMakeLists.txt:139	examples/D6PgsExample.cpp	physx-pgs-example	CMakeLists.txt:147	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXCacheSourceLookup	basic	CMakeLists.txt:171	TestPhysXCacheSourceLookup	CMakeLists.txt:166	CacheSourceLookupTest.cpp CacheSquareReference.cpp CachePreparedReference.cpp	physx-pgs-cache-source-lookup	CMakeLists.txt:172	standalone,sdk-pgs	2	选中	1	notrun	run	run	-	run	未执行
+PhysXCacheValidationReuse	basic	CMakeLists.txt:164	TestPhysXCacheValidationReuse	CMakeLists.txt:159	CacheValidationReuseTest.cpp CacheSquareReference.cpp CachePreparedReference.cpp	physx-pgs-cache-validation	CMakeLists.txt:165	standalone,sdk-pgs	2	选中	1	notrun	run	run	-	run	未执行
+PhysXD6DefaultLimitModes	sdk	CMakeLists.txt:208	TestPhysXD6DefaultLimitModes	CMakeLists.txt:207	D6DefaultLimitModesTest.cpp	physx-pgs-default-limit-modes	CMakeLists.txt:209	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXD6SingularAudit-boundaries	sdk	CMakeLists.txt:330	TestPhysXD6SingularAudit --boundaries	CMakeLists.txt:328	D6SingularAuditTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXD6SingularAudit-shader	sdk	CMakeLists.txt:330	TestPhysXD6SingularAudit --shader	CMakeLists.txt:328	D6SingularAuditTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXD6SingularAudit-world	sdk	CMakeLists.txt:330	TestPhysXD6SingularAudit --world	CMakeLists.txt:328	D6SingularAuditTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXDistance-lifecycle	sdk	CMakeLists.txt:394	TestPhysXDistanceBridge --lifecycle	CMakeLists.txt:353	DistanceBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXDistance-phases	sdk	CMakeLists.txt:394	TestPhysXDistanceBridge --phases	CMakeLists.txt:353	DistanceBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXDistance-rows	sdk	CMakeLists.txt:394	TestPhysXDistanceBridge --rows	CMakeLists.txt:353	DistanceBridgeTest.cpp			shader	1	选中	1	-	-	-	-	-	未执行
+PhysXDistance-trajectory	sdk	CMakeLists.txt:394	TestPhysXDistanceBridge --trajectory	CMakeLists.txt:353	DistanceBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXDomains-lifecycle	sdk	CMakeLists.txt:396	TestPhysXDomainBridge --lifecycle	CMakeLists.txt:355	DomainBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXDomains-phases	sdk	CMakeLists.txt:396	TestPhysXDomainBridge --phases	CMakeLists.txt:355	DomainBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXDomains-rows	sdk	CMakeLists.txt:396	TestPhysXDomainBridge --rows	CMakeLists.txt:355	DomainBridgeTest.cpp			shader	1	选中	1	-	-	-	-	-	未执行
+PhysXDomains-trajectory	sdk	CMakeLists.txt:396	TestPhysXDomainBridge --trajectory	CMakeLists.txt:355	DomainBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXExtended-lifecycle	sdk	CMakeLists.txt:395	TestPhysXExtendedBridge --lifecycle	CMakeLists.txt:354	ExtendedBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXExtended-phases	sdk	CMakeLists.txt:395	TestPhysXExtendedBridge --phases	CMakeLists.txt:354	ExtendedBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXExtended-rows	sdk	CMakeLists.txt:395	TestPhysXExtendedBridge --rows	CMakeLists.txt:354	ExtendedBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXExtended-trajectory	sdk	CMakeLists.txt:395	TestPhysXExtendedBridge --trajectory	CMakeLists.txt:354	ExtendedBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXHard-coupling	sdk	CMakeLists.txt:383	TestPhysXHardBridge --coupling	CMakeLists.txt:346	HardBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXHard-lifecycle	sdk	CMakeLists.txt:383	TestPhysXHardBridge --lifecycle	CMakeLists.txt:346	HardBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXHard-phases	sdk	CMakeLists.txt:383	TestPhysXHardBridge --phases	CMakeLists.txt:346	HardBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXHard-rows	sdk	CMakeLists.txt:383	TestPhysXHardBridge --rows	CMakeLists.txt:346	HardBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXHard-trajectory	sdk	CMakeLists.txt:383	TestPhysXHardBridge --trajectory	CMakeLists.txt:346	HardBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXLimit-boundary	sdk	CMakeLists.txt:402	TestPhysXLimitBridge --boundary	CMakeLists.txt:347	LimitBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXLimit-coupling	sdk	CMakeLists.txt:384	TestPhysXLimitBridge --coupling	CMakeLists.txt:347	LimitBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXLimit-lifecycle	sdk	CMakeLists.txt:384	TestPhysXLimitBridge --lifecycle	CMakeLists.txt:347	LimitBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXLimit-phases	sdk	CMakeLists.txt:384	TestPhysXLimitBridge --phases	CMakeLists.txt:347	LimitBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXLimit-rows	sdk	CMakeLists.txt:384	TestPhysXLimitBridge --rows	CMakeLists.txt:347	LimitBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXLimit-trajectory	sdk	CMakeLists.txt:384	TestPhysXLimitBridge --trajectory	CMakeLists.txt:347	LimitBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXLinear3-lifecycle	sdk	CMakeLists.txt:407	TestPhysXLinear3Bridge --lifecycle	CMakeLists.txt:348	Linear3BridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXLinear3-phases	sdk	CMakeLists.txt:407	TestPhysXLinear3Bridge --phases	CMakeLists.txt:348	Linear3BridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXLinear3-rows	sdk	CMakeLists.txt:407	TestPhysXLinear3Bridge --rows	CMakeLists.txt:348	Linear3BridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXLinear3-trajectory	sdk	CMakeLists.txt:407	TestPhysXLinear3Bridge --trajectory	CMakeLists.txt:348	Linear3BridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXMassScale-coupling	sdk	CMakeLists.txt:401	TestPhysXMassScaleBridge --coupling	CMakeLists.txt:356	MassScaleBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXMassScale-lifecycle	sdk	CMakeLists.txt:397	TestPhysXMassScaleBridge --lifecycle	CMakeLists.txt:356	MassScaleBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXMassScale-phases	sdk	CMakeLists.txt:397	TestPhysXMassScaleBridge --phases	CMakeLists.txt:356	MassScaleBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXMassScale-rows	sdk	CMakeLists.txt:397	TestPhysXMassScaleBridge --rows	CMakeLists.txt:356	MassScaleBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXMassScale-trajectory	sdk	CMakeLists.txt:397	TestPhysXMassScaleBridge --trajectory	CMakeLists.txt:356	MassScaleBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXMixedWorkspace	basic	CMakeLists.txt:157	TestPhysXMixedWorkspace	CMakeLists.txt:152	MixedWorkspaceTest.cpp MixedWorkspaceReference.cpp	physx-pgs-mixed-workspace	CMakeLists.txt:158	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXOpposedLimits-semantics	sdk	CMakeLists.txt:345	TestPhysXOpposedLimits	CMakeLists.txt:211	OpposedLimitsTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXOpposedReduction-coupling	sdk	CMakeLists.txt:343	TestPhysXOpposedReduction --coupling	CMakeLists.txt:212	OpposedReductionTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXOpposedReduction-faults	sdk	CMakeLists.txt:343	TestPhysXOpposedReduction --faults	CMakeLists.txt:212	OpposedReductionTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXOpposedReduction-lifecycle	sdk	CMakeLists.txt:343	TestPhysXOpposedReduction --lifecycle	CMakeLists.txt:212	OpposedReductionTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXOpposedReduction-phases	sdk	CMakeLists.txt:343	TestPhysXOpposedReduction --phases	CMakeLists.txt:212	OpposedReductionTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXOpposedReduction-trajectory	sdk	CMakeLists.txt:343	TestPhysXOpposedReduction --trajectory	CMakeLists.txt:212	OpposedReductionTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXPGSActualDtBounds	basic	CMakeLists.txt:50	TestPhysXPGSActualDtBounds	CMakeLists.txt:45	PGSActualDtBoundsTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSAngularDriveBasis	sdk	CMakeLists.txt:178	TestPhysXPGSAngularDriveBasis	CMakeLists.txt:177	PGSAngularDriveBasisTest.cpp	physx-pgs-angular-drive-basis	CMakeLists.txt:179	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSAngularMovingCache	sdk	CMakeLists.txt:223	TestPhysXPGSAngularMovingCache	CMakeLists.txt:222	PGSAngularMovingCacheTest.cpp	physx-pgs-angular-moving-cache	CMakeLists.txt:224	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSAnisotropicContact	basic	CMakeLists.txt:50	TestPhysXPGSAnisotropicContact	CMakeLists.txt:45	PGSAnisotropicContactTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSAnisotropicRolling	basic	CMakeLists.txt:50	TestPhysXPGSAnisotropicRolling	CMakeLists.txt:45	PGSAnisotropicRollingTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSAutoCache	sdk	CMakeLists.txt:259	TestPhysXPGSAutoCache	CMakeLists.txt:258	PGSAutoCacheTest.cpp	physx-pgs-auto-cache	CMakeLists.txt:260	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSBreakage	sdk	CMakeLists.txt:268	TestPhysXPGSBreakage	CMakeLists.txt:267	PGSBreakageTest.cpp	physx-pgs-breakage	CMakeLists.txt:269	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSContactAngularLoad	basic	CMakeLists.txt:35	TestPhysXPGSContactAngularLoad	CMakeLists.txt:30	PGSContactAngularLoadTest.cpp	physx-pgs-contact-angular-load	CMakeLists.txt:36	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSContactBridge	basic	CMakeLists.txt:28	TestPhysXPGSContactBridge	CMakeLists.txt:23	PGSContactBridgeTest.cpp	physx-pgs-contact-bridge	CMakeLists.txt:29	standalone,sdk-pgs	2	选中	1	run	fail	run	-	run	未执行
+PhysXPGSContactMotion	basic	CMakeLists.txt:50	TestPhysXPGSContactMotion	CMakeLists.txt:45	PGSContactMotionTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSContactNumerics	basic	CMakeLists.txt:50	TestPhysXPGSContactNumerics	CMakeLists.txt:45	PGSContactNumericsTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSCoupledLimits-lifecycle	sdk	CMakeLists.txt:300	TestPhysXPGSCoupledLimits --lifecycle	CMakeLists.txt:298	PGSCoupledLimitsTest.cpp	physx-pgs-coupled-limits	CMakeLists.txt:301	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSCoupledLimits-phases	sdk	CMakeLists.txt:300	TestPhysXPGSCoupledLimits --phases	CMakeLists.txt:298	PGSCoupledLimitsTest.cpp	physx-pgs-coupled-limits	CMakeLists.txt:301	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSCoupledLimits-trajectory	sdk	CMakeLists.txt:300	TestPhysXPGSCoupledLimits --trajectory	CMakeLists.txt:298	PGSCoupledLimitsTest.cpp	physx-pgs-coupled-limits	CMakeLists.txt:301	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSFailedGroup	basic	CMakeLists.txt:50	TestPhysXPGSFailedGroup	CMakeLists.txt:45	PGSFailedGroupTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSFeedbackSnapshot	sdk	CMakeLists.txt:271	TestPhysXPGSFeedbackSnapshot	CMakeLists.txt:270	PGSFeedbackSnapshotTest.cpp	physx-pgs-feedback-snapshot	CMakeLists.txt:272	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSFirstDivergence	sdk	CMakeLists.txt:296	TestPhysXPGSFirstDivergence	CMakeLists.txt:295	PGSFirstDivergenceTest.cpp	physx-pgs-first-divergence	CMakeLists.txt:297	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSForceFeedback	sdk	CMakeLists.txt:274	TestPhysXPGSForceFeedback	CMakeLists.txt:273	PGSForceFeedbackTest.cpp	physx-pgs-force-feedback	CMakeLists.txt:275	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSFrameNormalization	basic	CMakeLists.txt:50	TestPhysXPGSFrameNormalization	CMakeLists.txt:45	PGSFrameNormalizationTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	fail	run	-	run	未执行
+PhysXPGSFreeResponse	sdk	CMakeLists.txt:285	TestPhysXPGSFreeResponse	CMakeLists.txt:284	PGSFreeResponseTest.cpp	physx-pgs-free-response	CMakeLists.txt:286	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSGyroscopic	basic	CMakeLists.txt:50	TestPhysXPGSGyroscopic	CMakeLists.txt:45	PGSGyroscopicTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSGyroscopicContact	basic	CMakeLists.txt:50	TestPhysXPGSGyroscopicContact	CMakeLists.txt:45	PGSGyroscopicContactTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSImmediateState-states	sdk	CMakeLists.txt:281	TestPhysXPGSImmediateState --states	CMakeLists.txt:279	PGSImmediateStateTest.cpp	physx-pgs-immediate-state	CMakeLists.txt:282	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSImmediateState-trajectory	sdk	CMakeLists.txt:281	TestPhysXPGSImmediateState --trajectory	CMakeLists.txt:279	PGSImmediateStateTest.cpp	physx-pgs-immediate-state	CMakeLists.txt:282	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSImpulseReuse	sdk	CMakeLists.txt:262	TestPhysXPGSImpulseReuse	CMakeLists.txt:261	PGSImpulseReuseTest.cpp	physx-pgs-impulse-reuse	CMakeLists.txt:263	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSImpulseSnapshot	sdk	CMakeLists.txt:265	TestPhysXPGSImpulseSnapshot	CMakeLists.txt:264	PGSImpulseSnapshotTest.cpp	physx-pgs-impulse-snapshot	CMakeLists.txt:266	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSIslandCoexistence	sdk	CMakeLists.txt:241	TestPhysXPGSIslandCoexistence	CMakeLists.txt:240	PGSIslandCoexistenceTest.cpp	physx-pgs-island-coexistence	CMakeLists.txt:242	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSIslandPreflight	sdk	CMakeLists.txt:238	TestPhysXPGSIslandPreflight	CMakeLists.txt:237	PGSIslandPreflightTest.cpp	physx-pgs-island-preflight	CMakeLists.txt:239	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSIterationTrace	sdk	CMakeLists.txt:277	TestPhysXPGSIterationTrace	CMakeLists.txt:276	PGSIterationTraceTest.cpp	physx-pgs-iteration-trace	CMakeLists.txt:278	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSKinematicAnchor	sdk	CMakeLists.txt:229	TestPhysXPGSKinematicAnchor	CMakeLists.txt:228	PGSKinematicAnchorTest.cpp	physx-pgs-kinematic-anchor	CMakeLists.txt:230	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSKinematicContact	basic	CMakeLists.txt:50	TestPhysXPGSKinematicContact	CMakeLists.txt:45	PGSKinematicContactTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSLatePreparation	sdk	CMakeLists.txt:193	TestPhysXPGSLatePreparation	CMakeLists.txt:192	PGSLatePreparationTest.cpp	physx-pgs-late-preparation	CMakeLists.txt:194	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSMixedWarmStart	sdk	CMakeLists.txt:250	TestPhysXPGSMixedWarmStart	CMakeLists.txt:249	PGSMixedWarmStartTest.cpp	physx-pgs-mixed-warm-start	CMakeLists.txt:251	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSMovingMixedCache	sdk	CMakeLists.txt:220	TestPhysXPGSMovingMixedCache	CMakeLists.txt:219	PGSMovingMixedCacheTest.cpp	physx-pgs-moving-mixed-cache	CMakeLists.txt:221	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSMovingWarmStart	sdk	CMakeLists.txt:226	TestPhysXPGSMovingWarmStart	CMakeLists.txt:225	PGSMovingWarmStartTest.cpp	physx-pgs-moving-warm-start	CMakeLists.txt:227	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSNearSceneReference	sdk	CMakeLists.txt:190	TestPhysXPGSNearSceneReference	CMakeLists.txt:189	PGSNearSceneReferenceTest.cpp	physx-pgs-near-scene-reference	CMakeLists.txt:191	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSNearSingular	sdk	CMakeLists.txt:187	TestPhysXPGSNearSingular	CMakeLists.txt:186	PGSNearSingularTest.cpp	physx-pgs-near-singular	CMakeLists.txt:188	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSP2PPhase	sdk	CMakeLists.txt:235	TestPhysXPGSP2PPhase	CMakeLists.txt:234	PGSP2PPhaseTest.cpp	physx-pgs-p2p-phase	CMakeLists.txt:236	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSP2PResult	sdk	CMakeLists.txt:232	TestPhysXPGSP2PResult	CMakeLists.txt:231	PGSP2PResultTest.cpp	physx-pgs-p2p-result	CMakeLists.txt:233	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSParameterNormalization	sdk	CMakeLists.txt:175	TestPhysXPGSParameterNormalization	CMakeLists.txt:174	PGSParameterNormalizationTest.cpp	physx-pgs-parameter-normalization	CMakeLists.txt:176	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSPoseOrigin	sdk	CMakeLists.txt:293	TestPhysXPGSPoseOrigin	CMakeLists.txt:292	PGSPoseOriginTest.cpp	physx-pgs-pose-origin	CMakeLists.txt:294	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSPreparedBasisChange	sdk	CMakeLists.txt:247	TestPhysXPGSPreparedBasisChange	CMakeLists.txt:246	PGSPreparedBasisChangeTest.cpp	physx-pgs-prepared-basis-change	CMakeLists.txt:248	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSPreparedWarmStart	sdk	CMakeLists.txt:244	TestPhysXPGSPreparedWarmStart	CMakeLists.txt:243	PGSPreparedWarmStartTest.cpp	physx-pgs-prepared-warm-start	CMakeLists.txt:245	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSPublicStepGuard	basic	CMakeLists.txt:50	TestPhysXPGSPublicStepGuard	CMakeLists.txt:45	PGSPublicStepGuardTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSRadialActivation	sdk	CMakeLists.txt:181	TestPhysXPGSRadialActivation	CMakeLists.txt:180	PGSRadialActivationTest.cpp	physx-pgs-radial-activation	CMakeLists.txt:182	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSRestartCoupling-budgets	sdk	CMakeLists.txt:305	TestPhysXPGSRestartCoupling --budgets	CMakeLists.txt:303	PGSRestartCouplingTest.cpp	physx-pgs-restart-coupling	CMakeLists.txt:306	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSRestartCoupling-displaced	sdk	CMakeLists.txt:305	TestPhysXPGSRestartCoupling --displaced	CMakeLists.txt:303	PGSRestartCouplingTest.cpp	physx-pgs-restart-coupling	CMakeLists.txt:306	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSRestartCoupling-phases	sdk	CMakeLists.txt:305	TestPhysXPGSRestartCoupling --phases	CMakeLists.txt:303	PGSRestartCouplingTest.cpp	physx-pgs-restart-coupling	CMakeLists.txt:306	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSRestartCoupling-trajectory	sdk	CMakeLists.txt:305	TestPhysXPGSRestartCoupling --trajectory	CMakeLists.txt:303	PGSRestartCouplingTest.cpp	physx-pgs-restart-coupling	CMakeLists.txt:306	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSScaledContact	basic	CMakeLists.txt:42	TestPhysXPGSScaledContact	CMakeLists.txt:37	PGSScaledContactTest.cpp	physx-pgs-scaled-contact	CMakeLists.txt:43	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSScaledWarmStart	sdk	CMakeLists.txt:253	TestPhysXPGSScaledWarmStart	CMakeLists.txt:252	PGSScaledWarmStartTest.cpp	physx-pgs-scaled-warm-start	CMakeLists.txt:254	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSSlidingNumerics	basic	CMakeLists.txt:50	TestPhysXPGSSlidingNumerics	CMakeLists.txt:45	PGSSlidingNumericsTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSSmallScaledResponse	basic	CMakeLists.txt:50	TestPhysXPGSSmallScaledResponse	CMakeLists.txt:45	PGSSmallScaledResponseTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSSmallScaledResponseOracle	sdk	CMakeLists.txt:196	TestPhysXPGSSmallScaledResponseOracle	CMakeLists.txt:195	PGSSmallScaledResponseOracleTest.cpp	physx-pgs-small-scaled-response	CMakeLists.txt:197	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSSoftSwingActivation	sdk	CMakeLists.txt:184	TestPhysXPGSSoftSwingActivation	CMakeLists.txt:183	PGSSoftSwingActivationTest.cpp	physx-pgs-soft-swing-activation	CMakeLists.txt:185	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSSolverPairing	basic	CMakeLists.txt:50	TestPhysXPGSSolverPairing	CMakeLists.txt:45	PGSSolverPairingTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSStepRollback	basic	CMakeLists.txt:50	TestPhysXPGSStepRollback	CMakeLists.txt:45	PGSStepRollbackTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	fail	run	-	run	未执行
+PhysXPGSStoredImpulse	basic	CMakeLists.txt:50	TestPhysXPGSStoredImpulse	CMakeLists.txt:45	PGSStoredImpulseTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	notrun	run	run	-	run	未执行
+PhysXPGSStoredImpulseOracle	sdk	CMakeLists.txt:199	TestPhysXPGSStoredImpulseOracle	CMakeLists.txt:198	PGSStoredImpulseOracleTest.cpp	physx-pgs-stored-impulse-oracle	CMakeLists.txt:201	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSStoredImpulseOracle-native	sdk	CMakeLists.txt:200	TestPhysXPGSStoredImpulseOracle --native	CMakeLists.txt:198	PGSStoredImpulseOracleTest.cpp	physx-pgs-stored-impulse-oracle	CMakeLists.txt:201	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSTimestepInput	basic	CMakeLists.txt:50	TestPhysXPGSTimestepInput	CMakeLists.txt:45	PGSTimestepInputTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	fail	run	-	run	未执行
+PhysXPGSTopologyGuard	basic	CMakeLists.txt:50	TestPhysXPGSTopologyGuard	CMakeLists.txt:45	PGSTopologyGuardTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	run	run	-	run	未执行
+PhysXPGSTorsionalContact	basic	CMakeLists.txt:50	TestPhysXPGSTorsionalContact	CMakeLists.txt:45	PGSTorsionalContactTest.cpp	physx-pgs-step-integration	CMakeLists.txt:51	standalone,sdk-pgs	2	选中	1	run	fail	run	-	run	未执行
+PhysXPGSVelocityOrigin-early	sdk	CMakeLists.txt:289	TestPhysXPGSVelocityOrigin --early	CMakeLists.txt:287	PGSVelocityOriginTest.cpp	physx-pgs-velocity-origin	CMakeLists.txt:290	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSVelocityOrigin-trajectory	sdk	CMakeLists.txt:289	TestPhysXPGSVelocityOrigin --trajectory	CMakeLists.txt:287	PGSVelocityOriginTest.cpp	physx-pgs-velocity-origin	CMakeLists.txt:290	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSVelocityRestart-lifecycle	sdk	CMakeLists.txt:310	TestPhysXPGSVelocityRestart --lifecycle	CMakeLists.txt:308	PGSVelocityRestartTest.cpp	physx-pgs-restart	CMakeLists.txt:311	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSVelocityRestart-phases	sdk	CMakeLists.txt:310	TestPhysXPGSVelocityRestart --phases	CMakeLists.txt:308	PGSVelocityRestartTest.cpp	physx-pgs-restart	CMakeLists.txt:311	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSVelocityRestart-policy	sdk	CMakeLists.txt:310	TestPhysXPGSVelocityRestart --policy	CMakeLists.txt:308	PGSVelocityRestartTest.cpp	physx-pgs-restart	CMakeLists.txt:311	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSVelocityRestart-precision	sdk	CMakeLists.txt:310	TestPhysXPGSVelocityRestart --precision	CMakeLists.txt:308	PGSVelocityRestartTest.cpp	physx-pgs-restart	CMakeLists.txt:311	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSVelocityRestart-trajectory	sdk	CMakeLists.txt:310	TestPhysXPGSVelocityRestart --trajectory	CMakeLists.txt:308	PGSVelocityRestartTest.cpp	physx-pgs-restart	CMakeLists.txt:311	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPGSWarmStart	sdk	CMakeLists.txt:256	TestPhysXPGSWarmStart	CMakeLists.txt:255	PGSWarmStartTest.cpp	physx-pgs-warm-start	CMakeLists.txt:257	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXPreprocess-lifecycle	sdk	CMakeLists.txt:399	TestPhysXPreprocessBridge --lifecycle	CMakeLists.txt:358	PreprocessBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXPreprocess-phases	sdk	CMakeLists.txt:399	TestPhysXPreprocessBridge --phases	CMakeLists.txt:358	PreprocessBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXPreprocess-rows	sdk	CMakeLists.txt:399	TestPhysXPreprocessBridge --rows	CMakeLists.txt:358	PreprocessBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXPreprocess-trajectory	sdk	CMakeLists.txt:399	TestPhysXPreprocessBridge --trajectory	CMakeLists.txt:358	PreprocessBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXPreprocessedPairs-certificate	sdk	CMakeLists.txt:340	TestPhysXPreprocessedPairs --certificate	CMakeLists.txt:213	PreprocessedPairTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXPreprocessedPairs-coupling	sdk	CMakeLists.txt:340	TestPhysXPreprocessedPairs --coupling	CMakeLists.txt:213	PreprocessedPairTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXPreprocessedPairs-faults	sdk	CMakeLists.txt:340	TestPhysXPreprocessedPairs --faults	CMakeLists.txt:213	PreprocessedPairTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXPreprocessedPairs-lifecycle	sdk	CMakeLists.txt:340	TestPhysXPreprocessedPairs --lifecycle	CMakeLists.txt:213	PreprocessedPairTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXPreprocessedPairs-phases	sdk	CMakeLists.txt:340	TestPhysXPreprocessedPairs --phases	CMakeLists.txt:213	PreprocessedPairTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXPreprocessedPairs-trajectory	sdk	CMakeLists.txt:340	TestPhysXPreprocessedPairs --trajectory	CMakeLists.txt:213	PreprocessedPairTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXPyramid-lifecycle	sdk	CMakeLists.txt:390	TestPhysXPyramidBridge --lifecycle	CMakeLists.txt:351	PyramidBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXPyramid-phases	sdk	CMakeLists.txt:390	TestPhysXPyramidBridge --phases	CMakeLists.txt:351	PyramidBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXPyramid-rows	sdk	CMakeLists.txt:390	TestPhysXPyramidBridge --rows	CMakeLists.txt:351	PyramidBridgeTest.cpp			shader	1	选中	1	-	-	-	-	-	未执行
+PhysXPyramid-trajectory	sdk	CMakeLists.txt:390	TestPhysXPyramidBridge --trajectory	CMakeLists.txt:351	PyramidBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	1	-	-	-	-	-	未选
+PhysXRowResponse-adapter	sdk	CMakeLists.txt:337	TestPhysXRowResponse --adapter	CMakeLists.txt:214	RowResponseTest.cpp			response	1	选中	1	-	-	-	-	-	未执行
+PhysXRowResponse-classification	sdk	CMakeLists.txt:337	TestPhysXRowResponse --classification	CMakeLists.txt:214	RowResponseTest.cpp			response	1	选中	1	-	-	-	-	-	未执行
+PhysXRowResponse-preprocessing	sdk	CMakeLists.txt:337	TestPhysXRowResponse --preprocessing	CMakeLists.txt:214	RowResponseTest.cpp			response	1	选中	1	-	-	-	-	-	未执行
+PhysXSlerpPreprocess-lifecycle	sdk	CMakeLists.txt:398	TestPhysXSlerpPreprocessBridge --lifecycle	CMakeLists.txt:357	SlerpPreprocessBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXSlerpPreprocess-phases	sdk	CMakeLists.txt:398	TestPhysXSlerpPreprocessBridge --phases	CMakeLists.txt:357	SlerpPreprocessBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXSlerpPreprocess-rows	sdk	CMakeLists.txt:398	TestPhysXSlerpPreprocessBridge --rows	CMakeLists.txt:357	SlerpPreprocessBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXSlerpPreprocess-trajectory	sdk	CMakeLists.txt:398	TestPhysXSlerpPreprocessBridge --trajectory	CMakeLists.txt:357	SlerpPreprocessBridgeTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXSmallSpring-coefficients	sdk	CMakeLists.txt:326	TestPhysXSmallSpring --coefficients	CMakeLists.txt:215	SmallSpringTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXSmallSpring-trajectory	sdk	CMakeLists.txt:326	TestPhysXSmallSpring --trajectory	CMakeLists.txt:215	SmallSpringTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXSmallSpring-world	sdk	CMakeLists.txt:326	TestPhysXSmallSpring --world	CMakeLists.txt:215	SmallSpringTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXSmallSpringCouplingPGS-integration	sdk	CMakeLists.txt:318	TestPhysXSmallSpringCouplingPGS --integration	CMakeLists.txt:217	SmallSpringCouplingPGSTest.cpp	physx-pgs-coupling	CMakeLists.txt:319	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXSmallSpringCouplingPGS-phases	sdk	CMakeLists.txt:318	TestPhysXSmallSpringCouplingPGS --phases	CMakeLists.txt:217	SmallSpringCouplingPGSTest.cpp	physx-pgs-coupling	CMakeLists.txt:319	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXSmallSpringCouplingPGS-trajectory	sdk	CMakeLists.txt:318	TestPhysXSmallSpringCouplingPGS --trajectory	CMakeLists.txt:217	SmallSpringCouplingPGSTest.cpp	physx-pgs-coupling	CMakeLists.txt:319	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXSmallSpringLimitPGS-lifecycle	sdk	CMakeLists.txt:314	TestPhysXSmallSpringLimitPGS --lifecycle	CMakeLists.txt:218	SmallSpringLimitPGSTest.cpp	physx-pgs-limits	CMakeLists.txt:315	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXSmallSpringLimitPGS-phases	sdk	CMakeLists.txt:314	TestPhysXSmallSpringLimitPGS --phases	CMakeLists.txt:218	SmallSpringLimitPGSTest.cpp	physx-pgs-limits	CMakeLists.txt:315	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXSmallSpringLimitPGS-precision	sdk	CMakeLists.txt:314	TestPhysXSmallSpringLimitPGS --precision	CMakeLists.txt:218	SmallSpringLimitPGSTest.cpp	physx-pgs-limits	CMakeLists.txt:315	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXSmallSpringLimitPGS-trajectory	sdk	CMakeLists.txt:314	TestPhysXSmallSpringLimitPGS --trajectory	CMakeLists.txt:218	SmallSpringLimitPGSTest.cpp	physx-pgs-limits	CMakeLists.txt:315	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXSmallSpringPGS-angular	sdk	CMakeLists.txt:322	TestPhysXSmallSpringPGS --angular	CMakeLists.txt:216	SmallSpringPGSTest.cpp	physx-pgs-only	CMakeLists.txt:323	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXSmallSpringPGS-lifecycle	sdk	CMakeLists.txt:322	TestPhysXSmallSpringPGS --lifecycle	CMakeLists.txt:216	SmallSpringPGSTest.cpp	physx-pgs-only	CMakeLists.txt:323	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXSmallSpringPGS-linear	sdk	CMakeLists.txt:322	TestPhysXSmallSpringPGS --linear	CMakeLists.txt:216	SmallSpringPGSTest.cpp	physx-pgs-only	CMakeLists.txt:323	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXSmallSpringPGS-soft	sdk	CMakeLists.txt:322	TestPhysXSmallSpringPGS --soft	CMakeLists.txt:216	SmallSpringPGSTest.cpp	physx-pgs-only	CMakeLists.txt:323	sdk-pgs	1	选中	1	-	-	-	-	-	未执行
+PhysXZeroRows-adapter	sdk	CMakeLists.txt:334	TestPhysXZeroRows --adapter	CMakeLists.txt:332	ZeroRowsTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXZeroRows-mapping	sdk	CMakeLists.txt:334	TestPhysXZeroRows --mapping	CMakeLists.txt:332	ZeroRowsTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选
+PhysXZeroRows-selection	sdk	CMakeLists.txt:334	TestPhysXZeroRows --selection	CMakeLists.txt:332	ZeroRowsTest.cpp			-	0	不匹配 SDK 三组过滤器	0	-	-	-	-	-	未选

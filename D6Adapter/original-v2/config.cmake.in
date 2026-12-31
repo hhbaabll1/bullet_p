@@ -1,0 +1,5 @@
+@PACKAGE_INIT@
+if(NOT TARGET D6O::Original)
+  add_library(D6O::Original SHARED IMPORTED)
+  set_target_properties(D6O::Original PROPERTIES IMPORTED_LOCATION "${PACKAGE_PREFIX_DIR}/lib/libD6Original.so.2" INTERFACE_INCLUDE_DIRECTORIES "${PACKAGE_PREFIX_DIR}/include")
+endif()

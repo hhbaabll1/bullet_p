@@ -1,0 +1,60 @@
+#ifndef D6N_HOST_H
+#define D6N_HOST_H
+#include <d6x/host.h>
+#ifdef __cplusplus
+extern "C" {
+#endif
+#define D6N_EXT_HOST UINT32_C(0x44364e04)
+#define D6N_ABI_V2 D6X_ABI_V2
+enum { D6N_EXACT=1u };
+enum { D6N_CURRENT=0, D6N_REQUIRE_FP32=1, D6N_REQUIRE_FP64=2 };
+/* BREAK_THRESHOLD is native host storage. PHASE_BREAK is its separate
+   FP32 TwoPhase comparison, including the source max-finite sentinel.
+   DT reports both the actual host step and the source time. */
+enum { D6N_PARAMETER=0, D6N_FRAME, D6N_RAW_ROW, D6N_METRIC, D6N_PLAN,
+       D6N_POLICY_COEFFICIENT, D6N_PROJECTED_CACHE, D6N_PHASE_BREAK,
+       D6N_BODY,
+       D6N_HOST_IMPULSE, D6N_FEEDBACK, D6N_BREAK_THRESHOLD, D6N_DT,
+       D6N_DOMAIN_COUNT };
+/* Numeric carrier only. Existing create/update/rebind own semantic validation.
+   No sign canonicalization, renormalization or frame change during conversion. */
+@types@
+typedef struct {
+    uint32_t version,size,route,profile,reserved;
+} D6NRequestV2;
+typedef struct {
+    uint32_t version,size,route,backend,scalar_bytes,domain_bytes[D6N_DOMAIN_COUNT];
+    /* Solver behavior is not selected by the conversion API. use native_float
+       in D6CReportV2 to resolve runtime TGS storage on a particular step. */
+    uint32_t integration_bytes,checkpoint_body_bytes,checkpoint_source_bytes;
+    /* Last two fields are requirements, not a sample of the calling CPU. */
+    uint32_t feedback_carrier_bytes,source_dt_bytes,round_nearest,gradual_underflow;
+} D6NContractV2;
+typedef struct {
+    uint32_t version,size,scalar_bytes,backend;
+    double position[2][3],rotation[2][4],linear_velocity[2][3],angular_velocity[2][3];
+    double inverse_mass[2],inverse_inertia[2][3];
+    D6XJointInfoV2 info;
+} D6NStateV2;
+typedef struct {
+    uint32_t version,size,domain,bytes;
+    double represented,source_dt; /* source_dt only for D6N_DT */
+    uint32_t rounded,source_dt_rounded;
+} D6NValueV2;
+typedef struct {
+    uint32_t version,size,scalar_bytes,joint_bytes,batch_bytes,state_bytes;
+    /* 'require' profiles are capability checks, never a persistent world toggle. */
+    D6Status (*contract)(const D6NRequestV2*,uint32_t,D6NContractV2*,uint32_t);
+    D6Status (*project)(uint32_t domain,double value,uint32_t flags,D6NValueV2*,uint32_t);
+    D6Status (*encode)(const D6NJointV2*,uint32_t,uint32_t flags,D6XJointV2*,uint32_t);
+    D6Status (*decode)(const D6XJointV2*,uint32_t,D6NJointV2*,uint32_t);
+    /* Only [0,count) is read. Inactive mod0/mod1 are neither read nor validated. */
+    D6Status (*widen)(const D6BatchV1*,uint32_t,D6NBatchV2*,uint32_t);
+    /* Live host COM pose as stored by Bullet (rotation reconstructed from
+       its basis), local inverse principal inertia, zero motion for world. */
+    D6Status (*inspect)(D6XHandle,D6XHandle,D6NStateV2*,uint32_t);
+} D6NHostV2;
+#ifdef __cplusplus
+}
+#endif
+#endif

@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+export LC_ALL=C.UTF-8 PYTHONDONTWRITEBYTECODE=1
+unset LD_LIBRARY_PATH LD_PRELOAD
+: "${A:?}" "${J:?}" "${W:?}" "${R:?}" "${Z:?}" "${I:?}"
+export A J W R Z I
+mkdir -p "$W/budget" "$R/budget"
+cd "$W/budget"
+export TMPDIR=$PWD
+python3 -B "$Z/budget/mixed.py"

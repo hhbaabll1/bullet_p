@@ -1,0 +1,44 @@
+// Run this independent link example before the rigid route demonstration.
+static void treeExample(D6XHandle session) {
+    btDefaultCollisionConfiguration config;
+    btCollisionDispatcher dispatcher(&config);
+    btDbvtBroadphase bp;
+    btPhysXArticulationConstraintSolver solver;
+    btPhysXArticulation tree;
+    d6x::TreeWorld w(&dispatcher,&bp,solver,&config);
+    REQUIRE(w.version()==D6A_ABI_V2);
+    OK(w.bind(session));
+    w.setGravity(btVector3(0,0,0));
+    btAlignedObjectArray<btPhysXArticulationLinkDesc> links;
+    links.resize(2);
+    links[1].m_parentIndex=0;
+    links[1].m_jointType=BT_CONSTRAINT_ART_PRISMATIC;
+    links[1].m_motion[BT_CONSTRAINT_X]=BT_CONSTRAINT_FREE;
+    links[1].m_mass=2;
+    links[1].m_inertia=btVector3(4,4,4);
+    REQUIRE(tree.initialize(8,true,links).isOk());
+    btPhysXArticulationTgsInput input;
+    input.m_linkCfmScales.resize(2,0);
+    REQUIRE(w.addArticulation(tree,input).isOk());
+    d6::Parameters p;
+    OK(w.defaults(p));
+    OK(p.setMotion(d6::Axis::X,d6::Motion::Locked));
+    D6XHandle j=0;
+    OK(w.create(12,{tree,1},{},p,d6::Backend::TGS,j));
+    OK(w.capacity(j,4));
+    w.getArticulationView(tree)->addLinkForce(0,btVector3(16,0,0));
+    OK(w.protect(true));
+    OK(w.save());
+    OK(w.step(btScalar(1)/128));
+    std::vector<d6::ImpulseSample> h;
+    OK(w.history(j,h));
+    REQUIRE(h.size()==1 && w.getPreparedExtendedJointRowCount()==1);
+    REQUIRE(btFabs(h[0].linearImpulseA.x()+btScalar(1)/8)<1e-5);
+    OK(w.restore());
+    OK(w.step(btScalar(1)/128,2));
+    OK(w.history(j,h));
+    REQUIRE(h.size()==2 && btFabs(h[0].linearImpulseA.x()+btScalar(1)/8)<1e-5);
+    std::printf("D6A tree samples=%u Jx=%.8f\n",unsigned(h.size()),double(h[0].linearImpulseA.x()));
+    OK(w.destroy(j));
+    REQUIRE(w.removeArticulation(tree).isOk());
+}

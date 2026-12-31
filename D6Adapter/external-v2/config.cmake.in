@@ -1,0 +1,27 @@
+@PACKAGE_INIT@
+if(NOT TARGET D6X::Runtime)
+  add_library(D6X::Runtime SHARED IMPORTED)
+  set_target_properties(D6X::Runtime PROPERTIES IMPORTED_LOCATION "${PACKAGE_PREFIX_DIR}/lib/libD6External.so.2"
+    INTERFACE_INCLUDE_DIRECTORIES "${PACKAGE_PREFIX_DIR}/include")
+endif()
+if(@D6X_BUILD_HOST@)
+  set(_d6x_prefix "${PACKAGE_PREFIX_DIR}")
+  include(CMakeFindDependencyMacro)
+  find_dependency(Threads)
+  foreach(p IN ITEMS float double)
+    if(TARGET D6X::Host_${p})
+      continue()
+    endif()
+    if(p STREQUAL "double")
+      set(defs D6_HOST_BYTES=8 BT_USE_DOUBLE_PRECISION)
+    else()
+      set(defs D6_HOST_BYTES=4)
+    endif()
+    set(B "@HOST_ROOT@/build/native-complex-20261215/${p}/src")
+    add_library(D6X::Host_${p} STATIC IMPORTED)
+    set_target_properties(D6X::Host_${p} PROPERTIES IMPORTED_LOCATION "${_d6x_prefix}/lib/libD6ExternalHost_${p}.a"
+      INTERFACE_INCLUDE_DIRECTORIES "${_d6x_prefix}/include;@HOST_ROOT@/src"
+      INTERFACE_COMPILE_DEFINITIONS "${defs}" INTERFACE_COMPILE_FEATURES cxx_std_17
+      INTERFACE_LINK_LIBRARIES "@D6_VERIFIED@/${p}/libD6Adapter.a;${B}/BulletDynamics/libBulletDynamics.a;${B}/BulletCollision/libBulletCollision.a;${B}/LinearMath/libLinearMath.a;Threads::Threads;${CMAKE_DL_LIBS}")
+  endforeach()
+endif()

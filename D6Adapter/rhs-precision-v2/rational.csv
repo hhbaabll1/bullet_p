@@ -1,0 +1,13 @@
+profile,scene,rhs,rhs_mismatch,impulse_bound,impulse_bound_mismatch,state,state_mismatch,operations_fields,operations_mismatch
+source,lock_x_pair,64,0,128,0,128,0,4960,0
+source,limit_pair,128,0,256,0,128,0,9920,0
+rhs32,lock_x_pair,64,0,128,0,128,0,4960,0
+rhs32,limit_pair,128,0,256,0,128,0,9920,0
+host64,lock_x_pair,64,0,128,0,128,0,4960,0
+host64,limit_pair,128,0,256,0,128,0,9920,0
+native,lock_x_pair,64,0,128,0,128,0,0,0
+native,limit_pair,128,0,256,0,128,0,0,0
+mixed64,lock_x_pair,64,0,128,0,128,0,4960,0
+mixed64,limit_pair,128,0,256,0,128,0,9920,0
+source32,lock_x_pair,64,0,128,0,128,0,4960,0
+source32,limit_pair,128,0,256,0,128,0,9920,0

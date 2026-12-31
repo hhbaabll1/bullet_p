@@ -1,0 +1,17 @@
+﻿编号	关联基线	建议步骤	细化验收项	依据	原版条件	本轮后续验收
+A01	C01,C17	06	单轴 LinearDrive 独立入口	PhysXJointPrep.cpp:10-12	初始位置目标 2、刚度 100、阻尼 20，统一 LinearAxis 三项为零	分别默认构造并验证有驱动行与合法零行，不能用同一默认值
+A02	C08,P06	06	旧 LinearLimit 与零宽区间	PhysXLimitPrep.cpp:11-14	独立旧入口拒绝 lower 等于 upper，统一 D6 硬限位可保留两行	同一零宽输入分别检查失败、硬两行和软中心零行
+A03	P01	06	各构行入口的容量	PhysXLinear3Prep.h:21-29	Linear3、D6Lock、D6Limit、D6Drive 的容量依次为 9、12、16、20	每个入口满容量、短容量和越界分别检查，禁止截断
+A04	C05	06	有符号姿态半圈歧义	btPhysXD6DriveConstraint.cpp:54	相邻四元数点积绝对值不大于 1e-6 时自动选符号拒绝	给出匹配 COM 的显式四元数再试，另测未开扩展角及姿态不符
+A05	S02	12	专用 P2P 参数复制	btBulletP2PPhaseConstraint.cpp:13-23	复制前必须移出世界，拒绝非零 CFM、旧模式及不支持的反馈、断裂与预算	源对象修改及销毁不影响已复制参数，专用包装和真实原生行分开计数
+A06	S02,L03	12	P2P 的可选结果快照	btBulletP2PPhaseConstraint.h:21-33	位置、速度两阶段冲量分别读出，力矩相对各自 COM	改偏心、改 dt，核查最终速度总冲量和输出有效期
+A07	K03,K04	10	双重准入与零种子掩码	btPhysXD6DriveConstraint.h:29-36	世界热启动与关节缓存各自启用，掩码包含实际应用的零种子	四种开关组合，区分位置和速度掩码、候选数量与实际非零行
+A08	K11,L08	10	修订号和缓存纪元耗尽	btPhysXD6DriveConstraint.cpp:344-365	参数修订耗尽抛错，缓存纪元耗尽禁用并拒绝重启	受控边界测试，不允许计数器回绕导致旧历史被接受
+A09	L05,L06	16	断裂与反馈开关独立	btPhysXD6DriveConstraint.h:90-103	即使不启用反馈也可断裂，清除断裂后仍禁用	断裂、拒绝直接启用、复位后仍禁用、显式重启依次验证
+A10	P12,L08	08	逐行异常身份	PhysXRowResponse.h:8-24	零响应非零雅可比与零雅可比硬行、非法和微小正数分开分类	保留行索引、源行来源、行身份、数值和分类，混合行另查完整映射
+A11	P16	05	原版与宿主装配时机差异	PhysXRowToBullet.h:9-14	原版在默认行装配后执行，宿主提前短路	同一外载下逐项验证 dt、外力、力矩和 RHS，禁止重复折算
+A12	L10	16	回滚准入与角色约束	btPhysXStepRollback.cpp:177-194	仅支持配对 PGS、内置 DBVT、无动作且禁碰撞的受限场景	分别取消许可、加入接触或动作并验证求解前拒绝，不能承诺用户回调副作用恢复
+A13	I02,S01	04	求解器和世界对象地址稳定	btPhysXTwoPhase.h:550-585	禁用复制与移动，同一上下文只允许正确配对	类型静态检查、错配、重绑及反向析构
+A14	B04,H01	19	构建入口默认值差异	standalone/CMakeLists.txt:7-8	独立入口默认不启用 SDK 测试，模块单独声明默认打开	检查 CMakeCache 和实际注册测试名称，显式验证构建组合
+A15	L02,L03	16	查询失败须保持调用方输出	btPhysXD6DriveConstraint.cpp:349-359	未就绪、世界内步进中、已脱离或已断裂时快照不可用	预填哨兵分别执行失败查询，输出不得损坏
+A16	C02,C24	08	拒绝任意 ERP 或 CFM 覆盖	btPhysXD6DriveConstraint.cpp:217-218	原版 D6Drive 不接受 getParam 或 setParam 覆盖	验证显式拒绝并确认同组其他原生约束参数不变

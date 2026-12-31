@@ -1,0 +1,36 @@
+{
+  "checkpoint": "public snapshot iteration 2000",
+  "original_final": false,
+  "onnx_sha256": "40f7af33cc67218a9b5dc8c8daa4dc0c52260dfcbb76d8a71f66335cd254dec2",
+  "source": "https://github.com/qiaosiyi/microduck_rl_hd1910/tree/hd1910/models/hd1910-walking-iter-2000",
+  "joint_names": [
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee",
+    "left_ankle",
+    "neck_pitch",
+    "head_pitch",
+    "head_yaw",
+    "head_roll",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee",
+    "right_ankle"
+  ],
+  "joint_order": "XML active joint order; closed loop uses reported runtime names",
+  "commands_csv": "open-loop fixed HOME input, zero velocity, previous output fed back, terminal quit",
+  "command_ticks": 50,
+  "targets_csv": "CompareFullHd1910.record, independent of policy, 240 physics steps",
+  "observation_shape": [
+    1,
+    61
+  ],
+  "action_shape": [
+    1,
+    14
+  ],
+  "max_abs_action": 0.8221683502197266,
+  "ort": "1.24.4"
+}

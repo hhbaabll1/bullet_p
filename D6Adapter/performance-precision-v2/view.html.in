@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D6 双精度等精度实测</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f8fc;color:#14253d;margin:0;font-family:system-ui,"Microsoft YaHei",sans-serif;font-size:15px}
+main{max-width:1260px;padding:35px 3.8vw;margin:auto}h1{font-size:clamp(24px,3.2vw,40px);line-height:1.3;margin:9px 0 12px;letter-spacing:-.04em}
+.tag{color:#007464;font:700 13px system-ui;letter-spacing:.12em}p,li{line-height:1.7;color:#435975;margin:8px 0}
+.tools{display:flex;gap:17px;flex-wrap:wrap;align-items:end;margin:25px 0 14px}
+label{display:grid;gap:7px;font-weight:600;font-size:13px}
+select{background:white;border:1px solid #bbc9d9;padding:9px 14px;font:inherit;border-radius:7px;color:#173153;min-height:40px}
+.card{border-radius:14px;border:1px solid #d8e0eb;background:white;margin:14px 0;padding:10px 19px 17px}
+.scroll{overflow:auto;max-height:68vh;min-height:105px}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid #e3e9ef;padding:12px 11px}thead{position:sticky;top:0;z-index:2;background:white;color:#516782;font-size:13px}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}td:first-child{font-weight:600}
+tr:hover td{background:#eaf7ff}td.bar{position:relative;min-width:145px}
+.bar i{position:absolute;left:5px;bottom:4px;height:4px;background:#3877b6;border-radius:2px}
+small{color:#5f7291}strong{color:#006f5f}h2{font-size:18px;margin:14px 0}a{color:#146195}
+</style>
+<main>
+<div class="tag">D6 ADAPTER　/　FP64　/　12</div>
+<h1>在相同误差目标下，每步需要多久？</h1>
+<p>4090 服务器 · CPU 2 · 1/128 秒 · 先扫描六档预算，再做十组独立镜像复测。表内的时间取复测值，单位为微秒。每组只与同场景、同误差目标的结果比较。</p>
+<section class="tools">
+<label>工作负载<select id="scene"><option value="chain">8 关节受载链</option><option value="1">方式一</option><option value="2">方式二</option><option value="3A">方式三 A</option><option value="3B">方式三 B</option></select></label>
+<label>物理目标<select id="target"><option value="strict">严格　0.1 mm · 5 mm/s</option><option value="loose">宽松　1 mm · 50 mm/s</option></select></label>
+<label>入口和策略<select id="filter"><option value="focus">常用组合与参照</option><option value="all">全部策略</option><option value="default">默认入口</option><option value="host64">HOST64 系列</option><option value="mixed64">MIXED64 系列</option><option value="source32">SOURCE32</option></select></label>
+<label>排序<select id="metric"><option value="us">中位时间</option><option value="p95_us">单帧 P95</option></select></label>
+</section>
+<p id="context"></p>
+<section class="card"><p id="summary"></p><div class="scroll"><table><thead><tr><th>求解路线</th><th>精度策略</th><th>预算</th><th>中位 µs</th><th>P95 µs</th><th>位移 µm</th><th>间隙 µm</th><th>速度 mm/s</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="card">
+<h2>如何解读</h2>
+<p>预算中的“+”表示位置轮数加速度轮数。蓝线越短，选定指标的耗时越低。候选预算始终按达标的最小中位耗时选取。按 P95 排序不会重新选预算。若数值接近，请在配对统计中查看波动范围。</p>
+<p>原仓直跑和独立进程是 FP32 参照。其余各项使用双精度宿主。SOURCE32 是兼容策略。TGS 不采用外部 PGS 的标量行更新内核，选择行策略不会更换 TGS 内核。该页的误差指标只代表原点附近的单轴受载样例。</p>
+<p><a href="REPORT.md">报告</a>　<a href="precision/validated.csv">全部复测值</a>　<a href="precision/comparisons.csv">配对统计</a>　<a href="fixed/cases.csv">固定预算 96 组</a></p>
+</section>
+</main>
+<script>
+const data=__POINTS__;
+const get=id=>document.getElementById(id);
+const names={bullet:'Bullet 原生',builtin_pgs:'内置 D6 · PGS',builtin_tgs:'内置 D6 · TGS',si:'外部普通 PGS',pgs:'外部高级 PGS',pgs_warm:'高级 PGS · 热启动',tgs:'外部 TGS',tgs_warm:'TGS · 热启动',phase:'双阶段 PGS',phase_warm:'双阶段 · 热启动',phase_restart:'双阶段 · 速度重启',source_plain:'原仓直跑',ipc_plain:'独立进程',single:'高级入口',paired:'双阶段',restart:'速度重启'};
+const budget=d=>{const k=+d.k;if(d.world==='shared'){const n=d.route.split('_')[0];return d.route==='1_single'?k+k/2:(n==='2'||n==='1'?'':'SI '+(k+k/2)+' / ')+k+'+'+k/2}
+if(d.route.includes('tgs'))return k+'+1';if(d.route.startsWith('phase')||d.profile==='original32')return k+'+'+k;return k};
+function render(){
+const mode=get('scene').value,chain=mode==='chain',metric=get('metric').value,f=get('filter').value,t=get('target').value;
+const all=data.filter(d=>d.target===t&&(chain?d.world==='chain':d.world==='shared' && d.route.split('_')[0]===mode));
+const focus=d=>d.profile==='default'||(d.profile==='original32'&&d.route.endsWith('_plain'))||d.profile==='host64'||d.profile==='host64_relative64';
+const list=all.filter(d=>f==='all'||(f==='focus'?focus(d):d.profile.startsWith(f))).sort((a,b)=>a[metric]-b[metric]);
+const max=Math.max(1,...list.map(d=>+d[metric]));
+get('context').textContent=chain?'固定基座，8 个动态刚体。末端施加 ±16 N，每 8 帧反向。':'8 组共享刚体，每 8 帧反向加载。'+({'1':'外部 D6 和球点均进入 PGS。','2':'外部 D6 和 Fixed 均进入 TGS。','3A':'PGS 处理外部 D6 和球点，TGS 处理 Fixed。','3B':'PGS 处理球点，TGS 处理外部 D6 和 Fixed。'})[mode];
+get('summary').textContent='当前显示 '+list.length+' / '+all.length+' 个达标组合。时间包含施力与完整步进。';
+const fmt=(d,key)=>'<td class="bar">'+(+d[key]).toFixed(2)+(key===metric?'<i style="width:'+Math.round(90*d[key]/max)+'%"></i>':'')+'</td>';
+get('rows').innerHTML=list.map(d=>{let n=chain?d.route:d.route.split('_')[1];let title=names[n]||n.replace('source_','原仓直跑 · ').replace('ipc_','独立进程 · ').replace('warm','热启动').replace('restart','速度重启');
+let tag=({default:'默认 · FP64 宿主',original32:'原版 FP32'})[d.profile]||d.profile.toUpperCase().replace('_',' · ');
+return '<tr><td>'+title+'</td><td>'+tag+'</td><td>'+budget(d)+'</td>'+fmt(d,'us')+fmt(d,'p95_us')+'<td>'+(d.x_m*1e6).toFixed(3)+'</td><td>'+(d.gap_m*1e6).toFixed(3)+'</td><td>'+(d.speed_m_s*1e3).toFixed(4)+'</td></tr>'}).join('');
+}
+for(const id of ['scene','target','filter','metric'])get(id).addEventListener('change',render);
+render();
+</script></html>

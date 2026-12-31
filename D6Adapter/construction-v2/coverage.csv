@@ -1,0 +1,34 @@
+编号,核对项目,测试入口,本步验证及边界
+C01,六轴与默认值,parameters / families / oracle,默认 Free、729 种六轴状态、三驱动模式及扩展角开关
+C02,参数域与原子更新,objects / signed / setter_oracle,非法枚举、非法帧、非有限值、颠倒上下界、错误倍率和非法绑定拒绝后核对旧值
+C03,局部帧与偏心,objects / frames,世界放置解析、Actor 与 COM、两端偏心、宿主 COM 与原点变化
+C04,静态与世界端点,frames / joint_rows,静态非原点、世界 A/B、双动态与运动学输入按真实位置构行
+C05,有符号扩展角,signed / frames,双端各自越过正负半周、错种子、清空、歧义、重绑及原相对模式
+C06,直线锁定,families / oracle,Hard 逐轴与 Linear3、D6 各锁定组合
+C07,角锁定,families / oracle,掩码重叠拒绝、单摆锁、半周及特例行方向
+C08,分轴直线区间,families / oracle,上下界行身份和顺序，零宽双侧与单锁分开
+C09,径向距离限制,oracle / replay,距离独用、分轴区间、二者并用
+C10,径向方向退化,oracle / replay,radial 系列方向阈值以下、相等及以上
+C11,扭转区间,oracle / signed,twist 两侧、跨周、有符号四元数
+C12,摆动圆锥,families / oracle,单摆与双摆、非圆截面及与角锁交互
+C13,摆动棱锥,families / oracle,金字塔上下界、共同开关按源版允许范围
+C14,硬限位与反弹,families / oracle,反弹系数、阈值、单边界逐位。速度触发及时间步系数列入顺序 8
+C15,柔顺限位,families / oracle,直线、角度、距离各自的弹簧与阻尼原始行
+C16,软摆动激活,families / oracle,双摆、单摆和边界激活分支
+C17,线性驱动,families / oracle,三直线驱动、速度符号与位置误差
+C18,角驱动槽与模式,parameters / oracle,Legacy、SwingTwist、Slerp 三种模式及未使用槽非法参数
+C19,独立与共享摆动驱动,oracle / parameters,共享 Swing 和单独 Swing1/2 的来源标记与轴身份
+C20,扭转驱动,oracle / parameters,Twist 单驱、与摆动共用及锁轴
+C21,SLERP 驱动,oracle / replay,SLERP 三联行、角锁、半周与纯阻尼
+C22,角目标,oracle / signed / setter_oracle,目标姿态、速度与一次归一化
+C23,弹簧加速度模式,oracle / parameters,加速度标记和力弹簧系数。质量相关系数留待顺序 8
+C24,力限与冲量限,oracle / parameters,原始力限和冲量限不做 dt 换算，换算留待后端
+C25,输出力标志,parameters / oracle,各驱动槽 OUTPUT_FORCE 标志，反馈按宿主既有行为
+C26,双端质量倍率,objects / oracle,四个倍率元数据、零/非单位、非法负值及非有限值。响应留待后端
+C27,近奇异姿态,families / oracle,半周两侧、精确退化、非轴向抵消与 SLERP 导数
+P01,行布局与容量,families / oracle / replay,0 到 20 行、满容量、少一行、容量 21，22 字段及源序
+P02,雅可比与锚点,families / oracle,两端 Jacobian、双锚点与 body0_world_offset 独立计算
+P03,构行状态复用,objects / hooks / frames,子步单次入口、实际输入快照和失效。主动预览可以单独构行
+P04,合法零行,families / oracle / replay,区分合法零行和拒绝，失败不发布输出
+L11,Gear 与 Rack 坐标,coupling / restore_Gear / restore_Rack,既有坐标引用、重连及相位兼容回归，当前扩展表不新增耦合 API
+L12,外置归档与重建,checkpoint / restore_Gear / restore_Rack,既有归档及重建回归。新双端连续状态由调用者另存，不写入旧格式

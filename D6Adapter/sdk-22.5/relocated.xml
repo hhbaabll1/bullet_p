@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="6"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="7"
+	timestamp="2026-12-23T19:15:44"
+	>
+	<testcase name="four" classname="four" time="3.28037" status="run">
+		<properties/>
+		<system-out>registry,1,1,1,0,12,2,0,1,1,0
+registry,1,2,1,0,12,2,0,1,1,0
+registry,1,3,1,0,12,2,0,1,1,0
+registry,1,4,1,0,12,2,0,1,1,0
+registry,1,5,1,0,12,2,0,1,1,0
+registry,1,6,1,0,12,2,0,1,1,0
+registry,1,7,1,0,12,2,0,1,1,0
+registry,1,8,1,0,12,2,0,1,1,0
+registry,1,9,1,0,12,2,0,1,1,0
+registry,1,10,1,0,12,2,0,1,1,0
+registry,1,11,1,0,12,2,0,1,1,0
+registry,1,12,1,0,12,2,0,1,1,0
+registry,2,1,1,0,12,2,0,1,1,0
+registry,2,2,1,0,12,2,0,1,1,0
+registry,2,3,1,0,12,2,0,1,1,0
+registry,2,4,1,0,12,2,0,1,1,0
+registry,2,5,1,0,12,2,0,1,1,0
+registry,2,6,1,0,12,2,0,1,1,0
+registry,2,7,1,0,12,2,0,1,1,0
+registry,2,8,1,0,12,2,0,1,1,0
+registry,2,9,1,0,12,2,0,1,1,0
+registry,2,10,1,0,12,2,0,1,1,0
+registry,2,11,1,0,12,2,0,1,1,0
+registry,2,12,1,0,12,2,0,1,1,0
+registry,3,1,1,0,12,2,0,1,1,0
+registry,3,2,1,0,12,2,0,1,1,0
+registry,3,3,1,0,12,2,0,1,1,0
+registry,3,4,1,0,12,2,0,1,1,0
+registry,3,5,1,0,12,2,0,1,1,0
+registry,3,6,1,0,12,2,0,1,1,0
+registry,3,7,1,0,12,2,0,1,1,0
+registry,3,8,1,0,12,2,0,1,1,0
+registry,3,9,1,0,12,2,0,1,1,0
+registry,3,10,1,0,12,2,0,1,1...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="far" classname="far" time="3.5157" status="run">
+		<properties/>
+		<system-out>registry,1,1,1,0,12,2,0,1,1,0
+registry,1,2,1,0,12,2,0,1,1,0
+registry,1,3,1,0,12,2,0,1,1,0
+registry,1,4,1,0,12,2,0,1,1,0
+registry,1,5,1,0,12,2,0,1,1,0
+registry,1,6,1,0,12,2,0,1,1,0
+registry,1,7,1,0,12,2,0,1,1,0
+registry,1,8,1,0,12,2,0,1,1,0
+registry,1,9,1,0,12,2,0,1,1,0
+registry,1,10,1,0,12,2,0,1,1,0
+registry,1,11,1,0,12,2,0,1,1,0
+registry,1,12,1,0,12,2,0,1,1,0
+registry,2,1,1,0,12,2,0,1,1,0
+registry,2,2,1,0,12,2,0,1,1,0
+registry,2,3,1,0,12,2,0,1,1,0
+registry,2,4,1,0,12,2,0,1,1,0
+registry,2,5,1,0,12,2,0,1,1,0
+registry,2,6,1,0,12,2,0,1,1,0
+registry,2,7,1,0,12,2,0,1,1,0
+registry,2,8,1,0,12,2,0,1,1,0
+registry,2,9,1,0,12,2,0,1,1,0
+registry,2,10,1,0,12,2,0,1,1,0
+registry,2,11,1,0,12,2,0,1,1,0
+registry,2,12,1,0,12,2,0,1,1,0
+registry,3,1,1,0,12,2,0,1,1,0
+registry,3,2,1,0,12,2,0,1,1,0
+registry,3,3,1,0,12,2,0,1,1,0
+registry,3,4,1,0,12,2,0,1,1,0
+registry,3,5,1,0,12,2,0,1,1,0
+registry,3,6,1,0,12,2,0,1,1,0
+registry,3,7,1,0,12,2,0,1,1,0
+registry,3,8,1,0,12,2,0,1,1,0
+registry,3,9,1,0,12,2,0,1,1,0
+registry,3,10,1,0,12,2,0,1,1...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="order4" classname="order4" time="0.174879" status="run">
+		<properties/>
+		<system-out>batch_first,1,1,0,0,0,2
+registry,1,1,1,0,12,2,0,1,1,0
+registry,1,2,1,0,12,2,0,1,1,0
+registry,1,3,1,0,12,2,0,1,1,0
+registry,1,4,1,0,12,2,0,1,1,0
+registry,1,5,1,0,12,2,0,1,1,0
+registry,1,6,1,0,12,2,0,1,1,0
+registry,1,7,1,0,12,2,0,1,1,0
+registry,1,8,1,0,12,2,0,1,1,0
+registry,1,9,1,0,12,2,0,1,1,0
+registry,1,10,1,0,12,2,0,1,1,0
+registry,1,11,1,0,12,2,0,1,1,0
+registry,1,12,1,0,12,2,0,1,1,0
+batch_first,2,1,0,0,1,2
+registry,2,1,1,0,12,2,0,1,1,0
+registry,2,2,1,0,12,2,0,1,1,0
+registry,2,3,1,0,12,2,0,1,1,0
+registry,2,4,1,0,12,2,0,1,1,0
+registry,2,5,1,0,12,2,0,1,1,0
+registry,2,6,1,0,12,2,0,1,1,0
+registry,2,7,1,0,12,2,0,1,1,0
+registry,2,8,1,0,12,2,0,1,1,0
+registry,2,9,1,0,12,2,0,1,1,0
+registry,2,10,1,0,12,2,0,1,1,0
+registry,2,11,1,0,12,2,0,1,1,0
+registry,2,12,1,0,12,2,0,1,1,0
+batch_first,3,1,0,1,0,2
+registry,3,1,1,1,21,2,0,1,1,0
+registry,3,2,1,1,21,2,0,1,1,0
+registry,3,3,1,1,21,2,0,1,1,0
+registry,3,4,1,1,21,2,0,1,1,0
+registry,3,5,1,1,21,2,0,1,1,0
+registry,3,6,1,1,21,2,0,1,1,0
+registry,3,7,1,1,21,2,0,1,1,0
+registry,3,8,1,1...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="order16" classname="order16" time="0.263921" status="run">
+		<properties/>
+		<system-out>batch_first,1,1,0,0,0,2
+registry,1,1,1,0,12,2,0,1,1,0
+registry,1,2,1,0,12,2,0,1,1,0
+registry,1,3,1,0,12,2,0,1,1,0
+registry,1,4,1,0,12,2,0,1,1,0
+registry,1,5,1,0,12,2,0,1,1,0
+registry,1,6,1,0,12,2,0,1,1,0
+registry,1,7,1,0,12,2,0,1,1,0
+registry,1,8,1,0,12,2,0,1,1,0
+registry,1,9,1,0,12,2,0,1,1,0
+registry,1,10,1,0,12,2,0,1,1,0
+registry,1,11,1,0,12,2,0,1,1,0
+registry,1,12,1,0,12,2,0,1,1,0
+batch_first,2,1,0,0,1,2
+registry,2,1,1,0,12,2,0,1,1,0
+registry,2,2,1,0,12,2,0,1,1,0
+registry,2,3,1,0,12,2,0,1,1,0
+registry,2,4,1,0,12,2,0,1,1,0
+registry,2,5,1,0,12,2,0,1,1,0
+registry,2,6,1,0,12,2,0,1,1,0
+registry,2,7,1,0,12,2,0,1,1,0
+registry,2,8,1,0,12,2,0,1,1,0
+registry,2,9,1,0,12,2,0,1,1,0
+registry,2,10,1,0,12,2,0,1,1,0
+registry,2,11,1,0,12,2,0,1,1,0
+registry,2,12,1,0,12,2,0,1,1,0
+batch_first,3,1,0,1,0,2
+registry,3,1,1,1,21,2,0,1,1,0
+registry,3,2,1,1,21,2,0,1,1,0
+registry,3,3,1,1,21,2,0,1,1,0
+registry,3,4,1,1,21,2,0,1,1,0
+registry,3,5,1,1,21,2,0,1,1,0
+registry,3,6,1,1,21,2,0,1,1,0
+registry,3,7,1,1,21,2,0,1,1,0
+registry,3,8,1,1...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="contract_double" classname="contract_double" time="0.0888641" status="run">
+		<properties/>
+		<system-out>CONTRACT PASS scalar=8 permutations=42 divergent_off=27
+</system-out>
+	</testcase>
+	<testcase name="contract_float" classname="contract_float" time="0.0668401" status="run">
+		<properties/>
+		<system-out>CONTRACT PASS scalar=4 permutations=42 divergent_off=27
+</system-out>
+	</testcase>
+</testsuite>

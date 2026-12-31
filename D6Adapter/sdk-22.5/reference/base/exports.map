@@ -1,0 +1,6 @@
+D6PREP_1.0 { global: d6prep_query; local: *; };
+D6POLICY_1.0 { global: d6policy_query; };
+D6PURE_1.0 { global: d6pure_query; };
+
+D6BUILD_2.0 { global: d6b_query; };
+D6P_2.0 { global: d6p_query; };

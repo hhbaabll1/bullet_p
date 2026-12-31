@@ -1,4 +1,8 @@
-> **本工作副本的 Bullet / PhysX 融合项目：** 后续开发者先阅读 [统一接手文档 HANDOFF.md](/home/ai/wangky/physics/bullet_p/docs/physx-integration/HANDOFF.md)，其中列明实际迁移范围、代码入口、测试/数据位置、未完成项及开发提示词。当前工作使用 C++；下文保留上游 Bullet 的原始说明。
+## bullet_p 与外部 D6
+
+[Physx&D6 分支指南](PHYSX-D6.md) 提供宿主混合与全 TGS 的构建方法。[D6Adapter 22.5](D6Adapter/sdk-22.5/README.md) 提供 Linux x86_64 的独立 SDK 和四路验证入口。只用宿主时无需安装外部插件。
+
+> **本工作副本的 Bullet / PhysX 融合项目：** 后续开发者先阅读 [统一接手文档 HANDOFF.md](docs/physx-integration/HANDOFF.md)，其中列明实际迁移范围、代码入口、测试/数据位置、未完成项及开发提示词。当前工作使用 C++；下文保留上游 Bullet 的原始说明。
 
 [![Travis Build Status](https://api.travis-ci.org/bulletphysics/bullet3.png?branch=master)](https://travis-ci.org/bulletphysics/bullet3)
 [![Appveyor Build status](https://ci.appveyor.com/api/projects/status/6sly9uxajr6xsstq)](https://ci.appveyor.com/project/erwincoumans/bullet3)

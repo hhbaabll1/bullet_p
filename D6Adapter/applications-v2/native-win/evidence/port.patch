@@ -1,0 +1,77 @@
+--- foundation/PxVecMathSSE.h
++++ private/foundation/PxVecMathSSE.h
+@@ -2679,30 +2679,26 @@
+ 	// _mm_cmpgt_epi16 doesn't work for unsigned values unfortunately
+ 	// return m128_I2F(_mm_cmpgt_epi16(internalSimd::m128_F2I(a), internalSimd::m128_F2I(b)));
+ 	VecU16V result;
+-	result.m128_u16[0] = PxU16((a).m128_u16[0] > (b).m128_u16[0]);
+-	result.m128_u16[1] = PxU16((a).m128_u16[1] > (b).m128_u16[1]);
+-	result.m128_u16[2] = PxU16((a).m128_u16[2] > (b).m128_u16[2]);
+-	result.m128_u16[3] = PxU16((a).m128_u16[3] > (b).m128_u16[3]);
+-	result.m128_u16[4] = PxU16((a).m128_u16[4] > (b).m128_u16[4]);
+-	result.m128_u16[5] = PxU16((a).m128_u16[5] > (b).m128_u16[5]);
+-	result.m128_u16[6] = PxU16((a).m128_u16[6] > (b).m128_u16[6]);
+-	result.m128_u16[7] = PxU16((a).m128_u16[7] > (b).m128_u16[7]);
++	PxU16 av[8], bv[8], rv[8];
++    __builtin_memcpy(av,&a,sizeof(av));
++    __builtin_memcpy(bv,&b,sizeof(bv));
++    for(unsigned i=0;i<8;i++)rv[i]=PxU16(av[i]>bv[i]);
++    __builtin_memcpy(&result,rv,sizeof(rv));
+ 	return result;
+ }
+ 
+ PX_FORCE_INLINE Vec4V Vec4V_From_VecU32V(VecU32V a)
+ {
+-	Vec4V result = V4LoadXYZW(PxF32(a.m128_u32[0]), PxF32(a.m128_u32[1]), PxF32(a.m128_u32[2]), PxF32(a.m128_u32[3]));
++	PxU32 vals[4]; __builtin_memcpy(vals,&a,sizeof(vals));
++    Vec4V result = V4LoadXYZW(PxF32(vals[0]), PxF32(vals[1]), PxF32(vals[2]), PxF32(vals[3]));
+ 	return result;
+ }
+ 
+ PX_FORCE_INLINE VecU32V U4LoadXYZW(PxU32 x, PxU32 y, PxU32 z, PxU32 w)
+ {
+ 	VecU32V result;
+-	result.m128_u32[0] = x;
+-	result.m128_u32[1] = y;
+-	result.m128_u32[2] = z;
+-	result.m128_u32[3] = w;
++	const PxU32 vals[4]={x,y,z,w};
++    __builtin_memcpy(&result,vals,sizeof(vals));
+ 	return result;
+ }
+ 
+--- foundation/PxPreprocessor.h
++++ private/foundation/PxPreprocessor.h
+@@ -382,7 +382,7 @@
+ This declaration style is parsed correctly by Visual Assist.
+ */
+ #ifndef PX_ALIGN
+-	#if PX_WINDOWS_FAMILY
++	#if PX_WINDOWS_FAMILY && !PX_GCC_FAMILY
+ 		#define PX_ALIGN(alignment, decl) __declspec(align(alignment)) decl
+ 		#define PX_ALIGN_PREFIX(alignment) __declspec(align(alignment))
+ 		#define PX_ALIGN_SUFFIX(alignment)
+@@ -468,7 +468,7 @@
+ // This assert works on win32/win64, but may need further specialization on other platforms.
+ // Some GCC compilers need the compiler flag -malign-double to be set.
+ // Apparently the apple-clang-llvm compiler doesn't support malign-double.
+-#if PX_APPLE_FAMILY || (PX_CLANG && !PX_ARM)
++#if PX_APPLE_FAMILY || (PX_CLANG && !PX_ARM && !PX_WINDOWS_FAMILY)
+ 	struct PxPackValidation
+ 	{
+ 		char _;
+--- foundation/windows/PxWindowsTrigConstants.h
++++ private/foundation/windows/PxWindowsTrigConstants.h
+@@ -36,10 +36,11 @@
+ 
+ #define PX_GLOBALCONST extern const __declspec(selectany)
+ 
+-__declspec(align(16)) struct PX_VECTORF32
++struct alignas(16) PX_VECTORF32
+ {
+ 	float f[4];
+ };
++static_assert(alignof(PX_VECTORF32)==16,"PhysX SIMD constants alignment");
+ 
+ PX_GLOBALCONST PX_VECTORF32 g_PXSinCoefficients0 = { { 1.0f, -0.166666667f, 8.333333333e-3f, -1.984126984e-4f } };
+ PX_GLOBALCONST PX_VECTORF32

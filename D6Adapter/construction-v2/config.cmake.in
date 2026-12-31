@@ -1,0 +1,34 @@
+@PACKAGE_INIT@
+if(NOT TARGET D6B::Provider)
+  add_library(D6B::Provider SHARED IMPORTED)
+  set_target_properties(D6B::Provider PROPERTIES IMPORTED_LOCATION "${PACKAGE_PREFIX_DIR}/lib/libD6Build.so.2"
+     INTERFACE_INCLUDE_DIRECTORIES "${PACKAGE_PREFIX_DIR}/include")
+endif()
+if(CMAKE_CXX_COMPILER_LOADED)
+  set(_prefix_d6b "${PACKAGE_PREFIX_DIR}")
+  include(CMakeFindDependencyMacro)
+  find_dependency(Threads)
+  if(NOT D6B_HOST_ROOT)
+    set(D6B_HOST_ROOT "@B@")
+  endif()
+  if(NOT D6B_HOOK_PREFIX)
+    set(D6B_HOOK_PREFIX "@H@")
+  endif()
+  foreach(p IN ITEMS float double)
+    if(TARGET D6B::Host_${p})
+      continue()
+    endif()
+    set(defs D6_HOST_BYTES=4)
+    if(p STREQUAL double)
+      set(defs D6_HOST_BYTES=8 BT_USE_DOUBLE_PRECISION)
+    endif()
+    set(L "${D6B_HOST_ROOT}/build/native-complex-20261215/${p}/src")
+    add_library(D6B::Host_${p} STATIC IMPORTED)
+    set_target_properties(D6B::Host_${p} PROPERTIES
+      IMPORTED_LOCATION "${_prefix_d6b}/lib/libD6BuildHost_${p}.a"
+      INTERFACE_COMPILE_FEATURES cxx_std_17
+      INTERFACE_COMPILE_DEFINITIONS "${defs}"
+      INTERFACE_INCLUDE_DIRECTORIES "${_prefix_d6b}/include;${D6B_HOOK_PREFIX}/include;${D6B_HOST_ROOT}/src"
+      INTERFACE_LINK_LIBRARIES "${D6B_HOOK_PREFIX}/lib/${p}/libBulletDynamics.a;${L}/BulletCollision/libBulletCollision.a;${L}/LinearMath/libLinearMath.a;${CMAKE_DL_LIBS};Threads::Threads")
+  endforeach()
+endif()

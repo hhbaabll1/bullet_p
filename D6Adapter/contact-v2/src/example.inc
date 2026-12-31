@@ -1,0 +1,17 @@
+        REQUIRE(d6f_contact_version()==D6F_CONTACT_V2);
+        btRigidBody drop(1,nullptr,&shape,btVector3(1,1,1)),support(0,nullptr,&shape);
+        drop.setCenterOfMassTransform(b.getCenterOfMassTransform());
+        auto floorPose=drop.getCenterOfMassTransform();
+        floorPose.getOrigin()[1]-=btScalar(.199);
+        support.setCenterOfMassTransform(floorPose);
+        drop.setLinearVelocity(btVector3(0,-1,0));
+        drop.setRollingFriction(.01);
+        sim.addRigidBody(&drop);sim.addRigidBody(&support);
+        btPoint2PointConstraint bridge(b,drop,zero,zero);
+        OK(d6::addBulletPGS(sim,bridge,true));
+        p.flags=(p.flags&~D6T_WARM)|D6T_CONTACTS|D6T_TORSION;
+        OK(phases.step(world,&p,sizeof p,&step,sizeof step));
+        REQUIRE(sim.getBulletPreparedContactRowCount()==1);
+        std::printf("D6F mode 3A normals=%d\n",sim.getBulletPreparedContactRowCount());
+        sim.removeConstraint(&bridge);
+        sim.removeRigidBody(&support);sim.removeRigidBody(&drop);

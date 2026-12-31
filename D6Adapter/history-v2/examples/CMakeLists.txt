@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.20)
+project(UseD6History LANGUAGES CXX)
+enable_testing()
+find_package(D6History CONFIG REQUIRED)
+add_executable(run_history history.cpp)
+target_compile_features(run_history PRIVATE cxx_std_17)
+target_link_libraries(run_history PRIVATE D6History::Client)
+add_test(NAME consumer COMMAND run_history "${D6History_PROVIDER}" "${CMAKE_CURRENT_BINARY_DIR}/result.csv")

@@ -1,0 +1,4 @@
+# Preserve original bytes for verified source manifests.
+* -text
+*.tar.gz binary
+*.npz binary

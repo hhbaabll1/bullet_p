@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.20)
+project(OriginalD6Consumer LANGUAGES C)
+find_package(D6Original 2 CONFIG REQUIRED)
+add_executable(drive drive.c)
+target_compile_features(drive PRIVATE c_std_11)
+target_link_libraries(drive PRIVATE D6O::Original)

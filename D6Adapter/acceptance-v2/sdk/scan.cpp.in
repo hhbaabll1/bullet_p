@@ -1,0 +1,94 @@
+// Additional all-frame diagnostic entry. Includes the unmodified upstream
+// PGSStoredImpulseOracleTest world, SDK and lateAudit from the pinned suite.
+// Independent trajectories must agree on all named words around each call.
+static std::vector<std::uint32_t> words(const World& w) {
+    std::vector<std::uint32_t> out;
+    auto f = [&](float x) { out.push_back(storedOracleWord(x)); };
+    auto v = [&](const auto& x) { for (int a=0; a<3; ++a) f(x[a]); };
+    for(int i=1;i<=w.c.count;++i) {
+        const auto& b=*w.bodies[i];
+        v(b.getLinearVelocity()); v(b.getAngularVelocity());
+        const auto& t=b.getCenterOfMassTransform();
+        v(t.getOrigin());
+        for(int j=0;j<3;++j) v(t.getBasis()[j]);
+    }
+    for(int j=0;j<w.c.count;++j){
+        const auto& q=*w.joints[j];
+        const auto& raw=q.getSourceRows();
+        const auto& p=q.getPreparedRows();
+        auto rows=[&](const D6DriveRows& group){
+            out.push_back(group.count);
+            for(int i=0;i<group.count;i++) {
+                const auto& r=group.rows[i];
+                out.push_back(unsigned(group.ids[i].kind));
+                out.push_back(unsigned(group.ids[i].axis));
+                v(r.linear0);v(r.linear1);v(r.angular0);v(r.angular1);
+                f(r.geometricError);f(r.velocityTarget);f(r.minImpulse);f(r.maxImpulse);
+                out.push_back(r.flags);out.push_back(r.solveHint);
+                if (r.flags&Px1DConstraintFlag::eSPRING) {
+                    f(r.mods.spring.stiffness);f(r.mods.spring.damping);
+                } else {
+                    f(r.mods.bounce.restitution);f(r.mods.bounce.velocityThreshold);
+                }
+            }
+        };
+        rows(raw);rows(p);
+        for(int i=0;i<p.count;i++) {
+            const auto& m=q.getRowTransform();
+            out.push_back(unsigned(m.sourceIndex[i]));
+            for(int k=0;k<raw.count;k++) f(m.weights[i][k]);
+            f(q.diagnostics[i].positionImpulse);f(q.diagnostics[i].velocityImpulse);
+        }
+    }
+    return out;
+}
+int main(int argc,char** argv) {
+    if(argc!=2)return 2;
+    std::string arg=argv[1];
+    if(arg!="--native"&&arg!="--stored-delta")return 2;
+    storedOracleUseDelta=arg=="--stored-delta";
+    LateMetrics m;
+    int observerFailures=0;
+    try {
+        SDK sdk;
+        int id=0;
+        for(int n:{1,2})for(int tiny:{0,1})for(int cap:{0,1})for(int forceMode:{0,1})
+        for(int accel:{0,1})for(int pre:{0,1})for(float dt:{1.f/60,1.f/120}){
+            caseId=id++;
+            auto c=config(n,tiny,cap!=0,forceMode!=0,accel!=0,pre!=0,false);
+            World w(c),twin(c);
+            SDKWorld ref(sdk,c),packer(sdk,c);
+            for(frameId=0;frameId<240;++frameId) {
+                const float load=(frameId/60)%2?-1.f:1.f;
+                for(int j=0;j<n;++j)c.p[j].axes[j?1:0].targetPosition=load*.1f;
+                w.set(c);twin.set(c);ref.set(c);packer.set(c);
+                const auto before=lateInput(w);
+                w.step(dt,load);twin.step(dt,load);ref.step(dt,load);
+                ++m.frames;
+                const auto state=words(twin);
+                if(words(w)!=state)++observerFailures;
+                const double error=lateVelocityError(w,ref);
+                require(std::isfinite(error),"late scan continuous velocities remain finite");
+                lateAudit(w,packer,before,dt,load,m);
+                if(words(w)!=state)++observerFailures;
+                if(error>2e-5||frameId==239){
+                    std::printf("terminal,%d,%d,%.17g,%d\n",caseId,frameId,error,int(error>2e-5));
+                    ++m.cases;
+                    break;
+                }
+            }
+        }
+        require(m.cases==128&&m.audits==m.frames,"each frame through first divergence was packed");
+        require(m.shaderRows>0&&m.packedRows==m.shaderRows,"real SDK packed every audited row");
+        require(!storedOracleUseDelta||storedOracleProductionGroups>0,"production stored impulse active");
+        require(observerFailures==0,"diagnostic twin input or post-state differs");
+        require(sdk.errors.count==0,"SDK no errors or warnings");
+    }catch(const std::exception& e){
+        std::fprintf(stderr,"EXCEPTION case=%d frame=%d %s\n",caseId,frameId,e.what());
+        ++failures;
+    }
+    std::printf("audit,%d,%d,%d,%d,%d,%d,%d\n",m.cases,m.frames,m.shaderRows,m.packedRows,
+        m.processedCommonDiff,m.processedProductionDiff,observerFailures);
+    std::fprintf(stderr,"checks=%d failures=%d\n",checks,failures);
+    return failures?1:0;
+}

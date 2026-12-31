@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.21)
+project(D6FourRouteTests LANGUAGES CXX)
+find_package(D6Construction 2 CONFIG REQUIRED)
+add_executable(four four.cpp)
+target_link_libraries(four PRIVATE D6B::Host_double dl)
+target_compile_features(four PRIVATE cxx_std_17)
+target_compile_options(four PRIVATE -ffp-contract=off -Wall -Wextra)

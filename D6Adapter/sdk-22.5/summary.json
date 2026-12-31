@@ -1,0 +1,109 @@
+{
+  "four": {
+    "matched": {
+      "1": 1080,
+      "2": 864,
+      "3A": 2160,
+      "3B": 864,
+      "switch": 210
+    },
+    "paired_events": 99864,
+    "paired_trajectories": 424,
+    "total_frames": 11184,
+    "off_outside": {
+      "1": 180,
+      "3A": 2100,
+      "switch": 130
+    },
+    "off_nonzero": {
+      "1": 540,
+      "3A": 2160,
+      "switch": 180
+    },
+    "translation_frames": 6624
+  },
+  "raw": {
+    "matched": {
+      "1": 1080,
+      "2": 864,
+      "3A": 2160,
+      "3B": 864,
+      "switch": 210
+    },
+    "paired_events": 99864,
+    "paired_trajectories": 424,
+    "total_frames": 11184,
+    "off_outside": {
+      "1": 180,
+      "3A": 2120,
+      "switch": 130
+    },
+    "off_nonzero": {
+      "1": 540,
+      "3A": 2160,
+      "switch": 180
+    }
+  },
+  "far": {
+    "matched": {
+      "1": 1080,
+      "2": 864,
+      "3A": 2160,
+      "3B": 864,
+      "switch": 630
+    },
+    "paired_events": 107784,
+    "paired_trajectories": 444,
+    "total_frames": 12024,
+    "off_outside": {
+      "1": 180,
+      "3A": 2100,
+      "switch": 390
+    },
+    "off_nonzero": {
+      "1": 540,
+      "3A": 2160,
+      "switch": 540
+    },
+    "translation_frames": 7464
+  },
+  "order4": {
+    "matched": {
+      "1": 144,
+      "3A": 144
+    },
+    "paired_events": 5184,
+    "paired_trajectories": 24,
+    "total_frames": 576,
+    "off_outside": {
+      "1": 24,
+      "3A": 140
+    },
+    "off_nonzero": {
+      "1": 72,
+      "3A": 144
+    }
+  },
+  "order16": {
+    "matched": {
+      "1": 144,
+      "3A": 144
+    },
+    "paired_events": 20736,
+    "paired_trajectories": 24,
+    "total_frames": 576,
+    "off_outside": {
+      "3A": 92
+    },
+    "off_nonzero": {
+      "1": 52,
+      "3A": 144
+    }
+  },
+  "builds": {
+    "four": "Release",
+    "four_tree": "ASan+UBSan",
+    "four_checked": "Debug + libstdc++ assertions",
+    "four_public2": "relocated SDK"
+  }
+}

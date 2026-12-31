@@ -1,0 +1,17 @@
+            // Print every outlying prepared direction while leaving lateRowNear,
+            // its component checks and its tolerances intact.
+            const auto& prodRow=productionPrepared.rows[productionIndex];
+            auto probeField=[&](const char* name,const PxVec3& x,const PxVec3& y,const PxVec3& ctrl){
+                for(int axis=0;axis<3;++axis) {
+                    double bound=2e-5*std::fabs(double(y[axis]))+1e-32;
+                    double diff=std::fabs(double(x[axis])-double(y[axis]));
+                    if(diff>bound)std::printf(
+                        "field,%d,%d,%d,%d,%u,%d,%s,%d,%.17g,%.17g,%.17g,%.17g,%.17g\n",
+                        caseId,frameId,jointIndex,productionIndex,packedIndex,sourceIndex,name,axis,
+                        double(x[axis]),double(y[axis]),double(ctrl[axis]),diff,bound);
+                }
+            };
+            probeField("linear0",prodRow.linear0,physical.linear0,commonRow.linear0);
+            probeField("linear1",prodRow.linear1,physical.linear1,commonRow.linear1);
+            probeField("angular0",prodRow.angular0,physical.angular0,commonRow.angular0);
+            probeField("angular1",prodRow.angular1,physical.angular1,commonRow.angular1);

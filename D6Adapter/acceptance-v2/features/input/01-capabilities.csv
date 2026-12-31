@@ -1,0 +1,109 @@
+﻿编号,分类,能力,实施及核验步骤,原版文件或开关,原始基线条件,检查方法
+I01,依赖与接口,构行实现来源,01 / 03 / 06 / 21,PhysXJointPrep.cpp、PhysXHardPrep.cpp、PhysXLimitPrep.cpp、PhysXLinear3Prep.cpp、PhysXD6LockPrep.cpp、PhysXD6LimitPrep.cpp、PhysXD6DrivePrep.cpp,同一版本七个翻译单元，入口 physxbridge::prepareD6Drive,核查对象来源、真实入口计数、加载依赖和链接映射
+I02,依赖与接口,单一 Bullet 实例,02 / 03 / 04 / 05 / 21,CMakeLists.txt、btPhysXTwoPhase.cpp,外仓修改过的 Bullet 绑定自有虚函数与调度,查无第二份 Bullet、TwoPhaseWorld 或 SDK 求解器，禁用模块时旧应用照常运行
+I03,依赖与接口,精度边界,03 / 05 / 19 / 21,CMakeLists.txt、PhysXD6DrivePrep.h,锁定版 PhysX 5.6.1，原仓单精度构行,float 和 double 分别测不可表示数、极小值、溢出及逐行误差
+I04,依赖与接口,通信版本与容量,03 / 05 / 19 / 21,PhysXD6DrivePrep.h、prepareD6Drive,原仓 C++ 参数对象及行缓冲,错版本、短缓冲、缺库、未知标志和提供者卸载须有可查错误
+I05,依赖与接口,能力查询与路由,03 / 05 / 19 / 21,btPhysXD6DriveConstraint.h、btPhysXTwoPhase.h,区分构行、原仓准备及整组求解,请求不支持模式失败，禁止静默切到内置 D6
+C01,约束构建,六轴与默认值,06 / 16 / 19,PhysXLinear3Prep.h、PhysXD6LockPrep.h、PhysXD6LimitPrep.h,三直线轴 Free、Limited、Locked，默认 Free，角锁与限位掩码默认空且不得重叠,默认自由零行，逐轴组合及重叠掩码反例
+C02,约束构建,参数域与原子更新,06 / 16 / 19,D6_PARAMETER_DOMAINS.md、setParameters,参数须与当前端点和模式相容,NaN、无穷、颠倒区间、非法枚举和无效帧失败时保留旧值
+C03,约束构建,局部帧与偏心,06 / 16 / 19,PhysXLinear3Prep.h、frame0、frame1,两局部质心帧默认单位变换,质心偏移和改变、旋转局部帧、世界平移后对照雅可比与力矩
+C04,约束构建,静态与世界端点,06 / 16 / 19,PhysXJointPrep.cpp、PhysXLinear3Prep.cpp,构行按传入位姿求锚点,非原点静态体、世界锚、运动学体、反转两端与动态对动态
+C05,约束构建,有符号扩展角,06 / 16 / 19,EXTENDED_LIMITS.md、useExtendedLimits,默认关闭，启用时有符号单位四元数须匹配 COM 朝向,正反越过 ±π、符号翻转、错误朝向、重建及恢复
+C06,约束构建,直线锁定,06 / 08 / 19,PhysXLinear3Prep.cpp、HARD_CONSTRAINTS.md,三轴独立硬锁,逐轴、全锁、反向偏心，核查误差符号和行数
+C07,约束构建,角锁定,06 / 08 / 19,PhysXD6LockPrep.cpp、ANGULAR_LOCK_CONSTRAINTS.md,angularLocked 控制 twist、swing1、swing2,各掩码与单 swing 特例对照原始行
+C08,约束构建,分轴直线区间,06 / 08 / 19,PhysXLinear3Prep.h、LINEAR3_CONSTRAINTS.md,linearIntervalsEnabled 默认开，轴下上界默认 −1、1,限内、两端、越界、零宽及与驱动并用
+C09,约束构建,径向距离限制,06 / 08 / 19,PhysXD6DrivePrep.h、DISTANCE_CONSTRAINTS.md,distanceEnabled 默认关，distance 默认 1，可与分轴区间并用,仅距离、仅区间、并用和不同受限轴集合
+C10,约束构建,径向方向退化,06 / 08 / 19,RADIAL_ACTIVATION.md、toleranceLength,长度尺度默认 1，检查 1e−6 × toleranceLength 的方向阈值,零半径、阈值两侧及等号、缩放后比较方向与激活
+C11,约束构建,扭转区间,06 / 08 / 19,PhysXD6LimitPrep.h、ANGULAR_LIMIT_CONSTRAINTS.md,"twist 默认区间 [−0.5,0.5]，受 angularLimited 控制",单端激活、零宽、跨周与反向
+C12,约束构建,摆动圆锥,06 / 08 / 19,PhysXD6LimitPrep.h、ANGULAR_LIMIT_CONSTRAINTS.md,coneEnabled 默认开，swingY、swingZ 默认 0.5,单 swing、双 swing、非圆截面和锁定另一轴
+C13,约束构建,摆动棱锥,06 / 08 / 19,PhysXD6LimitPrep.h、PYRAMID_CONSTRAINTS.md,pyramidEnabled 默认关，Y、Z 各有上下界,非对称四边、角点、单轴及锥与棱锥组合反例
+C14,约束构建,硬限位与反弹,06 / 08 / 19,PhysXLimitPrep.cpp、LIMIT_CONSTRAINTS.md,硬限位保留 restitution 和 bounceThreshold，直线默认阈值 1，AngularLimit 默认 0.5,碰前速度低于、等于和高于阈值，核查单边冲量
+C15,约束构建,柔顺限位,06 / 08 / 19,PhysXLinear3Prep.h、PhysXD6LimitPrep.h、distanceLimit,直线、角度、距离可带 stiffness 和 damping，默认零,零、纯阻尼、纯刚度、组合及硬软切换
+C16,约束构建,软摆动激活,06 / 08 / 19,SOFT_SWING_ACTIVATION.md,按原分支确定软 swing 激活,锥内、临界、越界和轴退化，核对激活及行方向
+C17,约束构建,线性驱动,06 / 08 / 11 / 19,PhysXLinear3Prep.h、PhysXLinear3Prep.cpp,每轴独立 stiffness、damping、targetPosition、targetVelocity 默认零,位置、速度、混合目标、反向及与限位竞争
+C18,约束构建,角驱动槽与模式,06 / 08 / 11 / 19,PhysXD6DrivePrep.h、ANGULAR_DRIVE_CONSTRAINTS.md,Legacy 默认，另有 SwingTwist 和 Slerp，槽位存在共享和互斥,三模式切换、非活动槽残留和互斥反例
+C19,约束构建,独立与共享摆动驱动,06 / 08 / 11 / 19,PhysXD6DrivePrep.h、swing1Drive、swing2Drive、swingDrive,按模式使用分轴或共享参数,分别驱动、双驱、单锁与共享驱动逐行比较
+C20,约束构建,扭转驱动,06 / 08 / 11 / 19,PhysXD6DrivePrep.h、twistDrive,受模式和锁掩码约束,与 swing 并用、扭转锁定和单轴速度驱动
+C21,约束构建,SLERP 驱动,06 / 08 / 11 / 19,PhysXD6DrivePrep.h、slerpDrive,与分轴驱动区分，执行源版锁轴规则,全自由、部分锁定和大角目标比较三轴行
+C22,约束构建,角目标,06 / 08 / 11 / 19,PhysXD6DrivePrep.h、angularTarget、angularVelocity,目标姿态默认单位四元数，目标角速度默认零,非共轴姿态、纯速度、反向和等价四元数
+C23,约束构建,弹簧加速度模式,06 / 08 / 11 / 19,PhysXLinear3Prep.h、PhysXD6DrivePrep.h、acceleration,直线与角驱动分别可选，默认关,倍率和质量扫描，比较力弹簧与加速度弹簧
+C24,约束构建,力限与冲量限,06 / 08 / 11 / 19,PhysXLinear3Prep.h、PhysXD6DrivePrep.h、limitsAreForces,驱动力限默认 1000，力模式默认开，宿主默认冲量,饱和正反向、变步长、多子步及两种单位等效输入
+C25,约束构建,输出力标志,06 / 16 / 19,PhysXLinear3Prep.h、PhysXD6DrivePrep.h、driveOutputForce、outputForce,线性与角驱动独立选择，默认关,关闭时仍驱动但反馈排除此行，混合启用逐项求和
+C26,约束构建,双端质量倍率,06 / 08 / 09 / 10,JointMassScale.h、JOINT_MASS_SCALING.md,linear0、angular0、linear1、angular1 独立缩放逆质量与逆惯量,单位、非单位、零响应、反端和负值反例
+C27,约束构建,近奇异姿态,06 / 07 / 19,D6_SINGULAR_AUDIT.md、NEAR_SINGULAR_D6.md,单列奇异附近分支与源版偏差,从两侧逼近、穿越与精确退化，逐行及逐帧比对有限性
+P01,后端准备,行布局与容量,06 / 07 / 19,PhysXD6DrivePrep.h、prepareD6Drive,Px1DConstraint 上限 20，保留轴、类型、序号、掩码、顺序、solveHint 和 flags,逐字段比较，检查 0 行、恰满和越界拒绝，禁止截断
+P02,后端准备,雅可比与锚点,06 / 07 / 19,PhysXJointPrep.cpp、PhysXRowToBullet.cpp,原始相对速度 J0·v0 − J1·v1，保留世界锚点和 body0WorldOffset,两端均动、偏心反向，比较点速度、误差、速度目标和冲量界
+P03,后端准备,构行状态复用,06 / 07 / 19,btPhysXD6DriveConstraint.cpp、buildJacobian,构行取决于当前位姿和参数,记录每真实子步调用次数，预检后改变端点、参数和运动学，验证失效
+P04,后端准备,合法零行,06 / 07 / 19,D6_ZERO_ROW_REACHABILITY.md,合法无活动行须区别于构行失败,自由无驱动、未激活限位、非法输入和强制失败分别验收
+P05,后端准备,零等式省略,07 / 10 / 19,ZERO_EQUALITY_OMISSION.md、omitSatisfiedZeroEqualities,仅按原准入省略已满足的零等式,开关对照，覆盖未满足等式、非等式及响应退化
+P06,后端准备,对向硬限位,07 / 18 / 19,OPPOSED_LIMIT_REDUCTION.md、PREPROCESSED_PAIR_REDUCTION.md、allowPreprocessedPairReduction,等式压缩仅限原仓合格 MLCP 场景，PGS 保留两行,零宽上下限在各预处理下检查两行及映射
+P07,后端准备,传统预处理,07 / 08 / 10 / 19,PhysXPreprocess.cpp、PreprocessMode::Legacy,缺省模式,比较源行、活动行、求解次序及反馈
+P08,后端准备,仅排序,07 / 08 / 10 / 19,PhysXPreprocess.cpp、PreprocessMode::SortOnly,保留排序相关源行身份,相同 solveHint、混合类型与稳定次序测试
+P09,后端准备,硬行正交化,07 / 08 / 10 / 19,HARD_PREPROCESSING.md、HardOrthogonalize,硬行变换改变基底,秩亏、偏心、高质量比和反馈回映射
+P10,后端准备,SLERP 改进预处理,07 / 08 / 10 / 19,SLERP_PREPROCESSING.md、ImprovedSlerp,相关驱动行成组变换,对照 Legacy 和改进模式的基底、响应及限幅
+P11,后端准备,活动行与变换跟踪,07 / 08 / 10 / 19,getSourceRows、getPreparedRows、getRowSelection、getRowTransform,记录选择与变换矩阵，可有源行和活动行数差异,排序、删行和混合基底后重构几何行与冲量
+P12,后端准备,有效响应,08 / 09 / 19,PhysXRowResponse.cpp、ROW_RESPONSE_BOUNDARIES.md,区分有限正响应、零响应和非法输入,固定端、长力臂、零倍率、无响应及非法响应比对拒绝原因
+P13,后端准备,极小缩放响应,08 / 09 / 19,SMALL_SCALED_RESPONSE.md、allowSmallScaledResponse,有条件允许微小响应,阈值上下、开关互换、非有限反例
+P14,后端准备,微小弹簧系数,08 / 09 / 19,SMALL_SPRING_COEFFICIENTS.md、allowSmallSpringCoefficients,与响应阈值分开控制,极小 K、D 与 dt 组合，追踪 RHS、CFM 和失败
+P15,后端准备,弹簧与硬行装配,08 / 09 / 19,PhysXSpringAssembly.cpp、PhysXRowToBullet.cpp,原仓按时间步和响应生成后端系数,对照有效质量、初速、偏置、速度项、CFM、上下限
+P16,后端准备,SI 行入口,05 / 08 / 09 / 12 / 13,btPhysXD6DriveConstraint.cpp、finalizeSolverRow,原仓钩子位于默认装配之后,检查未漏装、未双装、真实写回与纯 SI 错误可见
+P17,后端准备,TGS 行入口,05 / 08 / 14,PhysXD6DrivePrep.cpp、prepareD6Drive,原仓输出几何行，外仓 PGS 系数不通用,逐子步检查角更新、位置和速度迭代、力限与回退数
+S01,独立两阶段求解,世界与求解器配对,04 / 05 / 12,SOLVER_PAIRING.md、btPhysXTwoPhase.cpp,配对世界、求解器与上下文必须匹配,错配、缺上下文、重复进入和未注册约束拒绝
+S02,独立两阶段求解,支持组与 P2P 包装,04 / 05 / 12,validateBridgeGroup、btBulletP2PPhaseConstraint,原仓只接受登记的阶段对象，包装 P2P 专用,独立组分别输入包装 P2P 与原生 P2P，核对接受和拒绝
+S03,独立两阶段求解,时间步与迭代,04 / 11 / 12 / 13 / 19,TIMESTEP_INPUTS.md、PGS_NUMERICAL_CONTRACT.md,两阶段使用同一物理步长，分别设置迭代,零步、非法步长、变步长、迭代边界和多子步
+S04,独立两阶段求解,位置阶段与运动快照,04 / 11 / 12 / 13 / 19,btPhysXTwoPhase.cpp、PGS_NUMERICAL_CONTRACT.md,位置迭代产生用来积分的运动快照,检查位置冲量、快照、最终姿态与积分次数
+S05,独立两阶段求解,速度阶段与续算,04 / 11 / 12 / 13 / 19,btPhysXTwoPhase.cpp、PGS_NUMERICAL_CONTRACT.md,按阶段切换系数，最终速度冲量记录总量,对照位置与速度 RHS、最终速度及总冲量，防止二次相加
+S06,独立两阶段求解,速度从零重启,04 / 11 / 12 / 13 / 19,restartPgsVelocityFromZero,组级选择，区别于跨步冷启动,续算和重启同输入比较，两种路径保留外载及其他约束贡献
+S07,独立两阶段求解,非单位响应求解,04 / 09 / 11 / 19,btPhysXMassSolver.cpp、JOINT_MASS_SCALING.md,区分单位与非单位质量响应,混合单位和非单位行，比较角与线速度增量、冲量及算时
+S08,独立两阶段求解,已存冲量差分,04 / 09 / 11 / 19,STORED_IMPULSE_DELTA.md、useStoredPgsImpulseDelta、btPhysXStoredImpulseKernels.h,可选按存储后差值更新，浮点舍入有别,重复饱和、小增量和大冲量，分别比较运动、速度、重建
+S09,独立两阶段求解,独立分岛,04 / 12 / 13 / 15,solvePgsIslandsSeparately、TOPOLOGY_GUARDS.md,分组拓扑须符合准入条件,独立岛、共享链、接触合岛及拆岛后重检
+S10,独立两阶段求解,运动学锚点,04 / 12 / 13 / 15,allowKinematicPgsAnchors,与运动学接触许可分开,跟随移动锚、角速度、反向和关闭许可
+S11,独立两阶段求解,陀螺运动,04 / 12 / 13 / 15,GYROSCOPIC_MOTION.md,按支持域保留陀螺速度增量,不对称惯量、自由旋转、施力矩与重启，查重施
+K01,快照与缓存,冲量快照,07 / 10 / 11 / 14,setImpulseSnapshotEnabled、tryGetImpulseSnapshot、PhysXImpulseSnapshot.cpp,与热启动开关分离，位置和速度总冲量分别记录,关闭、开启、首步、失败步和断裂后查询
+K02,快照与缓存,源冲量回映射,07 / 10 / 11 / 14,PhysXPreparedImpulseBasis.cpp、PhysXMixedImpulseBasis.cpp,若 J准备=T·J源，则 λ源=Tᵀ·λ准备,排序、混合、矩形变换，核两阶段广义冲量
+K03,快照与缓存,只观察缓存,07 / 10 / 11 / 14,setImpulseCacheEnabled、tryGetImpulseCacheReport,观察准入与失效，不要求注入,plain 与 observe 轨迹相同，首步不注入
+K04,快照与缓存,热启动准入,10 / 11 / 12 / 13 / 14,warmStartPgs、PhysXImpulseReuse.cpp,仅对应行、步长、布局、响应及冲量界相容时准入,首次、重复、换步长、改轴、改界、换端点和失败后复测
+K05,快照与缓存,缩放响应热启动,10 / 11 / 12 / 13 / 14,allowScaledPgsWarmStart,非单位倍率另需许可,倍率改变、响应改变、开关和冷启原因
+K06,快照与缓存,混合行缓存,10 / 11 / 12 / 13 / 14,allowMixedPreprocessCache、PhysXMixedImpulseBasis.cpp,保留混合基底限制,切换预处理、部分混行、缺失 ID，检查映射和拒绝
+K07,快照与缓存,准备行缓存,10 / 11 / 12 / 13 / 14,allowPreparedRowCache、PhysXPreparedImpulseReuse.cpp,以准备后行身份与布局判断准入,行重排、删行、变维、界变化及重复种子防护
+K08,快照与缓存,变基与数值准入,10 / 11 / 12 / 13 / 14,allowPreparedBasisChange、PREPARED_BASIS_CACHE.md,QR 检查秩、可表示性、条件数上限 256、残差及界,矩形满秩、秩亏、越界、空间外残差、条件数阈值两侧
+K09,快照与缓存,运动关节复用,10 / 11 / 12 / 13 / 14,allowMovingPgsWarmStart,动态姿态和基底变化需单独许可,移动、旋转、急反向及失配拒绝
+K10,快照与缓存,运动混合基底复用,10 / 11 / 12 / 13 / 14,allowMovingMixedPgsWarmStart,移动与混合预处理同时出现另验,分别关停许可、变换旋转和原空间不可表示
+K11,快照与缓存,历史提交与失效,10 / 16,PhysXImpulseReuse.cpp、FAILED_PGS_GROUPS.md,只提交已成功步骤的候选,注入失败、跨步复查快照与种子，记录冷启原因
+F01,接触与运动,冷接触准入,04 / 15 / 17,CONTACT_CONSTRAINTS.md、allowPgsContacts,原仓要求独立分岛、速度重启、关闭关节热启动,逐一关停必要许可、共享接触合岛与分离再碰撞
+F02,接触与运动,法向与切向约束,04 / 15 / 17,CONTACT_CONSTRAINTS.md,仅在原仓冷接触支持域内,落体、堆叠、滑移、法向和摩擦冲量，核查路由
+F03,接触与运动,运动学接触,04 / 15 / 17,KINEMATIC_CONTACTS.md、allowKinematicPgsContacts,另需运动学接触许可,移动及旋转平台、相对切向速度、许可拒绝
+F04,接触与运动,滚动与扭转摩擦,04 / 15 / 17,TORSIONAL_CONTACTS.md、allowTorsionalPgsFriction,原仓按许可限制滚动及自旋项,分开激活滚动和自旋，再组合，比较角速度与阻力矩
+F05,接触与运动,接触运动,04 / 15 / 17,CONTACT_MOTION.md、allowPgsContactMotion,按原仓支持域输入接触面运动,传送带正反向、换向、静止和缺许可
+F06,接触与运动,各向异性切向摩擦,04 / 15 / 17,ANISOTROPIC_CONTACTS.md、allowAnisotropicPgsFriction,针对切向摩擦单独许可,旋转局部轴、非均匀系数及各向同性退化
+F07,接触与运动,各向异性滚动摩擦,04 / 15 / 17,ANISOTROPIC_ROLLING_CONTACTS.md、allowAnisotropicPgsRollingFriction,滚动许可不能从切向许可推断,主轴与斜轴滚动、关闭滚动许可反例
+F08,接触与运动,陀螺接触,04 / 15 / 17,GYROSCOPIC_CONTACTS.md,限原仓允许的陀螺与接触组合,高速自旋、碰撞、接触后速度重启，检查无重复陀螺增量
+F09,接触与运动,原支持域外组合,04 / 15 / 17,CONTACT_CONSTRAINTS.md、TOPOLOGY_GUARDS.md,不将原仓冷接触扩展解释为 CCD、接触热启动或任意拓扑,分别记录外仓拒绝与宿主独立通过项
+L01,诊断与生命周期,单次注册与生存期,03 / 05 / 16,btPhysXD6DriveConstraint.h、D6/build/d6-bullet-p-check-SJY4gz/check.cpp,原仓对象不直接跨库,重复注册、先移除后释放、世界销毁、重复创建和卸载
+L02,诊断与生命周期,逐行诊断,03 / 05 / 16,btPhysXD6DriveConstraint.h、diagnostics,可记录至 20 行的响应、初速、位置和速度 RHS、逆对角、CFM、上下界、两阶段冲量,逐行比对数值、行 ID、缓存状态和有效期，禁用诊断后测开销
+L03,诊断与生命周期,力与力矩反馈,11 / 16 / 19,PhysXForceFeedback.cpp、setForceFeedbackEnabled、tryGetForceFeedback,只汇总贡献行，考虑力矩参考点和有效步长,偏心载荷、质量缩放、输出行筛选、零步、不同 dt 与两端力矩
+L04,诊断与生命周期,反馈候选提交,11 / 16 / 19,stageForceFeedback、commitForceFeedback,区分候选及提交时点,多子步后段失败、CCD 失败、零步和撤销候选，核查旧事件
+L05,诊断与生命周期,断裂判定,11 / 16 / 19,setBreakForce、getBreakForce、isBroken,分别对力和力矩设阈值,力触发、力矩触发、等号、未超限、跨子步和休眠唤醒
+L06,诊断与生命周期,断裂事件与复位,11 / 16 / 19,tryGetBreakEvent、resetBreakage,核实事件保留与断裂禁用，复位和启用分别检查,重复查询、后续步、复位、显式启用和恢复
+L07,诊断与生命周期,拓扑变化保护,04 / 05 / 16,TOPOLOGY_GUARDS.md、btPhysXTwoPhase.cpp,原组和端点须适配本次求解,求解中修改拒绝、重绑、动静态转换、碰撞抑制与分岛重验
+L08,诊断与生命周期,预检和错误传播,04 / 05 / 16,btPhysXD6DriveConstraint.cpp、prepareD6Drive,区分参数错误、构行失败和合法空行,注入无效参数和构行失败，确认无悄悄清空、回退或部分成功
+L09,诊断与生命周期,失败组清理,04 / 05 / 16,FAILED_PGS_GROUPS.md,失败组按原版规则清理阶段状态,前后组失败、重试和下一步检查残余冲量及反馈
+L10,诊断与生命周期,整步有界回滚,04 / 05 / 16,STEP_ROLLBACK.md、btPhysXStepRollback.cpp、rollbackFailedPgsStep,可选公开步回滚受源版覆盖范围限制,后续子步失败，逐项比对体状态、力、时间、事件和缓存
+L11,诊断与生命周期,Gear 与 Rack 坐标,06 / 16 / 17,宿主 btPhysXCouplingConstraint.cpp、btPhysXD6Constraint.h,宿主引用依赖真实 D6 类型，外仓无宿主类型保证,区分共存与直接引用，核查位置、角度、相位、删除和重连
+L12,诊断与生命周期,外置归档与重建,06 / 16 / 17,宿主 btPhysXOrdinaryJointArchive.cpp、registerCodec,原仓无宿主归档兼容保证,逆序重建、跨版本冲突、缺提供者、回滚和无效缓存冷启
+M01,宿主混用,方式一 外部 SI 与原生 Bullet,02 / 12 / 15,D6/build/d6-bullet-p-check-SJY4gz/check.cpp、float.log、double.log,原型 X 驱动、其余五轴锁定、真实 P2P，无接触,P2P、Hinge、Slider、Fixed、Generic6Dof 分测共享传力、反载和原生接触
+M02,宿主混用,方式二 外部 TGS 与迁入关节,02 / 14 / 15,D6/build/d6-bullet-p-check-SJY4gz/check.cpp、float.log、double.log,原型同一驱动与迁入 Fixed，无接触,扩展至其余关节、内外 D6 共存、断裂、TGS 接触和子步实载
+M03,宿主混用,方式三 A 外部 SI,02 / 13 / 15,D6/build/d6-bullet-p-check-SJY4gz/float.log、double.log,原型外部 SI、原生 P2P、迁入 Fixed,核对行归属、反向注册、移去 P2P、负载反转和多子步
+M04,宿主混用,方式三 B 外部 TGS,02 / 14 / 15,D6/build/d6-bullet-p-check-SJY4gz/float.log、double.log,原型外部 TGS、原生 P2P、迁入 Fixed,移去 Fixed 后验证仍有跨路传力，检查速度交换与重复积分
+M05,宿主混用,步间切换,10 / 13 / 14 / 16,宿主 btPhysXTgsDynamicsWorld.cpp、setConstraintBackend,外仓阶段状态不能直接跨后端,SI 到 TGS 往返、失败保持原路由及同帧多子步
+M06,宿主混用,树与长链,17 / 19,宿主 btPhysXArticulationDynamicsWorld.cpp、addTgsConstraint,原仓普通刚体对照不覆盖宿主 link,长时稳定、接触耦合、树与普通体共享、直接 link 反例，重跑宿主 33+12 场
+B01,基准与诊断,独立基本示例,04 / 21,D6/build/d6-linux/smoke.log、examples/D6PgsExample.cpp,原生 D6 和桥接 D6 各驱动、锁定，桥接 PGS 冷、热、重启、缩放,检查实际种子而非仅检查 warm 参数，逐场记录最终姿态及误差
+B02,基准与诊断,外仓基准自检与首步,01 / 20,examples/PgsBenchmark.cpp、D6/build/pgs-plan-2JZYLJ/,'--check 与首步无预热，首步不应注入历史,检查失败数和首步实际种子，另测失效与再启动
+B03,基准与诊断,固定预算基准,01 / 20,standalone/BENCHMARK.md、D6/build/pgs-plan-2JZYLJ/run1.csv、run2.csv,独立岛与链、8/32/128、两种预处理、两种倍率、plain/observe/warm/restart，软驱动无碰撞,dt 1/128、位置/速度 4/1，五样本各预热 8 步计时 32 步，比校验和与种子
+B04,基准与诊断,分段剖析,01 / 20,PHYSX_BRIDGE_PROFILE_PREP、examples/PgsBenchmark.cpp,诊断与正式计时分离,固定输入、精度与工作量，检查开启诊断不改物理结果
+B05,基准与诊断,同精度性能回归,01 / 20,D6/build/pgs-plan-2JZYLJ/、宿主对应场景,历史样本均值的中位数不能替代单帧 P95,固定机器、负载和编译选项，交替配对，报告误差达标耗时、单帧 P95、峰值内存
+H01,历史与专项,测试名称与平台差异,01 / 04 / 19,Verify-D6Migration.ps1、CMakeLists.txt,历史脚本 40+95+5+3，平台、SDK、渲染与 Stage2 数据影响登记,比较新增 MicroDuckLeftHip 两项及原名单，不用预期总数代替执行
+H02,历史与专项,严格连续对照,01 / 19,README.md、STORED_IMPULSE_DELTA.md,历史默认速度和重建分别 672、114 分量超差，stored-delta 分别 576、0,冻结输入和容差，对齐模式，区分原有与新增偏差
+H03,历史与专项,近奇异与行准备对照,01 / 19,README.md、D6_SINGULAR_AUDIT.md、NEAR_SINGULAR_D6.md,历史近奇异 motion 128、pose 896 分量超差，行准备亦有偏差,匹配 SDK 与浮点环境复测并定位首个偏差
+H04,历史与专项,MicroDuck 应用专项,01 / 18 / 19,D6/MICRODUCK_BACKEND_COMPARISON.md、examples/microduck/WalkingMixedSolver.h,含应用专用行走修正器,区分应用后端、修正开关、外部主动 D6 和普通场景
+H05,历史与专项,既往求解实验,01 / 18 / 19,PHYSX_PREP_MIGRATION_LOG.md、D6/bullet/snippets/snippetminimalforcedrive/CMakeLists.txt,历史 Newton、MLCP 等实验与本次主入口分开,核查最终依赖和真实入口，按原版适用域保留对照
